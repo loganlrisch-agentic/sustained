@@ -1,0 +1,13 @@
+{
+  "appId": "com.loganrisch.lsatreps",
+  "appName": "LSAT Reps",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#FDE776"
+  },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#FDE776", "showSpinner": false },
+    "LocalNotifications": { "iconColor": "#2A52EC" }
+  }
+}

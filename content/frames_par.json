@@ -1,0 +1,502 @@
+[
+ {
+  "id": "p01",
+  "stim": "Over the past five years, the number of people in the city of Ardmore who commute to work by bicycle has doubled. Over the same period, however, the number of bicycle accidents reported in Ardmore each year has fallen.",
+  "ex": "the number of bicycle accidents in Ardmore fell even though the number of bicycle commuters doubled",
+  "res": [
+   {
+    "t": "Over the past five years, Ardmore has built bicycle lanes separated from car traffic by concrete barriers along nearly all of its main commuting routes.",
+    "w": "Barriers that keep cars away from cyclists can cut accidents even while the number of riders doubles, so both facts can be true."
+   },
+   {
+    "t": "Five years ago, most of Ardmore’s bicycle accidents occurred on a single downtown street, and that street has since been closed to motor vehicles.",
+    "w": "If the street where most accidents happened no longer has car traffic, accidents can fall even with twice as many riders."
+   },
+   {
+    "t": "Four years ago, Ardmore lowered the speed limit on all of its streets from 35 to 20 miles per hour.",
+    "w": "Slower traffic makes collisions less likely, which can lower the number of accidents despite the larger number of cyclists."
+   },
+   {
+    "t": "Five years ago, most bicycle accidents in Ardmore happened after dark on unlit streets, and since then the city has installed lighting on all of those streets.",
+    "w": "Lighting removes the condition behind most accidents, so accidents can fall even as ridership doubles."
+   }
+  ],
+  "non": [
+   {
+    "t": "The number of people who commute by bicycle has also risen in several cities near Ardmore.",
+    "trap": "out-of-scope",
+    "w": "Ridership in other cities doesn’t explain why accidents in Ardmore fell while ridership there doubled."
+   },
+   {
+    "t": "The number of cars on Ardmore’s streets has also increased over the past five years.",
+    "trap": "opposite",
+    "w": "More cars would make accidents more likely, so this deepens the puzzle instead of resolving it."
+   },
+   {
+    "t": "Most bicycle commuters in Ardmore ride only on weekdays.",
+    "trap": "no-effect",
+    "w": "When people ride doesn’t explain how twice as many riders could have fewer accidents."
+   },
+   {
+    "t": "Many of the people who began commuting by bicycle in Ardmore during the past five years had little experience riding in traffic.",
+    "trap": "opposite",
+    "w": "Inexperienced riders would be expected to have more accidents, which makes the decline harder to explain."
+   },
+   {
+    "t": "Bicycle accidents tend to cause more serious injuries than accidents between cars do.",
+    "trap": "out-of-scope",
+    "w": "How serious bicycle accidents are doesn’t explain why there are fewer of them."
+   }
+  ]
+ },
+ {
+  "id": "p02",
+  "stim": "Over the past decade, the average fuel efficiency of new cars sold in Rellia has risen by nearly 30 percent. Yet the total amount of gasoline that cars in Rellia use each year is greater now than it was a decade ago.",
+  "ex": "total gasoline use by cars in Rellia rose even though new cars became much more fuel efficient",
+  "res": [
+   {
+    "t": "The number of cars on Rellia’s roads has increased by more than half over the past decade.",
+    "w": "Many more cars can burn more gasoline in total even though newer cars use less gasoline per mile."
+   },
+   {
+    "t": "On average, Rellians now drive their cars far more miles each year than they did a decade ago.",
+    "w": "More driving per car can raise total gasoline use even though newer cars use less gasoline per mile."
+   },
+   {
+    "t": "As driving has become cheaper per mile, many Rellians who once took trains to work have begun commuting by car.",
+    "w": "People who switched from trains to cars add gasoline use that can outweigh the savings from more efficient cars."
+   },
+   {
+    "t": "Over the past decade, many Rellians have moved from city neighborhoods, where most errands can be done on foot, to distant suburbs, where nearly every trip requires a car.",
+    "w": "Moving to places where every trip needs a car can raise the amount of driving enough to outweigh the gains in efficiency."
+   }
+  ],
+  "non": [
+   {
+    "t": "The price of gasoline in Rellia has risen steadily over the past decade.",
+    "trap": "opposite",
+    "w": "Rising prices would tend to discourage driving, which makes the increase in gasoline use harder to explain."
+   },
+   {
+    "t": "New cars sold in neighboring countries have also become more fuel efficient over the past decade.",
+    "trap": "out-of-scope",
+    "w": "Cars in other countries don’t explain why total gasoline use in Rellia rose."
+   },
+   {
+    "t": "Rellia’s government has run advertising campaigns urging people to buy fuel-efficient cars.",
+    "trap": "half-right",
+    "w": "The campaigns might help explain the gains in efficiency, but not why total gasoline use rose anyway."
+   },
+   {
+    "t": "Over the past decade, Rellians have driven fewer miles each year, on average, than they did before.",
+    "trap": "opposite",
+    "w": "Less driving would lower gasoline use, so this deepens the puzzle instead of resolving it."
+   },
+   {
+    "t": "Most of the gasoline sold in Rellia is refined from imported oil.",
+    "trap": "out-of-scope",
+    "w": "Where the oil comes from doesn’t explain why more gasoline is being used."
+   }
+  ]
+ },
+ {
+  "id": "p03",
+  "stim": "Last year the Harlow Public Library stopped charging fines for overdue books. Library officials had expected that, without fines, patrons would keep books longer past their due dates. Instead, the number of books more than a month overdue has fallen by half.",
+  "ex": "the number of long-overdue books fell after the library stopped charging fines",
+  "res": [
+   {
+    "t": "Many patrons who owed fines had stopped coming to the library altogether, keeping their overdue books rather than paying what they owed.",
+    "w": "Once fines were dropped, those patrons had no reason to stay away, so long-overdue books came back. That explains the drop even without a penalty."
+   },
+   {
+    "t": "At the same time, the library began blocking patrons from borrowing anything new until they had returned all of their overdue books.",
+    "w": "A borrowing block gives patrons a new reason to return books promptly, and it could work better than fines did."
+   },
+   {
+    "t": "Since eliminating fines, the library has sent patrons automatic text-message reminders before and after each due date.",
+    "w": "Reminders can reduce the number of overdue books even without a penalty."
+   },
+   {
+    "t": "The library also extended its standard loan period from two weeks to six weeks when it eliminated fines.",
+    "w": "With a longer loan period, far fewer books stay out long enough to be a month past due."
+   }
+  ],
+  "non": [
+   {
+    "t": "Several other libraries in the region still charge fines for overdue books.",
+    "trap": "out-of-scope",
+    "w": "Other libraries’ policies don’t explain what happened in Harlow."
+   },
+   {
+    "t": "Money collected from fines had been used to buy new books for the library.",
+    "trap": "out-of-scope",
+    "w": "Where the fine money went doesn’t explain why fewer books are now long overdue."
+   },
+   {
+    "t": "Library officials based their expectation on the experience of libraries in other states.",
+    "trap": "no-effect",
+    "w": "Why officials expected more overdue books doesn’t explain why there are fewer."
+   },
+   {
+    "t": "The library lends more books each year now than it did before it stopped charging fines.",
+    "trap": "opposite",
+    "w": "More books going out would, if anything, mean more overdue books, so this makes the drop harder to explain."
+   },
+   {
+    "t": "Patrons who borrow children’s books have always returned them more promptly than other patrons.",
+    "trap": "no-effect",
+    "w": "A pattern that hasn’t changed can’t explain a change in the number of overdue books."
+   }
+  ]
+ },
+ {
+  "id": "p04",
+  "stim": "Two years ago, Calder Elementary School added a second daily recess, which cut the time spent on math lessons by twenty minutes a day. Since then, Calder students’ average score on the state math test has risen.",
+  "ex": "Calder students’ math scores rose even though they now spend less time in math lessons",
+  "res": [
+   {
+    "t": "Children who have a break for physical activity during the school day pay closer attention in their lessons afterward.",
+    "w": "If students learn more in each minute of class, they can learn more math in less time, so scores can rise."
+   },
+   {
+    "t": "When it added the second recess, Calder also hired math specialists who work with small groups of students during math lessons.",
+    "w": "Better instruction could more than make up for the lost minutes."
+   },
+   {
+    "t": "When it added the second recess, Calder also moved its math lessons from late afternoon, when students were too tired to learn much, to the morning.",
+    "w": "Moving math to a time when students learn better can raise scores despite the shorter lessons."
+   },
+   {
+    "t": "Two years ago, the state replaced its math test with one that is much easier.",
+    "w": "An easier test would raise scores even if students learned less math."
+   }
+  ],
+  "non": [
+   {
+    "t": "Calder students say they enjoy recess more than any other part of the school day.",
+    "trap": "no-effect",
+    "w": "Enjoying recess doesn’t explain why math scores rose."
+   },
+   {
+    "t": "Several nearby schools have also added recess time over the past two years.",
+    "trap": "out-of-scope",
+    "w": "What other schools did doesn’t explain the rise in Calder’s scores."
+   },
+   {
+    "t": "Class sizes at Calder have increased over the past two years.",
+    "trap": "opposite",
+    "w": "Larger classes would be expected to lower scores, which deepens the puzzle."
+   },
+   {
+    "t": "Calder’s teachers were not consulted before the second recess was added.",
+    "trap": "out-of-scope",
+    "w": "How the decision was made doesn’t explain the higher scores."
+   },
+   {
+    "t": "Math has long been the subject in which Calder students score lowest.",
+    "trap": "no-effect",
+    "w": "A long-standing pattern doesn’t explain a recent change in scores."
+   }
+  ]
+ },
+ {
+  "id": "p05",
+  "stim": "Three years ago, Westmoor began requiring all motorcyclists to wear helmets. Since then, the number of motorcyclists treated in Westmoor’s hospitals for head injuries each year has increased.",
+  "ex": "more motorcyclists have been treated for head injuries in Westmoor’s hospitals since the helmet requirement took effect",
+  "res": [
+   {
+    "t": "Before the requirement took effect, many motorcyclists who suffered head injuries in crashes died at the scene and were never taken to a hospital.",
+    "w": "Helmets can turn fatal head injuries into survivable ones, so more injured riders reach hospitals alive. Hospital treatments can rise even as the law saves lives."
+   },
+   {
+    "t": "The number of motorcyclists in Westmoor has nearly doubled over the past three years.",
+    "w": "Far more riders can mean more head injuries in total, even if each rider is safer."
+   },
+   {
+    "t": "Since the requirement took effect, two new hospitals have opened in Westmoor near its busiest highways; riders injured on those highways used to be taken to hospitals outside Westmoor.",
+    "w": "Riders who used to be treated outside Westmoor are now treated in Westmoor’s hospitals, so the number can rise without any increase in injuries."
+   },
+   {
+    "t": "Three years ago, a racetrack opened in Westmoor that now draws thousands of amateur motorcycle racers each year.",
+    "w": "A new source of crashes can raise the number of head injuries treated even if helmets make each crash less harmful."
+   }
+  ],
+  "non": [
+   {
+    "t": "Helmets sold in Westmoor must meet national safety standards.",
+    "trap": "no-effect",
+    "w": "If anything, helmets built to national standards would prevent head injuries, so this gives no reason for more riders to be treated for them."
+   },
+   {
+    "t": "Motorcycle crashes in Westmoor are more common in summer than in winter.",
+    "trap": "no-effect",
+    "w": "A seasonal pattern doesn’t explain an increase over three years."
+   },
+   {
+    "t": "Several neighboring regions do not require motorcyclists to wear helmets.",
+    "trap": "out-of-scope",
+    "w": "Other regions’ laws don’t explain the rise in Westmoor."
+   },
+   {
+    "t": "Westmoor has lowered the speed limits on its highways over the past three years.",
+    "trap": "opposite",
+    "w": "Lower speeds would make crashes less frequent and less severe, which deepens the puzzle."
+   },
+   {
+    "t": "Most motorcyclists in Westmoor ride mainly on weekends.",
+    "trap": "no-effect",
+    "w": "When people ride doesn’t explain why more riders are being treated for head injuries."
+   }
+  ]
+ },
+ {
+  "id": "p06",
+  "stim": "Last spring the Boxwood Café raised the prices of all its lunch dishes by about 15 percent. Since then, the café has sold more lunches each week than it did before the price increase.",
+  "ex": "the Boxwood Café has sold more lunches since raising its lunch prices",
+  "res": [
+   {
+    "t": "Shortly after the price increase, the only other restaurant within walking distance of the Boxwood Café closed.",
+    "w": "Losing its nearby competitor could bring the café more customers than the higher prices drive away."
+   },
+   {
+    "t": "Around the time of the price increase, a large office building opened across the street from the café.",
+    "w": "A large new office building across the street could bring in more new lunch customers than the higher prices drove away."
+   },
+   {
+    "t": "Along with raising its prices, the café began serving larger portions made with fresher ingredients, and a popular food blog praised the new menu.",
+    "w": "Better food and good publicity can draw more customers even at higher prices."
+   },
+   {
+    "t": "Many people in the area judge a restaurant’s quality by its prices and had assumed that the Boxwood’s food was mediocre.",
+    "w": "If higher prices make people think the food is better, the increase itself could attract more customers."
+   }
+  ],
+  "non": [
+   {
+    "t": "The café’s dinner prices have not changed.",
+    "trap": "no-effect",
+    "w": "Dinner prices don’t explain why lunch sales rose after lunch prices went up."
+   },
+   {
+    "t": "The cost of ingredients for restaurants in the area rose sharply last year.",
+    "trap": "half-right",
+    "w": "This explains why the café raised its prices, but not why it then sold more lunches. Even if other restaurants raised their prices too, that would at most explain why the café didn’t lose customers, not why it sold more."
+   },
+   {
+    "t": "The café’s owner considered raising prices by 25 percent but decided that would be too much.",
+    "trap": "out-of-scope",
+    "w": "What the owner considered doing doesn’t explain the higher sales."
+   },
+   {
+    "t": "Some longtime customers complained about the higher prices.",
+    "trap": "opposite",
+    "w": "Complaints suggest the increase could cost the café customers, which makes the rise in sales harder to explain."
+   },
+   {
+    "t": "Customers at the café spend more on drinks than on food.",
+    "trap": "no-effect",
+    "w": "How customers split their spending doesn’t explain why the café sells more lunches."
+   }
+  ]
+ },
+ {
+  "id": "p07",
+  "stim": "Since wolves were reintroduced to Kessel Forest five years ago, the forest’s deer population has stayed about the same size. Yet over the same period, the damage that deer do to young trees in the forest has declined sharply.",
+  "ex": "deer damage to young trees declined even though the deer population stayed the same",
+  "res": [
+   {
+    "t": "Since the wolves returned, deer in Kessel Forest have avoided the open stream valleys where wolves can most easily catch them, and most of the forest’s young trees grow in those valleys.",
+    "w": "The deer haven’t become fewer, but they now stay away from the places where young trees grow, so damage falls."
+   },
+   {
+    "t": "Deer that live where wolves are present spend much more of their time watching for predators and much less of it feeding.",
+    "w": "Less time feeding means less browsing on young trees, even with the same number of deer."
+   },
+   {
+    "t": "Five years ago, the forest service began fencing off newly planted areas of Kessel Forest to keep deer out.",
+    "w": "Fences can protect young trees without any change in the deer population."
+   },
+   {
+    "t": "A shrub that deer prefer to young trees has spread rapidly through Kessel Forest over the past five years.",
+    "w": "If the deer are eating the shrub instead, they damage fewer young trees even though their numbers haven’t changed."
+   }
+  ],
+  "non": [
+   {
+    "t": "Wolves in Kessel Forest also hunt rabbits and other small animals.",
+    "trap": "no-effect",
+    "w": "What else the wolves eat doesn’t explain why deer damage young trees less."
+   },
+   {
+    "t": "Some people living near Kessel Forest opposed bringing back the wolves.",
+    "trap": "out-of-scope",
+    "w": "Local opinion doesn’t explain the change in damage to young trees."
+   },
+   {
+    "t": "Deer in Kessel Forest give birth mainly in late spring.",
+    "trap": "no-effect",
+    "w": "A breeding pattern doesn’t explain the decline in damage."
+   },
+   {
+    "t": "Hunters have been allowed to kill fewer deer in Kessel Forest since the wolves returned.",
+    "trap": "half-right",
+    "w": "This might explain why the deer population held steady despite the wolves, but not why damage to young trees fell."
+   },
+   {
+    "t": "Deer populations in nearby forests without wolves have also stayed about the same.",
+    "trap": "out-of-scope",
+    "w": "Other forests’ deer numbers don’t explain why damage fell in Kessel Forest."
+   }
+  ]
+ },
+ {
+  "id": "p08",
+  "stim": "Over the past decade, the number of students majoring in history at Glenwood College has fallen by about a third. Yet the number of history courses Glenwood offers each year has increased.",
+  "ex": "Glenwood offers more history courses even though it has fewer history majors",
+  "res": [
+   {
+    "t": "Eight years ago, Glenwood began requiring every student, whatever his or her major, to take two history courses.",
+    "w": "A requirement for all students could raise the demand for history courses even as the number of majors falls."
+   },
+   {
+    "t": "Over the past decade, Glenwood’s history department has replaced most of its large lecture courses with small seminars.",
+    "w": "Small seminars hold far fewer students than large lectures, so the department needs more courses to teach the same number of students, or even somewhat fewer students."
+   },
+   {
+    "t": "Glenwood’s total enrollment has more than doubled over the past decade, and history courses are popular electives among students in other majors.",
+    "w": "Many more nonmajors taking history electives could require more courses despite fewer majors."
+   },
+   {
+    "t": "Over the past decade, Glenwood has begun offering history courses to adults in the community who are not enrolled in any degree program.",
+    "w": "A new group of students from outside the degree programs could require more courses even with fewer majors."
+   }
+  ],
+  "non": [
+   {
+    "t": "History majors at Glenwood have long been required to take more courses in their major than students in most other majors.",
+    "trap": "no-effect",
+    "w": "A requirement that hasn’t changed doesn’t explain why more courses are offered while the number of majors fell."
+   },
+   {
+    "t": "The number of history majors has also fallen at many other colleges.",
+    "trap": "out-of-scope",
+    "w": "Trends at other colleges don’t explain why Glenwood offers more history courses."
+   },
+   {
+    "t": "Many of Glenwood’s history professors are nearing retirement.",
+    "trap": "out-of-scope",
+    "w": "The professors’ ages don’t explain why more courses are offered."
+   },
+   {
+    "t": "Glenwood has cut the history department’s budget over the past decade.",
+    "trap": "opposite",
+    "w": "A smaller budget would make it harder to offer more courses, so this deepens the puzzle."
+   },
+   {
+    "t": "Many students who major in history at Glenwood go on to law school.",
+    "trap": "out-of-scope",
+    "w": "What majors do after graduating doesn’t explain the number of courses offered."
+   }
+  ]
+ },
+ {
+  "id": "p09",
+  "stim": "Two years ago, the Tanner Museum began charging admission for the first time; until then, admission had always been free. Since then, the number of people visiting the museum each year has increased.",
+  "ex": "attendance at the Tanner Museum rose after the museum began charging admission",
+  "res": [
+   {
+    "t": "The museum has used its admission revenue to bring in a series of popular traveling exhibitions.",
+    "w": "Popular new exhibitions can draw more visitors than the fee turns away."
+   },
+   {
+    "t": "Shortly after the museum began charging admission, a new subway station opened next to it.",
+    "w": "Easier access could bring in more visitors despite the fee."
+   },
+   {
+    "t": "Two years ago, the museum reopened a wing that had been closed for renovation, nearly doubling its exhibition space.",
+    "w": "Much more to see can attract more visitors even with an admission fee."
+   },
+   {
+    "t": "Over the past two years, the number of tourists visiting the museum’s city has nearly doubled.",
+    "w": "Many more tourists in town can mean more museum visitors even though admission is no longer free."
+   }
+  ],
+  "non": [
+   {
+    "t": "Most art museums in the country charge admission.",
+    "trap": "out-of-scope",
+    "w": "Other museums’ policies don’t explain why the Tanner’s attendance rose after it began charging."
+   },
+   {
+    "t": "The Tanner Museum’s admission fee is lower than that of most museums in the region.",
+    "trap": "half-right",
+    "w": "A modest fee might explain why the fee didn’t drive many visitors away, but it doesn’t explain why attendance went up."
+   },
+   {
+    "t": "Some people who visited regularly when admission was free have stopped coming.",
+    "trap": "opposite",
+    "w": "Losing regular visitors makes the increase harder to explain."
+   },
+   {
+    "t": "The museum’s board debated charging admission for several years before deciding to do so.",
+    "trap": "out-of-scope",
+    "w": "How long the board took to decide doesn’t explain the rise in attendance."
+   },
+   {
+    "t": "The museum’s collection consists mainly of paintings from the nineteenth century.",
+    "trap": "no-effect",
+    "w": "What the collection contains doesn’t explain why attendance rose after the fee was introduced."
+   }
+  ]
+ },
+ {
+  "id": "p10",
+  "stim": "Last year Pine Valley Hospital increased the number of nurses working in its emergency room by 25 percent. Yet over the same period, the average time that emergency room patients waited to be seen grew longer.",
+  "ex": "patients waited longer in Pine Valley’s emergency room even though more nurses were working there",
+  "res": [
+   {
+    "t": "Last year the only other emergency room in the Pine Valley area closed, and most of its patients now go to Pine Valley Hospital.",
+    "w": "A large jump in patients can lengthen waits even with more nurses."
+   },
+   {
+    "t": "The newly hired nurses were recent graduates who could not treat patients on their own, and supervising them took experienced nurses away from patients.",
+    "w": "If the new nurses tied up the experienced ones, the emergency room may have had less capacity to see patients, not more."
+   },
+   {
+    "t": "Emergency room patients at Pine Valley cannot be seen until a doctor is available, and the hospital lost several of its emergency room doctors last year.",
+    "w": "If doctors are the bottleneck, more nurses won’t shorten waits, and losing doctors can lengthen them."
+   },
+   {
+    "t": "Last year the hospital began requiring every emergency room patient to complete a lengthy registration process before being seen.",
+    "w": "A new step before treatment can lengthen waits no matter how many nurses are on duty."
+   }
+  ],
+  "non": [
+   {
+    "t": "Nurses at Pine Valley Hospital are paid more than nurses at most other hospitals in the region.",
+    "trap": "out-of-scope",
+    "w": "Nurses’ pay doesn’t explain why waits grew longer."
+   },
+   {
+    "t": "Most patients come to Pine Valley’s emergency room in the evening.",
+    "trap": "no-effect",
+    "w": "When patients arrive doesn’t explain why waits grew longer after more nurses were added."
+   },
+   {
+    "t": "The number of patients visiting Pine Valley’s emergency room fell slightly last year.",
+    "trap": "opposite",
+    "w": "Fewer patients and more nurses should mean shorter waits, so this deepens the puzzle."
+   },
+   {
+    "t": "Pine Valley Hospital also hired additional nurses for its maternity ward last year.",
+    "trap": "out-of-scope",
+    "w": "Staffing in another ward doesn’t explain longer waits in the emergency room."
+   },
+   {
+    "t": "Many hospitals have had difficulty hiring nurses in recent years.",
+    "trap": "out-of-scope",
+    "w": "Other hospitals’ hiring problems don’t explain why waits grew longer at Pine Valley after it added nurses."
+   }
+  ]
+ }
+]

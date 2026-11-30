@@ -1,0 +1,6 @@
+node_modules/
+app/www/
+review/shots/
+review/packs/
+__pycache__/
+.DS_Store

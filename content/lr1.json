@@ -1,0 +1,764 @@
+[
+ {
+  "id": "q01",
+  "type": "mc",
+  "diff": "easy",
+  "concepts": [
+   "structure"
+  ],
+  "stim": "Town council member: Some residents have proposed replacing our aging public library with an online lending service, noting that most residents now own computers. This proposal should be rejected. The library does far more than lend books: it hosts free tutoring, provides the town’s only public meeting space, and offers internet access to residents who lack it at home. An online lending service could provide none of these things.",
+  "stem": "Which one of the following most accurately expresses the conclusion drawn in the council member’s argument?",
+  "ch": [
+   "Most residents of the town now own computers.",
+   "The library provides services that an online lending service could not provide.",
+   "The proposal to replace the library with an online lending service should not be adopted.",
+   "The library is the only public meeting space in the town.",
+   "Most residents would not use an online lending service."
+  ],
+  "ans": 2,
+  "trap": [
+   "opposing",
+   "premise",
+   null,
+   "premise",
+   "unsupported"
+  ],
+  "why": [
+   "This is the residents’ reason for their proposal, and the council member argues against that proposal. It belongs to the opposing view, not to the council member’s conclusion.",
+   "This sums up the last two sentences, which are the council member’s evidence. They are offered to show why the proposal should be rejected, so they are premises.",
+   "Correct. ‘This proposal should be rejected’ is the claim the rest of the argument supports: the list of the library’s functions and the point that an online service couldn’t provide them both explain why the proposal should be rejected. This choice restates that claim.",
+   "This is one piece of evidence. It helps show that the library does more than lend books, which in turn supports the conclusion.",
+   "The council member never says this. The argument is about services an online lender couldn’t provide, not about whether residents would use one."
+  ],
+  "take": "When an argument opens with someone else’s view, the author’s conclusion is often the sentence that responds to it. Test a candidate with ‘Why should I believe this?’ If the rest of the argument answers that question, you’ve found the conclusion."
+ },
+ {
+  "id": "q02",
+  "type": "mc",
+  "diff": "medium",
+  "concepts": [
+   "structure"
+  ],
+  "stim": "Film critic: The new film adaptation of Ostrander’s novel will probably disappoint the novel’s admirers. After all, the film’s director has said she plans to change the novel’s ending, and admirers of the novel consistently describe its ending as the book’s finest feature. So the change is likely to remove what the novel’s admirers value most about the story.",
+  "stem": "Which one of the following most accurately expresses the overall conclusion of the critic’s argument?",
+  "ch": [
+   "The film’s director plans to change the ending of Ostrander’s novel.",
+   "Admirers of Ostrander’s novel consider its ending to be the book’s finest feature.",
+   "Changing the novel’s ending is likely to remove what the novel’s admirers value most about the story.",
+   "The film adaptation of Ostrander’s novel will probably disappoint those who admire the novel.",
+   "Film adaptations that change a novel’s ending usually disappoint the novel’s admirers."
+  ],
+  "ans": 3,
+  "trap": [
+   "premise",
+   "premise",
+   "intermediate",
+   null,
+   "too-strong"
+  ],
+  "why": [
+   "This is evidence. It comes after ‘After all,’ and together with the claim about how admirers view the ending, it supports the ‘So’ sentence, which in turn supports the first sentence.",
+   "This is also evidence offered after ‘After all.’ It helps support the claim that the change will remove what admirers value most.",
+   "Tempting because it follows ‘So,’ but it is an intermediate conclusion. It is drawn from the two premises and then serves as the reason to think the film will disappoint admirers. Ask ‘Why will the film disappoint admirers?’ and this sentence is part of the answer.",
+   "Correct. Everything after ‘After all’ supports this first sentence, including the ‘So’ sentence. A claim that is supported but doesn’t support anything further is the overall conclusion.",
+   "The critic predicts how admirers will react to one film. This choice generalizes about adaptations that change endings, which the critic never does."
+  ],
+  "take": "Words like ‘so’ and ‘thus’ can mark an intermediate conclusion. The overall conclusion is the claim the premises ultimately support, directly or through a chain, and it doesn’t support anything further."
+ },
+ {
+  "id": "q03",
+  "type": "mc",
+  "diff": "easy",
+  "concepts": [
+   "structure"
+  ],
+  "stim": "Business owner: Opponents of the plan to close Main Street to cars on weekends claim that the closure would hurt the street’s restaurants. But the closure would not hurt them. In nearby towns that closed their main streets to cars on weekends, restaurants’ weekend revenues did not decline, because the increase in pedestrians offset the loss of customers arriving by car.",
+  "stem": "Which one of the following most accurately expresses the conclusion of the business owner’s argument?",
+  "ch": [
+   "Opponents of the plan claim that closing Main Street to cars on weekends would hurt the street’s restaurants.",
+   "Closing Main Street to cars on weekends would not hurt the street’s restaurants.",
+   "In nearby towns, restaurants’ weekend revenues did not decline after the towns closed their main streets to cars on weekends.",
+   "An increase in pedestrians can offset a loss of customers who arrive by car.",
+   "Main Street should be closed to cars on weekends."
+  ],
+  "ans": 1,
+  "trap": [
+   "opposing",
+   null,
+   "premise",
+   "premise",
+   "unsupported"
+  ],
+  "why": [
+   "This reports the view that the business owner argues against.",
+   "Correct. ‘But the closure would not hurt them’ answers the opponents directly, and the evidence about nearby towns is offered to support it.",
+   "This is the evidence offered for the conclusion.",
+   "This is a general version of the explanation given for the nearby towns’ results. It supports the conclusion rather than being the conclusion.",
+   "The business owner argues only that the closure wouldn’t hurt restaurants. Whether the street should be closed depends on more than that, and the owner never claims it."
+  ],
+  "take": "A sentence starting with ‘But’ right after an opposing view is a strong conclusion candidate. Watch for answers that go a step further than the author does."
+ },
+ {
+  "id": "q04",
+  "type": "role",
+  "diff": "medium",
+  "concepts": [
+   "structure"
+  ],
+  "stim": "Ecologist: The proposed dam would flood the valley’s wetlands, and those wetlands are the only place in the region where marsh warblers nest. Thus, building the dam would eliminate the region’s marsh warbler population. Because marsh warblers control insects that would otherwise damage the region’s crops, the dam should not be built.",
+  "stem": "The claim that building the dam would eliminate the region’s marsh warbler population plays which one of the following roles in the ecologist’s argument?",
+  "ch": [
+   "It is the argument’s main conclusion.",
+   "It is a premise that is offered without any support.",
+   "It is a conclusion supported by other claims in the argument, and it in turn supports the argument’s main conclusion.",
+   "It is a claim that the ecologist argues is unlikely to be true.",
+   "It is a consideration that the ecologist concedes counts against the argument’s main conclusion."
+  ],
+  "ans": 2,
+  "trap": [
+   "wrong-part",
+   "half-right",
+   null,
+   "opposite",
+   "opposite"
+  ],
+  "why": [
+   "The main conclusion is that the dam should not be built. The claim about the warblers is used to reach it.",
+   "It does work as a premise for the main conclusion, but it is not unsupported. ‘Thus’ shows that it is drawn from the first sentence (the dam would flood the warblers’ only nesting place).",
+   "Correct. ‘Thus’ shows it is drawn from the first sentence, and together with the point about insects it supports the conclusion that the dam should not be built. Supported and supporting: that is an intermediate conclusion.",
+   "The ecologist asserts this claim; nothing suggests doubt about it.",
+   "It supports the conclusion. It does not count against it."
+  ],
+  "take": "An intermediate conclusion has support coming in and support going out. Mark ‘thus’ and ‘because’ to see which claims hold up which."
+ },
+ {
+  "id": "q05",
+  "type": "role",
+  "diff": "medium",
+  "concepts": [
+   "structure"
+  ],
+  "stim": "Columnist: It is true that the city’s new recycling program costs more to run than the program it replaced. But the new program keeps twice as much waste out of the city’s landfill, which will be full within a decade. Expanding the landfill or building a new one would cost far more than the difference between the two programs’ costs. So the new program is the more economical choice in the long run.",
+  "stem": "The claim that the city’s new recycling program costs more to run than the program it replaced figures in the columnist’s argument in which one of the following ways?",
+  "ch": [
+   "It is the conclusion of the argument.",
+   "It is a premise that directly supports the argument’s conclusion.",
+   "It is acknowledged as true, but it is presented as a consideration that is outweighed by other factors.",
+   "It is an intermediate conclusion supported by the claim about the landfill.",
+   "It is a claim that the columnist attempts to show is false."
+  ],
+  "ans": 2,
+  "trap": [
+   "wrong-part",
+   "opposite",
+   null,
+   "wrong-part",
+   "opposite"
+  ],
+  "why": [
+   "The conclusion is that the new program is the more economical choice in the long run.",
+   "A higher running cost counts against the claim that the new program is more economical. The columnist doesn’t use it as support.",
+   "Correct. ‘It is true that…’ concedes the point, and ‘But’ introduces the landfill savings that the columnist says outweigh it.",
+   "Nothing in the argument is offered as support for this claim. It is conceded, not concluded.",
+   "The columnist explicitly accepts it as true (‘It is true that’)."
+  ],
+  "take": "‘It is true that X. But…’ is the classic concession: X is granted, then outweighed. A concession points away from the conclusion."
+ },
+ {
+  "id": "q06",
+  "type": "method",
+  "diff": "easy",
+  "concepts": [
+   "structure",
+   "causal"
+  ],
+  "stim": "Ana: Students who take music lessons earn higher grades in mathematics than students who do not. So music lessons must improve students’ mathematical skills.\nBen: Not necessarily. Families who can afford music lessons can usually also afford math tutoring, and many of them pay for it.",
+  "stem": "Ben responds to Ana’s argument by",
+  "ch": [
+   "denying that students who take music lessons earn higher grades in mathematics",
+   "suggesting that a factor other than music lessons could account for the correlation Ana describes",
+   "arguing that music lessons actually interfere with learning mathematics",
+   "claiming that Ana’s conclusion is true but for a reason different from the one she gives",
+   "pointing out that Ana’s evidence comes from an unrepresentative sample of students"
+  ],
+  "ans": 1,
+  "trap": [
+   "wrong-part",
+   null,
+   "too-strong",
+   "half-right",
+   "wrong-flaw"
+  ],
+  "why": [
+   "Ben doesn’t dispute Ana’s data. He disputes what the data shows.",
+   "Correct. Ben points to math tutoring, which goes along with music lessons (families who can afford one can usually afford the other), as another possible explanation for the higher math grades.",
+   "Ben says only that Ana’s conclusion doesn’t necessarily follow. He never claims music lessons hurt math performance.",
+   "Ben doesn’t accept Ana’s conclusion. ‘Not necessarily’ signals that he thinks it doesn’t follow from her evidence.",
+   "Ben doesn’t question who was studied. He offers an alternative cause."
+  ],
+  "take": "When an argument moves from a correlation to a cause, the standard objection is an alternative explanation: some other factor that could produce the same correlation."
+ },
+ {
+  "id": "q07",
+  "type": "flaw",
+  "diff": "easy",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Over the past year, the number of people visiting Lakeside Park each week has nearly doubled. During that same year, the city installed a new playground in the park. Clearly, the new playground is responsible for the increase in visitors.",
+  "stem": "The reasoning in the argument is most vulnerable to criticism on the grounds that the argument",
+  "ch": [
+   "overlooks the possibility that some other change during the past year is responsible for the increase in visitors",
+   "presumes, without providing justification, that the playground is popular with adults as well as with children",
+   "relies on a sample of visitors that is unlikely to be representative of all visitors",
+   "confuses a condition that is required for an increase in visitors with one that guarantees an increase",
+   "takes for granted that the number of visitors will continue to increase"
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "not-assumed",
+   "wrong-flaw",
+   "wrong-flaw",
+   "not-assumed"
+  ],
+  "why": [
+   "Correct. The argument concludes that the playground caused the increase only because the two happened in the same year. Something else, such as a new nearby neighborhood or a new event series, could explain the increase.",
+   "The argument doesn’t need this. Children usually come with adults, and every visitor counts either way.",
+   "No sample is involved. The argument uses the total number of visitors.",
+   "There is no required-versus-guaranteed (necessary/sufficient) reasoning here. The problem is causal.",
+   "The argument makes no prediction about the future."
+  ],
+  "take": "‘Y happened, and during the same period X happened, so X caused Y’ relies on timing alone. Look for the answer about other possible causes."
+ },
+ {
+  "id": "q08",
+  "type": "flaw",
+  "diff": "medium",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Management consultant: Employees who frequently receive praise from their managers are more productive than employees who rarely receive praise. Therefore, if managers praised all of their employees more often, overall productivity would rise.",
+  "stem": "The consultant’s reasoning is flawed because the argument",
+  "ch": [
+   "fails to consider that employees’ high productivity may be the reason they receive frequent praise",
+   "assumes that all managers praise their employees in the same way",
+   "draws a conclusion about employees from evidence about managers",
+   "takes for granted that praise is the only factor that affects productivity",
+   "presumes that employees who rarely receive praise dislike their jobs"
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "not-assumed",
+   "wrong-flaw",
+   "too-strong",
+   "not-assumed"
+  ],
+  "why": [
+   "Correct. The correlation could run the other way: managers may praise employees because they are productive. If so, praising everyone more often wouldn’t make anyone more productive.",
+   "The argument doesn’t depend on managers praising identically.",
+   "The evidence is about employees (how often they’re praised and how productive they are), and so is the conclusion.",
+   "The argument needs praise to be a cause of productivity, not the only cause. ‘Only’ overstates what the argument assumes.",
+   "Job satisfaction never comes up and plays no role in the argument."
+  ],
+  "take": "Whenever A is correlated with B, ask whether B could be causing A. Reverse causation is one of the most-tested causal flaws."
+ },
+ {
+  "id": "q09",
+  "type": "flaw",
+  "diff": "easy",
+  "concepts": [
+   "conditional"
+  ],
+  "stim": "Coach: To make the varsity team, a player must attend every practice this season. Leah has attended every practice this season, so she will make the varsity team.",
+  "stem": "Which one of the following most accurately describes a flaw in the coach’s reasoning?",
+  "ch": [
+   "It treats a condition that is required for making the varsity team as if it were enough, by itself, to guarantee making the team.",
+   "It concludes that a player who has missed a practice could still make the varsity team.",
+   "It relies on information about Leah’s attendance that may be inaccurate.",
+   "It draws a conclusion about the entire team from information about a single player.",
+   "It overlooks the possibility that the attendance requirement will change next season."
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "opposite",
+   "wrong-flaw",
+   "wrong-flaw",
+   "out-of-scope"
+  ],
+  "why": [
+   "Correct. ‘To make the team, a player must attend every practice’ states a necessary condition: Varsity → Attend all. Leah meets the necessary condition, but that doesn’t guarantee she makes the team. Concluding Varsity from Attend all reverses the conditional.",
+   "The coach concludes nothing about players who missed practice. In fact, the rule implies they can’t make the team.",
+   "The argument treats her attendance as a given. The flaw is in the logic, not the facts.",
+   "The conclusion is only about Leah.",
+   "Nothing suggests the requirement will change, and a change wouldn’t describe the logical error. The flaw is treating a requirement as a guarantee."
+  ],
+  "take": "‘Must’ introduces a necessary condition, and anything described as ‘required’ is one. Meeting a necessary condition doesn’t, by itself, guarantee the outcome. Only a sufficient condition does."
+ },
+ {
+  "id": "q10",
+  "type": "flaw",
+  "diff": "medium",
+  "concepts": [
+   "conditional"
+  ],
+  "stim": "Editorial: If the city raises parking fees downtown, fewer people will drive downtown. But the city council has just voted not to raise parking fees. So the number of people who drive downtown will not decrease.",
+  "stem": "The reasoning in the editorial is flawed because the editorial",
+  "ch": [
+   "takes for granted that raising parking fees is the only thing that could cause fewer people to drive downtown",
+   "presumes that people who drive downtown do so mainly to shop",
+   "relies on a prediction about the future that cannot be confirmed",
+   "overlooks the possibility that raising parking fees might increase the number of people who drive downtown",
+   "concludes that raising parking fees would be undesirable"
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "not-assumed",
+   "wrong-flaw",
+   "wrong-flaw",
+   "unsupported"
+  ],
+  "why": [
+   "Correct. The premise says higher fees are sufficient for a decrease (Raise → Fewer drive). It doesn’t say they are necessary. Concluding ‘no raise, so no decrease’ (/Raise → /Fewer) negates both sides without reversing them. That inference works only if raising fees were the only way to get a decrease.",
+   "Why people drive downtown is never mentioned, and the argument doesn’t depend on it.",
+   "The premise is also a prediction, and predictions aren’t the problem. The problem is the invalid inference.",
+   "This contradicts the editorial’s own premise and doesn’t describe the faulty inference.",
+   "The editorial says nothing about whether raising fees would be desirable."
+  ],
+  "take": "From ‘If A, then B,’ learning ‘not A’ tells you nothing about B. Concluding ‘not B’ is the negation error (denying the sufficient condition)."
+ },
+ {
+  "id": "q11",
+  "type": "flaw",
+  "diff": "easy",
+  "concepts": [
+   "sampling"
+  ],
+  "stim": "To find out whether city residents support building a new baseball stadium, a reporter surveyed fans leaving a game at the city’s current stadium. More than 80 percent of those surveyed said they support building a new stadium. So most city residents support building a new stadium.",
+  "stem": "The reasoning in the argument is most vulnerable to criticism on the grounds that the argument",
+  "ch": [
+   "draws a conclusion about all city residents from a group that is especially likely to favor a new stadium",
+   "assumes that residents who support a new stadium would be willing to pay higher taxes for it",
+   "confuses support for a new stadium with support for professional baseball",
+   "takes for granted that the current stadium needs to be replaced",
+   "presumes that residents who support a new stadium will attend games there"
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "not-assumed",
+   "wrong-flaw",
+   "not-assumed",
+   "not-assumed"
+  ],
+  "why": [
+   "Correct. Fans at a baseball game are much more likely than typical residents to want a new baseball stadium, so the sample is biased and can’t represent residents in general.",
+   "The conclusion is only about support, not about willingness to pay.",
+   "The survey asked about building a new stadium, and the conclusion is about the same thing.",
+   "The argument is about what residents think, not about whether the stadium actually needs replacing.",
+   "Attendance plays no role in the argument."
+  ],
+  "take": "A survey supports a conclusion about a population only if the people surveyed represent it. Ask who was surveyed and how they might differ from the group in the conclusion."
+ },
+ {
+  "id": "q12",
+  "type": "flaw",
+  "diff": "medium",
+  "concepts": [
+   "numbers"
+  ],
+  "stim": "Analyst: Last year, 40 percent of the cars sold by Rivera Motors were electric, while only 10 percent of the cars sold by Hale Auto were electric. Clearly, Rivera Motors sold more electric cars last year than Hale Auto did.",
+  "stem": "The analyst’s reasoning is flawed because the argument",
+  "ch": [
+   "fails to consider that Hale Auto may have sold far more cars in total than Rivera Motors did",
+   "assumes that electric cars are more profitable than other cars",
+   "takes for granted that the two dealerships charge similar prices",
+   "presumes that the share of electric cars sold will rise at both dealerships",
+   "concludes that Rivera Motors is more successful than Hale Auto"
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "not-assumed",
+   "not-assumed",
+   "not-assumed",
+   "unsupported"
+  ],
+  "why": [
+   "Correct. Percentages alone don’t give amounts. If Rivera sold 100 cars (40 electric) and Hale sold 1,000 cars (100 electric), Hale sold more electric cars despite its lower percentage.",
+   "Profit has nothing to do with how many electric cars each dealership sold.",
+   "Prices don’t affect the number of cars sold in this comparison.",
+   "The argument is about last year only.",
+   "The conclusion is only about the number of electric cars sold, not overall success."
+  ],
+  "take": "A larger percentage doesn’t mean a larger number. Whenever an argument moves between percentages and amounts, ask about the totals."
+ },
+ {
+  "id": "q13",
+  "type": "na",
+  "diff": "medium",
+  "concepts": [
+   "assumption"
+  ],
+  "stim": "Archivist: This letter, which was written in the town of Marlow, is on paper made from wood pulp. No paper made from wood pulp was manufactured in Marlow before 1850. Therefore, the letter must have been written in 1850 or later.",
+  "stem": "The archivist’s argument depends on assuming which one of the following?",
+  "ch": [
+   "No paper made from wood pulp was manufactured anywhere before 1850.",
+   "The paper on which the letter was written had not been brought to Marlow from elsewhere before 1850.",
+   "Most letters written in Marlow after 1850 were written on paper made from wood pulp.",
+   "The letter’s author never traveled outside Marlow.",
+   "Before 1850, most paper in Marlow was made from cotton rags."
+  ],
+  "ans": 1,
+  "trap": [
+   "too-strong",
+   null,
+   "out-of-scope",
+   "not-assumed",
+   "out-of-scope"
+  ],
+  "why": [
+   "Stronger than needed. The argument doesn’t need wood-pulp paper to be absent everywhere, only that this letter’s paper wasn’t made elsewhere and brought to Marlow before 1850. Negate it (‘some place made wood-pulp paper before 1850’) and the argument can still stand, since that paper may never have reached Marlow.",
+   "Correct. Negation test: if the paper was made elsewhere and brought to Marlow before 1850, the letter could have been written before 1850, and the conclusion no longer follows. The argument needs this to be true.",
+   "What other letters were written on doesn’t affect when this letter was written.",
+   "Negate it: the author did travel outside Marlow. That alone does nothing to the argument. The letter was still written in Marlow, and travel would matter only if it brought wood-pulp paper made before 1850 into Marlow, which is a different claim (the one the correct answer rules out). The negated statement leaves the argument’s support intact, so the argument doesn’t require this.",
+   "What other paper was made of doesn’t tell us whether wood-pulp paper was available in Marlow before 1850."
+  ],
+  "take": "Use the negation test on assumption questions: negate the answer, and if the argument falls apart, the argument requires it. ‘Falls apart’ means the premises no longer support the conclusion, not that the conclusion becomes false. Answers stronger than necessary (‘anywhere,’ ‘never’) usually fail the test."
+ },
+ {
+  "id": "q14",
+  "type": "na",
+  "diff": "medium",
+  "concepts": [
+   "assumption",
+   "causal"
+  ],
+  "stim": "Manager: Since our company began letting employees work from home two days a week, the number of sick days employees take has fallen by 20 percent. So the work-from-home option has improved our employees’ health.",
+  "stem": "Which one of the following is an assumption required by the manager’s argument?",
+  "ch": [
+   "Employees prefer working from home to working in the office.",
+   "The work-from-home option is the only factor that affects employees’ health.",
+   "Employees who work from home are more productive than employees who work in the office.",
+   "Before the option was offered, no employee ever took a sick day without being ill.",
+   "The decrease in sick days is not entirely the result of employees working from home on days they feel unwell instead of taking sick days."
+  ],
+  "ans": 4,
+  "trap": [
+   "not-assumed",
+   "too-strong",
+   "out-of-scope",
+   "too-strong",
+   null
+  ],
+  "why": [
+   "Preferences don’t bear on whether employees’ health improved.",
+   "The argument needs the option to have improved health, not to be the only thing affecting health.",
+   "Productivity isn’t part of the argument.",
+   "Negate it (some employees took sick days when they weren’t ill) and the argument still works. It isn’t required.",
+   "Correct. Negate it: if the entire drop came from employees working at home while sick instead of taking sick days, the drop says nothing about better health, and the argument collapses. So the argument requires this."
+  ],
+  "take": "Many required assumptions rule out an alternative explanation for the evidence. Careful wording such as ‘not entirely’ makes an answer weak enough to be truly required."
+ },
+ {
+  "id": "q15",
+  "type": "na",
+  "diff": "medium",
+  "concepts": [
+   "assumption"
+  ],
+  "stim": "Campaign volunteer: Ms. Ruiz has served on the city council for twelve years. So she has the experience she would need to be an effective mayor.",
+  "stem": "The volunteer’s argument relies on which one of the following assumptions?",
+  "ch": [
+   "Anyone who has served on a city council for twelve years has all the experience needed to be an effective mayor.",
+   "Ms. Ruiz is the most experienced candidate for mayor.",
+   "Service on a city council can provide experience that is useful for being an effective mayor.",
+   "Every effective mayor has previously served on a city council.",
+   "Ms. Ruiz intends to run for mayor."
+  ],
+  "ans": 2,
+  "trap": [
+   "too-strong",
+   "not-assumed",
+   null,
+   "reversal",
+   "not-assumed"
+  ],
+  "why": [
+   "This would make the argument valid, but the argument doesn’t need a claim about everyone. Negate it (‘some people with twelve years on a council lack that experience’) and Ms. Ruiz could still have it. It is sufficient, not necessary.",
+   "The argument is about whether she has enough experience, not whether she has the most.",
+   "Correct. Negate it: if council service provides no useful experience for being mayor, then twelve years of it can’t show that she has the experience she needs. The argument falls apart, so this is required.",
+   "This makes council service a requirement for being an effective mayor. The argument needs council service to provide experience, not to be required for the job.",
+   "Whether she plans to run has nothing to do with whether she has the experience."
+  ],
+  "take": "On necessary assumption questions, the right answer is often modest (‘can provide,’ ‘at least some’). Sweeping answers may make the argument work, but the argument usually doesn’t require them. Let the negation test decide."
+ },
+ {
+  "id": "q16",
+  "type": "na",
+  "diff": "medium",
+  "concepts": [
+   "assumption"
+  ],
+  "stim": "City planner: Traffic congestion in the city center is caused mainly by commuters driving into the center each morning. If the city builds a large parking garage at the edge of downtown and runs a free shuttle from the garage to the center, commuters will be able to reach the center without driving into it. Therefore, building the garage and running the shuttle will reduce congestion in the city center.",
+  "stem": "The city planner’s argument requires assuming which one of the following?",
+  "ch": [
+   "The garage will have enough spaces for every commuter who now drives into the city center.",
+   "Riding the shuttle will take less time than driving into the city center.",
+   "A significant number of commuters who now drive into the city center would choose to park at the garage rather than drive into the center.",
+   "Most commuters would rather walk than ride a shuttle.",
+   "Traffic congestion in the city center is worse in the morning than in the evening."
+  ],
+  "ans": 2,
+  "trap": [
+   "too-strong",
+   "not-assumed",
+   null,
+   "out-of-scope",
+   "out-of-scope"
+  ],
+  "why": [
+   "Even a garage that holds only some of those commuters could reduce congestion. Requiring room for every commuter is too strong.",
+   "Commuters might choose the shuttle for other reasons, such as avoiding parking costs. The argument doesn’t need it to be faster.",
+   "Correct. The premises show only that commuters will be able to avoid driving into the center. Negate this (hardly any would choose the garage over driving in) and there’s no reason to expect less congestion, so the argument depends on it.",
+   "This doesn’t help the plan, and the plan doesn’t need it.",
+   "The argument doesn’t compare times of day."
+  ],
+  "take": "When a plan gives people a new option, the argument usually assumes people will actually take it. Watch for the gap between ‘able to’ and ‘will.’"
+ },
+ {
+  "id": "q17",
+  "type": "sa",
+  "diff": "medium",
+  "concepts": [
+   "assumption",
+   "conditional"
+  ],
+  "stim": "Anyone who is eligible for the Dalton Scholarship has a grade point average of at least 3.0. Marcus is eligible for the Dalton Scholarship. Therefore, Marcus volunteers at the campus tutoring center.",
+  "stem": "The conclusion follows logically if which one of the following is assumed?",
+  "ch": [
+   "Anyone who volunteers at the campus tutoring center has a grade point average of at least 3.0.",
+   "Some students who are eligible for the Dalton Scholarship volunteer at the campus tutoring center.",
+   "Anyone who does not volunteer at the campus tutoring center has a grade point average below 3.0.",
+   "Only students who are eligible for the Dalton Scholarship volunteer at the campus tutoring center.",
+   "Most students with a grade point average of at least 3.0 volunteer at the campus tutoring center."
+  ],
+  "ans": 2,
+  "trap": [
+   "reversal",
+   "too-weak",
+   null,
+   "reversal",
+   "too-weak"
+  ],
+  "why": [
+   "Diagram: Volunteer → GPA 3.0+. It points the wrong way. It tells us about volunteers, but we need to get from Marcus’s GPA to volunteering.",
+   "‘Some’ doesn’t guarantee that Marcus is one of them.",
+   "Correct. Diagram: /Volunteer → /GPA 3.0+. Its contrapositive is GPA 3.0+ → Volunteer. Chain: Eligible → GPA 3.0+ → Volunteer. Marcus is eligible, so he volunteers.",
+   "Diagram: Volunteer → Eligible. It starts from volunteering, so it can’t take us from Marcus’s eligibility to volunteering.",
+   "‘Most’ leaves open that Marcus is among those who don’t volunteer."
+  ],
+  "take": "On sufficient assumption questions, connect the premises’ necessary condition to the conclusion’s new idea. The answer may appear as a contrapositive, so diagram every choice."
+ },
+ {
+  "id": "q18",
+  "type": "sa",
+  "diff": "easy",
+  "concepts": [
+   "assumption",
+   "conditional"
+  ],
+  "stim": "Critic: Kaplan’s new novel relies heavily on coincidence to move its plot forward. Therefore, it does not deserve the literary prize it was awarded.",
+  "stem": "The critic’s conclusion follows logically if which one of the following is assumed?",
+  "ch": [
+   "Most novels that win literary prizes do not rely on coincidence.",
+   "A novel deserves a literary prize only if it relies heavily on coincidence.",
+   "Kaplan’s earlier novels did not rely on coincidence.",
+   "Any novel that does not rely heavily on coincidence deserves a literary prize.",
+   "No novel that relies heavily on coincidence to move its plot forward deserves a literary prize."
+  ],
+  "ans": 4,
+  "trap": [
+   "too-weak",
+   "opposite",
+   "out-of-scope",
+   "negation",
+   null
+  ],
+  "why": [
+   "‘Most’ guarantees nothing about Kaplan’s novel, and this is about which novels win prizes, not which deserve them.",
+   "Diagram: Deserves → Relies on coincidence. This makes heavy coincidence a requirement for deserving a prize, the opposite of the critic’s view. Kaplan’s novel satisfies this necessary condition, which tells us nothing about whether it deserves the prize. The argument needs Coincidence → /Deserves (equivalently, Deserves → /Coincidence).",
+   "Kaplan’s other books are irrelevant to whether this novel deserves the prize.",
+   "Diagram: /Coincidence → Deserves. This is about novels without heavy coincidence. Kaplan’s novel relies on coincidence, so nothing follows.",
+   "Correct. Diagram: Coincidence → /Deserves. Kaplan’s novel relies heavily on coincidence, so it doesn’t deserve the prize."
+  ],
+  "take": "When the conclusion brings in a new idea (here, deserving the prize), the sufficient assumption connects the premise’s idea straight to it."
+ },
+ {
+  "id": "q19",
+  "type": "sa",
+  "diff": "medium",
+  "concepts": [
+   "assumption",
+   "conditional"
+  ],
+  "stim": "If the Ferris Museum receives the state grant, it will renovate its west gallery. If the museum renovates its west gallery, it will close that gallery for six months. So if the museum receives the state grant, its annual attendance will decline.",
+  "stem": "The conclusion of the argument follows logically if which one of the following is assumed?",
+  "ch": [
+   "If the museum’s annual attendance declines, it will have closed its west gallery for six months.",
+   "The museum will receive the state grant.",
+   "If the museum does not receive the state grant, its annual attendance will not decline.",
+   "If the museum closes its west gallery for six months, its annual attendance will decline.",
+   "If the museum renovates its west gallery, more people will visit the gallery once it reopens."
+  ],
+  "ans": 3,
+  "trap": [
+   "reversal",
+   "too-weak",
+   "negation",
+   null,
+   "out-of-scope"
+  ],
+  "why": [
+   "Diagram: Decline → Close. It runs from the conclusion’s idea back into the chain. We need Close → Decline.",
+   "Even if the museum gets the grant, nothing links closing the gallery to a decline in attendance.",
+   "Diagram: /Grant → /Decline. That is the conclusion with both sides negated. It isn’t equivalent to the conclusion and doesn’t prove it.",
+   "Correct. Chain: Grant → Renovate → Close → Decline, so Grant → Decline.",
+   "This doesn’t connect to a decline in annual attendance. If anything, it points the other way."
+  ],
+  "take": "With a conditional chain, find the last link you have (Close) and the idea the conclusion needs (Decline). The answer is usually the bridge: Close → Decline."
+ },
+ {
+  "id": "q20",
+  "type": "str",
+  "diff": "medium",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Agricultural researcher: Farms in Corwin County that planted clover between growing seasons had higher corn yields the following year than farms that did not plant clover. Clover adds nitrogen to soil, so planting clover between seasons likely increases corn yields.",
+  "stem": "Which one of the following, if true, most strengthens the researcher’s argument?",
+  "ch": [
+   "Corn prices in Corwin County rose during the period studied.",
+   "The farms that planted clover were similar to the other farms in soil quality, irrigation, and the varieties of corn they grew.",
+   "Some farmers who planted clover did so because neighboring farmers had done so.",
+   "Clover seed is more expensive than the seed of some other crops planted between seasons.",
+   "Corn yields in Corwin County vary considerably from year to year."
+  ],
+  "ans": 1,
+  "trap": [
+   "out-of-scope",
+   null,
+   "out-of-scope",
+   "out-of-scope",
+   "no-effect"
+  ],
+  "why": [
+   "Prices don’t affect how much corn the farms grew.",
+   "Correct. This rules out obvious alternative explanations for the higher yields. If the two groups of farms were alike in these ways, the clover becomes the more likely cause.",
+   "Why farmers planted clover doesn’t affect whether clover raised their yields.",
+   "Cost doesn’t bear on whether clover increases yields.",
+   "General year-to-year variation affects both groups of farms in the same year, so it doesn’t explain why the clover farms did better."
+  ],
+  "take": "A correlation becomes stronger evidence of cause when the groups being compared are alike except for the proposed cause. Ruling out alternatives strengthens."
+ },
+ {
+  "id": "q21",
+  "type": "str",
+  "diff": "easy",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Restaurant owner: Since we started posting our menu online last spring, our weekday lunch business has increased by 30 percent. So posting the menu online has attracted new lunch customers.",
+  "stem": "Which one of the following, if true, most strengthens the owner’s argument?",
+  "ch": [
+   "A large office building near the restaurant opened last spring.",
+   "Several other restaurants in the area also began posting their menus online last spring.",
+   "Many of the restaurant’s new weekday lunch customers say they decided to try it after viewing its menu online.",
+   "Customers who come for lunch typically spend less than customers who come for dinner.",
+   "Posting a menu online costs very little."
+  ],
+  "ans": 2,
+  "trap": [
+   "opposite",
+   "no-effect",
+   null,
+   "out-of-scope",
+   "out-of-scope"
+  ],
+  "why": [
+   "This offers an alternative explanation for the increase, so it weakens the argument.",
+   "What other restaurants did doesn’t show that posting the menu brought this restaurant new customers.",
+   "Correct. This directly connects the online menu to the new customers’ decisions, which supports the causal claim.",
+   "Spending per customer doesn’t explain why lunch business grew.",
+   "Cost doesn’t affect whether the menu attracted customers."
+  ],
+  "take": "Evidence that links the supposed cause to the effect (customers saying the online menu brought them in) strengthens a causal conclusion."
+ },
+ {
+  "id": "q22",
+  "type": "str",
+  "diff": "easy",
+  "concepts": [],
+  "stim": "Hospital administrator: Our hospital should switch to the new scheduling software. The company that sells it reports that hospitals using the software have cut patient wait times by 25 percent on average.",
+  "stem": "Which one of the following, if true, most strengthens the administrator’s argument?",
+  "ch": [
+   "An independent study confirmed that the software reduced wait times at hospitals similar in size and patient volume to the administrator’s hospital.",
+   "The company also sells software for managing hospital billing.",
+   "Some hospitals that use the software have reported technical problems with it.",
+   "The administrator’s hospital already has shorter wait times than most hospitals in its region.",
+   "Many of the hospital’s staff members have never used scheduling software."
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "out-of-scope",
+   "opposite",
+   "opposite",
+   "opposite"
+  ],
+  "why": [
+   "Correct. The only evidence comes from the seller, who has a reason to exaggerate. Independent confirmation at comparable hospitals makes the evidence both more trustworthy and more relevant to this hospital.",
+   "Other products don’t bear on what this software does.",
+   "Technical problems weaken the case for switching.",
+   "If anything, this suggests less room for improvement, which weakens the argument.",
+   "This suggests a harder transition, which doesn’t help the argument."
+  ],
+  "take": "When evidence comes from an interested source or from different settings, answers that confirm it independently or show the settings are comparable strengthen the argument."
+ },
+ {
+  "id": "q23",
+  "type": "str",
+  "diff": "medium",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Ornithologist: In towns where most homeowners leave their porch lights on all night, fewer songbirds nest near houses than in towns where most porch lights are turned off at night. So artificial light at night apparently discourages songbirds from nesting near houses.",
+  "stem": "Which one of the following, if true, most strengthens the ornithologist’s argument?",
+  "ch": [
+   "Towns where most porch lights stay on all night tend to be larger than towns where most porch lights are turned off.",
+   "Some songbird species nest only in areas far from any houses.",
+   "In several towns where homeowners switched from leaving porch lights on to turning them off at night, the number of songbirds nesting near houses increased in the following years.",
+   "Songbirds are more active during the day than at night.",
+   "Many homeowners leave their porch lights on for security reasons."
+  ],
+  "ans": 2,
+  "trap": [
+   "opposite",
+   "no-effect",
+   null,
+   "out-of-scope",
+   "out-of-scope"
+  ],
+  "why": [
+   "Town size is a possible alternative explanation for the difference, so this weakens the argument.",
+   "Species that never nest near houses don’t help explain the difference between the two kinds of towns.",
+   "Correct. When the proposed cause was removed, the effect changed in the predicted direction. That is strong support for a causal link.",
+   "When songbirds are active doesn’t show that night lighting affects where they nest.",
+   "Why people leave lights on doesn’t affect what the lights do to songbirds."
+  ],
+  "take": "Three ways to strengthen a causal claim: rule out alternatives, show the effect appears when the cause is present, or show it disappears when the cause is removed."
+ }
+]

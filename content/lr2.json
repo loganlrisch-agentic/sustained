@@ -1,0 +1,719 @@
+[
+ {
+  "id": "q24",
+  "type": "wkn",
+  "diff": "easy",
+  "concepts": [
+   "causal",
+   "numbers"
+  ],
+  "stim": "After the town of Marsden painted bicycle lanes on its main roads, the number of bicycle accidents in the town fell by half. The painted lanes, therefore, have made cycling in Marsden safer.",
+  "stem": "Which one of the following, if true, most seriously weakens the argument?",
+  "ch": [
+   "Several neighboring towns have also painted bicycle lanes on their main roads.",
+   "Painting bicycle lanes costs less than building separate bicycle paths.",
+   "During the same period, the number of people cycling in Marsden fell by more than half.",
+   "Some cyclists in Marsden do not ride in the painted lanes.",
+   "Marsden’s town council debated the lanes for several years before approving them."
+  ],
+  "ans": 2,
+  "trap": [
+   "no-effect",
+   "out-of-scope",
+   null,
+   "no-effect",
+   "out-of-scope"
+  ],
+  "why": [
+   "What other towns did says nothing about why Marsden’s accidents fell.",
+   "Cost is irrelevant to safety.",
+   "Correct. If the number of cyclists fell by more than half, accidents would fall even if cycling were no safer, or even riskier, per cyclist. The drop in accidents no longer shows that the lanes made cycling safer.",
+   "The lanes could still improve safety for the many cyclists who do use them.",
+   "How the lanes were approved doesn’t affect what they did."
+  ],
+  "take": "A drop in the total number of accidents can simply reflect fewer people doing the activity. When a conclusion is about safety (risk), check whether the numbers are counts or rates."
+ },
+ {
+  "id": "q25",
+  "type": "wkn",
+  "diff": "medium",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Sociologist: People who volunteer regularly report being happier than people who do not volunteer. This shows that volunteering makes people happier.",
+  "stem": "Which one of the following, if true, most seriously weakens the sociologist’s argument?",
+  "ch": [
+   "Some people volunteer because their employers require it.",
+   "People who are already happy are more likely than others to seek out opportunities to volunteer.",
+   "Volunteers often say they enjoy meeting new people while volunteering.",
+   "Most volunteers spend fewer than five hours per week volunteering.",
+   "People who do not volunteer often say they lack the time to do so."
+  ],
+  "ans": 1,
+  "trap": [
+   "no-effect",
+   null,
+   "opposite",
+   "out-of-scope",
+   "out-of-scope"
+  ],
+  "why": [
+   "This says nothing about whether volunteering affects happiness.",
+   "Correct. This suggests the causation may run the other way: being happy leads people to volunteer. If so, the correlation doesn’t show that volunteering causes happiness.",
+   "If anything, this suggests a way volunteering could make people happier, which slightly supports the argument.",
+   "The amount of time spent doesn’t challenge the causal claim.",
+   "This explains why some people don’t volunteer, not what makes volunteers happier."
+  ],
+  "take": "To weaken ‘A goes with B, so A causes B,’ look for reverse causation (B causes A) or a third factor that causes both."
+ },
+ {
+  "id": "q26",
+  "type": "wkn",
+  "diff": "medium",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "School district report: Students who eat the free breakfast served at school score higher on reading tests than students who do not. Therefore, eating breakfast at school improves students’ reading performance.",
+  "stem": "Which one of the following, if true, most seriously weakens the reasoning in the report?",
+  "ch": [
+   "The district’s reading tests are given at several different times of day.",
+   "Students who eat breakfast at school tend to arrive early, and many of them attend the school’s before-school reading program.",
+   "The school breakfast program has existed for ten years.",
+   "Reading scores in the district have risen slightly over the past five years.",
+   "Some schools in the district serve breakfast in classrooms rather than in cafeterias."
+  ],
+  "ans": 1,
+  "trap": [
+   "out-of-scope",
+   null,
+   "out-of-scope",
+   "no-effect",
+   "out-of-scope"
+  ],
+  "why": [
+   "Test timing applies to both groups and doesn’t explain the difference between them.",
+   "Correct. This offers another explanation for the higher scores: students who eat school breakfast are also more likely to get extra reading instruction. The breakfast itself may not be what’s helping.",
+   "How long the program has existed doesn’t affect what explains the score difference.",
+   "A district-wide trend doesn’t explain the difference between the two groups.",
+   "Where breakfast is served doesn’t challenge the causal claim."
+  ],
+  "take": "A third factor tied to both the supposed cause and the effect (arriving early leads to both school breakfast and the reading program) can explain a correlation without the proposed causal link."
+ },
+ {
+  "id": "q27",
+  "type": "wkn",
+  "diff": "medium",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Mayor: To reduce the amount of trash the city sends to its landfill, the city will begin charging residents a fee for each bag of trash put out for collection. Because residents will want to avoid the fee, they will throw away less trash.",
+  "stem": "Which one of the following, if true, most seriously weakens the mayor’s argument?",
+  "ch": [
+   "In other cities that adopted per-bag fees, many residents avoided the fees by dumping trash illegally rather than by discarding less.",
+   "The fee will be lower than the amount private trash haulers charge.",
+   "Most residents support efforts to reduce the amount of trash sent to the landfill.",
+   "The city’s landfill will reach capacity within twenty years.",
+   "Residents who recycle throw away less trash than residents who do not."
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "no-effect",
+   "opposite",
+   "out-of-scope",
+   "out-of-scope"
+  ],
+  "why": [
+   "Correct. This shows that residents can avoid the fee without throwing away less trash, which undercuts the mayor’s prediction.",
+   "A fee can still motivate people even if it is lower than what private haulers charge.",
+   "This, if anything, makes it more likely that the fee will work.",
+   "This explains why the city cares about the landfill, not whether the fee will reduce trash.",
+   "This doesn’t address whether the fee will change how much trash people throw away."
+  ],
+  "take": "To weaken a prediction that people will respond to an incentive in one way, show that they can (and do) respond in another way."
+ },
+ {
+  "id": "q28",
+  "type": "wkn",
+  "diff": "easy",
+  "concepts": [
+   "sampling"
+  ],
+  "stim": "App developer: In a survey posted inside our app, 85 percent of respondents said they would pay for a premium version. So most of our app’s users would pay for a premium version.",
+  "stem": "Which one of the following, if true, most seriously weakens the developer’s argument?",
+  "ch": [
+   "The survey was shown only to users who had previously paid for optional features in the app.",
+   "The premium version will include several new features.",
+   "Some survey respondents use the app every day.",
+   "The company plans to keep offering a free version of the app.",
+   "Many companies use in-app surveys to gather feedback."
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "no-effect",
+   "no-effect",
+   "out-of-scope",
+   "out-of-scope"
+  ],
+  "why": [
+   "Correct. These users have already shown they will pay for extras, so they don’t represent all users. The 85 percent figure may greatly overstate how many users in general would pay.",
+   "This doesn’t affect whether the survey reflects all users.",
+   "This alone doesn’t show that the respondents were unrepresentative.",
+   "Whether a free version continues doesn’t bear on what the survey shows.",
+   "How common such surveys are says nothing about this survey’s sample."
+  ],
+  "take": "Weaken a survey-based generalization by showing that the respondents differ from the population in a way that affects their answers."
+ },
+ {
+  "id": "q29",
+  "type": "mbt",
+  "diff": "medium",
+  "concepts": [
+   "conditional",
+   "quantifiers"
+  ],
+  "stim": "Every employee at Corbel Design who works on the Ash project has completed safety training. No employee who has completed safety training is permitted to skip the monthly safety review. Some employees at Corbel Design who work on the Ash project are architects.",
+  "stem": "If the statements above are true, which one of the following must also be true?",
+  "ch": [
+   "Some architects at Corbel Design are not permitted to skip the monthly safety review.",
+   "Every architect at Corbel Design has completed safety training.",
+   "Every employee who has completed safety training works on the Ash project.",
+   "No architect at Corbel Design is permitted to skip the monthly safety review.",
+   "Some employees at Corbel Design who work on the Ash project are permitted to skip the monthly safety review."
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "too-strong",
+   "reversal",
+   "too-strong",
+   "opposite"
+  ],
+  "why": [
+   "Correct. Ash → Trained → /Permitted to skip. Some Ash workers are architects, so those architects have completed training and aren’t permitted to skip. So at least some architects aren’t permitted to skip.",
+   "We know only that some architects (the ones on the Ash project) completed training. Other architects might not have.",
+   "The first statement is Ash → Trained. This reverses it to Trained → Ash.",
+   "Only the architects on the Ash project are covered. Architects who aren’t on the project might be allowed to skip.",
+   "Every Ash worker has completed training, and no one who has is permitted to skip. So no Ash worker may skip, which means this must be false."
+  ],
+  "take": "Chain the ‘all’ and ‘no’ statements together, then attach the ‘some’ statement to the start of the chain: whatever is true of all Ash workers is true of the architects among them."
+ },
+ {
+  "id": "q30",
+  "type": "mbt",
+  "diff": "medium",
+  "concepts": [
+   "conditional"
+  ],
+  "stim": "The Harvest Festival is held in Linden Park every year unless it rains on the day of the festival. Whenever the festival is held in Linden Park, the city closes Oak Street for the day. This year, the city did not close Oak Street on the day of the festival.",
+  "stem": "If the statements above are true, which one of the following must also be true?",
+  "ch": [
+   "This year’s festival was held in Linden Park.",
+   "It rained on the day of this year’s festival.",
+   "This year’s festival was canceled.",
+   "Whenever it rains on the day of the festival, the festival is not held in Linden Park.",
+   "The city closes Oak Street only on the day of the festival."
+  ],
+  "ans": 1,
+  "trap": [
+   "opposite",
+   null,
+   "unsupported",
+   "negation",
+   "reversal"
+  ],
+  "why": [
+   "If the festival had been held in the park, the city would have closed Oak Street, and it didn’t. So this must be false.",
+   "Correct. ‘Held in the park unless it rains’ means /Rain → Park. ‘Whenever it’s held in the park, the city closes Oak Street’ means Park → Close. The city didn’t close Oak Street, so by the contrapositive, /Close → /Park, and /Park → Rain (the contrapositive of the first rule). So it rained.",
+   "We know the festival wasn’t held in Linden Park, but it could have been held somewhere else.",
+   "This is Rain → /Park, which negates both sides of /Rain → Park. ‘A unless B’ tells you what happens when B doesn’t occur. It says nothing about what happens when B does occur, so the festival might be held in the park even on a rainy day.",
+   "We know a festival in the park leads to the closure, but the city might also close Oak Street on other days. This reverses Park → Close."
+  ],
+  "take": "‘A unless B’ translates to /B → A (equivalently, /A → B). It does not mean that B prevents A. Contrapositives let you work backward from a necessary condition that failed."
+ },
+ {
+  "id": "q31",
+  "type": "mbt",
+  "diff": "easy",
+  "concepts": [
+   "numbers"
+  ],
+  "stim": "Last year, the Westbrook Theater sold more tickets than in any previous year. However, the theater’s total revenue from ticket sales was lower last year than the year before.",
+  "stem": "If the statements above are true, which one of the following must also be true?",
+  "ch": [
+   "The theater raised its ticket prices last year.",
+   "The average price of the tickets the theater sold was lower last year than the year before.",
+   "The theater’s total ticket revenue last year was lower than in any previous year.",
+   "The theater will sell even more tickets next year.",
+   "The theater sold more discounted tickets last year than the year before."
+  ],
+  "ans": 1,
+  "trap": [
+   "opposite",
+   null,
+   "too-strong",
+   "unsupported",
+   "unsupported"
+  ],
+  "why": [
+   "Revenue fell while ticket sales rose, which points the other way: the average ticket brought in less money.",
+   "Correct. Revenue equals the number of tickets sold times the average price. More tickets but less revenue is possible only if the average price per ticket fell.",
+   "We know only that revenue was lower than the year before, not lower than every previous year.",
+   "Nothing supports a prediction about next year.",
+   "Discounts are one possible explanation, but the average could have fallen for other reasons, such as lower regular prices."
+  ],
+  "take": "When a total depends on two quantities (revenue = number sold × average price), knowing how the total and one quantity changed can force a conclusion about the other."
+ },
+ {
+  "id": "q32",
+  "type": "mbt",
+  "diff": "medium",
+  "concepts": [
+   "quantifiers"
+  ],
+  "stim": "Most members of the Riverside Book Club live in Riverside. Most members of the Riverside Book Club are retired teachers.",
+  "stem": "If the statements above are true, which one of the following must also be true?",
+  "ch": [
+   "Most retired teachers who live in Riverside belong to the Riverside Book Club.",
+   "At least one member of the Riverside Book Club is a retired teacher who lives in Riverside.",
+   "Most members of the club who live in Riverside are retired teachers.",
+   "Some members of the club who are retired teachers do not live in Riverside.",
+   "Most members of the Riverside Book Club are retired teachers who live in Riverside."
+  ],
+  "ans": 1,
+  "trap": [
+   "reversal",
+   null,
+   "unsupported",
+   "unsupported",
+   "too-strong"
+  ],
+  "why": [
+   "The statements are about the club’s members. They say nothing about retired teachers in Riverside as a whole.",
+   "Correct. Each ‘most’ covers more than half of the members. Two groups that each include more than half of the same club must overlap, so at least one member is both.",
+   "The overlap could be small. With 10 members, 6 might live in Riverside and 6 might be retired teachers, with only 2 who are both. Then most of the Riverside members aren’t retired teachers.",
+   "Every retired teacher in the club could live in Riverside.",
+   "Two ‘most’ statements guarantee only some overlap. With 10 members, 6 might live in Riverside and 6 might be retired teachers, with only 2 who are both. That isn’t most of the club."
+  ],
+  "take": "Two ‘most’ statements about the same group guarantee only a ‘some’ overlap: most + most → some."
+ },
+ {
+  "id": "q33",
+  "type": "mss",
+  "diff": "medium",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Marine biologist: Coral reefs near the island of Teva have suffered less damage from rising ocean temperatures than other reefs in the region. A deep, cold ocean current rises to the surface near Teva and cools the surrounding water. In years when that current weakened, the Teva reefs suffered damage comparable to that of other reefs in the region.",
+  "stem": "The marine biologist’s statements, if true, most strongly support which one of the following?",
+  "ch": [
+   "The deep current near Teva is likely to weaken permanently in the coming decades.",
+   "The current near Teva has helped protect the island’s reefs from damage caused by rising ocean temperatures.",
+   "Reefs that are not near a cold current will eventually be destroyed by rising ocean temperatures.",
+   "Rising ocean temperatures are the only cause of damage to coral reefs.",
+   "Other reefs in the region could be protected by artificially cooling the water around them."
+  ],
+  "ans": 1,
+  "trap": [
+   "unsupported",
+   null,
+   "too-strong",
+   "too-strong",
+   "unsupported"
+  ],
+  "why": [
+   "Nothing in the statements addresses the current’s future.",
+   "Correct. The Teva reefs did better while the current was strong and no better when it weakened. That is good evidence that the current’s cooling helps protect them.",
+   "The statements say nothing about the eventual fate of other reefs.",
+   "The statements discuss one cause of damage and don’t rule out others.",
+   "Whether artificial cooling would work, or is even possible, goes beyond the information given."
+  ],
+  "take": "On ‘most strongly supported’ questions, choose the answer the facts make likely without adding new claims. Avoid extreme language (‘only,’ ‘will eventually’) and predictions."
+ },
+ {
+  "id": "q34",
+  "type": "mss",
+  "diff": "medium",
+  "concepts": [],
+  "stim": "In a study of 500 households, those that installed programmable thermostats and set them to lower the temperature at night reduced their heating costs by 12 percent on average over one winter. Households in the study that installed programmable thermostats but never programmed them saw no reduction in their heating costs.",
+  "stem": "Which one of the following is most strongly supported by the information above?",
+  "ch": [
+   "Most households that install programmable thermostats never program them.",
+   "Merely installing a programmable thermostat, without programming it, is unlikely to reduce a household’s heating costs.",
+   "Programmable thermostats reduce heating costs more than any other energy-saving device.",
+   "Households that program their thermostats also tend to use less electricity for other purposes.",
+   "Households that do not install programmable thermostats will see their heating costs rise."
+  ],
+  "ans": 1,
+  "trap": [
+   "unsupported",
+   null,
+   "unsupported",
+   "out-of-scope",
+   "unsupported"
+  ],
+  "why": [
+   "The study gives no information about how many households fell into each group.",
+   "Correct. Households that installed thermostats but never programmed them saw no reduction, which supports the idea that installation alone doesn’t lower costs.",
+   "No other devices are discussed.",
+   "The study concerns heating costs only.",
+   "The study gives no information about households without programmable thermostats."
+  ],
+  "take": "Look for the answer that states what the comparison in the stimulus actually shows, and nothing more."
+ },
+ {
+  "id": "q35",
+  "type": "par",
+  "diff": "medium",
+  "concepts": [],
+  "stim": "In the town of Ellery, the number of reported bicycle thefts rose sharply after the police began a program encouraging residents to register their bicycles. Nevertheless, police officials believe the program has reduced the actual number of bicycle thefts.",
+  "stem": "Which one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+  "ch": [
+   "Reported bicycle thefts have also risen in nearby towns that have no registration program.",
+   "Because registered bicycles can be traced and returned, owners of stolen bicycles have become far more likely to report the thefts since the program began.",
+   "The registration program was funded by a state grant.",
+   "Some residents of Ellery have not registered their bicycles.",
+   "Fewer residents of Ellery own bicycles than did before the program began."
+  ],
+  "ans": 1,
+  "trap": [
+   "no-effect",
+   null,
+   "out-of-scope",
+   "no-effect",
+   "half-right"
+  ],
+  "why": [
+   "This suggests a regional trend, but it doesn’t explain how actual thefts could fall while reported thefts rise.",
+   "Correct. If owners now report far more of the thefts that happen, reports can rise even while actual thefts fall. That makes both facts true at once.",
+   "Funding doesn’t explain the discrepancy.",
+   "This doesn’t explain why reports rose while actual thefts supposedly fell.",
+   "Fewer bicycles could mean fewer thefts, but that makes the sharp rise in reported thefts even harder to explain."
+  ],
+  "take": "A rise in reported incidents can reflect a rise in reporting, not in incidents. Resolve a discrepancy with a fact that lets both sides be true."
+ },
+ {
+  "id": "q36",
+  "type": "par",
+  "diff": "easy",
+  "concepts": [],
+  "stim": "Kendrick’s department store sold more umbrellas this year than last year, even though there were fewer rainy days in the area this year than last year.",
+  "stem": "Which one of the following, if true, most helps to explain the facts described above?",
+  "ch": [
+   "Last year, Kendrick’s sold more raincoats than umbrellas.",
+   "Early this year, the only other store in the area that sold umbrellas went out of business.",
+   "Kendrick’s sells umbrellas in several colors and sizes.",
+   "In the area, rainy days are more common in spring than in fall.",
+   "Kendrick’s raised the price of its umbrellas this year."
+  ],
+  "ans": 1,
+  "trap": [
+   "out-of-scope",
+   null,
+   "no-effect",
+   "out-of-scope",
+   "opposite"
+  ],
+  "why": [
+   "Raincoat sales don’t explain the rise in umbrella sales.",
+   "Correct. With its only competitor gone, Kendrick’s could sell more umbrellas even if people in the area bought fewer umbrellas overall.",
+   "Nothing indicates this changed between the two years, so it can’t explain a difference between them.",
+   "A seasonal pattern within each year doesn’t explain a difference between the two years.",
+   "Higher prices would make the increase in sales harder to explain."
+  ],
+  "take": "Look for something that changed between the two periods being compared. A background fact that stayed the same can’t explain a difference."
+ },
+ {
+  "id": "q37",
+  "type": "par",
+  "diff": "medium",
+  "concepts": [],
+  "except": true,
+  "stim": "After the Halvorsen Company moved its employees from private offices to an open-plan workspace, employees reported more distractions during the workday. Nevertheless, the number of projects the company completed each month increased after the move.",
+  "stem": "Each of the following, if true, helps to explain why the number of projects completed each month increased despite the increase in distractions EXCEPT:",
+  "ch": [
+   "The company hired several additional employees at the time of the move.",
+   "The open-plan workspace made it easier for members of each project team to consult one another, reducing delays.",
+   "After the move, the company began taking on smaller projects that require less time to complete.",
+   "At the time of the move, the company introduced project-management software that sped up routine tasks.",
+   "Many employees said they preferred their private offices to the open-plan workspace."
+  ],
+  "ans": 4,
+  "trap": [
+   "does-task",
+   "does-task",
+   "does-task",
+   "does-task",
+   null
+  ],
+  "why": [
+   "More employees could complete more projects even if each one was more distracted. This explains the increase, so it isn’t the exception.",
+   "Faster coordination could more than offset the distractions. This explains the increase.",
+   "Smaller projects mean more of them can be completed each month. This explains the increase.",
+   "Faster routine work could outweigh the effect of distractions. This explains the increase.",
+   "Correct. Employees’ preferences don’t explain why more projects were completed. Because it fails to explain the increase, it is the exception."
+  ],
+  "take": "On EXCEPT questions, four answers do the job (here, explain) and the right answer is the one that doesn’t. It doesn’t have to do the opposite; it can simply be irrelevant."
+ },
+ {
+  "id": "q38",
+  "type": "prj",
+  "diff": "medium",
+  "concepts": [
+   "conditional"
+  ],
+  "stim": "Newspaper editor: We should not publish the leaked memo. Although the memo is authentic, publishing it would reveal the name of a junior employee who could lose her job as a result, and the memo contains no information that the public needs to know.",
+  "stem": "Which one of the following principles, if valid, most helps to justify the editor’s reasoning?",
+  "ch": [
+   "A newspaper should publish any document whose authenticity has been established.",
+   "A newspaper should not publish a document that could harm someone named in it, unless the document contains information that the public needs to know.",
+   "A newspaper should publish a document only if its authenticity has been confirmed.",
+   "A newspaper should protect the identities of all of its confidential sources.",
+   "A newspaper should not publish information that its readers would find uninteresting."
+  ],
+  "ans": 1,
+  "trap": [
+   "opposite",
+   null,
+   "no-effect",
+   "out-of-scope",
+   "out-of-scope"
+  ],
+  "why": [
+   "This would support publishing the memo, the opposite of the editor’s conclusion.",
+   "Correct. Translated: if a document could harm someone named in it and contains nothing the public needs to know, don’t publish it. The memo could harm the named employee and contains nothing the public needs to know, so the principle says not to publish it.",
+   "Diagram: Publish → Authentic. The memo is authentic, so it satisfies this necessary condition, and the principle gives no reason not to publish.",
+   "Nothing says the junior employee is a source. She is named in the memo.",
+   "The editor’s reasons are possible harm and public need, not readers’ interest."
+  ],
+  "take": "A principle justifies an argument when the argument’s facts satisfy the principle’s conditions and the principle’s outcome is the argument’s conclusion."
+ },
+ {
+  "id": "q39",
+  "type": "prc",
+  "diff": "medium",
+  "concepts": [
+   "conditional"
+  ],
+  "stim": "Principle: A city should fund a public art project only if the project will be accessible to all residents and the project’s cost has been approved by a public vote.",
+  "stem": "Which one of the following judgments most closely conforms to the principle above?",
+  "ch": [
+   "The mural project will be accessible to all residents, and its cost has been approved by a public vote, so the city should fund it.",
+   "The city should not fund the sculpture garden, since the garden’s cost has never been put to a public vote.",
+   "The city should fund the concert series, since its cost has been approved by a public vote.",
+   "The city should not fund the museum exhibit, since its cost is higher than that of any previous project.",
+   "Because the fountain will be accessible to all residents, the city should fund it even though its cost has not been approved by a public vote."
+  ],
+  "ans": 1,
+  "trap": [
+   "reversal",
+   null,
+   "reversal",
+   "out-of-scope",
+   "opposite"
+  ],
+  "why": [
+   "The principle gives necessary conditions: Fund → (Accessible and Approved). Meeting both conditions doesn’t mean the city should fund the project. This treats the necessary conditions as sufficient.",
+   "Correct. Public approval of the cost is a necessary condition. It failed, so by the contrapositive the city should not fund the project.",
+   "Meeting one necessary condition can never establish that the city should fund a project.",
+   "The principle says nothing about how much a project costs, only about accessibility and public approval.",
+   "This directly violates the principle: approval of the cost is required for funding."
+  ],
+  "take": "‘Only if’ introduces necessary conditions. Here the conforming judgment denies the outcome because a necessary condition fails. Meeting the necessary conditions doesn’t, by itself, establish the outcome."
+ },
+ {
+  "id": "q40",
+  "type": "parallel",
+  "diff": "medium",
+  "concepts": [
+   "conditional"
+  ],
+  "stim": "If the bakery opens a second location, it will hire more staff. If the bakery hires more staff, its labor costs will rise. So if the bakery opens a second location, its labor costs will rise.",
+  "stem": "Which one of the following arguments is most similar in its pattern of reasoning to the argument above?",
+  "ch": [
+   "If the team wins on Saturday, it will qualify for the playoffs. If the team qualifies for the playoffs, it will play in the capital. So if the team wins on Saturday, it will play in the capital.",
+   "If Rosa takes the early train, she will arrive by noon. If she arrives by noon, she will attend the meeting. So if Rosa attends the meeting, she took the early train.",
+   "If the shop extends its hours, it will need another cashier. If it needs another cashier, it will post a job listing. The shop will not extend its hours, so it will not post a job listing.",
+   "If the garden gets more sun, the tomatoes will ripen early. If the tomatoes ripen early, they will sell at the market. So the tomatoes will sell at the market.",
+   "Most members of the club play chess, and most chess players enjoy puzzles. So most members of the club enjoy puzzles."
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "reversal",
+   "negation",
+   "half-right",
+   "different-form"
+  ],
+  "why": [
+   "Correct. Both arguments have the form A → B, B → C, so A → C: a valid chain with a conditional conclusion.",
+   "Its conclusion is C → A, which reverses the chain. The original concludes A → C.",
+   "This negates the start of the chain to conclude the negation of the end (/A, so /C). That is invalid, and it doesn’t match the original’s conditional conclusion.",
+   "The premises match, but the conclusion drops the condition. It claims C outright instead of A → C.",
+   "This uses ‘most’ statements and is invalid. The original uses conditional statements and is valid."
+  ],
+  "take": "On parallel questions, match the form of each premise and of the conclusion, including whether the conclusion is conditional and how certain it is. Ignore the topic."
+ },
+ {
+  "id": "q41",
+  "type": "pflaw",
+  "diff": "medium",
+  "concepts": [
+   "conditional"
+  ],
+  "stim": "Anyone who is a licensed pilot has passed a vision test. Jordan has passed a vision test. So Jordan must be a licensed pilot.",
+  "stem": "The flawed pattern of reasoning in the argument above is most similar to that in which one of the following?",
+  "ch": [
+   "All of the restaurant’s chefs trained in Lyon. Marco trained in Lyon. So Marco must be one of the restaurant’s chefs.",
+   "All of the museum’s guides speak French. Inés is one of the museum’s guides. So Inés speaks French.",
+   "Every winner of the essay prize submitted a draft by May. Theo did not submit a draft by May. So Theo did not win the essay prize.",
+   "Most of the orchestra’s violinists studied at the conservatory. Lena is one of the orchestra’s violinists. So Lena must have studied at the conservatory.",
+   "Every tenant on the third floor has a balcony. Mr. Hale is not a tenant on the third floor. So Mr. Hale does not have a balcony."
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "different-form",
+   "different-form",
+   "different-form",
+   "different-form"
+  ],
+  "why": [
+   "Correct. Same flaw: All A are B; x is B; so x is A. Both treat having the required feature as proof of belonging to the group (a reversal).",
+   "This is All A are B; x is A; so x is B. That reasoning is valid, but the original is flawed.",
+   "This is All A are B; x is not B; so x is not A, the valid contrapositive.",
+   "This flaw moves from ‘most’ to ‘must.’ The original’s flaw is a reversal.",
+   "This is All A are B; x is not A; so x is not B, the negation error. It is a flaw, but a different one from the original’s reversal."
+  ],
+  "take": "For parallel flaw questions, name the flaw first (here, a reversal: x is B, so x is A), then find the answer with the same flaw. Eliminate valid arguments right away."
+ },
+ {
+  "id": "q42",
+  "type": "dis",
+  "diff": "easy",
+  "concepts": [],
+  "stim": "Kim: The city should replace the concrete surfaces on its playgrounds with rubber, since rubber surfaces reduce injuries from falls.\nLopez: Rubber surfaces do reduce injuries from falls, but they cost three times as much as concrete. The city should spend that money on hiring more lifeguards for the public pools instead.",
+  "stem": "Kim and Lopez disagree over whether",
+  "ch": [
+   "rubber playground surfaces reduce injuries from falls",
+   "the city should replace its concrete playground surfaces with rubber ones",
+   "rubber surfaces cost more than concrete surfaces",
+   "the city should hire more lifeguards for its public pools",
+   "reducing injuries on playgrounds is an important goal"
+  ],
+  "ans": 1,
+  "trap": [
+   "agree",
+   null,
+   "one-speaker",
+   "one-speaker",
+   "agree"
+  ],
+  "why": [
+   "Both accept this. Lopez says so explicitly (‘do reduce’).",
+   "Correct. Kim says the city should replace the surfaces. Lopez says the money should go to lifeguards instead, which means it shouldn’t be spent on rubber surfaces.",
+   "Only Lopez addresses cost. Kim expresses no view on it.",
+   "Only Lopez mentions lifeguards.",
+   "Neither speaker denies this. Lopez simply weighs it against cost."
+  ],
+  "take": "A point of disagreement needs both speakers to take opposite positions on it. If only one speaker addresses an issue, it can’t be the answer."
+ },
+ {
+  "id": "q43",
+  "type": "dis",
+  "diff": "medium",
+  "concepts": [],
+  "stim": "Ortiz: Greer’s new novel is her best work. Its characters are more fully developed than those in any of her earlier novels.\nShaw: I agree that its characters are her most fully developed. But a novel’s quality depends mainly on its plot, and the plot of this novel is weaker than the plots of her earlier novels.",
+  "stem": "The dialogue most strongly supports the claim that Ortiz and Shaw disagree over whether",
+  "ch": [
+   "the characters in Greer’s new novel are more fully developed than those in her earlier novels",
+   "Greer’s new novel is her best work",
+   "a novel’s quality depends mainly on its plot",
+   "the plots of Greer’s earlier novels are stronger than the plot of her new novel",
+   "Greer will write another novel"
+  ],
+  "ans": 1,
+  "trap": [
+   "agree",
+   null,
+   "one-speaker",
+   "one-speaker",
+   "out-of-scope"
+  ],
+  "why": [
+   "Shaw explicitly agrees with this.",
+   "Correct. Ortiz asserts it. Shaw’s reasons (a novel’s quality depends mainly on plot, and this plot is weaker than her earlier plots) imply that it is not her best work.",
+   "Shaw asserts this. Ortiz never says what a novel’s quality mainly depends on. Ortiz’s reasoning suggests characters carry a lot of weight, but that’s far weaker evidence than the direct clash over whether this is Greer’s best work.",
+   "Only Shaw discusses plot.",
+   "Neither speaker discusses this."
+  ],
+  "take": "Speakers often agree on some evidence while disagreeing about the conclusion. ‘I agree that… But…’ shows where the agreement ends."
+ },
+ {
+  "id": "q44",
+  "type": "eval",
+  "diff": "medium",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Mayor: Since the city began offering free bus rides on weekends, weekend bus ridership has doubled. This shows that the free-ride program has reduced the number of cars driven downtown on weekends.",
+  "stem": "Which one of the following would it be most useful to know in order to evaluate the mayor’s argument?",
+  "ch": [
+   "whether weekday bus ridership has also increased",
+   "whether most of the new weekend bus riders would otherwise have driven downtown",
+   "how much the free-ride program costs the city",
+   "whether the buses used on weekends are newer than those used on weekdays",
+   "whether other cities have offered free bus rides"
+  ],
+  "ans": 1,
+  "trap": [
+   "half-right",
+   null,
+   "out-of-scope",
+   "out-of-scope",
+   "out-of-scope"
+  ],
+  "why": [
+   "Relevant, but much less useful than the correct answer. Weekday riders got no free rides, so they work as a comparison group: if weekday ridership rose just as sharply, something other than the program may explain the weekend increase. But even a clear answer leaves the bigger gap open: the argument still needs the new weekend riders to be people who would otherwise have driven downtown.",
+   "Correct. If most would otherwise have driven, the program likely did reduce downtown car traffic. If few would have (they would otherwise have walked, biked, or stayed home), ridership could double with little or no reduction in driving.",
+   "Cost doesn’t bear on whether the program reduced driving.",
+   "The age of the buses doesn’t affect the argument.",
+   "Other cities’ programs don’t tell us about this program’s effect."
+  ],
+  "take": "A good evaluate answer is a question whose answer would strengthen the argument one way and weaken it the other way."
+ },
+ {
+  "id": "q45",
+  "type": "eval",
+  "diff": "medium",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Farmers in the Parnell region who switched to a new irrigation method last year harvested 20 percent more wheat per acre than they had the year before. Clearly, the new irrigation method increases wheat yields.",
+  "stem": "Which one of the following would be most useful to know in evaluating the argument?",
+  "ch": [
+   "whether the new irrigation method uses less water than the old one",
+   "whether farmers in the region who did not switch methods also harvested more wheat per acre last year than the year before",
+   "whether wheat prices rose last year",
+   "whether the new irrigation method is more expensive than the old one",
+   "whether some farmers in the region grow crops other than wheat"
+  ],
+  "ans": 1,
+  "trap": [
+   "out-of-scope",
+   null,
+   "out-of-scope",
+   "out-of-scope",
+   "out-of-scope"
+  ],
+  "why": [
+   "Water use doesn’t bear on whether yields rose because of the method.",
+   "Correct. If they did, something else (such as the weather) probably raised yields across the region. If they didn’t, the new method looks more likely to be the cause.",
+   "Prices don’t affect yields per acre.",
+   "Cost doesn’t bear on whether the method raised yields.",
+   "Other crops don’t affect the argument about wheat yields."
+  ],
+  "take": "Before-and-after evidence for a cause is much stronger with a comparison group. Asking what happened to the group without the change is often the key evaluation."
+ }
+]

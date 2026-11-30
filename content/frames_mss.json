@@ -1,0 +1,351 @@
+[
+ {
+  "id": "mss01",
+  "concepts": [
+   "numbers"
+  ],
+  "stim": "Last year the total number of items borrowed from the Brookfield Library rose by 10 percent. Over the same period, the number of people who borrowed at least one item from the library fell.",
+  "ch": [
+   {
+    "t": "On average, people who borrowed from the Brookfield Library last year borrowed more items than borrowers did the year before.",
+    "trap": null,
+    "w": "More items were borrowed by fewer people, so the average number of items per borrower must have gone up."
+   },
+   {
+    "t": "Fewer people visited the Brookfield Library last year than the year before.",
+    "trap": "unsupported",
+    "w": "The number of borrowers fell, but people can visit without borrowing. Visits aren’t measured."
+   },
+   {
+    "t": "The library added many new books to its collection last year.",
+    "trap": "unsupported",
+    "w": "Nothing is said about the collection."
+   },
+   {
+    "t": "Most of the items borrowed last year were borrowed by a small number of people.",
+    "trap": "unsupported",
+    "w": "The average per borrower rose, but that doesn’t show that a small group accounted for most of the borrowing."
+   },
+   {
+    "t": "The number of items borrowed from the library will rise again next year.",
+    "trap": "unsupported",
+    "w": "Nothing supports a prediction about next year."
+   }
+  ],
+  "take": "When a total rises while the number of people falls, the average per person must rise. Look for the answer the numbers force before considering anything that merely could be true."
+ },
+ {
+  "id": "mss02",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "In a study of office workers, those who took a short walk outdoors after lunch reported feeling more alert in the afternoon than those who stayed at their desks. However, workers who spent the same amount of time sitting outdoors after lunch, without walking, reported feeling just as alert as the walkers.",
+  "ch": [
+   {
+    "t": "Something about being outdoors after lunch, rather than the walking itself, may account for the walkers’ greater alertness.",
+    "trap": null,
+    "w": "Sitting outdoors produced the same alertness as walking outdoors, which suggests that being outdoors, not walking, made the difference. ‘May’ keeps the claim modest."
+   },
+   {
+    "t": "Walking has no effect on anyone’s alertness.",
+    "trap": "too-strong",
+    "w": "The study compared two ways of spending time outdoors after lunch. It can’t show that walking never affects anyone’s alertness."
+   },
+   {
+    "t": "Sitting outdoors is the most effective way to become more alert in the afternoon.",
+    "trap": "too-strong",
+    "w": "Sitting outdoors matched walking outdoors. Nothing shows it beats every other way of becoming alert."
+   },
+   {
+    "t": "Workers who take a walk after lunch get more work done in the afternoon than other workers.",
+    "trap": "unsupported",
+    "w": "The study measured how alert workers felt, not how much work they did."
+   },
+   {
+    "t": "Most office workers feel tired in the afternoon.",
+    "trap": "unsupported",
+    "w": "The statements compare groups. They don’t say how most workers feel."
+   }
+  ],
+  "take": "A comparison group that gets the same result without the proposed cause points to a different cause. Prefer the answer that draws that modest conclusion."
+ },
+ {
+  "id": "mss03",
+  "concepts": [
+   "quantifiers"
+  ],
+  "stim": "Every bakery in Millport that sells sourdough bread also sells rye bread. Most bakeries in Millport sell sourdough bread.",
+  "ch": [
+   {
+    "t": "Most bakeries in Millport sell rye bread.",
+    "trap": null,
+    "w": "Most bakeries sell sourdough, and every one of those also sells rye. So most bakeries sell rye."
+   },
+   {
+    "t": "Every bakery in Millport that sells rye bread also sells sourdough bread.",
+    "trap": "reversal",
+    "w": "This reverses the first statement. Some bakeries could sell rye without selling sourdough."
+   },
+   {
+    "t": "Some bakeries in Millport sell neither sourdough bread nor rye bread.",
+    "trap": "unsupported",
+    "w": "This could be true of the bakeries that don’t sell sourdough, but nothing says any of them skip rye too."
+   },
+   {
+    "t": "Most bakeries in Millport sell sourdough bread but not rye bread.",
+    "trap": "opposite",
+    "w": "Every bakery that sells sourdough also sells rye, so no bakery sells sourdough without rye."
+   },
+   {
+    "t": "Rye bread sells better in Millport than sourdough bread does.",
+    "trap": "unsupported",
+    "w": "The statements are about which bakeries sell each bread, not how well the breads sell."
+   }
+  ],
+  "take": "‘Most A are B’ plus ‘All B are C’ gives ‘Most A are C.’ An ‘all’ statement passes ‘most’ along, but only in its own direction."
+ },
+ {
+  "id": "mss04",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Over the past twenty years, the average age at which people in Corvale buy their first home has risen from 29 to 35. During the same period, home prices in Corvale have risen much faster than incomes there.",
+  "ch": [
+   {
+    "t": "The rise in home prices relative to incomes may have made it harder for people in Corvale to afford a first home at a younger age.",
+    "trap": null,
+    "w": "When prices outpace incomes, saving for a home takes longer, which fits the later age of first purchase. ‘May’ keeps the claim within what the facts support."
+   },
+   {
+    "t": "Fewer people in Corvale want to own a home than did twenty years ago.",
+    "trap": "unsupported",
+    "w": "People are still buying homes, just later. Nothing shows a change in what people want."
+   },
+   {
+    "t": "Home prices in Corvale will keep rising faster than incomes.",
+    "trap": "unsupported",
+    "w": "The statements describe the past twenty years, not the future."
+   },
+   {
+    "t": "Most people in Corvale who are younger than 35 rent their homes.",
+    "trap": "unsupported",
+    "w": "An average age of first purchase says nothing about how most people under 35 live; some may live with family, and some already own."
+   },
+   {
+    "t": "Rising home prices are the only reason people in Corvale now buy their first homes later.",
+    "trap": "too-strong",
+    "w": "The facts fit rising prices as a cause, but they can’t rule out every other reason."
+   }
+  ],
+  "take": "On ‘most strongly supported’ questions, the best answer often states a plausible link with a hedge (‘may,’ ‘probably’). ‘Only,’ ‘all,’ and predictions usually go too far."
+ },
+ {
+  "id": "mss05",
+  "concepts": [
+   "numbers",
+   "sampling"
+  ],
+  "stim": "At Dalton High School, the percentage of students taking the state chemistry exam who passed it rose from 60 percent last year to 75 percent this year. This year, however, only students who had earned at least a B in chemistry class were allowed to take the exam; last year, every chemistry student took it.",
+  "ch": [
+   {
+    "t": "The rise in the pass rate may not reflect an improvement in how well Dalton’s chemistry students as a group learned chemistry.",
+    "trap": null,
+    "w": "This year only the stronger students took the exam, so a higher pass rate is expected even if learning didn’t improve."
+   },
+   {
+    "t": "Fewer Dalton students passed the exam this year than last year.",
+    "trap": "unsupported",
+    "w": "We aren’t told how many students took the exam in either year. Even if fewer took it this year, 75 percent of a smaller group could be more or fewer students than 60 percent of a larger one. The facts don’t settle it."
+   },
+   {
+    "t": "Chemistry teaching at Dalton improved this year.",
+    "trap": "unsupported",
+    "w": "The change in who took the exam could explain the higher rate by itself, so the rise gives no real support to better teaching."
+   },
+   {
+    "t": "Students who earn at least a B in chemistry class always pass the state exam.",
+    "trap": "opposite",
+    "w": "This year all the test takers had at least a B, and 25 percent of them failed."
+   },
+   {
+    "t": "Most of Dalton’s chemistry students earned at least a B this year.",
+    "trap": "unsupported",
+    "w": "Nothing says how many students earned a B."
+   }
+  ],
+  "take": "A rate can change because the group being measured changed. When only some people are counted, compare the groups before comparing the rates."
+ },
+ {
+  "id": "mss06",
+  "concepts": [],
+  "stim": "Lowland gorillas in the Rivo reserve spend much less time foraging in years when fruit is plentiful than in years when it is scarce. In years when fruit is plentiful, they also travel shorter distances each day.",
+  "ch": [
+   {
+    "t": "When fruit is scarce, the reserve’s lowland gorillas probably travel farther in search of food.",
+    "trap": null,
+    "w": "In scarce years they forage longer and travel farther each day; the likeliest reason for the extra travel is the search for food."
+   },
+   {
+    "t": "Lowland gorillas prefer fruit to all other foods.",
+    "trap": "too-strong",
+    "w": "Their behavior changes with the fruit supply, but that doesn’t show they prefer fruit to every other food."
+   },
+   {
+    "t": "In years when fruit is scarce, the reserve’s gorillas go hungry.",
+    "trap": "unsupported",
+    "w": "They forage more in those years. Nothing says they fail to get enough food."
+   },
+   {
+    "t": "Lowland gorillas outside the Rivo reserve forage in the same way.",
+    "trap": "out-of-scope",
+    "w": "The statements are only about gorillas in the reserve."
+   },
+   {
+    "t": "The amount of fruit in the reserve depends mainly on rainfall.",
+    "trap": "out-of-scope",
+    "w": "Nothing is said about what causes good or poor fruit years."
+   }
+  ],
+  "take": "Stay inside the facts given. The supported answer links the stated observations, often with a hedge like ‘probably,’ and doesn’t bring in new groups or outside causes such as rainfall."
+ },
+ {
+  "id": "mss07",
+  "concepts": [
+   "numbers"
+  ],
+  "stim": "Every employee at Halden Corp. answered a survey, and 70 percent said they would prefer a four-day workweek with longer days to the current five-day schedule. Most of the employees who said they would prefer the four-day week have children under the age of ten.",
+  "ch": [
+   {
+    "t": "More than a third of Halden Corp.’s employees have children under the age of ten.",
+    "trap": null,
+    "w": "‘Most’ of the 70 percent means more than half of 70 percent, which is more than 35 percent of all employees, and that is more than a third (about 33 percent). Each of them has a child under ten."
+   },
+   {
+    "t": "Halden Corp. will switch to a four-day workweek.",
+    "trap": "unsupported",
+    "w": "Employees’ preferences don’t establish what the company will do."
+   },
+   {
+    "t": "Employees without young children prefer the current five-day schedule.",
+    "trap": "unsupported",
+    "w": "Some of the employees who prefer the four-day week may have no young children."
+   },
+   {
+    "t": "Most employees who prefer the current schedule have no children.",
+    "trap": "unsupported",
+    "w": "Nothing is said about the families of the employees who prefer the current schedule."
+   },
+   {
+    "t": "Employees would get more work done under a four-day workweek.",
+    "trap": "out-of-scope",
+    "w": "The survey asked about preferences, not productivity."
+   }
+  ],
+  "take": "‘Most of a group that is 70 percent of everyone’ is more than 35 percent of everyone. Turn ‘most’ into ‘more than half’ and do the arithmetic."
+ },
+ {
+  "id": "mss08",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "When the town of Wexley banned cars from its main shopping street, the number of pedestrians on the street doubled within a year. Shops on the street that sell goods people can easily carry, such as books and clothing, saw their sales rise. Shops that sell bulky goods, such as furniture, saw their sales fall.",
+  "ch": [
+   {
+    "t": "The ban made shopping on the street less convenient for some customers who buy goods that are hard to carry.",
+    "trap": null,
+    "w": "Sales rose at shops selling goods that are easy to carry and fell at shops selling bulky goods, which are hard to take away without a car nearby. That suggests the ban made those purchases less convenient for at least some customers."
+   },
+   {
+    "t": "Total sales on the street rose after the ban.",
+    "trap": "unsupported",
+    "w": "Some shops gained and others lost. Nothing says which effect was larger."
+   },
+   {
+    "t": "Wexley should ban cars from its other shopping streets.",
+    "trap": "unsupported",
+    "w": "The statements report results; they don’t support a recommendation."
+   },
+   {
+    "t": "The furniture stores on the street will soon close.",
+    "trap": "too-strong",
+    "w": "Lower sales don’t show that the stores will close."
+   },
+   {
+    "t": "Most of the new pedestrians on the street were tourists.",
+    "trap": "unsupported",
+    "w": "Nothing says who the new pedestrians were."
+   }
+  ],
+  "take": "When the same change helps some cases and hurts others, the supported answer explains the difference between them, without claiming an overall effect."
+ },
+ {
+  "id": "mss09",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "In laboratory tests that simulate long-term exposure, a coating kept steel from rusting for the equivalent of more than ten years in fresh water. In salt water, the same coating protected steel for the equivalent of less than two years.",
+  "ch": [
+   {
+    "t": "Something about salt water makes the coating less effective at preventing rust.",
+    "trap": null,
+    "w": "The same coating on the same metal lasted far longer in fresh water than in salt water, so the difference in the water is the likeliest explanation."
+   },
+   {
+    "t": "The coating does little to protect steel kept in fresh water.",
+    "trap": "opposite",
+    "w": "In fresh water the coating prevented rust for the equivalent of more than ten years."
+   },
+   {
+    "t": "No coating can protect steel in salt water for more than two years.",
+    "trap": "too-strong",
+    "w": "Only one coating was tested."
+   },
+   {
+    "t": "The coating will be used mainly on steel that stays in fresh water.",
+    "trap": "unsupported",
+    "w": "Nothing is said about how the coating will be used."
+   },
+   {
+    "t": "The coating also prevents rust on metals other than steel.",
+    "trap": "unsupported",
+    "w": "Only steel was tested."
+   }
+  ],
+  "take": "When one factor differs between two otherwise similar tests, it is the best-supported explanation for the different results."
+ },
+ {
+  "id": "mss10",
+  "concepts": [
+   "numbers"
+  ],
+  "stim": "The Riverside Cinema used to charge the same ticket price every day. When it lowered the price on Tuesdays only, Tuesday attendance tripled. Attendance on the other days of the week fell only slightly, and the cinema’s total weekly ticket revenue rose.",
+  "ch": [
+   {
+    "t": "The cinema now sells more tickets per week than it did before the price change.",
+    "trap": null,
+    "w": "Before the change every ticket cost the same; now no ticket costs more, and Tuesday tickets cost less. So revenue could rise only if the cinema sold more tickets in total."
+   },
+   {
+    "t": "Most of the additional Tuesday customers used to go to the cinema on other days.",
+    "trap": "unsupported",
+    "w": "Nothing says where the extra Tuesday customers came from. A slight drop on the other six days could be a small or a large number of people, depending on how busy Tuesday was before, so the figures fit either answer."
+   },
+   {
+    "t": "The cinema should lower its prices on the other days of the week as well.",
+    "trap": "unsupported",
+    "w": "The statements report what happened; they don’t support a recommendation."
+   },
+   {
+    "t": "Tuesday is now the cinema’s busiest day of the week.",
+    "trap": "unsupported",
+    "w": "Tripling Tuesday attendance doesn’t show it now exceeds every other day."
+   },
+   {
+    "t": "Lowering prices always increases a business’s total revenue.",
+    "trap": "too-strong",
+    "w": "One cinema’s experience can’t support a claim about every business."
+   }
+  ],
+  "take": "If every unit used to sell at the same price and no price went up, revenue can rise only if more units were sold. Work the numbers before reaching for explanations."
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "school",
+  "place": "At Westfield Academy,",
+  "speaker": "School counselor",
+  "noun": "student",
+  "nouns": "students",
+  "names": [
+   "Ana",
+   "Ben",
+   "Chloe",
+   "Dev",
+   "Elena",
+   "Farid"
+  ],
+  "preds": [
+   [
+    "latin",
+    "Latin",
+    "takes Latin",
+    "take Latin",
+    "taking Latin"
+   ],
+   [
+    "greek",
+    "Greek",
+    "takes Greek",
+    "take Greek",
+    "taking Greek"
+   ],
+   [
+    "debate",
+    "Debate",
+    "belongs to the debate team",
+    "belong to the debate team",
+    "belonging to the debate team"
+   ],
+   [
+    "chorus",
+    "Chorus",
+    "sings in the chorus",
+    "sing in the chorus",
+    "singing in the chorus"
+   ],
+   [
+    "tutor",
+    "Tutors",
+    "tutors younger students",
+    "tutor younger students",
+    "tutoring younger students"
+   ],
+   [
+    "honors",
+    "Honors",
+    "takes an honors seminar",
+    "take an honors seminar",
+    "taking an honors seminar"
+   ]
+  ],
+  "who": "a student at Westfield Academy"
+ },
+ {
+  "id": "firm",
+  "place": "At the law firm of Harlow & Pine,",
+  "speaker": "Managing partner",
+  "noun": "associate",
+  "nouns": "associates",
+  "names": [
+   "Grace",
+   "Hiro",
+   "Imani",
+   "Jonah",
+   "Keiko",
+   "Luis"
+  ],
+  "preds": [
+   [
+    "trial",
+    "Trial team",
+    "works on the trial team",
+    "work on the trial team",
+    "working on the trial team"
+   ],
+   [
+    "license",
+    "Licensed",
+    "holds a law license",
+    "hold a law license",
+    "holding a law license"
+   ],
+   [
+    "probono",
+    "Pro bono",
+    "handles pro bono cases",
+    "handle pro bono cases",
+    "handling pro bono cases"
+   ],
+   [
+    "motions",
+    "Discovery",
+    "reviews discovery documents",
+    "review discovery documents",
+    "reviewing discovery documents"
+   ],
+   [
+    "memos",
+    "Writes memos",
+    "writes research memos",
+    "write research memos",
+    "writing research memos"
+   ],
+   [
+    "mentor",
+    "Mentor",
+    "has a partner as a mentor",
+    "have a partner as a mentor",
+    "having a partner as a mentor"
+   ]
+  ],
+  "who": "an associate at Harlow & Pine"
+ },
+ {
+  "id": "orchestra",
+  "place": "In the Lakeside Youth Orchestra,",
+  "speaker": "Orchestra director",
+  "noun": "member",
+  "nouns": "members",
+  "names": [
+   "Maya",
+   "Nikhil",
+   "Omar",
+   "Priya",
+   "Quinn",
+   "Rosa"
+  ],
+  "preds": [
+   [
+    "solo",
+    "Solo",
+    "plays a solo",
+    "play a solo",
+    "playing a solo"
+   ],
+   [
+    "rehearse",
+    "Every rehearsal",
+    "attends every rehearsal",
+    "attend every rehearsal",
+    "attending every rehearsal"
+   ],
+   [
+    "tour",
+    "Tour",
+    "goes on the spring tour",
+    "go on the spring tour",
+    "going on the spring tour"
+   ],
+   [
+    "strings",
+    "Strings",
+    "plays a string instrument",
+    "play a string instrument",
+    "playing a string instrument"
+   ],
+   [
+    "sight",
+    "Sight-reading",
+    "passes the sight-reading test",
+    "pass the sight-reading test",
+    "passing the sight-reading test"
+   ],
+   [
+    "lead",
+    "Section leader",
+    "leads a section",
+    "lead a section",
+    "leading a section"
+   ]
+  ],
+  "who": "a member of the Lakeside Youth Orchestra"
+ },
+ {
+  "id": "garden",
+  "place": "In the Elm Street Garden Club,",
+  "speaker": "Club president",
+  "noun": "member",
+  "nouns": "members",
+  "names": [
+   "Sam",
+   "Tara",
+   "Uma",
+   "Victor",
+   "Wen",
+   "Yara"
+  ],
+  "preds": [
+   [
+    "plot",
+    "Committee",
+    "serves on the planning committee",
+    "serve on the planning committee",
+    "serving on the planning committee"
+   ],
+   [
+    "compost",
+    "Compost",
+    "uses the compost bins",
+    "use the compost bins",
+    "using the compost bins"
+   ],
+   [
+    "workday",
+    "Workdays",
+    "volunteers on workdays",
+    "volunteer on workdays",
+    "volunteering on workdays"
+   ],
+   [
+    "tomatoes",
+    "Tomatoes",
+    "grows tomatoes",
+    "grow tomatoes",
+    "growing tomatoes"
+   ],
+   [
+    "key",
+    "Gate key",
+    "has a gate key",
+    "have a gate key",
+    "having a gate key"
+   ],
+   [
+    "show",
+    "Flower show",
+    "enters the flower show",
+    "enter the flower show",
+    "entering the flower show"
+   ]
+  ],
+  "who": "a member of the Elm Street Garden Club"
+ },
+ {
+  "id": "museum",
+  "place": "At the Harbor Museum,",
+  "speaker": "Museum director",
+  "noun": "guide",
+  "nouns": "guides",
+  "names": [
+   "Zane",
+   "Ava",
+   "Bruno",
+   "Carmen",
+   "Dmitri",
+   "Esme"
+  ],
+  "preds": [
+   [
+    "french",
+    "French",
+    "speaks French",
+    "speak French",
+    "speaking French"
+   ],
+   [
+    "evening",
+    "Evening tours",
+    "leads evening tours",
+    "lead evening tours",
+    "leading evening tours"
+   ],
+   [
+    "cert",
+    "Info desk",
+    "staffs the information desk",
+    "staff the information desk",
+    "staffing the information desk"
+   ],
+   [
+    "weekend",
+    "Weekends",
+    "works on weekends",
+    "work on weekends",
+    "working on weekends"
+   ],
+   [
+    "seminar",
+    "Seminar",
+    "attends the history seminar",
+    "attend the history seminar",
+    "attending the history seminar"
+   ],
+   [
+    "schools",
+    "School groups",
+    "leads school groups",
+    "lead school groups",
+    "leading school groups"
+   ]
+  ],
+  "who": "a guide at the Harbor Museum"
+ },
+ {
+  "id": "runners",
+  "place": "In the Ridgeview Running Club,",
+  "speaker": "Club coach",
+  "noun": "runner",
+  "nouns": "runners",
+  "names": [
+   "Felix",
+   "Gia",
+   "Hassan",
+   "Iris",
+   "Jae",
+   "Kofi"
+  ],
+  "preds": [
+   [
+    "marathon",
+    "Marathon",
+    "runs the marathon",
+    "run the marathon",
+    "running the marathon"
+   ],
+   [
+    "track",
+    "Track",
+    "trains on the track",
+    "train on the track",
+    "training on the track"
+   ],
+   [
+    "coach",
+    "Coach",
+    "works with a coach",
+    "work with a coach",
+    "working with a coach"
+   ],
+   [
+    "relay",
+    "Relay",
+    "runs on a relay team",
+    "run on a relay team",
+    "running on a relay team"
+   ],
+   [
+    "morning",
+    "Mornings",
+    "runs in the morning",
+    "run in the morning",
+    "running in the morning"
+   ],
+   [
+    "hills",
+    "Hill workouts",
+    "does hill workouts",
+    "do hill workouts",
+    "doing hill workouts"
+   ]
+  ],
+  "who": "a runner in the Ridgeview Running Club"
+ },
+ {
+  "id": "bakery",
+  "place": "At Crumb & Crust Bakery,",
+  "speaker": "Bakery manager",
+  "noun": "employee",
+  "nouns": "employees",
+  "names": [
+   "Lena",
+   "Marco",
+   "Nadia",
+   "Oscar",
+   "Pia",
+   "Raj"
+  ],
+  "preds": [
+   [
+    "bread",
+    "Bread",
+    "bakes bread",
+    "bake bread",
+    "baking bread"
+   ],
+   [
+    "dawn",
+    "Before dawn",
+    "starts work before dawn",
+    "start work before dawn",
+    "starting work before dawn"
+   ],
+   [
+    "cakes",
+    "Cakes",
+    "decorates cakes",
+    "decorate cakes",
+    "decorating cakes"
+   ],
+   [
+    "register",
+    "Register",
+    "works the register",
+    "work the register",
+    "working the register"
+   ],
+   [
+    "safety",
+    "Food safety",
+    "holds a food-safety certificate",
+    "hold a food-safety certificate",
+    "holding a food-safety certificate"
+   ],
+   [
+    "ovens",
+    "Deliveries",
+    "makes deliveries",
+    "make deliveries",
+    "making deliveries"
+   ]
+  ],
+  "who": "an employee of Crumb & Crust Bakery"
+ },
+ {
+  "id": "festival",
+  "place": "At the Bayside Film Festival,",
+  "speaker": "Volunteer coordinator",
+  "noun": "volunteer",
+  "nouns": "volunteers",
+  "names": [
+   "Sofia",
+   "Theo",
+   "Ursula",
+   "Vik",
+   "Willa",
+   "Xavier"
+  ],
+  "preds": [
+   [
+    "tickets",
+    "Tickets",
+    "sells tickets",
+    "sell tickets",
+    "selling tickets"
+   ],
+   [
+    "premieres",
+    "Info booth",
+    "staffs the info booth",
+    "staff the info booth",
+    "staffing the info booth"
+   ],
+   [
+    "pass",
+    "Pass",
+    "receives a festival pass",
+    "receive a festival pass",
+    "receiving a festival pass"
+   ],
+   [
+    "nights",
+    "Night shifts",
+    "works night shifts",
+    "work night shifts",
+    "working night shifts"
+   ],
+   [
+    "orient",
+    "Orientation",
+    "completes orientation",
+    "complete orientation",
+    "completing orientation"
+   ],
+   [
+    "usher",
+    "Ushers",
+    "ushers in the main theater",
+    "usher in the main theater",
+    "ushering in the main theater"
+   ]
+  ],
+  "who": "a volunteer at the Bayside Film Festival"
+ },
+ {
+  "id": "chess",
+  "place": "In the Northside Chess Club,",
+  "speaker": "Club organizer",
+  "noun": "member",
+  "nouns": "members",
+  "names": [
+   "Yusuf",
+   "Zoe",
+   "Aditi",
+   "Brandon",
+   "Celine",
+   "Diego"
+  ],
+  "preds": [
+   [
+    "tourn",
+    "Tournament",
+    "plays in the tournament",
+    "play in the tournament",
+    "playing in the tournament"
+   ],
+   [
+    "rated",
+    "Records",
+    "keeps a record of every game",
+    "keep a record of every game",
+    "keeping a record of every game"
+   ],
+   [
+    "teach",
+    "Teaches",
+    "teaches beginners",
+    "teach beginners",
+    "teaching beginners"
+   ],
+   [
+    "blitz",
+    "Blitz",
+    "plays blitz games",
+    "play blitz games",
+    "playing blitz games"
+   ],
+   [
+    "dues",
+    "Volunteers",
+    "volunteers at club events",
+    "volunteer at club events",
+    "volunteering at club events"
+   ],
+   [
+    "captain",
+    "Captain",
+    "serves as a team captain",
+    "serve as a team captain",
+    "serving as a team captain"
+   ]
+  ],
+  "who": "a member of the Northside Chess Club"
+ },
+ {
+  "id": "paper",
+  "place": "At the Daily Courier,",
+  "speaker": "Managing editor",
+  "noun": "reporter",
+  "nouns": "reporters",
+  "names": [
+   "Erin",
+   "Femi",
+   "Gabe",
+   "Hana",
+   "Ilya",
+   "June"
+  ],
+  "preds": [
+   [
+    "politics",
+    "Politics",
+    "covers politics",
+    "cover politics",
+    "covering politics"
+   ],
+   [
+    "edits",
+    "Edits",
+    "edits other reporters’ stories",
+    "edit other reporters’ stories",
+    "editing other reporters’ stories"
+   ],
+   [
+    "travel",
+    "Travels",
+    "travels for assignments",
+    "travel for assignments",
+    "traveling for assignments"
+   ],
+   [
+    "column",
+    "Column",
+    "writes a weekly column",
+    "write a weekly column",
+    "writing a weekly column"
+   ],
+   [
+    "photos",
+    "Photos",
+    "takes photographs",
+    "take photographs",
+    "taking photographs"
+   ],
+   [
+    "night",
+    "Podcast",
+    "hosts the newsroom podcast",
+    "host the newsroom podcast",
+    "hosting the newsroom podcast"
+   ]
+  ],
+  "who": "a reporter at the Daily Courier"
+ }
+]

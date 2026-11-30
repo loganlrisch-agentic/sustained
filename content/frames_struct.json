@@ -1,0 +1,563 @@
+[
+ {
+  "id": "s01",
+  "sp": "Historian",
+  "sents": [
+   {
+    "t": "Many people believe that the printing press quickly made books affordable for ordinary people.",
+    "r": "opp",
+    "c": "the printing press quickly made books affordable for ordinary people",
+    "rw": "The argument rejects this view: the next sentence says the opposite, and the rest supports that denial."
+   },
+   {
+    "t": "But it did not.",
+    "r": "main",
+    "c": "the printing press did not quickly make books affordable for ordinary people",
+    "rw": "The last two sentences are offered to support this claim, and it supports nothing further."
+   },
+   {
+    "t": "For decades after printing spread, a printed book cost about as much as a laborer earned in a month.",
+    "r": "prem",
+    "c": "for decades after printing spread, a printed book cost about a month’s wages for a laborer",
+    "rw": "It supports the main conclusion directly, and nothing in the argument supports it.",
+    "ci": true
+   },
+   {
+    "t": "Moreover, most early printers sold their books mainly to universities and wealthy collectors.",
+    "r": "prem",
+    "c": "most early printers sold their books mainly to universities and wealthy collectors",
+    "rw": "‘Moreover’ adds it as a second reason for the main conclusion, and nothing in the argument supports it."
+   }
+  ],
+  "mc": "The printing press did not quickly make books affordable for ordinary people.",
+  "mcw": "The historian rejects the popular belief, and the evidence about prices and buyers supports that rejection.",
+  "mcx": [
+   {
+    "t": "Many people believe that the printing press quickly made books affordable.",
+    "trap": "opposing",
+    "w": "This only reports the popular belief. The historian doesn’t dispute that many people hold it; the conclusion is that the belief is false."
+   },
+   {
+    "t": "For decades after printing spread, printed books remained very expensive.",
+    "trap": "premise",
+    "w": "This is evidence offered for the conclusion."
+   },
+   {
+    "t": "Most early printers sold their books mainly to universities and wealthy collectors.",
+    "trap": "premise",
+    "w": "This is evidence offered for the conclusion."
+   },
+   {
+    "t": "The printing press had little effect on the spread of books.",
+    "trap": "too-strong",
+    "w": "The historian claims only that books didn’t quickly become affordable for ordinary people, not that the press had little effect."
+   }
+  ],
+  "mct": "The main conclusion is the claim the premises are offered to support, and it supports nothing further. Look right after ‘but’ or ‘still’ when an opposing view or a concession comes first."
+ },
+ {
+  "id": "s02",
+  "sp": "Biologist",
+  "sents": [
+   {
+    "t": "The region’s population of Dorian frogs is likely to shrink next year.",
+    "r": "main",
+    "c": "the region’s Dorian frog population is likely to shrink next year",
+    "rw": "Everything else in the argument builds toward this claim, and it supports nothing further."
+   },
+   {
+    "t": "Dorian frogs lay their eggs only in temporary ponds, and this year’s drought dried up nearly all of those ponds before the eggs could hatch.",
+    "r": "prem2",
+    "c": "before the eggs could hatch, this year’s drought dried up nearly all of the ponds where Dorian frogs lay their eggs",
+    "rw": "‘As a result’ in the next sentence shows that this is offered as support for the claim that very few frogs will hatch, which in turn supports the main conclusion.",
+    "ci": true
+   },
+   {
+    "t": "As a result, very few Dorian frogs will hatch this year.",
+    "r": "inter",
+    "c": "very few Dorian frogs will hatch this year",
+    "rw": "‘As a result’ shows it is drawn from the previous sentence, and it then supports the main conclusion that the population will shrink."
+   },
+   {
+    "t": "And nearly all of next year’s adult Dorian frogs will be frogs that hatch this year.",
+    "r": "prem",
+    "c": "nearly all of next year’s adult Dorian frogs will be frogs that hatch this year",
+    "rw": "It works together with the intermediate conclusion to support the main conclusion, and nothing in the argument supports it."
+   }
+  ],
+  "mc": "The Dorian frog population in the region will probably shrink next year.",
+  "mcw": "The first sentence states this, and the rest of the argument builds a chain of support for it.",
+  "mcx": [
+   {
+    "t": "Very few Dorian frogs will hatch this year.",
+    "trap": "intermediate",
+    "w": "This is an intermediate conclusion: it’s drawn from the drought evidence and then used to support the prediction about next year."
+   },
+   {
+    "t": "The drought dried up nearly all the ponds where Dorian frogs lay their eggs.",
+    "trap": "premise",
+    "w": "This is evidence at the start of the chain."
+   },
+   {
+    "t": "Almost all of next year’s adult Dorian frogs will be ones that hatch this year.",
+    "trap": "premise",
+    "w": "This is a premise that helps support the main conclusion."
+   },
+   {
+    "t": "Dorian frogs will soon disappear from the region.",
+    "trap": "too-strong",
+    "w": "The biologist predicts a smaller population next year, not the frogs’ disappearance."
+   }
+  ],
+  "mct": "The main conclusion is the claim the premises are offered to support, and it supports nothing further. A conclusion can open the argument with no indicator word. Ask which claim the other sentences give reasons for."
+ },
+ {
+  "id": "s03",
+  "sp": "Editorial",
+  "sents": [
+   {
+    "t": "Admittedly, the proposed downtown parking garage would bring in some revenue from parking fees.",
+    "r": "conc",
+    "c": "the proposed garage would bring in some revenue from parking fees",
+    "rw": "‘Admittedly’ grants a point in the garage’s favor, which the editorial then outweighs."
+   },
+   {
+    "t": "Still, the city should not build it.",
+    "r": "main",
+    "c": "the city should not build the proposed parking garage",
+    "rw": "‘Still’ marks the editorial’s position after the concession, and the next two sentences support it."
+   },
+   {
+    "t": "The garage would cost far more to build and maintain than it would ever collect in fees.",
+    "r": "prem",
+    "c": "the garage would cost far more to build and maintain than it would collect in fees",
+    "rw": "It directly supports the main conclusion, and nothing in the argument supports it."
+   },
+   {
+    "t": "And the land it would occupy is the only remaining downtown site large enough for a public park.",
+    "r": "prem",
+    "c": "the land the garage would occupy is the only remaining downtown site large enough for a public park",
+    "rw": "‘And’ adds a second reason for the main conclusion, and nothing in the argument supports it."
+   }
+  ],
+  "mc": "The city should not build the proposed downtown parking garage.",
+  "mcw": "‘Still’ introduces the editorial’s position, and the cost and land arguments support it.",
+  "mcx": [
+   {
+    "t": "The garage would generate some revenue from parking fees.",
+    "trap": "wrong-part",
+    "w": "This is a point the editorial concedes, not its conclusion."
+   },
+   {
+    "t": "The garage would cost more to build and maintain than it would collect.",
+    "trap": "premise",
+    "w": "This is one of the reasons offered for the conclusion."
+   },
+   {
+    "t": "The garage site is the last downtown site large enough for a park.",
+    "trap": "premise",
+    "w": "This is one of the reasons offered for the conclusion."
+   },
+   {
+    "t": "The city should build a public park downtown.",
+    "trap": "unsupported",
+    "w": "The editorial notes that the site could hold a park but never concludes that the city should build one."
+   }
+  ],
+  "mct": "The main conclusion is the claim the premises are offered to support, and it supports nothing further. Look right after ‘but’ or ‘still’ when an opposing view or a concession comes first."
+ },
+ {
+  "id": "s04",
+  "sp": "Columnist",
+  "sents": [
+   {
+    "t": "Some economists argue that raising the town’s hotel tax would drive tourists away.",
+    "r": "opp",
+    "c": "raising the town’s hotel tax would drive tourists away",
+    "rw": "The columnist rejects this view: ‘But’ introduces the denial."
+   },
+   {
+    "t": "They point out that tourists in some places have chosen cheaper destinations when hotel prices rose.",
+    "r": "oppev",
+    "c": "tourists in some places have chosen cheaper destinations when hotel prices rose",
+    "rw": "It is the economists’ evidence for the view the columnist argues against."
+   },
+   {
+    "t": "But a higher hotel tax would not drive tourists away from our town.",
+    "r": "main",
+    "c": "a higher hotel tax would not drive tourists away from the town",
+    "rw": "This is the columnist’s position, and the last two sentences support it."
+   },
+   {
+    "t": "Visitors come here for the festival, which is held nowhere else.",
+    "r": "prem",
+    "c": "visitors come to the town for a festival held nowhere else",
+    "rw": "It directly supports the main conclusion, and nothing in the argument supports it."
+   },
+   {
+    "t": "And even with the higher tax, our hotel rates would remain below those in comparable festival towns.",
+    "r": "prem",
+    "c": "even with the higher tax, the town’s hotel rates would remain below those in comparable festival towns",
+    "rw": "‘And’ adds a second reason for the main conclusion, and nothing in the argument supports it.",
+    "ci": true
+   }
+  ],
+  "mc": "Raising the hotel tax would not drive tourists away from the town.",
+  "mcw": "‘But’ marks the columnist’s answer to the economists, and the last two sentences support it.",
+  "mcx": [
+   {
+    "t": "Raising the hotel tax would drive tourists away from the town.",
+    "trap": "opposing",
+    "w": "This is the economists’ view, which the columnist rejects."
+   },
+   {
+    "t": "Tourists have sometimes chosen cheaper destinations when hotel prices rose.",
+    "trap": "opposing",
+    "w": "This is evidence for the view the columnist rejects."
+   },
+   {
+    "t": "The town’s festival is held nowhere else.",
+    "trap": "premise",
+    "w": "This is a reason offered for the conclusion."
+   },
+   {
+    "t": "The town should raise its hotel tax.",
+    "trap": "unsupported",
+    "w": "The columnist argues only that a higher tax wouldn’t drive tourists away, not that the town should raise it."
+   }
+  ],
+  "mct": "The main conclusion is the claim the premises are offered to support, and it supports nothing further. Look right after ‘but’ or ‘still’ when an opposing view or a concession comes first."
+ },
+ {
+  "id": "s05",
+  "sp": "Engineer",
+  "sents": [
+   {
+    "t": "The old bridge’s steel supports have corroded much faster than its designers expected.",
+    "r": "prem2",
+    "c": "the old bridge’s steel supports have corroded much faster than expected",
+    "rw": "‘Thus’ in the next sentence shows this is offered as support for the claim about heavy trucks, which in turn supports the main conclusion."
+   },
+   {
+    "t": "Thus, the bridge can no longer safely carry heavy trucks.",
+    "r": "inter",
+    "c": "the bridge can no longer safely carry heavy trucks",
+    "rw": "‘Thus’ shows it is drawn from the first sentence, and it then supports the conclusion that the county should build a replacement."
+   },
+   {
+    "t": "Many of the region’s farms depend on heavy trucks to carry their crops across the river to market.",
+    "r": "prem",
+    "c": "many of the region’s farms depend on heavy trucks to carry crops across the river",
+    "rw": "It works with the intermediate conclusion to support the main conclusion, and nothing in the argument supports it."
+   },
+   {
+    "t": "So the county should build a replacement bridge before next year’s harvest.",
+    "r": "main",
+    "c": "the county should build a replacement bridge before next year’s harvest",
+    "rw": "Everything else supports this recommendation, and it supports nothing further."
+   }
+  ],
+  "mc": "The county should build a replacement bridge before next year’s harvest.",
+  "mcw": "The corrosion shows the bridge can’t carry heavy trucks, and the farms’ needs make a replacement urgent. Everything points to this recommendation.",
+  "mcx": [
+   {
+    "t": "The bridge can no longer safely carry heavy trucks.",
+    "trap": "intermediate",
+    "w": "This is an intermediate conclusion: it’s drawn from the corrosion evidence and used to support the recommendation."
+   },
+   {
+    "t": "The bridge’s steel supports have corroded faster than expected.",
+    "trap": "premise",
+    "w": "This is evidence at the start of the chain."
+   },
+   {
+    "t": "Many farms depend on heavy trucks to get crops across the river.",
+    "trap": "premise",
+    "w": "This is a premise supporting the recommendation."
+   },
+   {
+    "t": "The old bridge should be closed to all traffic immediately.",
+    "trap": "unsupported",
+    "w": "The engineer says the bridge can’t safely carry heavy trucks, not that it should be closed to all traffic."
+   }
+  ],
+  "mct": "The main conclusion is the claim the premises are offered to support, and it supports nothing further. In a chain, each ‘thus’ or ‘so’ builds on the one before. The last link is the main conclusion."
+ },
+ {
+  "id": "s06",
+  "sp": "Art critic",
+  "sents": [
+   {
+    "t": "It is often said that Mara Ellis’s later paintings show a decline in her skill.",
+    "r": "opp",
+    "c": "Mara Ellis’s later paintings show a decline in her skill",
+    "rw": "The critic rejects this view: the next sentence denies it, and the rest supports that denial."
+   },
+   {
+    "t": "But Ellis’s later work shows no such decline.",
+    "r": "main",
+    "c": "Ellis’s later work shows no decline in her skill",
+    "rw": "This is the critic’s position, and the last two sentences support it."
+   },
+   {
+    "t": "Technical analysis shows that her brushwork actually became more precise in her later paintings.",
+    "r": "prem",
+    "c": "technical analysis shows that Ellis’s brushwork became more precise in her later paintings",
+    "rw": "It directly supports the main conclusion, and nothing in the argument supports it."
+   },
+   {
+    "t": "And her late works required layering techniques she had never attempted before.",
+    "r": "prem",
+    "c": "Ellis’s late works required layering techniques she had never attempted before",
+    "rw": "‘And’ adds a second reason for the main conclusion, and nothing in the argument supports it."
+   }
+  ],
+  "mc": "Mara Ellis’s later paintings do not show a decline in her skill.",
+  "mcw": "The critic rejects the common claim, and the evidence about brushwork and technique supports that rejection.",
+  "mcx": [
+   {
+    "t": "Ellis’s later paintings show a decline in her skill.",
+    "trap": "opposing",
+    "w": "This is the view the critic rejects."
+   },
+   {
+    "t": "Ellis’s brushwork became more precise in her later paintings.",
+    "trap": "premise",
+    "w": "This is evidence for the conclusion."
+   },
+   {
+    "t": "Ellis’s late works used techniques she had never tried before.",
+    "trap": "premise",
+    "w": "This is evidence for the conclusion."
+   },
+   {
+    "t": "Ellis’s later paintings are her best work.",
+    "trap": "too-strong",
+    "w": "The critic argues only that her skill didn’t decline, not that the later works are her best."
+   }
+  ],
+  "mct": "The main conclusion is the claim the premises are offered to support, and it supports nothing further. Look right after ‘but’ or ‘still’ when an opposing view or a concession comes first."
+ },
+ {
+  "id": "s07",
+  "sp": "Urban planner",
+  "sents": [
+   {
+    "t": "It is true that the new light-rail line carried fewer riders than projected in its first year.",
+    "r": "conc",
+    "c": "the light-rail line carried fewer riders than projected in its first year",
+    "rw": "‘It is true that’ grants a point that seems to count against the line, which the planner then answers."
+   },
+   {
+    "t": "But ridership on new transit lines typically grows for several years as people change their commuting habits.",
+    "r": "prem2",
+    "c": "ridership on new transit lines typically grows for several years as people change their commuting habits",
+    "rw": "The next sentence (‘So…’) is drawn from it, and that sentence in turn supports the main conclusion."
+   },
+   {
+    "t": "So the first year’s numbers understate how much the line will eventually be used.",
+    "r": "inter",
+    "c": "the first year’s ridership numbers understate how much the line will eventually be used",
+    "rw": "‘So’ shows it is drawn from the previous sentence, and it then supports the conclusion that judging the line a failure is premature."
+   },
+   {
+    "t": "It would therefore be premature to judge the line a failure.",
+    "r": "main",
+    "c": "it would be premature to judge the light-rail line a failure",
+    "rw": "The ‘But’ premise supports the ‘So’ claim, which supports this claim, and it supports nothing further. The opening concession counts against it."
+   }
+  ],
+  "mc": "It is too early to judge the light-rail line a failure.",
+  "mcw": "The planner concedes the weak first year, then argues that it understates future use, and concludes it’s premature to call the line a failure.",
+  "mcx": [
+   {
+    "t": "The line carried fewer riders than projected in its first year.",
+    "trap": "wrong-part",
+    "w": "This is a point the planner concedes, not the conclusion."
+   },
+   {
+    "t": "Ridership on new transit lines usually grows for several years.",
+    "trap": "premise",
+    "w": "This is evidence at the start of the chain."
+   },
+   {
+    "t": "The first year’s ridership understates how much the line will be used.",
+    "trap": "intermediate",
+    "w": "This is an intermediate conclusion that supports the final claim."
+   },
+   {
+    "t": "The light-rail line will eventually exceed its ridership projections.",
+    "trap": "too-strong",
+    "w": "The planner says only that judging the line a failure is premature, not that it will exceed projections."
+   }
+  ],
+  "mct": "The main conclusion is the claim the premises are offered to support, and it supports nothing further. A ‘but’ after a concession can introduce a premise. Here the claim after ‘But’ supports the ‘So’ claim, which supports the final ‘therefore’ claim."
+ },
+ {
+  "id": "s08",
+  "sp": "Librarian",
+  "sents": [
+   {
+    "t": "Our library should keep its print encyclopedias.",
+    "r": "main",
+    "c": "the library should keep its print encyclopedias",
+    "rw": "The last two sentences answer the board members and support this position, and it supports nothing further."
+   },
+   {
+    "t": "Some board members say the encyclopedias are obsolete because the same information is available online.",
+    "r": "opp",
+    "c": "the library’s print encyclopedias are obsolete",
+    "rw": "This is the board members’ view, which the librarian argues against."
+   },
+   {
+    "t": "But many of our patrons lack reliable internet access at home.",
+    "r": "prem",
+    "c": "many of the library’s patrons lack reliable internet access at home",
+    "rw": "It directly supports the main conclusion, and nothing in the argument supports it."
+   },
+   {
+    "t": "And keeping the encyclopedias costs the library nothing.",
+    "r": "prem",
+    "c": "keeping the encyclopedias costs the library nothing",
+    "rw": "‘And’ adds a second reason for the main conclusion, and nothing in the argument supports it."
+   }
+  ],
+  "mc": "The library should keep its print encyclopedias.",
+  "mcw": "The first sentence states the librarian’s position, and the last two sentences support it against the board members’ objection.",
+  "mcx": [
+   {
+    "t": "The library’s print encyclopedias are obsolete.",
+    "trap": "opposing",
+    "w": "This is the board members’ view, which the librarian rejects."
+   },
+   {
+    "t": "Many patrons lack reliable internet access at home.",
+    "trap": "premise",
+    "w": "This is a reason offered for the conclusion."
+   },
+   {
+    "t": "Keeping the encyclopedias costs the library nothing.",
+    "trap": "premise",
+    "w": "This is a reason offered for the conclusion."
+   },
+   {
+    "t": "The library should buy more print reference books.",
+    "trap": "unsupported",
+    "w": "The librarian argues for keeping the encyclopedias, not for buying more books."
+   }
+  ],
+  "mct": "The main conclusion is the claim the premises are offered to support, and it supports nothing further. The conclusion can come first. Here ‘But’ introduces the librarian’s reply to the board members, a reason for the first sentence."
+ },
+ {
+  "id": "s09",
+  "sp": "Agricultural scientist",
+  "sents": [
+   {
+    "t": "In laboratory tests, the new fertilizer increased tomato yields by 30 percent.",
+    "r": "prem",
+    "c": "in laboratory tests, the new fertilizer increased tomato yields by 30 percent",
+    "rw": "It directly supports the main conclusion, and nothing in the argument supports it.",
+    "ci": true
+   },
+   {
+    "t": "Admittedly, laboratory conditions differ from those on real farms.",
+    "r": "conc",
+    "c": "laboratory conditions differ from those on real farms",
+    "rw": "‘Admittedly’ grants a point that weakens the laboratory evidence, which the scientist then answers with field trials."
+   },
+   {
+    "t": "But in field trials on twelve farms with different soils, the fertilizer raised yields by an average of 25 percent.",
+    "r": "prem",
+    "c": "in field trials on twelve farms, the fertilizer raised yields by an average of 25 percent",
+    "rw": "It directly supports the main conclusion, and nothing in the argument supports it.",
+    "ci": true
+   },
+   {
+    "t": "So the fertilizer is likely to raise yields substantially for farmers who adopt it.",
+    "r": "main",
+    "c": "the fertilizer is likely to raise yields substantially for farmers who adopt it",
+    "rw": "The lab and field results both support this claim, and it supports nothing further."
+   }
+  ],
+  "mc": "Farmers who adopt the new fertilizer are likely to see substantially higher yields.",
+  "mcw": "The lab result and the field trials both support this prediction, which comes after ‘So.’",
+  "mcx": [
+   {
+    "t": "Laboratory conditions differ from those on real farms.",
+    "trap": "wrong-part",
+    "w": "This is a point the scientist concedes, not the conclusion."
+   },
+   {
+    "t": "The fertilizer raised yields by 25 percent on average in field trials.",
+    "trap": "premise",
+    "w": "This is evidence for the conclusion."
+   },
+   {
+    "t": "The fertilizer raised tomato yields by 30 percent in laboratory tests.",
+    "trap": "premise",
+    "w": "This is evidence for the conclusion."
+   },
+   {
+    "t": "Every farm that adopts the fertilizer will see its yields rise by at least 25 percent.",
+    "trap": "too-strong",
+    "w": "The scientist says yields are likely to rise substantially, not that every farm will gain at least 25 percent."
+   }
+  ],
+  "mct": "The main conclusion is the claim the premises are offered to support, and it supports nothing further. After a concession, ‘but’ often introduces the evidence that answers it. Here the conclusion follows ‘So.’"
+ },
+ {
+  "id": "s10",
+  "sp": "Economist",
+  "sents": [
+   {
+    "t": "The new tariff will raise the price of imported steel by 20 percent.",
+    "r": "prem2",
+    "c": "the new tariff will raise the price of imported steel by 20 percent",
+    "rw": "The next sentence (‘So…’) is drawn from it, and that sentence supports the main conclusion."
+   },
+   {
+    "t": "So local car manufacturers, who rely on imported steel, will face higher production costs.",
+    "r": "inter",
+    "c": "local car manufacturers will face higher production costs",
+    "rw": "‘So’ shows it is drawn from the first sentence, and ‘Therefore’ in the next sentence shows it supports the main conclusion."
+   },
+   {
+    "t": "Therefore, the tariff is likely to make locally built cars more expensive for consumers.",
+    "r": "main",
+    "c": "the tariff is likely to make locally built cars more expensive for consumers",
+    "rw": "It is supported by the intermediate conclusion and the final premise, and it supports nothing further."
+   },
+   {
+    "t": "After all, manufacturers in this market have historically passed most cost increases on to buyers.",
+    "r": "prem",
+    "c": "manufacturers in this market have historically passed most cost increases on to buyers",
+    "rw": "‘After all’ introduces support for the main conclusion, and nothing in the argument supports this claim."
+   }
+  ],
+  "mc": "The tariff will probably make locally built cars more expensive for consumers.",
+  "mcw": "‘Therefore’ marks this claim, and both the cost chain and the history of passing on costs support it.",
+  "mcx": [
+   {
+    "t": "Local car manufacturers will face higher production costs.",
+    "trap": "intermediate",
+    "w": "This is an intermediate conclusion that supports the main conclusion."
+   },
+   {
+    "t": "The tariff will raise the price of imported steel.",
+    "trap": "premise",
+    "w": "This is evidence at the start of the chain."
+   },
+   {
+    "t": "Manufacturers have usually passed cost increases on to buyers.",
+    "trap": "premise",
+    "w": "This is a premise supporting the main conclusion."
+   },
+   {
+    "t": "The government should not impose the tariff.",
+    "trap": "unsupported",
+    "w": "The economist predicts an effect but never says what the government should do."
+   }
+  ],
+  "mct": "The main conclusion is the claim the premises are offered to support, and it supports nothing further. The conclusion isn’t always last: ‘After all’ adds a premise after the conclusion it supports."
+ }
+]

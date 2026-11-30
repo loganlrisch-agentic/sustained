@@ -1,0 +1,614 @@
+[
+ {
+  "id": "m-d01",
+  "base": "d01",
+  "sub": "method-reply",
+  "stem": "Theo responds to Rosa by",
+  "ch": [
+   {
+    "t": "agreeing with part of her reasoning but arguing that her proposal would impose an unacceptable cost, and recommending an alternative",
+    "trap": null,
+    "w": "Theo accepts that the blowers are loud and polluting, argues that a ban would force costs many landscaping companies couldn’t afford, and proposes limiting hours instead."
+   },
+   {
+    "t": "denying that gas-powered leaf blowers are as loud and polluting as she claims",
+    "trap": "opposite",
+    "w": "Theo says, ‘I agree that gas-powered leaf blowers are loud and polluting.’"
+   },
+   {
+    "t": "questioning whether electric leaf blowers are really widely available",
+    "trap": "out-of-scope",
+    "w": "Theo never mentions electric models."
+   },
+   {
+    "t": "agreeing with her conclusion but offering a different reason for it",
+    "trap": "opposite",
+    "w": "Theo rejects her conclusion: he wants limits on hours ‘instead of a ban.’"
+   },
+   {
+    "t": "arguing that her proposal would lead to more pollution than it prevents",
+    "trap": "out-of-scope",
+    "w": "Theo’s objection is the cost to landscaping companies, not pollution."
+   }
+  ],
+  "take": "Method questions ask how a speaker argues, not what the speaker concludes. Check every part of the description: what the speaker accepts, what the speaker disputes, and what the speaker offers instead."
+ },
+ {
+  "id": "m-d02",
+  "base": "d02",
+  "sub": "method-reply",
+  "stem": "Marcus responds to Priya by",
+  "ch": [
+   {
+    "t": "granting one of her claims but citing evidence from elsewhere to dispute her conclusion",
+    "trap": null,
+    "w": "Marcus grants that the lanes would take away parking, then cites what happened on similar streets in other cities to deny that the shops would be hurt."
+   },
+   {
+    "t": "denying that the bike lanes would take away parking",
+    "trap": "opposite",
+    "w": "Marcus says, ‘The lanes would take away parking.’"
+   },
+   {
+    "t": "citing evidence from other cities to show that most of the shops’ customers do not arrive by car",
+    "trap": "half-right",
+    "w": "Marcus does cite other cities, but to show that shop sales rose, not to say how Main Street’s customers arrive."
+   },
+   {
+    "t": "questioning the reliability of the source of her information",
+    "trap": "out-of-scope",
+    "w": "Marcus never discusses where Priya’s information comes from."
+   },
+   {
+    "t": "arguing that her conclusion, even if true, is irrelevant to whether the lanes should be added",
+    "trap": "out-of-scope",
+    "w": "Marcus disputes her conclusion itself; he says the lanes wouldn’t hurt the shops."
+   }
+  ],
+  "take": "A reply that grants a premise and disputes the conclusion is common. Note exactly what is granted, and how the speaker attacks the rest."
+ },
+ {
+  "id": "m-d03",
+  "base": "d03",
+  "sub": "method-reply",
+  "stem": "Omar responds to Lena by",
+  "ch": [
+   {
+    "t": "conceding a difficulty she points to but arguing that working through that difficulty has a benefit",
+    "trap": null,
+    "w": "Omar agrees that students find the language difficult, then argues that working through a difficult text teaches close reading, which helps in every subject."
+   },
+   {
+    "t": "denying that students find Shakespeare’s language difficult",
+    "trap": "opposite",
+    "w": "Omar says, ‘I agree that students often find Shakespeare’s language difficult at first.’"
+   },
+   {
+    "t": "arguing that frustration does not turn students away from reading",
+    "trap": "out-of-scope",
+    "w": "Omar never addresses what frustration does to students."
+   },
+   {
+    "t": "agreeing with her conclusion but disputing her reasons",
+    "trap": "opposite",
+    "w": "Omar rejects her conclusion: he says the requirement should stay."
+   },
+   {
+    "t": "pointing out that her argument relies on a claim about only a few students",
+    "trap": "out-of-scope",
+    "w": "Lena makes a claim about most students, and Omar doesn’t criticize how many students she discusses."
+   }
+  ],
+  "take": "‘I agree that X. But…’ marks a concession. The method is usually to grant X and then show why it doesn’t lead where the other speaker thinks."
+ },
+ {
+  "id": "m-d04",
+  "base": "d04",
+  "sub": "method-reply",
+  "stem": "Dana responds to Jun by",
+  "ch": [
+   {
+    "t": "accepting a claim he makes but arguing that another consideration should decide the issue",
+    "trap": null,
+    "w": "Dana accepts that most employees would prefer the arrangement, then argues that the company’s need for quick, informal collaboration should decide the matter."
+   },
+   {
+    "t": "disputing the results of the survey he cites",
+    "trap": "opposite",
+    "w": "Dana accepts the survey’s result: employees ‘would indeed prefer it.’"
+   },
+   {
+    "t": "proposing a compromise between his position and her own",
+    "trap": "out-of-scope",
+    "w": "Dana proposes no compromise; she wants office work every day."
+   },
+   {
+    "t": "arguing that working from home would not actually shorten employees’ commutes",
+    "trap": "out-of-scope",
+    "w": "Dana never discusses commutes."
+   },
+   {
+    "t": "showing that his evidence supports her conclusion rather than his",
+    "trap": "out-of-scope",
+    "w": "Dana doesn’t use Jun’s evidence for her side. She brings in a new consideration, collaboration."
+   }
+  ],
+  "take": "When a speaker accepts the other’s facts, look for a new consideration that the speaker says outweighs them."
+ },
+ {
+  "id": "m-d05",
+  "base": "d05",
+  "sub": "method-reply",
+  "stem": "Ben responds to Carla by",
+  "ch": [
+   {
+    "t": "accepting the studies she cites but arguing that a benefit she does not address justifies the spending",
+    "trap": null,
+    "w": "Ben says the studies are right, then argues that revitalizing the neighborhood justifies spending public money on the stadium."
+   },
+   {
+    "t": "questioning whether the studies she cites apply to their city",
+    "trap": "opposite",
+    "w": "Ben says, ‘Those studies are right.’"
+   },
+   {
+    "t": "arguing that the stadium would cost less than she claims",
+    "trap": "out-of-scope",
+    "w": "Ben never discusses the cost."
+   },
+   {
+    "t": "conceding her conclusion but disputing one of her reasons",
+    "trap": "opposite",
+    "w": "Ben rejects her conclusion: he says public spending on the stadium is justified."
+   },
+   {
+    "t": "claiming that new stadiums usually do increase local economic growth",
+    "trap": "opposite",
+    "w": "Ben agrees that new stadiums rarely boost local growth."
+   }
+  ],
+  "take": "Agreeing with someone’s evidence doesn’t mean agreeing with the conclusion. A speaker can accept the facts and argue that a different benefit matters more."
+ },
+ {
+  "id": "m-d06",
+  "base": "d06",
+  "sub": "method-reply",
+  "stem": "Felix responds to Iris by",
+  "ch": [
+   {
+    "t": "agreeing with her conclusion while disputing one of the reasons she gives for it",
+    "trap": null,
+    "w": "Felix agrees the museum should open on Monday evenings, but he denies that working people have no chance to visit, since the museum is already open late on Thursdays and Fridays."
+   },
+   {
+    "t": "rejecting her conclusion on the grounds that people who work during the day can already visit",
+    "trap": "half-right",
+    "w": "Felix does say working people can already visit, but he agrees with her conclusion."
+   },
+   {
+    "t": "showing that her proposal would cost the museum money",
+    "trap": "out-of-scope",
+    "w": "Felix never discusses cost or the café."
+   },
+   {
+    "t": "offering further evidence for both of the reasons she gives",
+    "trap": "opposite",
+    "w": "Felix disputes one of her reasons and doesn’t address the other."
+   },
+   {
+    "t": "arguing that the museum should be open every evening",
+    "trap": "out-of-scope",
+    "w": "Felix supports Monday evening hours only."
+   }
+  ],
+  "take": "Two speakers can share a conclusion and still disagree about a reason. Read ‘but not because…’ carefully."
+ },
+ {
+  "id": "m-d07",
+  "base": "d07",
+  "sub": "method-reply",
+  "stem": "Wes responds to Nadia by",
+  "ch": [
+   {
+    "t": "granting a disadvantage she identifies but arguing that an offsetting advantage makes typing at least as effective",
+    "trap": null,
+    "w": "Wes grants that typing lets students copy lectures word for word, then argues that typed notes are more useful for review, so typists learn at least as much."
+   },
+   {
+    "t": "denying that typing lets students copy a lecture word for word",
+    "trap": "opposite",
+    "w": "Wes says typing ‘does let students copy a lecture word for word.’"
+   },
+   {
+    "t": "arguing that writing by hand does not force students to summarize",
+    "trap": "out-of-scope",
+    "w": "Wes never discusses what writing by hand does."
+   },
+   {
+    "t": "offering a counterexample to a general claim she makes",
+    "trap": "out-of-scope",
+    "w": "Wes describes an advantage of typed notes in general. He doesn’t offer a specific case that contradicts her claim."
+   },
+   {
+    "t": "accepting her conclusion but questioning one of her premises",
+    "trap": "opposite",
+    "w": "Wes rejects her conclusion that students learn more by hand."
+   }
+  ],
+  "take": "‘X does happen. But…’ often introduces an offsetting consideration. The method is to weigh a benefit against the cost the other speaker named."
+ },
+ {
+  "id": "m-d08",
+  "base": "d08",
+  "sub": "method-reply",
+  "stem": "Hector responds to Gail by",
+  "ch": [
+   {
+    "t": "accepting that the bypass would have the effect she describes but pointing to a harmful consequence of building it",
+    "trap": null,
+    "w": "Hector agrees the bypass would take trucks out of downtown, then points out that it would also send away travelers whom downtown businesses depend on."
+   },
+   {
+    "t": "denying that trucks passing through downtown cause traffic jams",
+    "trap": "out-of-scope",
+    "w": "Hector never addresses the traffic jams."
+   },
+   {
+    "t": "arguing that the bypass would not take truck traffic out of downtown",
+    "trap": "opposite",
+    "w": "Hector says the bypass ‘would indeed take trucks out of downtown.’"
+   },
+   {
+    "t": "proposing another way to reduce traffic jams downtown",
+    "trap": "out-of-scope",
+    "w": "Hector proposes no alternative."
+   },
+   {
+    "t": "suggesting that Gail has a personal interest in the bypass being built",
+    "trap": "out-of-scope",
+    "w": "Hector never discusses Gail’s motives."
+   }
+  ],
+  "take": "A side-effect objection grants that a plan would work as intended, then shows it would also cause harm."
+ },
+ {
+  "id": "m-s01",
+  "base": "s01",
+  "sub": "method",
+  "stem": "The historian’s argument proceeds by",
+  "ch": [
+   {
+    "t": "citing evidence to show that a widely held belief is false",
+    "trap": null,
+    "w": "The historian rejects the popular belief and supports that rejection with evidence about book prices and buyers."
+   },
+   {
+    "t": "arguing that a widely held belief is true despite some evidence against it",
+    "trap": "opposite",
+    "w": "The historian argues that the belief is false."
+   },
+   {
+    "t": "showing that a widely held belief confuses a cause with an effect",
+    "trap": "out-of-scope",
+    "w": "The historian doesn’t claim the belief reverses cause and effect; the evidence simply shows books stayed expensive."
+   },
+   {
+    "t": "questioning the motives of the people who hold a belief",
+    "trap": "out-of-scope",
+    "w": "The historian never discusses why people hold the belief."
+   },
+   {
+    "t": "drawing a general conclusion about the effects of technology from a single example",
+    "trap": "out-of-scope",
+    "w": "The conclusion is only about the printing press, not technology in general."
+   }
+  ],
+  "take": "Name the move in general terms: here, evidence offered against a common belief."
+ },
+ {
+  "id": "m-s02",
+  "base": "s02",
+  "sub": "method",
+  "stem": "The biologist’s argument proceeds by",
+  "ch": [
+   {
+    "t": "combining a claim about this year’s hatching with a claim about where next year’s adults will come from to support a prediction",
+    "trap": null,
+    "w": "The drought means few frogs will hatch, and nearly all of next year’s adults will be this year’s hatchlings. Together these support the prediction that the population will shrink."
+   },
+   {
+    "t": "inferring a cause from a correlation between two events",
+    "trap": "out-of-scope",
+    "w": "The argument reasons from known causes to an effect. It doesn’t infer a cause from a correlation."
+   },
+   {
+    "t": "arguing that a prediction is unlikely because the evidence for it is unreliable",
+    "trap": "opposite",
+    "w": "The biologist makes the prediction; nothing questions the evidence."
+   },
+   {
+    "t": "drawing an analogy between Dorian frogs and another species",
+    "trap": "out-of-scope",
+    "w": "No other species is mentioned."
+   },
+   {
+    "t": "generalizing from what happened at a single pond to the whole region",
+    "trap": "out-of-scope",
+    "w": "The biologist’s evidence covers nearly all of the ponds where the frogs lay eggs, not a single pond."
+   }
+  ],
+  "take": "Some arguments build a chain: evidence supports an intermediate claim, which joins another premise to support the conclusion."
+ },
+ {
+  "id": "m-s03",
+  "base": "s03",
+  "sub": "method",
+  "stem": "The editorial’s argument proceeds by",
+  "ch": [
+   {
+    "t": "acknowledging a point in favor of a proposal and then offering reasons why the proposal should nonetheless be rejected",
+    "trap": null,
+    "w": "‘Admittedly’ grants the parking revenue. ‘Still’ turns to the editorial’s position, supported by the cost and the land."
+   },
+   {
+    "t": "denying that the proposal has any benefits",
+    "trap": "opposite",
+    "w": "The editorial grants that the garage would bring in some revenue."
+   },
+   {
+    "t": "arguing that a proposal should be adopted because its benefits outweigh its costs",
+    "trap": "opposite",
+    "w": "The editorial argues that the garage should not be built."
+   },
+   {
+    "t": "showing that the supporters of a proposal have contradicted themselves",
+    "trap": "out-of-scope",
+    "w": "The editorial never discusses the garage’s supporters."
+   },
+   {
+    "t": "arguing that the city should build a park instead of a garage",
+    "trap": "half-right",
+    "w": "The editorial notes that the site is the only one large enough for a park, but it never argues that the city should build one."
+   }
+  ],
+  "take": "A concession followed by ‘still’ or ‘nonetheless’ is a classic structure: grant a point, then outweigh it."
+ },
+ {
+  "id": "m-s04",
+  "base": "s04",
+  "sub": "method",
+  "stem": "The columnist’s argument proceeds by",
+  "ch": [
+   {
+    "t": "presenting an opposing view and the evidence offered for it, then giving reasons why that view does not hold for the town",
+    "trap": null,
+    "w": "The columnist reports the economists’ view and their evidence, then argues that the town’s unique festival and relatively low hotel rates mean a higher tax wouldn’t drive tourists away."
+   },
+   {
+    "t": "arguing that the evidence some economists cite is inaccurate",
+    "trap": "out-of-scope",
+    "w": "The columnist never disputes that tourists elsewhere chose cheaper destinations. The argument is that the town’s situation is different."
+   },
+   {
+    "t": "showing that raising the hotel tax would increase the number of tourists",
+    "trap": "too-strong",
+    "w": "The columnist claims only that a higher tax wouldn’t drive tourists away."
+   },
+   {
+    "t": "attacking the motives of the economists who hold a view",
+    "trap": "out-of-scope",
+    "w": "The columnist never discusses the economists’ motives."
+   },
+   {
+    "t": "drawing a conclusion about all festival towns from evidence about one town",
+    "trap": "out-of-scope",
+    "w": "The conclusion is only about the columnist’s town."
+   }
+  ],
+  "take": "Rejecting a view doesn’t require rejecting its evidence. An author can accept the evidence and argue that it doesn’t apply to the case at hand."
+ },
+ {
+  "id": "m-s05",
+  "base": "s05",
+  "sub": "method",
+  "stem": "The engineer’s argument proceeds by",
+  "ch": [
+   {
+    "t": "drawing a conclusion about a bridge from evidence about its supports, and then combining that conclusion with a further premise to support a recommendation",
+    "trap": null,
+    "w": "Corrosion supports ‘the bridge can no longer safely carry heavy trucks,’ which, with the farms’ dependence on trucks, supports building a replacement."
+   },
+   {
+    "t": "rejecting an alternative recommendation as too costly",
+    "trap": "out-of-scope",
+    "w": "No alternative and no cost are discussed."
+   },
+   {
+    "t": "inferring that a problem has a particular cause because the two occurred together",
+    "trap": "out-of-scope",
+    "w": "The engineer doesn’t argue about the cause of the corrosion."
+   },
+   {
+    "t": "conceding that the evidence is inconclusive but recommending caution anyway",
+    "trap": "out-of-scope",
+    "w": "The engineer concedes nothing about the evidence."
+   },
+   {
+    "t": "arguing that, because the bridge is unsafe, it should be closed to all traffic",
+    "trap": "too-strong",
+    "w": "The engineer says the bridge can’t safely carry heavy trucks and recommends a replacement, not closing it to all traffic."
+   }
+  ],
+  "take": "Describe a chain argument step by step: what the first piece of evidence supports, and how that combines with the rest."
+ },
+ {
+  "id": "m-s06",
+  "base": "s06",
+  "sub": "method",
+  "stem": "The art critic responds to the claim that Ellis’s later paintings show a decline in her skill by",
+  "ch": [
+   {
+    "t": "offering evidence that her technique became more precise and more ambitious in those paintings",
+    "trap": null,
+    "w": "The critic cites more precise brushwork and new layering techniques, which point to undiminished skill."
+   },
+   {
+    "t": "arguing that skill is irrelevant to an artist’s reputation",
+    "trap": "out-of-scope",
+    "w": "The critic never discusses reputation."
+   },
+   {
+    "t": "conceding that the later paintings show a decline but arguing that they are important anyway",
+    "trap": "opposite",
+    "w": "The critic denies any decline."
+   },
+   {
+    "t": "questioning the expertise of those who make the claim",
+    "trap": "out-of-scope",
+    "w": "The critic never discusses who makes the claim."
+   },
+   {
+    "t": "showing that the claim depends on a mistake about when the paintings were made",
+    "trap": "out-of-scope",
+    "w": "The critic doesn’t discuss dates."
+   }
+  ],
+  "take": "When an author rejects a common claim, ask what kind of support is offered: here, direct evidence about the paintings themselves."
+ },
+ {
+  "id": "m-s07",
+  "base": "s07",
+  "sub": "method",
+  "stem": "The urban planner’s argument proceeds by",
+  "ch": [
+   {
+    "t": "granting a disappointing result and then arguing that it doesn’t justify a negative judgment, because the result is likely to change",
+    "trap": null,
+    "w": "The planner grants the low first-year ridership, argues that ridership typically grows, and concludes it’s premature to call the line a failure."
+   },
+   {
+    "t": "disputing the accuracy of the first year’s ridership figures",
+    "trap": "out-of-scope",
+    "w": "The planner accepts the figures and argues only that they understate future use."
+   },
+   {
+    "t": "comparing the light-rail line with other transit lines that failed",
+    "trap": "half-right",
+    "w": "The planner does appeal to other transit lines, but to how new lines typically grow, not to lines that failed."
+   },
+   {
+    "t": "arguing that the light-rail line has already succeeded",
+    "trap": "too-strong",
+    "w": "The planner argues only that judging it a failure is premature."
+   },
+   {
+    "t": "showing that the ridership projections were based on faulty assumptions",
+    "trap": "out-of-scope",
+    "w": "The planner never discusses how the projections were made."
+   }
+  ],
+  "take": "Watch the strength of the conclusion: ‘premature to judge it a failure’ is much weaker than ‘it succeeded.’"
+ },
+ {
+  "id": "m-s08",
+  "base": "s08",
+  "sub": "method",
+  "stem": "The librarian responds to the board members by",
+  "ch": [
+   {
+    "t": "pointing out that the online availability they cite does not help many patrons, and adding that keeping the encyclopedias costs nothing",
+    "trap": null,
+    "w": "Many patrons lack reliable internet at home, so online availability doesn’t serve them, and keeping the encyclopedias is free."
+   },
+   {
+    "t": "denying that the information in the encyclopedias is available online",
+    "trap": "out-of-scope",
+    "w": "The librarian doesn’t deny it. The point is that many patrons can’t reliably get online."
+   },
+   {
+    "t": "arguing that print encyclopedias are more accurate than online sources",
+    "trap": "out-of-scope",
+    "w": "Accuracy is never discussed."
+   },
+   {
+    "t": "conceding that the encyclopedias are obsolete but arguing that they should be kept anyway",
+    "trap": "opposite",
+    "w": "The librarian argues against the board members’ view rather than conceding it."
+   },
+   {
+    "t": "questioning whether the board members have the authority to decide the matter",
+    "trap": "out-of-scope",
+    "w": "The librarian never discusses the board’s authority."
+   }
+  ],
+  "take": "A good response targets the other side’s reason. Here the board members’ reason is online availability, and the reply shows it doesn’t reach many patrons."
+ },
+ {
+  "id": "m-s09",
+  "base": "s09",
+  "sub": "method",
+  "stem": "The agricultural scientist’s argument proceeds by",
+  "ch": [
+   {
+    "t": "acknowledging a limitation of some of the evidence and then offering further evidence that does not share that limitation",
+    "trap": null,
+    "w": "The scientist grants that lab conditions differ from farms, then cites field trials on real farms, which answer that worry."
+   },
+   {
+    "t": "rejecting laboratory evidence as irrelevant to conditions on real farms",
+    "trap": "opposite",
+    "w": "The scientist uses the laboratory result as support, while granting its limits."
+   },
+   {
+    "t": "arguing that because the fertilizer worked in a laboratory, it will work on every farm",
+    "trap": "too-strong",
+    "w": "The scientist relies on field trials too, and predicts that yields are likely to rise substantially, not that the fertilizer will work on every farm."
+   },
+   {
+    "t": "citing the opinions of farmers who have used the fertilizer",
+    "trap": "out-of-scope",
+    "w": "No farmers’ opinions are cited, only trial results."
+   },
+   {
+    "t": "showing that an alternative explanation for a result is unlikely",
+    "trap": "out-of-scope",
+    "w": "No alternative explanation is discussed."
+   }
+  ],
+  "take": "A concession about evidence is often followed by stronger evidence that answers it."
+ },
+ {
+  "id": "m-s10",
+  "base": "s10",
+  "sub": "method",
+  "stem": "The economist’s argument proceeds by",
+  "ch": [
+   {
+    "t": "tracing the expected effects of a policy through a chain of consequences and supporting the last step with a historical pattern",
+    "trap": null,
+    "w": "Tariff → costlier steel → higher production costs → higher car prices, with the history of passing on costs supporting the last step."
+   },
+   {
+    "t": "arguing that a policy should be rejected because of its effects on consumers",
+    "trap": "half-right",
+    "w": "The economist predicts an effect on consumers but never says the policy should be rejected."
+   },
+   {
+    "t": "citing a historical pattern to show that a policy has failed in the past",
+    "trap": "half-right",
+    "w": "The economist cites a historical pattern, but it is about manufacturers passing on costs, not about a policy failing."
+   },
+   {
+    "t": "inferring a cause from a correlation",
+    "trap": "out-of-scope",
+    "w": "No correlation is offered as evidence."
+   },
+   {
+    "t": "questioning whether manufacturers will pass cost increases on to buyers",
+    "trap": "opposite",
+    "w": "The economist asserts that they have historically done so, and relies on it."
+   }
+  ],
+  "take": "A prediction is not a recommendation. Check whether the author says what should be done, or only what will happen."
+ }
+]

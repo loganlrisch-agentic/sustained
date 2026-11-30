@@ -1,0 +1,1582 @@
+{
+ "condRules": {
+  "if": "‘If’ (but not ‘only if’) introduces the sufficient condition, wherever it appears in the sentence.",
+  "onlyif": "‘Only if’ introduces the necessary condition: ‘A only if B’ is A → B.",
+  "unless": "‘Unless’ (and ‘except when’): negate the other part and make it sufficient; the ‘unless’ part is necessary. ‘A unless B’ is /A → B, which is equivalent to /B → A.",
+  "notunless": "‘Not A unless B’ is A → B: A requires B.",
+  "without": "‘No A without B’ and ‘Without B, no A’ are A → B: B is required for A.",
+  "all": "‘All, every, any’: belonging to the group is sufficient. ‘All A are B’ is A → B.",
+  "no": "‘No A are B’ is A → /B.",
+  "only": "‘Only A are B’ is B → A: the term after ‘only’ is necessary.",
+  "theonly": "‘The only A are B’ is A → B: the term after ‘the only’ is sufficient.",
+  "whenever": "‘Whenever’ and ‘each time’ introduce the sufficient condition.",
+  "requires": "‘A requires B’ and ‘To A, you must B’ are A → B: the term after ‘requires’ or ‘must’ is necessary. With ‘required’ and ‘necessary,’ the thing described as required or necessary is the necessary condition, and the term after ‘for’ or ‘to’ is sufficient: ‘B is necessary for A’ and ‘B is required to A’ are both A → B.",
+  "sufficient": "The thing called sufficient, or that guarantees something, is the sufficient condition: ‘A is sufficient for B’ and ‘A guarantees B’ are both A → B. Watch the passive: ‘B is guaranteed if A’ is still A → B.",
+  "ifnot": "‘If not A, then B’ is /A → B.",
+  "provided": "‘Provided that’ works like ‘if’: it introduces the sufficient condition."
+ },
+ "cond": [
+  {
+   "s": "If the reservoir drops below its minimum level, the city will restrict watering.",
+   "l": [
+    "below minimum",
+    false
+   ],
+   "r": [
+    "watering restricted",
+    false
+   ],
+   "k": "if"
+  },
+  {
+   "s": "The council will approve the budget only if the mayor signs off on it.",
+   "l": [
+    "budget approved",
+    false
+   ],
+   "r": [
+    "mayor signs off",
+    false
+   ],
+   "k": "onlyif"
+  },
+  {
+   "s": "Only if the trail is dry will the race take place.",
+   "l": [
+    "race held",
+    false
+   ],
+   "r": [
+    "trail dry",
+    false
+   ],
+   "k": "onlyif"
+  },
+  {
+   "s": "The bridge will close unless the inspection is completed by Friday.",
+   "l": [
+    "bridge closes",
+    true
+   ],
+   "r": [
+    "inspection done by Friday",
+    false
+   ],
+   "k": "unless"
+  },
+  {
+   "s": "No one may enter the lab without a badge.",
+   "l": [
+    "enters lab",
+    false
+   ],
+   "r": [
+    "has badge",
+    false
+   ],
+   "k": "without"
+  },
+  {
+   "s": "Every applicant who submits a portfolio will be interviewed.",
+   "l": [
+    "submits portfolio",
+    false
+   ],
+   "r": [
+    "interviewed",
+    false
+   ],
+   "k": "all"
+  },
+  {
+   "s": "No member of the jury may discuss the case.",
+   "l": [
+    "juror",
+    false
+   ],
+   "r": [
+    "may discuss case",
+    true
+   ],
+   "k": "no"
+  },
+  {
+   "s": "Only employees with security clearance can access the archive.",
+   "l": [
+    "accesses archive",
+    false
+   ],
+   "r": [
+    "employee with clearance",
+    false
+   ],
+   "k": "only"
+  },
+  {
+   "s": "The only vehicles allowed on the island are bicycles.",
+   "l": [
+    "allowed on island",
+    false
+   ],
+   "r": [
+    "bicycle",
+    false
+   ],
+   "k": "theonly"
+  },
+  {
+   "s": "A full refund is guaranteed if the item is returned within 30 days.",
+   "l": [
+    "returned in 30 days",
+    false
+   ],
+   "r": [
+    "full refund",
+    false
+   ],
+   "k": "if"
+  },
+  {
+   "s": "Whenever the market closes early, trading volume falls.",
+   "l": [
+    "closes early",
+    false
+   ],
+   "r": [
+    "volume falls",
+    false
+   ],
+   "k": "whenever"
+  },
+  {
+   "s": "Passing the bar exam is necessary for practicing law in this state.",
+   "l": [
+    "practices law",
+    false
+   ],
+   "r": [
+    "passed bar",
+    false
+   ],
+   "k": "requires"
+  },
+  {
+   "s": "Winning the primary is sufficient for securing the party’s endorsement.",
+   "l": [
+    "wins primary",
+    false
+   ],
+   "r": [
+    "endorsed",
+    false
+   ],
+   "k": "sufficient"
+  },
+  {
+   "s": "The museum cannot expand unless it raises new funds.",
+   "l": [
+    "museum expands",
+    false
+   ],
+   "r": [
+    "raises funds",
+    false
+   ],
+   "k": "notunless"
+  },
+  {
+   "s": "Unless the shipment arrives today, the store will not open on time.",
+   "l": [
+    "opens on time",
+    false
+   ],
+   "r": [
+    "shipment arrives today",
+    false
+   ],
+   "k": "unless"
+  },
+  {
+   "s": "Any car parked here after 6 p.m. will be towed.",
+   "l": [
+    "parked after 6",
+    false
+   ],
+   "r": [
+    "towed",
+    false
+   ],
+   "k": "all"
+  },
+  {
+   "s": "A treaty takes effect only if two-thirds of the senate ratifies it.",
+   "l": [
+    "takes effect",
+    false
+   ],
+   "r": [
+    "two-thirds ratify",
+    false
+   ],
+   "k": "onlyif"
+  },
+  {
+   "s": "Without a quorum, the board cannot hold a vote.",
+   "l": [
+    "board votes",
+    false
+   ],
+   "r": [
+    "quorum",
+    false
+   ],
+   "k": "without"
+  },
+  {
+   "s": "If a shipment is damaged, the warehouse files a claim.",
+   "l": [
+    "shipment damaged",
+    false
+   ],
+   "r": [
+    "claim filed",
+    false
+   ],
+   "k": "if"
+  },
+  {
+   "s": "The experiment will be repeated if the results are inconclusive.",
+   "l": [
+    "inconclusive",
+    false
+   ],
+   "r": [
+    "repeated",
+    false
+   ],
+   "k": "if"
+  },
+  {
+   "s": "None of the paintings in the east wing are for sale.",
+   "l": [
+    "east wing painting",
+    false
+   ],
+   "r": [
+    "for sale",
+    true
+   ],
+   "k": "no"
+  },
+  {
+   "s": "Only students who complete the prerequisite may enroll in the seminar.",
+   "l": [
+    "enrolls",
+    false
+   ],
+   "r": [
+    "did prerequisite",
+    false
+   ],
+   "k": "only"
+  },
+  {
+   "s": "Each time the alarm sounds, the guards check the vault.",
+   "l": [
+    "alarm sounds",
+    false
+   ],
+   "r": [
+    "vault checked",
+    false
+   ],
+   "k": "whenever"
+  },
+  {
+   "s": "The concert will be held outdoors unless the forecast calls for rain.",
+   "l": [
+    "held outdoors",
+    true
+   ],
+   "r": [
+    "rain forecast",
+    false
+   ],
+   "k": "unless"
+  },
+  {
+   "s": "To qualify for the grant, a project must benefit the public.",
+   "l": [
+    "qualifies",
+    false
+   ],
+   "r": [
+    "benefits public",
+    false
+   ],
+   "k": "requires"
+  },
+  {
+   "s": "If the vote is not unanimous, the proposal fails.",
+   "l": [
+    "unanimous",
+    true
+   ],
+   "r": [
+    "proposal fails",
+    false
+   ],
+   "k": "ifnot"
+  },
+  {
+   "s": "The library will extend its hours, provided that its budget is approved.",
+   "l": [
+    "budget approved",
+    false
+   ],
+   "r": [
+    "hours extended",
+    false
+   ],
+   "k": "provided"
+  },
+  {
+   "s": "Nobody who missed the deadline will receive a scholarship.",
+   "l": [
+    "missed deadline",
+    false
+   ],
+   "r": [
+    "gets scholarship",
+    true
+   ],
+   "k": "no"
+  },
+  {
+   "s": "A player is eligible for the award only if she played in every game.",
+   "l": [
+    "eligible",
+    false
+   ],
+   "r": [
+    "played every game",
+    false
+   ],
+   "k": "onlyif"
+  },
+  {
+   "s": "All of the finalists were interviewed by the committee.",
+   "l": [
+    "finalist",
+    false
+   ],
+   "r": [
+    "interviewed",
+    false
+   ],
+   "k": "all"
+  },
+  {
+   "s": "The park is closed to the public whenever it is being sprayed.",
+   "l": [
+    "being sprayed",
+    false
+   ],
+   "r": [
+    "park closed",
+    false
+   ],
+   "k": "whenever"
+  },
+  {
+   "s": "Unless it is signed by both parties, a contract is not binding.",
+   "l": [
+    "binding",
+    false
+   ],
+   "r": [
+    "signed by both",
+    false
+   ],
+   "k": "unless"
+  },
+  {
+   "s": "A valid passport is required to board the flight.",
+   "l": [
+    "boards flight",
+    false
+   ],
+   "r": [
+    "valid passport",
+    false
+   ],
+   "k": "requires"
+  },
+  {
+   "s": "The only students who received honors were those with perfect attendance.",
+   "l": [
+    "received honors",
+    false
+   ],
+   "r": [
+    "perfect attendance",
+    false
+   ],
+   "k": "theonly"
+  },
+  {
+   "s": "Only registered voters received the mailer.",
+   "l": [
+    "got mailer",
+    false
+   ],
+   "r": [
+    "registered voter",
+    false
+   ],
+   "k": "only"
+  },
+  {
+   "s": "The plant will flower only if it gets at least six hours of sun.",
+   "l": [
+    "flowers",
+    false
+   ],
+   "r": [
+    "6+ hours of sun",
+    false
+   ],
+   "k": "onlyif"
+  },
+  {
+   "s": "The game will be canceled if the field is flooded.",
+   "l": [
+    "field flooded",
+    false
+   ],
+   "r": [
+    "game canceled",
+    false
+   ],
+   "k": "if"
+  },
+  {
+   "s": "No dish on the menu contains peanuts.",
+   "l": [
+    "on menu",
+    false
+   ],
+   "r": [
+    "contains peanuts",
+    true
+   ],
+   "k": "no"
+  },
+  {
+   "s": "In the club, no rule can be changed without a two-thirds vote.",
+   "l": [
+    "rule changed",
+    false
+   ],
+   "r": [
+    "two-thirds vote",
+    false
+   ],
+   "k": "without"
+  },
+  {
+   "s": "The ferry runs every day except when the harbor is frozen.",
+   "l": [
+    "ferry runs",
+    true
+   ],
+   "r": [
+    "harbor frozen",
+    false
+   ],
+   "k": "unless"
+  }
+ ],
+ "neg": [
+  {
+   "s": "All of the tickets were sold.",
+   "ch": [
+    "At least one ticket was not sold.",
+    "None of the tickets were sold.",
+    "Some of the tickets were sold.",
+    "Most of the tickets were not sold."
+   ],
+   "ans": 0,
+   "why": "The negation of ‘all’ is ‘not all’: at least one wasn’t sold. ‘None’ goes too far."
+  },
+  {
+   "s": "Some of the reviewers liked the film.",
+   "ch": [
+    "None of the reviewers liked the film.",
+    "Some of the reviewers did not like the film.",
+    "Most of the reviewers disliked the film.",
+    "All of the reviewers liked the film."
+   ],
+   "ans": 0,
+   "why": "‘Some’ means at least one, so its negation is ‘not even one’: none. ‘Some did not’ can be true at the same time as the original."
+  },
+  {
+   "s": "None of the samples were contaminated.",
+   "ch": [
+    "All of the samples were contaminated.",
+    "At least one sample was contaminated.",
+    "Most of the samples were contaminated.",
+    "Some of the samples were not contaminated."
+   ],
+   "ans": 1,
+   "why": "The negation of ‘none’ is ‘at least one.’ ‘All’ goes too far."
+  },
+  {
+   "s": "Most voters support the measure.",
+   "ch": [
+    "Most voters oppose the measure.",
+    "No voters support the measure.",
+    "Half or fewer of the voters support the measure.",
+    "Some voters do not support the measure."
+   ],
+   "ans": 2,
+   "why": "‘Most’ means more than half, so its negation is ‘half or fewer.’ ‘Most oppose’ goes too far: exactly half could support it, or many could be undecided."
+  },
+  {
+   "s": "The bridge is always crowded on weekends.",
+   "ch": [
+    "The bridge is never crowded on weekends.",
+    "The bridge is not always crowded on weekends.",
+    "The bridge is usually empty on weekends.",
+    "The bridge is crowded only on weekends."
+   ],
+   "ans": 1,
+   "why": "‘Not always’ means at least sometimes not. ‘Never’ is the extreme opposite, not the negation."
+  },
+  {
+   "s": "The committee never meets on Fridays.",
+   "ch": [
+    "The committee always meets on Fridays.",
+    "The committee usually meets on Fridays.",
+    "The committee sometimes meets on Fridays.",
+    "The committee meets only on Fridays."
+   ],
+   "ans": 2,
+   "why": "‘Never’ is negated by ‘at least once’: sometimes. ‘Always’ and ‘usually’ go too far."
+  },
+  {
+   "s": "Both the mayor and the governor attended.",
+   "ch": [
+    "Neither the mayor nor the governor attended.",
+    "At least one of them did not attend.",
+    "The mayor attended, but the governor did not.",
+    "Exactly one of them attended."
+   ],
+   "ans": 1,
+   "why": "‘Both’ fails if either one is missing. The negation is ‘at least one didn’t.’ ‘Neither’ and ‘exactly one’ are each only one way that could happen."
+  },
+  {
+   "s": "Either the lease will be renewed or the tenant will move out (or both).",
+   "ch": [
+    "The lease will be renewed and the tenant will move out.",
+    "The lease will not be renewed.",
+    "The lease will not be renewed, and the tenant will not move out.",
+    "Exactly one of these things will happen."
+   ],
+   "ans": 2,
+   "why": "An ‘or’ claim is false only when both parts fail, so the negation is that neither happens."
+  },
+  {
+   "s": "Whenever the river floods, the road closes.",
+   "ch": [
+    "Whenever the river does not flood, the road stays open.",
+    "On at least one occasion, the river floods and the road does not close.",
+    "The road never closes.",
+    "Whenever the road closes, the river has flooded."
+   ],
+   "ans": 1,
+   "why": "A ‘whenever’ rule is false if there is even one case where the condition happens and the result doesn’t."
+  },
+  {
+   "s": "The new policy will increase profits.",
+   "ch": [
+    "The new policy will decrease profits.",
+    "The new policy will not increase profits.",
+    "The new policy will greatly increase profits.",
+    "The new policy will leave profits exactly the same."
+   ],
+   "ans": 1,
+   "why": "‘Not increase’ covers both decreasing and staying the same. ‘Decrease’ is too narrow, a classic trap on necessary assumption questions."
+  },
+  {
+   "s": "At least two of the witnesses lied.",
+   "ch": [
+    "None of the witnesses lied.",
+    "Exactly two of the witnesses lied.",
+    "At most one of the witnesses lied.",
+    "At least two of the witnesses told the truth."
+   ],
+   "ans": 2,
+   "why": "The negation of ‘two or more’ is ‘one or none’: at most one."
+  },
+  {
+   "s": "Wait times can be cut only by hiring more staff.",
+   "ch": [
+    "Hiring more staff will not cut wait times.",
+    "Wait times can be cut without hiring more staff.",
+    "Wait times cannot be cut.",
+    "Hiring more staff is the best way to cut wait times."
+   ],
+   "ans": 1,
+   "why": "‘Only by hiring’ makes hiring necessary (Cut → Hire). The negation is that wait times can be cut without hiring."
+  },
+  {
+   "s": "Not all of the paintings are originals.",
+   "ch": [
+    "None of the paintings are originals.",
+    "All of the paintings are originals.",
+    "Some of the paintings are originals.",
+    "Most of the paintings are copies."
+   ],
+   "ans": 1,
+   "why": "Negating ‘not all’ gives ‘all.’"
+  },
+  {
+   "s": "The plan is likely to succeed.",
+   "ch": [
+    "The plan is likely to fail.",
+    "The plan will fail.",
+    "The plan is not likely to succeed.",
+    "The plan is certain to succeed."
+   ],
+   "ans": 2,
+   "why": "‘Not likely to succeed’ includes a 50-50 chance. ‘Likely to fail’ is stronger than the negation."
+  },
+  {
+   "s": "Ana is taller than Ben.",
+   "ch": [
+    "Ben is taller than Ana.",
+    "Ana is not taller than Ben.",
+    "Ana and Ben are the same height.",
+    "Ana is much shorter than Ben."
+   ],
+   "ans": 1,
+   "why": "‘Not taller’ includes being the same height. ‘Ben is taller’ leaves that possibility out."
+  },
+  {
+   "s": "Some of the guests did not RSVP.",
+   "ch": [
+    "None of the guests RSVPed.",
+    "Some of the guests RSVPed.",
+    "All of the guests RSVPed.",
+    "Most of the guests RSVPed."
+   ],
+   "ans": 2,
+   "why": "The negation of ‘some did not’ is ‘none failed to,’ which means all of them did."
+  }
+ ],
+ "types": {
+  "mc": {
+   "name": "Main Conclusion",
+   "cue": "Asks for the conclusion: ‘main conclusion,’ ‘overall conclusion,’ ‘conclusion drawn.’",
+   "conf": [
+    "role",
+    "mss",
+    "method"
+   ]
+  },
+  "role": {
+   "name": "Role of a Statement",
+   "cue": "Quotes a specific claim and asks what role it plays, or how it figures, in the argument.",
+   "conf": [
+    "mc",
+    "method",
+    "flaw"
+   ]
+  },
+  "method": {
+   "name": "Method of Reasoning",
+   "cue": "Asks how the argument proceeds, or how one speaker responds to another, in general terms.",
+   "conf": [
+    "role",
+    "flaw",
+    "parallel"
+   ]
+  },
+  "flaw": {
+   "name": "Flaw",
+   "cue": "‘Vulnerable to criticism,’ ‘reasoning error,’ ‘flawed in that’: describe what’s wrong with the reasoning.",
+   "conf": [
+    "na",
+    "wkn",
+    "method"
+   ]
+  },
+  "na": {
+   "name": "Necessary Assumption",
+   "cue": "‘Depends on,’ ‘requires,’ ‘relies on’: something the argument needs. Use the negation test.",
+   "conf": [
+    "sa",
+    "str",
+    "mbt"
+   ]
+  },
+  "sa": {
+   "name": "Sufficient Assumption",
+   "cue": "‘Follows logically if… assumed,’ ‘enables the conclusion to be properly drawn’: something that would guarantee the conclusion.",
+   "conf": [
+    "na",
+    "str",
+    "prj"
+   ]
+  },
+  "str": {
+   "name": "Strengthen",
+   "cue": "‘Which one of the following, if true, …’ plus ‘strengthens’ or ‘supports the argument’: ‘if true’ applies to the answers, so take each answer as true; it should make the conclusion more likely. Contrast Most Strongly Supported, where ‘if true’ applies to the stimulus.",
+   "conf": [
+    "wkn",
+    "na",
+    "prj"
+   ]
+  },
+  "wkn": {
+   "name": "Weaken",
+   "cue": "‘If true’ plus ‘weakens,’ ‘casts doubt,’ or ‘undermines’: take the answer as true; it should make the conclusion less likely.",
+   "conf": [
+    "str",
+    "flaw",
+    "eval"
+   ]
+  },
+  "mbt": {
+   "name": "Must Be True",
+   "cue": "‘If the statements are true, which must be true’ or ‘can be properly inferred’: the answer must follow from the stimulus.",
+   "conf": [
+    "mss",
+    "mbf",
+    "sa"
+   ]
+  },
+  "mss": {
+   "name": "Most Strongly Supported",
+   "cue": "‘The statements above, if true, most strongly support…’ or ‘most strongly supported by the information above’: the stimulus supports the answer; it should be very likely, not necessarily certain.",
+   "conf": [
+    "mbt",
+    "mc",
+    "str"
+   ]
+  },
+  "mbf": {
+   "name": "Must Be False",
+   "cue": "‘CANNOT be true’ or ‘inconsistent with’: the answer contradicts the stimulus.",
+   "conf": [
+    "mbt",
+    "wkn",
+    "par"
+   ]
+  },
+  "par": {
+   "name": "Explain a Discrepancy",
+   "cue": "‘Resolve the apparent discrepancy’ or ‘explain the surprising result’: find a fact that lets both observations be true.",
+   "conf": [
+    "str",
+    "mss",
+    "eval"
+   ]
+  },
+  "prj": {
+   "name": "Principle: Justify",
+   "cue": "Principle in the answers, ‘justify the reasoning’: choose the rule that makes the conclusion follow from the facts.",
+   "conf": [
+    "prc",
+    "sa",
+    "str"
+   ]
+  },
+  "prc": {
+   "name": "Principle: Apply",
+   "cue": "Principle in the stimulus, judgments in the answers: apply the rule to each case.",
+   "conf": [
+    "prj",
+    "mbt",
+    "parallel"
+   ]
+  },
+  "parallel": {
+   "name": "Parallel Reasoning",
+   "cue": "‘Most similar in its pattern of reasoning’: match the argument’s logical structure.",
+   "conf": [
+    "pflaw",
+    "method",
+    "mbt"
+   ]
+  },
+  "pflaw": {
+   "name": "Parallel Flaw",
+   "cue": "‘Flawed pattern of reasoning… most similar’: match the same flaw.",
+   "conf": [
+    "parallel",
+    "flaw",
+    "method"
+   ]
+  },
+  "dis": {
+   "name": "Point of Disagreement",
+   "cue": "‘Disagree over whether’: one speaker accepts it and the other rejects it.",
+   "conf": [
+    "agr",
+    "method",
+    "role"
+   ]
+  },
+  "agr": {
+   "name": "Point of Agreement",
+   "cue": "‘Both believe’ or ‘agree’: both speakers accept it.",
+   "conf": [
+    "dis",
+    "mbt",
+    "mss"
+   ]
+  },
+  "eval": {
+   "name": "Evaluate",
+   "cue": "‘Most useful to know in order to evaluate’: a question whose answer would strengthen or weaken the argument.",
+   "conf": [
+    "wkn",
+    "str",
+    "na"
+   ]
+  }
+ },
+ "stems": [
+  {
+   "s": "Which one of the following most accurately expresses the main conclusion of the argument?",
+   "t": "mc"
+  },
+  {
+   "s": "The overall conclusion drawn in the economist’s argument is that",
+   "t": "mc"
+  },
+  {
+   "s": "Which one of the following most accurately states the conclusion of the columnist’s argument?",
+   "t": "mc"
+  },
+  {
+   "s": "The claim that the policy will reduce costs plays which one of the following roles in the argument?",
+   "t": "role"
+  },
+  {
+   "s": "The statement that most residents oppose the plan figures in the argument in which one of the following ways?",
+   "t": "role"
+  },
+  {
+   "s": "The argument proceeds by",
+   "t": "method"
+  },
+  {
+   "s": "Which one of the following most accurately describes the technique of reasoning used in the argument?",
+   "t": "method"
+  },
+  {
+   "s": "Wu responds to Lee’s argument by",
+   "t": "method"
+  },
+  {
+   "s": "The reasoning in the argument is most vulnerable to criticism on the grounds that the argument",
+   "t": "flaw"
+  },
+  {
+   "s": "Which one of the following identifies a reasoning error in the argument?",
+   "t": "flaw"
+  },
+  {
+   "s": "The argument is flawed in that it",
+   "t": "flaw"
+  },
+  {
+   "s": "Which one of the following is an assumption on which the argument depends?",
+   "t": "na"
+  },
+  {
+   "s": "The argument requires the assumption that",
+   "t": "na"
+  },
+  {
+   "s": "The historian’s reasoning relies on which one of the following assumptions?",
+   "t": "na"
+  },
+  {
+   "s": "The conclusion follows logically if which one of the following is assumed?",
+   "t": "sa"
+  },
+  {
+   "s": "Which one of the following, if assumed, enables the conclusion to be properly drawn?",
+   "t": "sa"
+  },
+  {
+   "s": "The argument’s conclusion is properly inferred if which one of the following is assumed?",
+   "t": "sa"
+  },
+  {
+   "s": "Which one of the following, if true, most strengthens the argument?",
+   "t": "str"
+  },
+  {
+   "s": "Which one of the following, if true, provides the most support for the scientist’s hypothesis?",
+   "t": "str"
+  },
+  {
+   "s": "Each of the following, if true, strengthens the argument EXCEPT:",
+   "t": "str",
+   "x": true
+  },
+  {
+   "s": "Which one of the following, if true, most seriously weakens the argument?",
+   "t": "wkn"
+  },
+  {
+   "s": "Which one of the following, if true, casts the most doubt on the researchers’ conclusion?",
+   "t": "wkn"
+  },
+  {
+   "s": "Which one of the following, if true, most undermines the mayor’s reasoning?",
+   "t": "wkn"
+  },
+  {
+   "s": "Each of the following, if true, weakens the argument EXCEPT:",
+   "t": "wkn",
+   "x": true
+  },
+  {
+   "s": "If the statements above are true, which one of the following must also be true?",
+   "t": "mbt"
+  },
+  {
+   "s": "Which one of the following can be properly inferred from the statements above?",
+   "t": "mbt"
+  },
+  {
+   "s": "The statements above, if true, most strongly support which one of the following?",
+   "t": "mss"
+  },
+  {
+   "s": "Which one of the following is most strongly supported by the information above?",
+   "t": "mss"
+  },
+  {
+   "s": "If the statements above are true, which one of the following CANNOT be true?",
+   "t": "mbf"
+  },
+  {
+   "s": "The statements above, if true, are inconsistent with which one of the following?",
+   "t": "mbf"
+  },
+  {
+   "s": "Which one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "t": "par"
+  },
+  {
+   "s": "Which one of the following, if true, most helps to explain the surprising result?",
+   "t": "par"
+  },
+  {
+   "s": "Each of the following, if true, helps to resolve the apparent discrepancy EXCEPT:",
+   "t": "par",
+   "x": true
+  },
+  {
+   "s": "Which one of the following principles, if valid, most helps to justify the reasoning above?",
+   "t": "prj"
+  },
+  {
+   "s": "Which one of the following principles, if established, would most help to justify the editor’s decision?",
+   "t": "prj"
+  },
+  {
+   "s": "Which one of the following judgments most closely conforms to the principle stated above?",
+   "t": "prc"
+  },
+  {
+   "s": "The principle stated above, if valid, most helps to justify which one of the following judgments?",
+   "t": "prc"
+  },
+  {
+   "s": "Which one of the following arguments is most similar in its pattern of reasoning to the argument above?",
+   "t": "parallel"
+  },
+  {
+   "s": "The reasoning in which one of the following is most similar to the reasoning in the argument above?",
+   "t": "parallel"
+  },
+  {
+   "s": "The flawed pattern of reasoning in the argument above is most similar to that in which one of the following?",
+   "t": "pflaw"
+  },
+  {
+   "s": "Which one of the following arguments contains a flaw most similar to the flaw in the argument above?",
+   "t": "pflaw"
+  },
+  {
+   "s": "Kim and Lopez disagree over whether",
+   "t": "dis"
+  },
+  {
+   "s": "The dialogue most strongly supports the claim that Ortiz and Shaw disagree with each other about which one of the following?",
+   "t": "dis"
+  },
+  {
+   "s": "The dialogue provides the most support for the claim that Ruiz and Chen both believe that",
+   "t": "agr"
+  },
+  {
+   "s": "Which one of the following is a point on which the two speakers agree?",
+   "t": "agr"
+  },
+  {
+   "s": "Which one of the following would be most useful to know in order to evaluate the argument?",
+   "t": "eval"
+  },
+  {
+   "s": "The answer to which one of the following questions would most help in evaluating the argument?",
+   "t": "eval"
+  }
+ ],
+ "triads": [
+  [
+   "violinists",
+   "teachers",
+   "cyclists"
+  ],
+  [
+   "senators",
+   "lawyers",
+   "veterans"
+  ],
+  [
+   "chefs",
+   "gardeners",
+   "early risers"
+  ],
+  [
+   "architects",
+   "painters",
+   "runners"
+  ],
+  [
+   "poets",
+   "librarians",
+   "chess players"
+  ],
+  [
+   "nurses",
+   "hikers",
+   "vegetarians"
+  ],
+  [
+   "pilots",
+   "photographers",
+   "swimmers"
+  ],
+  [
+   "engineers",
+   "musicians",
+   "volunteers"
+  ],
+  [
+   "jurors",
+   "retirees",
+   "homeowners"
+  ],
+  [
+   "tenants",
+   "pet owners",
+   "bakers"
+  ]
+ ],
+ "quant": [
+  {
+   "id": "V1",
+   "p": [
+    [
+     "all",
+     "A",
+     "B"
+    ],
+    [
+     "all",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "all",
+    "A",
+    "C"
+   ],
+   "valid": true,
+   "why": "All {A} are {B}, and all {B} are {C}, so the {A} are among the {C} too. It’s a valid chain: {A} → {B} → {C}."
+  },
+  {
+   "id": "V2",
+   "p": [
+    [
+     "all",
+     "A",
+     "B"
+    ],
+    [
+     "no",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "no",
+    "A",
+    "C"
+   ],
+   "valid": true,
+   "why": "All {A} are {B}, and none of the {B} are {C}. So none of the {A} can be {C}: {A} → {B} → /{C}."
+  },
+  {
+   "id": "V3",
+   "p": [
+    [
+     "some",
+     "A",
+     "B"
+    ],
+    [
+     "all",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "some",
+    "A",
+    "C"
+   ],
+   "valid": true,
+   "why": "Take the {A} who are {B}. Because all {B} are {C}, those {A} are {C} too. So some {A} are {C}."
+  },
+  {
+   "id": "V4",
+   "p": [
+    [
+     "some",
+     "A",
+     "B"
+    ],
+    [
+     "no",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "somenot",
+    "A",
+    "C"
+   ],
+   "valid": true,
+   "why": "Take the {A} who are {B}. No {B} are {C}, so those {A} are not {C}. That means some {A} are not {C}."
+  },
+  {
+   "id": "V5",
+   "p": [
+    [
+     "most",
+     "B",
+     "A"
+    ],
+    [
+     "most",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "some",
+    "A",
+    "C"
+   ],
+   "valid": true,
+   "why": "More than half of the {B} are {A}, and more than half of the {B} are {C}. Two majorities of the same group must overlap, so some {B} are both. Those {B} are {A} who are {C}."
+  },
+  {
+   "id": "V6",
+   "p": [
+    [
+     "all",
+     "B",
+     "A"
+    ],
+    [
+     "most",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "some",
+    "A",
+    "C"
+   ],
+   "valid": true,
+   "why": "More than half of the {B} are {C}, so some {B} are {C}. All {B} are {A}, so those {B} are {A} who are {C}. So some {A} are {C}."
+  },
+  {
+   "id": "V7",
+   "p": [
+    [
+     "most",
+     "A",
+     "B"
+    ],
+    [
+     "all",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "most",
+    "A",
+    "C"
+   ],
+   "valid": true,
+   "why": "More than half of the {A} are {B}, and all {B} are {C}. So those {A} are {C} as well, which means more than half of the {A} are {C}."
+  },
+  {
+   "id": "V8",
+   "p": [
+    [
+     "most",
+     "A",
+     "B"
+    ],
+    [
+     "no",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "somenot",
+    "A",
+    "C"
+   ],
+   "valid": true,
+   "why": "More than half of the {A} are {B}, and no {B} are {C}. So more than half of the {A} are not {C}. In particular, some {A} are not {C}."
+  },
+  {
+   "id": "V9",
+   "p": [
+    [
+     "all",
+     "A",
+     "B"
+    ],
+    [
+     "some",
+     "A",
+     "C"
+    ]
+   ],
+   "c": [
+    "some",
+    "B",
+    "C"
+   ],
+   "valid": true,
+   "why": "Take the {A} who are {C}. All {A} are {B}, so those {A} are {B} who are {C}. So some {B} are {C}."
+  },
+  {
+   "id": "V10",
+   "p": [
+    [
+     "no",
+     "A",
+     "B"
+    ],
+    [
+     "all",
+     "C",
+     "B"
+    ]
+   ],
+   "c": [
+    "no",
+    "A",
+    "C"
+   ],
+   "valid": true,
+   "why": "All {C} are {B}, and none of the {A} are {B}. So none of the {A} can be {C}."
+  },
+  {
+   "id": "V11",
+   "p": [
+    [
+     "somenot",
+     "A",
+     "B"
+    ],
+    [
+     "all",
+     "C",
+     "B"
+    ]
+   ],
+   "c": [
+    "somenot",
+    "A",
+    "C"
+   ],
+   "valid": true,
+   "why": "Some {A} are not {B}. All {C} are {B}, so the {A} who are not {B} can’t be {C}. So some {A} are not {C}."
+  },
+  {
+   "id": "I1",
+   "p": [
+    [
+     "all",
+     "A",
+     "B"
+    ],
+    [
+     "all",
+     "C",
+     "B"
+    ]
+   ],
+   "c": [
+    "some",
+    "A",
+    "C"
+   ],
+   "valid": false,
+   "why": "The {A} and the {C} both fall inside the {B}, but they could be completely separate parts of that group. Nothing forces them to overlap."
+  },
+  {
+   "id": "I2",
+   "p": [
+    [
+     "some",
+     "A",
+     "B"
+    ],
+    [
+     "some",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "some",
+    "A",
+    "C"
+   ],
+   "valid": false,
+   "why": "The {B} who are {A} and the {B} who are {C} could be different members of the {B}. Two ‘some’ statements never combine into a conclusion."
+  },
+  {
+   "id": "I3",
+   "p": [
+    [
+     "most",
+     "A",
+     "B"
+    ],
+    [
+     "most",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "some",
+    "A",
+    "C"
+   ],
+   "valid": false,
+   "why": "The {A} who are {B} might all be in the minority of {B} who are not {C}. Two ‘most’ statements combine only when both are about the same group."
+  },
+  {
+   "id": "I4",
+   "p": [
+    [
+     "all",
+     "A",
+     "B"
+    ],
+    [
+     "some",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "some",
+    "A",
+    "C"
+   ],
+   "valid": false,
+   "why": "The {B} who are {C} might not include any {A}. Knowing that all {A} are {B} doesn’t put them among those particular {B}."
+  },
+  {
+   "id": "I5",
+   "p": [
+    [
+     "no",
+     "A",
+     "B"
+    ],
+    [
+     "no",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "no",
+    "A",
+    "C"
+   ],
+   "valid": false,
+   "why": "Knowing what the {A} and the {C} are not tells you nothing about how they relate to each other. Some {A} could easily be {C}."
+  },
+  {
+   "id": "I6",
+   "p": [
+    [
+     "all",
+     "A",
+     "B"
+    ],
+    [
+     "most",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "most",
+    "A",
+    "C"
+   ],
+   "valid": false,
+   "why": "The {A} could be exactly the {B} who are not {C}. A ‘most’ statement about the {B} guarantees nothing about one subgroup of them."
+  },
+  {
+   "id": "I7",
+   "p": [
+    [
+     "most",
+     "A",
+     "B"
+    ],
+    [
+     "some",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "some",
+    "A",
+    "C"
+   ],
+   "valid": false,
+   "why": "The {B} who are {C} might all be outside the {A}."
+  },
+  {
+   "id": "I8",
+   "p": [
+    [
+     "most",
+     "A",
+     "B"
+    ],
+    [
+     "most",
+     "A",
+     "C"
+    ]
+   ],
+   "c": [
+    "most",
+    "B",
+    "C"
+   ],
+   "valid": false,
+   "why": "The two majorities of {A} overlap, so some {B} are {C}. But the {B} and the {C} could be much larger groups that mostly don’t overlap, so only ‘some’ follows."
+  },
+  {
+   "id": "I9",
+   "p": [
+    [
+     "all",
+     "A",
+     "B"
+    ],
+    [
+     "no",
+     "C",
+     "A"
+    ]
+   ],
+   "c": [
+    "no",
+    "C",
+    "B"
+   ],
+   "valid": false,
+   "why": "None of the {C} are {A}, but they could still be {B} who aren’t {A}. This is the negation error in quantifier form."
+  },
+  {
+   "id": "I10",
+   "p": [
+    [
+     "some",
+     "A",
+     "B"
+    ],
+    [
+     "all",
+     "C",
+     "B"
+    ]
+   ],
+   "c": [
+    "some",
+    "A",
+    "C"
+   ],
+   "valid": false,
+   "why": "The {A} who are {B} and the {C} (all of whom are {B}) could be different members of the {B}."
+  },
+  {
+   "id": "I11",
+   "p": [
+    [
+     "somenot",
+     "A",
+     "B"
+    ],
+    [
+     "all",
+     "B",
+     "C"
+    ]
+   ],
+   "c": [
+    "somenot",
+    "A",
+    "C"
+   ],
+   "valid": false,
+   "why": "The {A} who are not {B} could still be {C}. Being outside the {B} doesn’t put them outside the {C}."
+  }
+ ]
+}

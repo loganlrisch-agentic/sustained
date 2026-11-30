@@ -1,0 +1,306 @@
+[
+ {
+  "id": "d01",
+  "a": "Rosa",
+  "b": "Theo",
+  "stim": "Rosa: The city should ban gas-powered leaf blowers. They are extremely loud and highly polluting, and electric models, which are much quieter, are now widely available.\nTheo: I agree that gas-powered leaf blowers are loud and polluting. But a ban would force small landscaping companies to replace all of their equipment at once, which many of them could not afford. Instead of a ban, the city should limit the hours when gas-powered leaf blowers may be used.",
+  "claims": [
+   {
+    "x": "the city should ban gas-powered leaf blowers",
+    "r": "dis",
+    "w": "Rosa says the city should ban them. Theo proposes limiting their hours ‘instead of a ban,’ so he rejects the ban."
+   },
+   {
+    "x": "gas-powered leaf blowers are loud and polluting",
+    "r": "both",
+    "w": "Rosa says they are extremely loud and highly polluting, and Theo says, ‘I agree.’"
+   },
+   {
+    "x": "quiet electric leaf blowers are now widely available",
+    "r": "a",
+    "w": "Only Rosa mentions electric models. Theo says nothing about them."
+   },
+   {
+    "x": "many small landscaping companies could not afford to replace all of their equipment at once",
+    "r": "b",
+    "w": "Only Theo raises the cost to landscaping companies. Rosa doesn’t address it."
+   },
+   {
+    "x": "leaf blowers do a better job than rakes",
+    "r": "none",
+    "w": "Neither speaker compares leaf blowers with rakes."
+   },
+   {
+    "x": "landscaping companies charge too much for their services",
+    "r": "none",
+    "w": "Neither speaker discusses what landscaping companies charge."
+   }
+  ]
+ },
+ {
+  "id": "d02",
+  "a": "Priya",
+  "b": "Marcus",
+  "stim": "Priya: Adding bike lanes to Main Street would hurt the shops there. The lanes would take away most of the street’s parking spaces, and most of the shops’ customers arrive by car.\nMarcus: The lanes would take away parking, but they wouldn’t hurt the shops. When similar streets in other cities added bike lanes, sales at their shops rose, because cyclists stop at shops more often than drivers do.",
+  "claims": [
+   {
+    "x": "adding bike lanes to Main Street would hurt the shops there",
+    "r": "dis",
+    "w": "Priya says the lanes would hurt the shops. Marcus says they wouldn’t."
+   },
+   {
+    "x": "bike lanes on Main Street would take away parking spaces",
+    "r": "both",
+    "w": "Priya says the lanes would take away most of the parking spaces, and Marcus grants that they would take away parking."
+   },
+   {
+    "x": "most of the Main Street shops’ customers arrive by car",
+    "r": "a",
+    "w": "Only Priya says this. Marcus never says how the shops’ current customers arrive."
+   },
+   {
+    "x": "cyclists stop at shops more often than drivers do",
+    "r": "b",
+    "w": "Only Marcus says this. Priya doesn’t discuss cyclists’ shopping habits."
+   },
+   {
+    "x": "shop sales rose on similar streets in other cities after bike lanes were added",
+    "r": "b",
+    "w": "Only Marcus mentions other cities. Priya doesn’t address them."
+   },
+   {
+    "x": "traffic on Main Street moves too slowly",
+    "r": "none",
+    "w": "Neither speaker discusses how fast traffic moves."
+   }
+  ]
+ },
+ {
+  "id": "d03",
+  "a": "Lena",
+  "b": "Omar",
+  "stim": "Lena: Our high school should stop requiring students to read Shakespeare. His language is so difficult for today’s students that most of them find his plays frustrating, and frustration turns students away from reading.\nOmar: I agree that students often find Shakespeare’s language difficult at first. But students who work through a difficult text learn to read closely, and that skill helps them in every subject. The requirement should stay.",
+  "claims": [
+   {
+    "x": "the high school should continue to require students to read Shakespeare",
+    "r": "dis",
+    "w": "Lena says the school should stop requiring it. Omar says the requirement should stay."
+   },
+   {
+    "x": "students often find Shakespeare’s language difficult",
+    "r": "both",
+    "w": "Lena says his language is so difficult that most students find the plays frustrating, and Omar says, ‘I agree that students often find Shakespeare’s language difficult at first.’"
+   },
+   {
+    "x": "frustration turns students away from reading",
+    "r": "a",
+    "w": "Only Lena makes this claim. Omar doesn’t discuss what frustration does to students."
+   },
+   {
+    "x": "learning to read closely helps students in every subject",
+    "r": "b",
+    "w": "Only Omar makes this claim. Lena doesn’t discuss close reading."
+   },
+   {
+    "x": "Shakespeare’s plays are better seen in performance than read",
+    "r": "none",
+    "w": "Neither speaker discusses performances."
+   },
+   {
+    "x": "the high school should require students to read more poetry",
+    "r": "none",
+    "w": "Neither speaker discusses poetry."
+   }
+  ]
+ },
+ {
+  "id": "d04",
+  "a": "Jun",
+  "b": "Dana",
+  "stim": "Jun: Our company should let employees work from home three days a week. Employees who work from home avoid long commutes, and a survey shows that most of our employees would prefer that arrangement.\nDana: Most of our employees would indeed prefer it. But our work depends on quick, informal collaboration, which is much harder when people are not in the office. We should keep requiring employees to work in the office every day.",
+  "claims": [
+   {
+    "x": "the company should let employees work from home three days a week",
+    "r": "dis",
+    "w": "Jun says it should. Dana says the company should keep requiring office work every day."
+   },
+   {
+    "x": "most of the company’s employees would prefer to work from home three days a week",
+    "r": "both",
+    "w": "Jun cites a survey showing this, and Dana says employees ‘would indeed prefer it.’"
+   },
+   {
+    "x": "employees who work from home avoid long commutes",
+    "r": "a",
+    "w": "Only Jun mentions commutes. Dana doesn’t address them."
+   },
+   {
+    "x": "the company’s work depends on quick, informal collaboration",
+    "r": "b",
+    "w": "Only Dana makes this claim. Jun doesn’t discuss collaboration."
+   },
+   {
+    "x": "informal collaboration is harder when employees are not in the office",
+    "r": "b",
+    "w": "Only Dana makes this claim. Jun doesn’t discuss collaboration."
+   },
+   {
+    "x": "employees who work from home work longer hours",
+    "r": "none",
+    "w": "Neither speaker discusses how long employees work."
+   }
+  ]
+ },
+ {
+  "id": "d05",
+  "a": "Carla",
+  "b": "Ben",
+  "stim": "Carla: The city should not spend public money on a new stadium for its baseball team. The stadium would cost the city more than $300 million, and studies of other cities have found that new stadiums rarely increase local economic growth.\nBen: Those studies are right that new stadiums rarely boost local growth. Still, a stadium would revitalize the run-down neighborhood where it would be built, and that alone justifies spending public money on it.",
+  "claims": [
+   {
+    "x": "the city should spend public money on a new stadium for its baseball team",
+    "r": "dis",
+    "w": "Carla says the city should not. Ben says revitalizing the neighborhood justifies spending public money on it."
+   },
+   {
+    "x": "new stadiums rarely increase local economic growth",
+    "r": "both",
+    "w": "Carla cites studies finding this, and Ben says ‘those studies are right.’"
+   },
+   {
+    "x": "the stadium would cost the city more than $300 million",
+    "r": "a",
+    "w": "Only Carla mentions the cost. Ben neither confirms nor disputes it."
+   },
+   {
+    "x": "a new stadium would revitalize the neighborhood where it would be built",
+    "r": "b",
+    "w": "Only Ben makes this claim. Carla doesn’t discuss the neighborhood."
+   },
+   {
+    "x": "the team would leave the city if it did not get a new stadium",
+    "r": "none",
+    "w": "Neither speaker discusses whether the team might leave."
+   },
+   {
+    "x": "baseball is the most popular sport in the city",
+    "r": "none",
+    "w": "Neither speaker discusses the sport’s popularity."
+   }
+  ]
+ },
+ {
+  "id": "d06",
+  "a": "Iris",
+  "b": "Felix",
+  "stim": "Iris: The art museum should open on Monday evenings. Since the museum is closed every evening, many people who work during the day have no chance to visit. Evening visitors would also eat at the museum café, which would bring in money.\nFelix: I agree that the museum should open on Monday evenings, but not because working people have no chance to visit. The museum is already open until nine on Thursdays and Fridays, so they can visit then. Monday evening hours would mainly benefit tourists, many of whom have Monday evenings free.",
+  "claims": [
+   {
+    "x": "people who work during the day can already visit the museum in the evening",
+    "r": "dis",
+    "w": "Iris says the museum is closed every evening, so they have no chance to visit. Felix says it is already open until nine on Thursdays and Fridays, so they can visit then."
+   },
+   {
+    "x": "the museum should open on Monday evenings",
+    "r": "both",
+    "w": "Iris argues for this, and Felix says, ‘I agree.’ They differ only on the reasons."
+   },
+   {
+    "x": "evening visitors would bring in money by eating at the museum café",
+    "r": "a",
+    "w": "Only Iris mentions the café. Felix doesn’t address it."
+   },
+   {
+    "x": "many tourists have Monday evenings free",
+    "r": "b",
+    "w": "Only Felix mentions tourists. Iris doesn’t address them."
+   },
+   {
+    "x": "the museum should lower its admission price",
+    "r": "none",
+    "w": "Neither speaker discusses admission prices."
+   },
+   {
+    "x": "the museum’s collection is too small",
+    "r": "none",
+    "w": "Neither speaker discusses the collection."
+   }
+  ]
+ },
+ {
+  "id": "d07",
+  "a": "Nadia",
+  "b": "Wes",
+  "stim": "Nadia: Students learn more when they take notes by hand than when they type them. Typing is so fast that students tend to copy a lecture word for word without thinking about it, while writing by hand forces them to summarize.\nWes: Typing does let students copy a lecture word for word. But typed notes are complete and easy to search, which makes them far more useful when students review for exams. So students who type their notes learn at least as much as those who write them by hand.",
+  "claims": [
+   {
+    "x": "students learn more when they take notes by hand than when they type them",
+    "r": "dis",
+    "w": "Nadia asserts this. Wes concludes that students who type learn at least as much, which denies it."
+   },
+   {
+    "x": "typing lets students copy a lecture word for word",
+    "r": "both",
+    "w": "Nadia says typing is fast enough that students copy lectures word for word, and Wes grants that typing ‘does let students’ do so."
+   },
+   {
+    "x": "writing notes by hand forces students to summarize",
+    "r": "a",
+    "w": "Only Nadia makes this claim. Wes doesn’t discuss what handwriting does."
+   },
+   {
+    "x": "typed notes are more useful than handwritten notes when students review for exams",
+    "r": "b",
+    "w": "Only Wes makes this claim. Nadia doesn’t discuss reviewing for exams."
+   },
+   {
+    "x": "lectures are the most effective way to teach",
+    "r": "none",
+    "w": "Neither speaker discusses teaching methods."
+   },
+   {
+    "x": "students should be allowed to bring laptops to exams",
+    "r": "none",
+    "w": "Neither speaker discusses rules for exams."
+   }
+  ]
+ },
+ {
+  "id": "d08",
+  "a": "Gail",
+  "b": "Hector",
+  "stim": "Gail: The proposed highway bypass around Millbrook should be built. Trucks passing through Millbrook’s downtown cause constant traffic jams, and the bypass would take that truck traffic out of downtown.\nHector: The bypass would indeed take trucks out of downtown. But many downtown businesses depend on travelers who stop while passing through, and the bypass would send those travelers around the town. The bypass should not be built.",
+  "claims": [
+   {
+    "x": "the proposed bypass around Millbrook should be built",
+    "r": "dis",
+    "w": "Gail says it should be built. Hector says it should not."
+   },
+   {
+    "x": "the bypass would take truck traffic out of Millbrook’s downtown",
+    "r": "both",
+    "w": "Gail says so, and Hector says the bypass ‘would indeed’ do this."
+   },
+   {
+    "x": "trucks passing through Millbrook’s downtown cause constant traffic jams",
+    "r": "a",
+    "w": "Only Gail makes this claim. Hector doesn’t mention traffic jams."
+   },
+   {
+    "x": "many downtown businesses depend on travelers who stop while passing through Millbrook",
+    "r": "b",
+    "w": "Only Hector raises this point. Gail doesn’t address it."
+   },
+   {
+    "x": "Millbrook’s downtown needs more parking",
+    "r": "none",
+    "w": "Neither speaker discusses parking."
+   },
+   {
+    "x": "the bypass would cost more than its planners expect",
+    "r": "none",
+    "w": "Neither speaker discusses the bypass’s cost."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1204 @@
+[
+ {
+  "id": "a01",
+  "kind": "causal",
+  "sp": "Café owner",
+  "stim": "Café owner: Since we started playing classical music in the café each afternoon, average afternoon sales per customer have risen by 15 percent. Clearly, the classical music is encouraging customers to spend more.",
+  "wk": [
+   {
+    "sub": "alt",
+    "t": "At the same time the café began playing classical music, it added a line of pastries that cost more than anything it sold before.",
+    "w": "This offers another explanation for the higher spending per customer: pricier pastries, not the music, could account for the increase."
+   },
+   {
+    "sub": "alt",
+    "t": "When it began playing classical music in the afternoons, the café also raised its drink prices.",
+    "w": "Higher prices alone would raise spending per customer, so the music may have nothing to do with the increase."
+   }
+  ],
+  "st": [
+   {
+    "t": "On afternoons when the music system was broken and no music played, average sales per customer fell back to their earlier level.",
+    "w": "When the proposed cause was absent, the effect disappeared. That strongly suggests the music is responsible."
+   },
+   {
+    "t": "The café’s prices, menu, and staffing were the same before and after it began playing classical music.",
+    "w": "This rules out several obvious alternative explanations for the higher spending (changes in prices, menu, or staffing), leaving the music as the more likely cause."
+   }
+  ],
+  "na": {
+   "t": "The rise in average sales per customer is not entirely the result of changes to the café’s prices or menu.",
+   "w": "Negate it: if the entire rise came from price or menu changes, the music didn’t encourage extra spending, and the argument collapses. So the argument requires this."
+  },
+  "nax": {
+   "t": "Classical music is the only factor that influences how much customers spend.",
+   "w": "The argument needs the music to be a cause of the increase, not the only factor that affects spending."
+  },
+  "irr": [
+   {
+    "t": "The café pays a monthly fee for the streaming service that supplies its music.",
+    "w": "What the music costs the café doesn’t affect whether it changes customer spending."
+   },
+   {
+    "t": "The café is busier in the morning than in the afternoon.",
+    "w": "How busy the café is in the morning doesn’t bear on what explains higher afternoon spending per customer."
+   },
+   {
+    "t": "Several other cafés in the neighborhood play music in the afternoons.",
+    "w": "What other cafés do says nothing about why spending rose at this café."
+   },
+   {
+    "t": "The café has been at its current location for eight years.",
+    "w": "How long the café has been there doesn’t bear on the causal claim."
+   }
+  ],
+  "fl": {
+   "t": "overlooks the possibility that some other change at the café accounts for the increase in spending per customer",
+   "w": "The argument infers cause from timing alone. Another change, such as new menu items or higher prices, could explain the increase."
+  },
+  "flx": [
+   {
+    "t": "relies on a sample of customers who are unlikely to be representative of the café’s customers",
+    "w": "The figure covers the café’s afternoon customers in general, so no unrepresentative sample is involved.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "confuses a condition that is required for higher spending with one that guarantees it",
+    "w": "There’s no required-versus-guaranteed reasoning here. The problem is causal.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "presumes, without providing justification, that customers who spend more are more satisfied",
+    "w": "Satisfaction plays no role in the argument.",
+    "trap": "not-assumed"
+   },
+   {
+    "t": "draws a conclusion about all cafés from evidence about a single café",
+    "w": "The conclusion is only about this café.",
+    "trap": "wrong-flaw"
+   }
+  ],
+  "ev": {
+   "t": "whether anything else about the café, such as its prices or menu, changed when it began playing classical music",
+   "w": "If something else changed, that change could explain the increase and the argument weakens. If nothing else changed, the music looks more likely to be the cause."
+  },
+  "evx": [
+   {
+    "t": "whether the café’s owner personally enjoys classical music",
+    "w": "The owner’s taste doesn’t bear on whether the music changed customer spending."
+   },
+   {
+    "t": "how much the café pays for its music service",
+    "w": "Cost doesn’t affect whether the music caused the increase."
+   },
+   {
+    "t": "whether the café plans to play music in the mornings as well",
+    "w": "Future plans don’t help evaluate what caused the past increase."
+   },
+   {
+    "t": "whether other cafés in the city are open in the afternoon",
+    "w": "Other cafés’ hours say nothing about why spending rose at this café."
+   }
+  ]
+ },
+ {
+  "id": "a02",
+  "kind": "causal",
+  "sp": "Education researcher",
+  "stim": "Education researcher: Students who read for pleasure at least an hour a day have larger vocabularies than students who rarely read for pleasure. So reading for pleasure expands students’ vocabularies.",
+  "wk": [
+   {
+    "sub": "rev",
+    "t": "Students who already have large vocabularies find reading easier and are therefore more likely to read for pleasure.",
+    "w": "This suggests the causation may run the other way: a large vocabulary leads to reading for pleasure, rather than reading producing the vocabulary."
+   },
+   {
+    "sub": "alt",
+    "t": "Students who read for pleasure are much more likely than other students to grow up in homes where adults often discuss books and current events.",
+    "w": "This points to a third factor, a home full of conversation, that could produce both the reading habit and the larger vocabulary."
+   }
+  ],
+  "st": [
+   {
+    "t": "In a study, students who were randomly assigned to read for pleasure for an hour a day showed greater vocabulary growth over a year than similar students who were not assigned to read.",
+    "w": "Random assignment rules out preexisting differences between the groups, so the vocabulary gains can be credited to the reading itself."
+   },
+   {
+    "t": "Individual students’ vocabularies grew faster during the years when they read for pleasure than during the years when they did not.",
+    "w": "Within the same students, more reading went with faster vocabulary growth. That supports reading as a cause and rules out fixed differences between students."
+   }
+  ],
+  "na": {
+   "t": "The link between reading for pleasure and vocabulary size is not entirely explained by students with large vocabularies choosing to read more.",
+   "w": "Negate it: if the link were entirely explained by students with big vocabularies choosing to read, the evidence wouldn’t show that reading expands vocabulary. The argument requires this."
+  },
+  "nax": {
+   "t": "Reading for pleasure is the only way students can expand their vocabularies.",
+   "w": "The argument needs reading to be one way vocabularies grow, not the only way."
+  },
+  "irr": [
+   {
+    "t": "Many students prefer reading fiction to reading nonfiction.",
+    "w": "The kind of books students prefer doesn’t bear on whether reading expands vocabulary."
+   },
+   {
+    "t": "Vocabulary tests are given to students in several grades.",
+    "w": "Which grades take vocabulary tests doesn’t affect what explains the difference between the groups."
+   },
+   {
+    "t": "Some students read on electronic devices rather than in printed books.",
+    "w": "The format of the reading doesn’t bear on the causal claim."
+   },
+   {
+    "t": "Most school libraries are open before classes begin.",
+    "w": "Library hours don’t explain the difference in vocabulary between the two groups."
+   }
+  ],
+  "fl": {
+   "t": "overlooks the possibility that students with larger vocabularies are more inclined to read for pleasure",
+   "w": "The correlation could run in reverse: a big vocabulary may lead students to read, rather than reading producing the vocabulary."
+  },
+  "flx": [
+   {
+    "t": "draws a general conclusion from a sample that is too small to be reliable",
+    "w": "Nothing indicates the comparison rests on a tiny sample. The problem is the direction of causation.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "assumes that reading for pleasure is the only way to expand one’s vocabulary",
+    "w": "The argument needs reading to be a cause, not the only cause.",
+    "trap": "too-strong"
+   },
+   {
+    "t": "treats a condition that is sufficient for a large vocabulary as if it were necessary",
+    "w": "There’s no sufficient-versus-necessary reasoning here. The problem is causal.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "relies on the testimony of students who have a stake in the conclusion",
+    "w": "No testimony is involved. The evidence is a comparison of vocabularies.",
+    "trap": "wrong-flaw"
+   }
+  ],
+  "ev": {
+   "t": "whether students’ vocabularies tend to grow after they begin reading for pleasure or were already larger before they began",
+   "w": "If vocabularies grew after students started reading, reading looks like the cause. If they were already larger, the causation may run the other way."
+  },
+  "evx": [
+   {
+    "t": "whether students prefer to read in the morning or in the evening",
+    "w": "When students read doesn’t bear on whether reading causes vocabulary growth."
+   },
+   {
+    "t": "whether school libraries are open on weekends",
+    "w": "Library hours don’t help evaluate the causal claim."
+   },
+   {
+    "t": "whether the vocabulary tests are timed",
+    "w": "Test format applies to all students and doesn’t explain the difference between the groups."
+   },
+   {
+    "t": "what time of year the vocabulary tests are given",
+    "w": "Test timing applies to every student and doesn’t explain the difference."
+   }
+  ]
+ },
+ {
+  "id": "a03",
+  "kind": "causal",
+  "sp": "City planner",
+  "stim": "City planner: Neighborhoods in Fairview that have more street trees report fewer heat-related emergency calls in summer than neighborhoods with fewer trees. Planting more street trees, therefore, would reduce heat-related emergency calls.",
+  "wk": [
+   {
+    "sub": "alt",
+    "t": "Neighborhoods in Fairview with more street trees also have much higher rates of air-conditioning use.",
+    "w": "Air conditioning could explain the lower number of heat-related calls, so the trees may not be responsible."
+   },
+   {
+    "sub": "alt",
+    "t": "The neighborhoods with fewer trees have a much larger share of elderly residents, who are especially vulnerable to heat.",
+    "w": "A more vulnerable population could account for the extra calls, apart from the trees."
+   }
+  ],
+  "st": [
+   {
+    "t": "Among neighborhoods with similar air-conditioning use and similar shares of elderly residents, those with more street trees still had fewer heat-related calls.",
+    "w": "With the obvious alternatives held equal, the trees remain linked to fewer calls, which supports a causal role."
+   },
+   {
+    "t": "In neighborhoods where Fairview planted many new trees five years ago, heat-related calls declined afterward, while calls in similar neighborhoods without new trees did not.",
+    "w": "Adding the proposed cause was followed by the effect, compared with similar neighborhoods that didn’t change. That supports the causal claim."
+   }
+  ],
+  "na": {
+   "t": "The difference in heat-related calls is not entirely due to differences between the neighborhoods’ residents, such as their age or access to air conditioning.",
+   "w": "Negate it: if differences between the neighborhoods’ residents explained the entire gap, the comparison would give no reason to think planting trees would reduce calls, and the argument fails."
+  },
+  "nax": {
+   "t": "Street trees are the most effective way to reduce heat-related emergencies.",
+   "w": "The planner claims that trees would reduce calls, not that they’re the most effective option."
+  },
+  "irr": [
+   {
+    "t": "Fairview’s summers have grown slightly hotter over the past decade.",
+    "w": "A citywide trend affects every neighborhood and doesn’t explain the difference between them."
+   },
+   {
+    "t": "Street trees in Fairview are pruned every three years.",
+    "w": "Pruning schedules don’t bear on whether trees reduce heat-related calls."
+   },
+   {
+    "t": "Planting a street tree costs the city about $400.",
+    "w": "Cost doesn’t affect whether trees reduce calls."
+   },
+   {
+    "t": "Some residents complain that street trees drop leaves on their cars.",
+    "w": "Complaints about leaves don’t bear on the causal claim."
+   }
+  ],
+  "fl": {
+   "t": "overlooks the possibility that the neighborhoods with more trees differ from the others in some other way that affects heat-related emergencies",
+   "w": "Tree-rich neighborhoods might, for example, have more air conditioning or younger residents. The argument treats a correlation as proof that trees are the cause."
+  },
+  "flx": [
+   {
+    "t": "relies on emergency-call data that may be inaccurate",
+    "w": "Even perfectly accurate call data would show only a correlation. The flaw is the causal leap, not the data’s accuracy.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "concludes that planting trees is the only way to reduce heat-related emergencies",
+    "w": "The planner claims only that more trees would reduce calls.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "assumes that what is true of Fairview as a whole is true of each of its neighborhoods",
+    "w": "The argument compares neighborhoods. It never reasons from the city to its parts.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "confuses the number of emergency calls with the cost of responding to them",
+    "w": "Costs never come up.",
+    "trap": "out-of-scope"
+   }
+  ],
+  "ev": {
+   "t": "whether the neighborhoods with more trees differ from those with fewer trees in residents’ access to air conditioning",
+   "w": "If tree-rich neighborhoods have more access to air conditioning, that could explain the difference and the argument weakens. If they don’t, the trees look more likely to matter."
+  },
+  "evx": [
+   {
+    "t": "how many trees Fairview plans to plant next year",
+    "w": "Future planting plans don’t help assess whether trees reduce calls."
+   },
+   {
+    "t": "whether residents prefer oak trees or maple trees",
+    "w": "Tree preferences don’t bear on the causal claim."
+   },
+   {
+    "t": "how much Fairview spends on its emergency call center",
+    "w": "Spending on the call center doesn’t explain the difference in calls between neighborhoods."
+   },
+   {
+    "t": "whether other cities keep records of heat-related calls",
+    "w": "Other cities’ record keeping doesn’t help evaluate this comparison."
+   }
+  ]
+ },
+ {
+  "id": "a04",
+  "kind": "causal",
+  "sp": "Gym manager",
+  "stim": "Gym manager: After we installed new music speakers in the weight room, the average length of members’ weight-room workouts increased by ten minutes. The new speakers must be motivating members to work out longer.",
+  "wk": [
+   {
+    "sub": "alt",
+    "t": "When it installed the new speakers, the gym also replaced its old weight machines with new equipment that many members were eager to try.",
+    "w": "New equipment could explain the longer workouts, apart from the speakers."
+   },
+   {
+    "sub": "alt",
+    "t": "The higher average was measured in January, when many members start the year resolving to exercise more, while the earlier average came from November.",
+    "w": "Seasonal enthusiasm in January could explain longer workouts regardless of the speakers."
+   }
+  ],
+  "st": [
+   {
+    "t": "In the gym’s cardio room, which did not get new speakers, average workout length did not change during the same period.",
+    "w": "A comparable area without the new speakers showed no increase, which makes the speakers a more likely cause."
+   },
+   {
+    "t": "On days when the new speakers were turned off for repairs, average workout length in the weight room returned to its earlier level.",
+    "w": "When the proposed cause was removed, the effect disappeared."
+   }
+  ],
+  "na": {
+   "t": "The longer workouts are not entirely the result of other changes made at the gym around the same time.",
+   "w": "Negate it: if other changes explained the entire increase, the speakers would account for none of it, and the argument collapses."
+  },
+  "nax": {
+   "t": "Members would not have worked out any longer without the new speakers.",
+   "w": "The argument needs the speakers to have contributed to the increase, not to be the only reason workouts got longer."
+  },
+  "irr": [
+   {
+    "t": "The new speakers cost more than the old ones.",
+    "w": "Cost doesn’t bear on whether the speakers affect workout length."
+   },
+   {
+    "t": "The gym’s membership fees have not changed in three years.",
+    "w": "Fees don’t bear on how long members work out."
+   },
+   {
+    "t": "The weight room is the gym’s most popular area.",
+    "w": "Popularity doesn’t explain why workouts got longer."
+   },
+   {
+    "t": "The gym’s staff members are certified personal trainers.",
+    "w": "Staff certification doesn’t explain a change in workout length."
+   }
+  ],
+  "fl": {
+   "t": "overlooks the possibility that something else that changed at the gym is responsible for the longer workouts",
+   "w": "The argument relies on timing alone. New equipment or another change at the gym could explain the increase."
+  },
+  "flx": [
+   {
+    "t": "draws a conclusion about all gyms from evidence about a single gym",
+    "w": "The conclusion is only about this gym.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "confuses the length of a workout with its intensity",
+    "w": "The argument is only about length, so nothing is confused.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "treats a condition that is necessary for longer workouts as if it were sufficient",
+    "w": "There’s no necessary-versus-sufficient reasoning here. The problem is causal.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "assumes that the speakers will keep working indefinitely",
+    "w": "The argument makes no prediction about the future.",
+    "trap": "not-assumed"
+   }
+  ],
+  "ev": {
+   "t": "whether workout length also increased during the same period in parts of the gym that did not get new speakers",
+   "w": "If it rose there too, something other than the speakers is likely responsible. If it didn’t, the speakers look more likely to be the cause."
+  },
+  "evx": [
+   {
+    "t": "how much the new speakers cost",
+    "w": "Cost doesn’t affect the causal question."
+   },
+   {
+    "t": "which brand of speakers the gym bought",
+    "w": "The brand doesn’t bear on whether the speakers affected workouts."
+   },
+   {
+    "t": "whether members would like the gym to add a sauna",
+    "w": "Members’ wish lists don’t help evaluate the causal claim."
+   },
+   {
+    "t": "how many members the gym had five years ago",
+    "w": "Past membership doesn’t explain the recent change in workout length."
+   }
+  ]
+ },
+ {
+  "id": "a05",
+  "kind": "causal",
+  "sp": "Economist",
+  "stim": "Economist: Cities with more public libraries per resident have higher average incomes. Building more libraries would therefore raise a city’s average income.",
+  "wk": [
+   {
+    "sub": "rev",
+    "t": "Cities with higher average incomes collect more tax revenue, which lets them build more libraries.",
+    "w": "This suggests the causation may run the other way: wealth leads to libraries, rather than libraries producing wealth."
+   },
+   {
+    "sub": "alt",
+    "t": "Cities with many libraries also tend to have large universities, which attract high-paying employers.",
+    "w": "Universities, which attract high-paying employers, could explain the higher incomes in library-rich cities, apart from the libraries."
+   }
+  ],
+  "st": [
+   {
+    "t": "Cities that built several new libraries saw their average incomes rise faster over the following decade than similar cities that built none.",
+    "w": "Adding libraries was followed by faster income growth compared with similar cities, which supports a causal effect."
+   },
+   {
+    "t": "Among cities with similar tax revenue and similar universities, those with more libraries still had higher average incomes.",
+    "w": "Holding the obvious alternatives equal, libraries remain linked to higher incomes."
+   }
+  ],
+  "na": {
+   "t": "The link between libraries and income is not entirely explained by wealthier cities being able to afford more libraries.",
+   "w": "Negate it: if wealthier cities’ ability to afford libraries fully explained the link, the correlation would give no reason to think building libraries would raise incomes, and the argument fails."
+  },
+  "nax": {
+   "t": "Libraries are the most important factor in determining a city’s average income.",
+   "w": "The argument needs libraries to raise income somewhat, not to be the most important factor."
+  },
+  "irr": [
+   {
+    "t": "Library use is highest on weekday evenings.",
+    "w": "When libraries are busiest doesn’t bear on whether they raise incomes."
+   },
+   {
+    "t": "Library buildings in older cities are often historic landmarks.",
+    "w": "Architecture doesn’t bear on the causal claim."
+   },
+   {
+    "t": "Average incomes vary widely between neighborhoods within the same city.",
+    "w": "Variation within cities doesn’t explain the difference between cities."
+   },
+   {
+    "t": "Library cards are free in most cities.",
+    "w": "The cost of a library card doesn’t bear on whether libraries raise incomes."
+   }
+  ],
+  "fl": {
+   "t": "fails to consider that higher incomes might be what allows a city to build more libraries",
+   "w": "The correlation could run the other way: wealthy cities can afford more libraries."
+  },
+  "flx": [
+   {
+    "t": "relies on a sample of cities that is too small to support any conclusion",
+    "w": "Nothing indicates a small sample. The problem is the direction of causation.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "confuses a city’s average income with the income of every resident",
+    "w": "The argument talks about average income throughout. It never draws a conclusion about every resident.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "takes for granted that libraries are used mostly by low-income residents",
+    "w": "The argument doesn’t depend on who uses libraries.",
+    "trap": "not-assumed"
+   },
+   {
+    "t": "assumes that what is true of a city is true of the state it is in",
+    "w": "The argument never reasons about states.",
+    "trap": "wrong-flaw"
+   }
+  ],
+  "ev": {
+   "t": "whether cities typically gained their libraries before or after their incomes rose",
+   "w": "If libraries came first and incomes rose afterward, a causal effect is more plausible. If incomes rose first, wealth may explain the libraries."
+  },
+  "evx": [
+   {
+    "t": "whether library cards are free",
+    "w": "Card fees don’t help evaluate the causal claim."
+   },
+   {
+    "t": "whether libraries are open on Sundays",
+    "w": "Library hours don’t bear on whether libraries raise incomes."
+   },
+   {
+    "t": "how many librarians have graduate degrees",
+    "w": "Staff credentials don’t settle the causal question."
+   },
+   {
+    "t": "whether library buildings are historic landmarks",
+    "w": "Architecture doesn’t bear on the causal claim."
+   }
+  ]
+ },
+ {
+  "id": "a06",
+  "kind": "causal",
+  "sp": "School principal",
+  "stim": "School principal: Since our school started serving lunch twenty minutes later, the number of students sent to the nurse’s office in the afternoon has dropped by a third. The later lunch has clearly reduced afternoon illness.",
+  "wk": [
+   {
+    "sub": "alt",
+    "t": "This year the school also hired an aide who now handles minor complaints that used to be sent to the nurse.",
+    "w": "Many students who would have gone to the nurse now see the aide, so nurse visits could drop with no change in illness."
+   },
+   {
+    "sub": "alt",
+    "t": "The later lunch began in the fall, and the comparison was with the previous winter, when colds are far more common.",
+    "w": "Seasonal differences could explain fewer nurse visits regardless of lunch timing."
+   }
+  ],
+  "st": [
+   {
+    "t": "At a nearby school with a similar student body that kept its lunch time unchanged, afternoon nurse visits did not decline over the same period.",
+    "w": "A comparable school without the change saw no decline, which makes the later lunch a more likely cause."
+   },
+   {
+    "t": "On the few days this year when lunch was served at the old time, afternoon nurse visits rose to their previous level.",
+    "w": "When the proposed cause was removed, the effect disappeared: visits rose back to their old level. That supports the causal claim."
+   }
+  ],
+  "na": {
+   "t": "The drop in nurse visits is not entirely the result of students with minor complaints being handled somewhere other than the nurse’s office.",
+   "w": "Negate it: if the whole drop came from complaints being redirected, there’s no evidence that illness fell, and the argument collapses."
+  },
+  "nax": {
+   "t": "Lunch timing is the main cause of afternoon illness among students.",
+   "w": "The argument needs the later lunch to have reduced illness, not to be the main cause of it."
+  },
+  "irr": [
+   {
+    "t": "The school’s nurse has worked there for over ten years.",
+    "w": "The nurse’s experience doesn’t explain a change in the number of visits."
+   },
+   {
+    "t": "Some parents asked the school to keep the later lunch time.",
+    "w": "Parents’ preferences don’t show whether lunch timing affects illness."
+   },
+   {
+    "t": "The school library is open during lunch.",
+    "w": "Library hours don’t bear on the causal claim."
+   },
+   {
+    "t": "The school’s sports teams practice after school.",
+    "w": "After-school practices don’t explain a change in afternoon nurse visits."
+   }
+  ],
+  "fl": {
+   "t": "overlooks the possibility that something other than the later lunch explains why fewer students visited the nurse",
+   "w": "The argument relies on timing alone. A new aide handling complaints, or a milder season, could explain the drop."
+  },
+  "flx": [
+   {
+    "t": "assumes that every student eats lunch at school",
+    "w": "The argument doesn’t need every student to eat school lunch. It’s about overall afternoon nurse visits.",
+    "trap": "not-assumed"
+   },
+   {
+    "t": "draws a conclusion about every school from evidence about one school",
+    "w": "The conclusion is only about this school.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "confuses a sufficient condition for illness with a necessary one",
+    "w": "There’s no sufficient-versus-necessary reasoning here. The problem is causal.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "rejects a view because of the motives of the people who hold it",
+    "w": "The principal doesn’t reject anyone’s view or discuss motives.",
+    "trap": "wrong-flaw"
+   }
+  ],
+  "ev": {
+   "t": "whether the drop in nurse visits coincided with any change in how minor complaints are handled at the school",
+   "w": "If complaints are now handled elsewhere, the drop may not reflect less illness. If nothing changed, the later lunch looks more likely to be the cause."
+  },
+  "evx": [
+   {
+    "t": "whether students prefer the later lunch time",
+    "w": "Preferences don’t bear on whether lunch timing affects illness."
+   },
+   {
+    "t": "what the cafeteria serves on Fridays",
+    "w": "One day’s menu doesn’t help evaluate the causal claim."
+   },
+   {
+    "t": "whether teachers eat lunch with students",
+    "w": "Teachers’ lunch habits don’t bear on student illness."
+   },
+   {
+    "t": "how many students attend after-school programs",
+    "w": "After-school attendance doesn’t explain afternoon nurse visits during the school day."
+   }
+  ]
+ },
+ {
+  "id": "a07",
+  "kind": "causal",
+  "sp": "Marketing director",
+  "stim": "Marketing director: Customers who subscribe to our email newsletter spend twice as much in our online store each year as customers who do not subscribe. So the newsletter is driving customers to spend more.",
+  "wk": [
+   {
+    "sub": "rev",
+    "t": "Customers who already shop often in the store are much more likely than occasional shoppers to sign up for the newsletter.",
+    "w": "Heavy spending may lead customers to subscribe, rather than the newsletter causing the spending."
+   },
+   {
+    "sub": "alt",
+    "t": "Subscribers are far more likely than nonsubscribers to belong to the store’s loyalty program, which gives members free shipping on every order.",
+    "w": "Free shipping through the loyalty program, which subscribers are far more likely to have, could explain the higher spending apart from the newsletter."
+   }
+  ],
+  "st": [
+   {
+    "t": "Customers who were randomly selected to receive the newsletter spent more over the next year than similar customers who were not selected.",
+    "w": "Random assignment rules out preexisting differences, so the extra spending can be credited to the newsletter."
+   },
+   {
+    "t": "Individual customers spent more after they subscribed than they had before subscribing.",
+    "w": "The same customers spent more after subscribing, which supports the newsletter as a cause and rules out fixed differences between customers."
+   }
+  ],
+  "na": {
+   "t": "The difference in spending is not entirely due to frequent shoppers being more likely to subscribe.",
+   "w": "Negate it: if the whole difference reflected who chooses to subscribe, the newsletter isn’t driving spending, and the argument collapses."
+  },
+  "nax": {
+   "t": "Every customer who does not subscribe would spend more after subscribing.",
+   "w": "The argument is about why subscribers spend more. It doesn’t need every non-subscriber to respond the same way."
+  },
+  "irr": [
+   {
+    "t": "The newsletter is sent every Tuesday.",
+    "w": "When the newsletter goes out doesn’t bear on whether it drives spending."
+   },
+   {
+    "t": "The store also sells gift cards.",
+    "w": "Gift cards don’t bear on the causal claim."
+   },
+   {
+    "t": "Most of the store’s customers live in large cities.",
+    "w": "Where customers live doesn’t explain the difference between subscribers and non-subscribers."
+   },
+   {
+    "t": "The store redesigned its website last year.",
+    "w": "A redesign affects all customers and doesn’t explain the difference between the groups."
+   }
+  ],
+  "fl": {
+   "t": "fails to consider that customers who already spend a lot may be more likely to subscribe",
+   "w": "The causation could run in reverse: big spenders sign up, rather than the newsletter making people spend."
+  },
+  "flx": [
+   {
+    "t": "assumes that customers read every newsletter they receive",
+    "w": "The argument doesn’t depend on customers reading every issue.",
+    "trap": "not-assumed"
+   },
+   {
+    "t": "draws a conclusion about all online stores from one store’s data",
+    "w": "The conclusion is only about this store.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "confuses the number of customers with the amount they spend",
+    "w": "The comparison is about spending per customer throughout, so nothing is confused.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "takes a condition that is necessary for spending to be sufficient for it",
+    "w": "There’s no conditional reasoning here. The issue is causal.",
+    "trap": "wrong-flaw"
+   }
+  ],
+  "ev": {
+   "t": "whether customers’ spending tends to rise after they subscribe or was already high before they subscribed",
+   "w": "Rising spending after subscribing supports the newsletter as a cause. High spending beforehand suggests the causation runs the other way."
+  },
+  "evx": [
+   {
+    "t": "whether the newsletter includes photos",
+    "w": "The newsletter’s design doesn’t settle the causal question."
+   },
+   {
+    "t": "how many employees write the newsletter",
+    "w": "Staffing doesn’t bear on whether the newsletter drives spending."
+   },
+   {
+    "t": "whether competitors also send newsletters",
+    "w": "Competitors’ practices don’t explain this store’s spending gap."
+   },
+   {
+    "t": "what day of the week customers shop most",
+    "w": "Shopping days don’t explain the difference between subscribers and non-subscribers."
+   }
+  ]
+ },
+ {
+  "id": "a08",
+  "kind": "causal",
+  "sp": "Mayor",
+  "stim": "Mayor: Two years ago, Brookdale hired twenty additional police officers. Since then, the number of burglaries in Brookdale has fallen by 30 percent. Hiring the officers clearly reduced burglaries.",
+  "wk": [
+   {
+    "sub": "alt",
+    "t": "Over the same two years, burglaries fell by a similar percentage in neighboring towns that did not add any officers.",
+    "w": "If burglaries fell just as much without new officers, a regional trend, not the hiring, likely explains Brookdale’s drop."
+   },
+   {
+    "sub": "alt",
+    "t": "When it hired the officers, Brookdale also began giving free door locks and alarms to homeowners.",
+    "w": "The lock-and-alarm program could explain the drop in burglaries, apart from the new officers."
+   }
+  ],
+  "st": [
+   {
+    "t": "Neighboring towns that did not hire additional officers saw no decline in burglaries over the same period.",
+    "w": "Nearby towns without new officers saw no decline, so a regional trend doesn’t explain Brookdale’s drop, which makes the hiring a more likely cause."
+   },
+   {
+    "t": "The drop in burglaries was concentrated in the neighborhoods where the new officers were assigned to patrol.",
+    "w": "The effect showed up where the cause was applied, which supports a causal link."
+   }
+  ],
+  "na": {
+   "t": "The decline in burglaries is not entirely the result of changes other than the hiring of the new officers.",
+   "w": "Negate it: if other changes caused the whole decline, the hiring didn’t reduce burglaries, and the argument collapses."
+  },
+  "nax": {
+   "t": "Without the additional officers, burglaries in Brookdale would have increased.",
+   "w": "The argument needs the officers to have contributed to the drop, not that burglaries would otherwise have risen."
+  },
+  "irr": [
+   {
+    "t": "Most burglaries in Brookdale happen during the day.",
+    "w": "When burglaries happen doesn’t explain why their number fell."
+   },
+   {
+    "t": "The new officers were trained at the state police academy.",
+    "w": "Where the officers trained doesn’t bear on whether hiring them reduced burglaries."
+   },
+   {
+    "t": "Some residents would like the police to focus more on traffic enforcement.",
+    "w": "Residents’ preferences don’t bear on the causal claim."
+   },
+   {
+    "t": "Burglaries are less common than car thefts in Brookdale.",
+    "w": "The relative frequency of different crimes doesn’t explain the decline."
+   }
+  ],
+  "fl": {
+   "t": "overlooks the possibility that burglaries declined for reasons unrelated to the new officers",
+   "w": "The argument infers cause from timing alone. A regional trend or another program could explain the decline."
+  },
+  "flx": [
+   {
+    "t": "draws a conclusion about all types of crime from information about burglaries",
+    "w": "The conclusion is only about burglaries.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "assumes that the new officers were well trained",
+    "w": "The argument doesn’t depend on the officers’ training.",
+    "trap": "not-assumed"
+   },
+   {
+    "t": "confuses a percentage decrease with a decrease in the number of burglaries",
+    "w": "A 30 percent drop in burglaries is a drop in their number, so nothing is confused.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "treats a condition that is merely necessary for safety as if it were sufficient",
+    "w": "There’s no conditional reasoning here. The problem is causal.",
+    "trap": "wrong-flaw"
+   }
+  ],
+  "ev": {
+   "t": "whether burglaries declined over the same period in similar towns that did not hire additional officers",
+   "w": "If they did, something other than the hiring probably explains the drop. If they didn’t, the hiring looks more likely to be the cause."
+  },
+  "evx": [
+   {
+    "t": "how much the new officers are paid",
+    "w": "Pay doesn’t bear on whether the hiring reduced burglaries."
+   },
+   {
+    "t": "whether the new officers live in Brookdale",
+    "w": "Where the officers live doesn’t settle the causal question."
+   },
+   {
+    "t": "how many burglaries are solved each year",
+    "w": "The share of burglaries solved doesn’t explain why fewer burglaries happen."
+   },
+   {
+    "t": "whether residents feel safer than they did two years ago",
+    "w": "Residents’ feelings don’t show what caused the drop in burglaries."
+   }
+  ]
+ },
+ {
+  "id": "a09",
+  "kind": "sample",
+  "sp": "Restaurant critic",
+  "stim": "Restaurant critic: I asked forty diners who were eating at Luca’s on a Saturday night what they thought of the food, and thirty-six said it was excellent. So most people who have eaten at Luca’s think its food is excellent.",
+  "wk": [
+   {
+    "sub": "bias",
+    "t": "Many of the diners at Luca’s on Saturday nights are regulars who keep coming back because they love the food.",
+    "w": "Regulars are especially likely to praise the food, so the sample probably overstates how much diners in general like it."
+   },
+   {
+    "sub": "bias",
+    "t": "Diners who disliked their meals at Luca’s rarely come back, so few of them would be there on any given night.",
+    "w": "The sample leaves out unhappy past diners, who are part of the group the conclusion is about."
+   }
+  ],
+  "st": [
+   {
+    "t": "A survey of a random sample of people who had eaten at Luca’s at least once found that about nine in ten think the food is excellent.",
+    "w": "A random sample of everyone who has eaten there represents the group in the conclusion, so it backs up the critic’s figure."
+   },
+   {
+    "t": "The Saturday diners the critic spoke with were mostly first-time visitors rather than regulars.",
+    "w": "First-timers are less likely to be biased in the restaurant’s favor, which makes the sample more representative."
+   }
+  ],
+  "na": {
+   "t": "The diners the critic asked were not much more likely to think the food is excellent than people who have eaten at Luca’s in general.",
+   "w": "Negate it: if the diners asked were much more favorable than diners overall, their answers can’t show what most diners think, and the argument collapses."
+  },
+  "nax": {
+   "t": "Every diner the critic asked answered honestly.",
+   "w": "With 36 of 40 diners calling the food excellent, a few dishonest answers wouldn’t change the result, so the argument doesn’t need every single diner to have answered honestly."
+  },
+  "irr": [
+   {
+    "t": "Luca’s has been open for six years.",
+    "w": "How long the restaurant has been open doesn’t bear on whether the sample is representative."
+   },
+   {
+    "t": "The critic has reviewed restaurants for many years.",
+    "w": "The critic’s experience doesn’t affect whether forty Saturday diners represent all of Luca’s diners."
+   },
+   {
+    "t": "Luca’s serves mostly Italian dishes.",
+    "w": "The type of food doesn’t bear on the sampling problem."
+   },
+   {
+    "t": "The restaurant’s dining room seats about sixty people.",
+    "w": "The size of the dining room doesn’t bear on whether the sample is representative."
+   }
+  ],
+  "fl": {
+   "t": "draws a conclusion about everyone who has eaten at Luca’s from a group that may be especially likely to enjoy its food",
+   "w": "People dining there on a Saturday night may include many who chose to come back because they like the food, so they may not represent everyone who has eaten there."
+  },
+  "flx": [
+   {
+    "t": "relies on a sample that is too small to support any conclusion",
+    "w": "Forty responses could be enough if they were representative. The bigger problem is who was asked, not how many.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "confuses the quality of the food with the quality of the service",
+    "w": "The critic asked about the food, and the conclusion is about the food.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "attacks the reputation of the restaurant’s competitors",
+    "w": "No competitors are mentioned.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "takes for granted that the food at Luca’s is better than at other restaurants",
+    "w": "The conclusion doesn’t compare Luca’s with other restaurants.",
+    "trap": "not-assumed"
+   }
+  ],
+  "ev": {
+   "t": "whether the diners at Luca’s on a Saturday night differ from the restaurant’s customers overall in how much they like its food",
+   "w": "If they’re more enthusiastic than customers overall, the survey overstates the restaurant’s appeal. If they’re typical, the conclusion is better supported."
+  },
+  "evx": [
+   {
+    "t": "how much a meal at Luca’s costs",
+    "w": "Price doesn’t bear on whether the sample is representative."
+   },
+   {
+    "t": "whether Luca’s takes reservations",
+    "w": "Reservation policy doesn’t help evaluate the sample."
+   },
+   {
+    "t": "how long the critic has lived in town",
+    "w": "The critic’s history doesn’t affect whether the sample represents Luca’s diners."
+   },
+   {
+    "t": "whether Luca’s plans to open a second location",
+    "w": "Future plans don’t bear on the argument."
+   }
+  ]
+ },
+ {
+  "id": "a10",
+  "kind": "sample",
+  "sp": "Mayor",
+  "stim": "Mayor: When we posted a poll on the city’s website asking whether the city should build a new skate park, 72 percent of the people who responded said yes. So most city residents want a new skate park.",
+  "wk": [
+   {
+    "sub": "bias",
+    "t": "The poll was promoted mainly on social media pages for local skateboarders.",
+    "w": "Skateboarders are especially likely to want a skate park, so the respondents probably overrepresent supporters."
+   },
+   {
+    "sub": "bias",
+    "t": "People could respond to the poll as many times as they wanted, and some supporters responded dozens of times.",
+    "w": "Repeat votes mean the 72 percent figure may not even reflect the respondents’ views, let alone those of residents in general."
+   }
+  ],
+  "st": [
+   {
+    "t": "A telephone survey of randomly selected city residents found that about 70 percent support building a new skate park.",
+    "w": "A random sample of residents independently confirms the result for the group in the conclusion."
+   },
+   {
+    "t": "The poll allowed only one response per household and was advertised to every neighborhood through the city’s water bills.",
+    "w": "This makes the respondents more likely to represent residents in general."
+   }
+  ],
+  "na": {
+   "t": "The people who responded to the poll were not much more likely to favor a new skate park than city residents in general.",
+   "w": "Negate it: if respondents were far more favorable than residents in general, their answers can’t show what most residents want, and the argument collapses."
+  },
+  "nax": {
+   "t": "Every city resident saw the poll on the city’s website.",
+   "w": "The argument needs the respondents to be representative, not that every resident saw the poll."
+  },
+  "irr": [
+   {
+    "t": "The proposed skate park would be built on land the city already owns.",
+    "w": "Where the park would go doesn’t bear on whether the poll represents residents."
+   },
+   {
+    "t": "The city’s website was redesigned last year.",
+    "w": "The website’s design doesn’t bear on the sampling problem."
+   },
+   {
+    "t": "Building the skate park would take about eight months.",
+    "w": "Construction time doesn’t bear on what residents want."
+   },
+   {
+    "t": "The city council will vote on the skate park in the spring.",
+    "w": "The timing of the vote doesn’t bear on whether the poll is representative."
+   }
+  ],
+  "fl": {
+   "t": "draws a conclusion about all city residents from people who chose to respond to an online poll, who may not be representative of residents in general",
+   "w": "People who choose to answer an online poll about a skate park may differ from residents in general, so the result can’t safely be generalized to all residents."
+  },
+  "flx": [
+   {
+    "t": "assumes that residents who support a skate park would use it",
+    "w": "The conclusion is about what residents want, not whether they’d use the park.",
+    "trap": "not-assumed"
+   },
+   {
+    "t": "confuses the cost of the skate park with its benefits",
+    "w": "Cost isn’t discussed.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "treats the city council’s approval as necessary for building the park",
+    "w": "The council isn’t discussed, and there’s no conditional reasoning.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "relies on the mayor’s personal preference for skate parks",
+    "w": "The argument relies on poll results, not on the mayor’s preference.",
+    "trap": "wrong-flaw"
+   }
+  ],
+  "ev": {
+   "t": "whether the people who responded to the poll are representative of the city’s residents",
+   "w": "If they are, the poll supports the conclusion. If they skew toward skaters or other supporters, it doesn’t."
+  },
+  "evx": [
+   {
+    "t": "how much the skate park would cost",
+    "w": "Cost doesn’t bear on whether the poll reflects residents’ views."
+   },
+   {
+    "t": "where the skate park would be built",
+    "w": "The location doesn’t help evaluate the poll."
+   },
+   {
+    "t": "whether the city has other parks",
+    "w": "Other parks don’t bear on whether the poll is representative."
+   },
+   {
+    "t": "whether the mayor skateboards",
+    "w": "The mayor’s hobbies don’t bear on the argument."
+   }
+  ]
+ },
+ {
+  "id": "a11",
+  "kind": "plan",
+  "sp": "Transit director",
+  "stim": "Transit director: Ridership on our city buses has fallen because many riders find the buses too slow. To win riders back, we will add express routes that skip most stops. Since express buses will cut travel times sharply, ridership will rise.",
+  "wk": [
+   {
+    "sub": "plan",
+    "t": "Most current and former riders take the bus for short trips between stops that the express routes would skip.",
+    "w": "If the express routes skip the stops most riders need, faster buses won’t serve them, so ridership may not rise."
+   },
+   {
+    "sub": "plan",
+    "t": "To run the express routes, the city will have to cut the number of regular buses, making waits for regular service much longer.",
+    "w": "Longer waits on regular routes could drive away more riders than the express routes attract."
+   }
+  ],
+  "st": [
+   {
+    "t": "In a survey, most former riders said they would return if travel times on their usual trips were cut sharply, and most of those trips begin and end at stops the express buses will serve.",
+    "w": "This ties the plan to what former riders actually need, which supports the prediction that ridership will rise."
+   },
+   {
+    "t": "Cities that added express routes on their busiest corridors saw total bus ridership rise within a year.",
+    "w": "Evidence that similar plans worked elsewhere supports the prediction."
+   }
+  ],
+  "na": {
+   "t": "A significant number of potential riders make trips that the express routes would serve.",
+   "w": "Negate it: if almost no potential riders make trips that the express routes would serve, faster express buses won’t bring riders back, and the argument collapses."
+  },
+  "nax": {
+   "t": "Every former rider would return if the buses were faster.",
+   "w": "The plan needs enough riders to return for ridership to rise, not every former rider."
+  },
+  "irr": [
+   {
+    "t": "The city’s buses were painted a new color last year.",
+    "w": "Paint color doesn’t bear on whether the plan will raise ridership."
+   },
+   {
+    "t": "Some riders listen to music during their commute.",
+    "w": "Riders’ habits on board don’t bear on the plan."
+   },
+   {
+    "t": "Bus drivers in the city earn more than drivers in neighboring cities.",
+    "w": "Driver pay doesn’t bear on whether express routes will raise ridership."
+   },
+   {
+    "t": "The transit agency’s headquarters is downtown.",
+    "w": "The agency’s location doesn’t bear on the plan."
+   }
+  ],
+  "ev": {
+   "t": "whether most of the trips that former riders make begin and end at stops the express routes will serve",
+   "w": "If they do, the plan targets the right riders and the prediction gains support. If not, faster express buses may not win them back."
+  },
+  "evx": [
+   {
+    "t": "what color the express buses will be",
+    "w": "Color doesn’t bear on whether the plan will work."
+   },
+   {
+    "t": "how much bus drivers are paid",
+    "w": "Driver pay doesn’t help evaluate the plan."
+   },
+   {
+    "t": "whether the transit agency plans to move its headquarters",
+    "w": "The agency’s offices don’t bear on ridership."
+   },
+   {
+    "t": "how many buses the city owned ten years ago",
+    "w": "Past fleet size doesn’t help evaluate whether this plan will raise ridership."
+   }
+  ]
+ },
+ {
+  "id": "a12",
+  "kind": "numbers",
+  "sp": "Safety officer",
+  "stim": "Safety officer: Last year, our factory had 40 workplace injuries, down from 60 the year before. So working conditions at the factory have become safer.",
+  "wk": [
+   {
+    "sub": "rate",
+    "t": "Last year the factory’s workers put in only about half as many total hours as they did the year before.",
+    "w": "Forty injuries in half the hours is a higher injury rate than 60 injuries in the full number of hours, so conditions may have become less safe."
+   },
+   {
+    "sub": "measure",
+    "t": "Last year the factory began using workers from a staffing agency, and injuries to those workers are reported to the agency instead of the factory.",
+    "w": "Some injuries may no longer appear in the factory’s count, so the drop doesn’t show that conditions improved."
+   }
+  ],
+  "st": [
+   {
+    "t": "The total number of hours worked at the factory was about the same in both years.",
+    "w": "With the same amount of work, fewer injuries means a lower injury rate, which supports the claim that conditions are safer."
+   },
+   {
+    "t": "The factory’s rules for reporting injuries did not change between the two years.",
+    "w": "This rules out one alternative explanation: that the drop came from a change in the reporting rules rather than from fewer injuries."
+   }
+  ],
+  "na": {
+   "t": "The total number of hours worked at the factory did not fall by a third or more between the two years.",
+   "w": "Negate it: if hours worked fell by a third or more, 40 injuries would be the same or a higher injury rate than 60, and the claim that conditions are safer collapses."
+  },
+  "nax": {
+   "t": "The number of hours worked at the factory did not decrease at all.",
+   "w": "Even if hours fell somewhat, the injury rate could still have dropped. The argument only needs hours not to have fallen by a third or more."
+  },
+  "irr": [
+   {
+    "t": "The factory produces auto parts.",
+    "w": "What the factory makes doesn’t bear on whether the injury numbers show safer conditions."
+   },
+   {
+    "t": "The safety officer joined the company three years ago.",
+    "w": "The officer’s tenure doesn’t bear on the argument."
+   },
+   {
+    "t": "Injury reports at the factory are filed online.",
+    "w": "How reports are filed doesn’t bear on the comparison, as long as the method was the same both years."
+   },
+   {
+    "t": "The factory’s cafeteria was renovated last year.",
+    "w": "The cafeteria doesn’t bear on workplace safety."
+   }
+  ],
+  "fl": {
+   "t": "treats a drop in the number of injuries as evidence of a lower injury rate without considering how much work was done each year",
+   "w": "Safety depends on injuries relative to the amount of work. If the factory did much less work, fewer injuries could still mean a higher rate."
+  },
+  "flx": [
+   {
+    "t": "relies on injury reports that may have been exaggerated",
+    "w": "Even accurate counts wouldn’t settle the question. The problem is ignoring how much work was done.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "draws a conclusion about every factory from one factory",
+    "w": "The conclusion is only about this factory.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "confuses minor injuries with serious ones",
+    "w": "The argument doesn’t distinguish types of injuries, so nothing is confused.",
+    "trap": "wrong-flaw"
+   },
+   {
+    "t": "presumes that the safety officer’s methods caused the improvement",
+    "w": "The argument makes no claim about the officer’s methods.",
+    "trap": "not-assumed"
+   }
+  ],
+  "ev": {
+   "t": "how much the total number of hours worked at the factory changed between the two years",
+   "w": "If hours fell sharply, the lower count may hide a higher injury rate. If hours held steady, the drop supports the claim."
+  },
+  "evx": [
+   {
+    "t": "what the factory produces",
+    "w": "The product doesn’t bear on the injury comparison."
+   },
+   {
+    "t": "whether the cafeteria serves breakfast",
+    "w": "The cafeteria doesn’t bear on safety."
+   },
+   {
+    "t": "how long the safety officer has worked at the factory",
+    "w": "The officer’s tenure doesn’t help evaluate the numbers."
+   },
+   {
+    "t": "whether injury reports are filed online or on paper",
+    "w": "The filing method doesn’t matter if it was the same in both years."
+   }
+  ],
+  "tk": {
+   "fl": "A drop in a count can hide an unchanged or rising rate. Ask how much activity produced the count.",
+   "ev": "For counts, ask how much the amount of activity changed between the periods compared. A small drop in activity leaves the conclusion standing; a large one can reverse it."
+  }
+ }
+]
