@@ -1,11 +1,13 @@
 # App Store launch plan
 
-App name: **Sustained**. Store title idea: "Sustained: LSAT® Prep". Bundle ID: `com.loganrisch.sustained`.
+App Store name: **SustainedPrep: For the LSAT®** (28 of 30 characters). The label under the icon stays "Sustained" so it doesn't get cut off. Bundle ID: `com.loganrisch.sustained`.
+
+Keep "LSAT® Prep" out of every title: LSAT Prep® is its own LSAC registered trademark. LSAC's guidelines want the mark kept separate from the brand, the ® on it, the non-affiliation disclaimer in the store description, and LSAT® set smaller and in a different color than the brand in screenshots and ads.
 
 ## Steps only Logan can do
 
 1. **Join the Apple Developer Program as an individual.** It costs $99 a year and needs an Apple ID with two-factor authentication. Individual accounts are usually approved within a day, and the App Store lists your legal name as the seller. Switching to an organization later needs an LLC and a D-U-N-S number.
-2. **Have a lawyer check the name and the marketing copy.** LSAC's trademark guidelines say not to use LSAT in a product's main title, which is why the brand leads. BulletPrep is listed as "BulletPrep: LSAT®".
+2. **Have a trademark lawyer check the name and the marketing copy.** LSAC says any use of its marks with a non-LSAC product needs its permission, so following its guidelines lowers the risk but doesn't remove it.
 3. **In App Store Connect, accept the Paid Apps agreement and add tax and banking details.** Apple won't let you sell subscriptions until these are done.
 4. **Create an App Store Connect API key** (Users and Access → Integrations → App Store Connect API, with App Manager access). Keep the `.p8` file, the Key ID, and the Issuer ID. They let a cloud Mac build, sign, and upload the app, so you never need a Mac yourself.
 5. **Turn on "how everyone did today" for the Daily Climb.**
