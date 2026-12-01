@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Sustained</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -317,6 +317,9 @@ textarea{resize:vertical}
 .scene .tw{animation:tw 2.6s ease-in-out infinite alternate}@keyframes tw{to{opacity:.12}}
 .scene .puff{transform-box:fill-box;transform-origin:center;animation:puff 6s ease-out infinite}@keyframes puff{0%{transform:translate(0,0) scale(.5);opacity:0}25%{opacity:.75}100%{transform:translate(-16px,-36px) scale(1.7);opacity:0}}
 .scene .mistband{animation:mist 26s ease-in-out infinite alternate}@keyframes mist{to{transform:translateX(34px)}}
+.scene .flake{animation:fall 8s linear infinite}@keyframes fall{0%{transform:translate(0,-24px);opacity:0}12%{opacity:.95}88%{opacity:.95}100%{transform:translate(-10px,70px);opacity:0}}
+.scene .drop{animation:rain .75s linear infinite}@keyframes rain{from{transform:translate(2px,-12px)}to{transform:translate(-4px,12px)}}
+.scene .bolt{animation:flash 5.5s steps(1) infinite}@keyframes flash{0%,47%,53%,57%,100%{opacity:0}50%,55%{opacity:1}}
 .scene .next{animation:pulse 1.5s ease-in-out infinite}@keyframes pulse{50%{opacity:.3}}
 .scene .flag.won{transform-box:fill-box;transform-origin:left center;animation:wave .9s ease-in-out infinite alternate}@keyframes wave{to{transform:skewY(-9deg) scaleX(.9)}}
 @media (prefers-reduced-motion:reduce){.climber{transition:none}.scene *{animation:none!important}}
@@ -346,6 +349,10 @@ textarea{resize:vertical}
 .setrow{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px}.setrow .btn{width:auto;min-height:40px;padding:6px 14px;font-size:17px}
 .probar{display:grid;gap:2px;width:100%;text-align:left;margin:8px 0 4px;padding:12px 14px;border-radius:12px;border:2px solid var(--blue-d);background:var(--blue-soft);color:var(--ink);cursor:pointer}
 .probar b{font:700 19px var(--cond);color:var(--blue)}.probar span{font-size:14px;color:var(--muted)}
+.auth .linkbtn.skip{justify-self:center;font-size:16px}.csign{width:auto;margin-top:10px;padding:6px 16px;min-height:40px;font-size:17px}
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}button,.btn,.tile,.ch,.chip,.plan,#tabs,.topbar,.icon,.scene{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.setlegal{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin-top:2px}.setlegal a{color:var(--blue)}
+@media (max-height:740px){.topbar{margin-bottom:8px}.proj{margin:6px 0 10px;padding-top:10px!important;padding-bottom:10px!important}.pscore{font-size:46px}.hero{padding-top:12px;padding-bottom:14px}.htitle{font-size:23px;margin-top:6px}.htitle br{display:none}.hero .scene{margin:4px -18px 8px}}
 </style>
 </head>
 <body>
@@ -543,7 +550,10 @@ function chooseLR(n,o={}){const now=Date.now(),pool=(o.ids||Object.keys(Q)).filt
  Turned on when the build supplies supabaseUrl and supabaseKey (the public anon key; row-level security protects data).
  Sign in with Apple in the iOS app, or a 6-digit email code. Progress syncs to the account, and Daily Climb results
  post one row per account per day. */
-const AUTH_ON=!!(CFG.supabaseUrl&&CFG.supabaseKey),AUTH_REQUIRED=AUTH_ON&&CFG.requireAccount!==false,AK='sustained-auth';
+const AUTH_ON=!!(CFG.supabaseUrl&&CFG.supabaseKey),AUTH_REQUIRED=AUTH_ON&&CFG.requireAccount===true,AK='sustained-auth';
+const authSkipped=()=>{try{return localStorage.getItem('sustained-auth-skip')==='1';}catch(e){return false;}};
+function skipAuth(){try{localStorage.setItem('sustained-auth-skip','1');}catch(e){}go('home');}
+function openAuth(){closeModal();authStep={stage:'start',email:'',err:'',busy:false};go('auth');}
 const TERMS_URL=CFG.termsUrl||'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 const PRIVACY_URL=CFG.privacyUrl||(CFG.siteUrl?CFG.siteUrl.replace(/\/$/,'')+'/privacy.html':'');
 let auth=null;try{auth=JSON.parse(localStorage.getItem(AK)||'null');}catch(e){}
@@ -569,18 +579,20 @@ function scheduleSync(){if(!AUTH_ON||!auth)return;clearTimeout(syncT);syncT=setT
 async function pushProgress(){if(!AUTH_ON||!auth||syncing)return;syncing=true;
  try{await sb('/rest/v1/progress?on_conflict=user_id',{method:'POST',prefer:'resolution=merge-duplicates,return=minimal',body:{user_id:auth.user.id,state,updated_at:new Date().toISOString()}});}catch(e){}finally{syncing=false;}}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){clearTimeout(syncT);pushProgress();}});
-async function signOut(){try{await pushProgress();await sb('/auth/v1/logout',{method:'POST'});}catch(e){}setAuth(null);state=fresh();saveLocal();sess=null;closeModal();go(AUTH_REQUIRED?'auth':'home');}
-async function deleteAccount(){try{await sb('/rest/v1/rpc/delete_my_account',{method:'POST',body:{}});}catch(e){toast('Couldn’t delete the account. Check your connection and try again.');return;}
- setAuth(null);state=fresh();saveLocal();sess=null;closeModal();go(AUTH_REQUIRED?'auth':'home');toast('Your account and its saved progress were deleted.');}
+async function signOut(){try{await pushProgress();await sb('/auth/v1/logout',{method:'POST'});}catch(e){}setAuth(null);state=fresh();saveLocal();sess=null;closeModal();go('home');}
+async function deleteAccount(){try{try{await sb('/functions/v1/delete-account',{method:'POST',body:{}});}catch(e){await sb('/rest/v1/rpc/delete_my_account',{method:'POST',body:{}});}}catch(e){toast('Couldn’t delete the account. Check your connection and try again.');return;}
+ setAuth(null);state=fresh();saveLocal();sess=null;closeModal();go('home');toast('Your account and its saved progress were deleted.');}
 let authStep={stage:'start',email:'',err:'',busy:false};
 function renderAuth(){const S=sceneFor(dk());
  const body=authStep.stage==='start'?`${NATIVE&&Native?`<button class="btn apple" data-act="auth-apple"><svg class="alogo" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Sign in with Apple</button>`:''}<button class="btn alt" data-act="auth-email">Continue with email</button>`
   :authStep.stage==='email'?`<form id="authform" class="authform"><label>Email<input type="email" name="email" autocomplete="email" required value="${esc(authStep.email)}"></label><button class="btn" type="submit" ${authStep.busy?'disabled':''}>${authStep.busy?'Sending…':'Email me a code'}</button><button class="linkbtn" type="button" data-act="auth-back">Back</button></form>`
   :`<form id="authform" class="authform"><p class="authnote">Enter the 6-digit code we sent to <b>${esc(authStep.email)}</b>.</p><label>Code<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required></label><button class="btn" type="submit" ${authStep.busy?'disabled':''}>${authStep.busy?'Checking…':'Sign in'}</button><button class="linkbtn" type="button" data-act="auth-email">Use a different email</button></form>`;
- app.innerHTML=`<section class="auth hero" style="${sceneVars(S)}"><div class="authtop"><h1 class="brand">Sustained</h1><p class="tagline">LSAT prep that holds your attention.</p></div>${sceneSVG(S,0)}<div class="authbox">${body}${authStep.err?`<p class="autherr" role="alert">${esc(authStep.err)}</p>`:''}
-  <p class="fine">Your account saves your progress and puts your Daily Climb on today’s leaderboard. By continuing, you agree to the <a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?` and <a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}.</p></div></section>`;}
+ app.innerHTML=`<section class="auth hero" style="${sceneVars(S)}"><div class="authtop"><h1 class="brand">Sustained</h1><p class="tagline">LSAT prep that holds your attention.</p></div>${sceneSVG(S,0)}<div class="authbox">${body}${authStep.err?`<p class="autherr" role="alert">${esc(authStep.err)}</p>`:''}${!AUTH_REQUIRED&&authStep.stage==='start'?'<button class="linkbtn skip" data-act="auth-skip">Not now</button>':''}
+  <p class="fine">${AUTH_REQUIRED?'Your account saves your progress and puts your Daily Climb on today’s leaderboard.':'An account is optional. It saves your progress across devices and puts your Daily Climb on today’s leaderboard.'} By continuing, you agree to the <a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?` and <a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}.</p></div></section>`;}
 async function authApple(){try{const nonce=randHex(16),r=await Native.signInWithApple({nonce});
- const j=await sb('/auth/v1/token?grant_type=id_token',{method:'POST',token:false,body:{provider:'apple',id_token:r.identityToken,nonce}});await afterSignIn(sessionFrom(j));}
+ const j=await sb('/auth/v1/token?grant_type=id_token',{method:'POST',token:false,body:{provider:'apple',id_token:r.identityToken,nonce}});const sess=sessionFrom(j);
+ if(r.authorizationCode)fetch(CFG.supabaseUrl+'/functions/v1/apple-token',{method:'POST',headers:{apikey:CFG.supabaseKey,Authorization:'Bearer '+sess.access_token,'Content-Type':'application/json'},body:JSON.stringify({code:r.authorizationCode})}).catch(()=>{});
+ await afterSignIn(sess);}
  catch(e){if(!/cancel/i.test(String(e&&(e.code||e.message)))){authStep.err='Sign in with Apple didn’t work. Try again, or use email.';renderAuth();}}}
 async function authSubmit(f){const d=new FormData(f);authStep.err='';authStep.busy=true;renderAuth();
  try{if(authStep.stage==='email'){const email=String(d.get('email')||'').trim();authStep.email=email;await sb('/auth/v1/otp',{method:'POST',token:false,body:{email,create_user:true}});authStep.stage='code';}
@@ -612,8 +624,10 @@ function paintPlans(){const el=$('#plans');if(!el)return;if(!plans||!plans.lengt
  const mo=plans.find(p=>p.period&&p.period.unit==='month'),yr=plans.find(p=>p.period&&p.period.unit==='year'),save=mo&&yr?Math.round((1-yr.priceValue/(mo.priceValue*12))*100):0;
  if(!plans.some(p=>p.id===planPick))planPick=(yr||mo).id;
  el.innerHTML=[yr,mo].filter(Boolean).map(p=>{const y=p===yr,io=p.intro&&p.intro.eligible?p.intro:null,deal=io&&io.mode!=='freeTrial'?io:null,trial=io&&io.mode==='freeTrial'?io:null;
-  const sub=deal?`${deal.price} for your first ${deal.periods>1?deal.periods+' '+deal.unit+'s':deal.unit}, then ${p.price} a ${p.period.unit}`:y?`Just ${money(p.priceValue/12,p)} a month, billed yearly`:'Billed monthly';
-  return `<button class="plan${planPick===p.id?' on':''}" data-act="plan" data-id="${p.id}" aria-pressed="${planPick===p.id}">${y&&save>0?`<span class="badge">Save ${save}%</span>`:''}<b>${y?'Yearly':'Monthly'}</b><span class="pp">${deal?`<s>${p.price}</s> ${deal.price}`:p.price}<small> / ${p.period.unit}</small></span><small class="psub">${sub}</small>${trial?`<em>${trial.value}-${trial.unit} free trial</em>`:''}</button>`;}).join('');
+  const first=deal?`Launch offer: ${deal.price} for your first ${deal.periods>1?deal.periods+' '+deal.unit+'s':deal.unit}`:'';
+  const sub=y?`${money(p.priceValue/12,p)} a month, billed yearly`:'Billed monthly';
+  const name=p.title||`Sustained Pro ${y?'Yearly':'Monthly'}`;
+  return `<button class="plan${planPick===p.id?' on':''}" data-act="plan" data-id="${p.id}" aria-pressed="${planPick===p.id}">${y&&save>0?`<span class="badge">Save ${save}%</span>`:''}<b>${esc(name)}</b><span class="pp">${p.price}<small> / ${p.period.unit}</small></span><small class="psub">${sub}</small>${first?`<em>${first}, then ${p.price} a ${p.period.unit}</em>`:''}${trial?`<em>${trial.value}-${trial.unit} free trial, then ${p.price} a ${p.period.unit}</em>`:''}</button>`;}).join('');
  const b=$('#buybtn'),pick=plans.find(p=>p.id===planPick);if(b){b.disabled=false;b.textContent=pick&&pick.intro&&pick.intro.eligible&&pick.intro.mode==='freeTrial'?'Start free trial':'Continue';}}
 async function buy(){if(!PRO_ON){toast('Purchases work in the iPhone app.');return;}const b=$('#buybtn');if(b){b.disabled=true;b.textContent='Opening the App Store…';}
  try{const r=await Native.purchase({id:planPick});if(r.status==='purchased'){setPro(r.active);closeModal();confetti(160);toast('Welcome to Sustained Pro');render();return;}if(r.status==='pending')toast('Your purchase is waiting for approval.');}
@@ -621,9 +635,11 @@ async function buy(){if(!PRO_ON){toast('Purchases work in the iPhone app.');retu
 async function restorePurchases(){if(!PRO_ON){toast('Purchases work in the iPhone app.');return;}try{const r=await Native.restore();setPro(r.active);toast(isPro()?'Purchases restored':'No active subscription was found.');if(isPro()){closeModal();render();}}catch(e){toast('Couldn’t reach the App Store.');}}
 function accountBlock(){let h='';
  if(AUTH_ON&&auth)h+=`<div class="setrow"><span>Signed in${auth.user.email?` as <b>${esc(auth.user.email)}</b>`:' with Apple'}</span><button class="btn alt sm" data-act="sign-out">Sign out</button></div>`;
+ else if(AUTH_ON)h+=`<div class="setrow"><span>Save your progress and join the leaderboard</span><button class="btn sm" data-act="auth-open">Sign in</button></div>`;
  h+=PRO_ON?(isPro()?`<div class="setrow"><span><b>Sustained Pro</b> is active.</span><button class="btn alt sm" data-act="manage-sub">Manage</button></div>`:`<div class="setrow"><span>Free plan · ${freeLeft()} of ${FREE_DAILY} questions left today</span><button class="btn sm" data-act="see-plans">Go unlimited</button></div>`)+'<button class="linkbtn" data-act="restore">Restore purchases</button>'
   :`<div class="setrow"><span>Sustained Pro plans</span><button class="btn alt sm" data-act="see-plans">Preview</button></div>`;
  if(AUTH_ON&&auth)h+='<button class="linkbtn danger" data-act="delete-account">Delete account</button>';
+ h+=`<div class="setlegal"><a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?`<a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}</div>`;
  return `<section class="setacct">${h}</section>`;}
 function confirmDelete(){modal(`<h2>Delete your account?</h2><p>This permanently deletes your account and the progress saved to it. It can’t be undone.${PRO_ON&&isPro()?' Deleting your account doesn’t cancel your subscription. You can cancel it in your App Store account settings.':''}</p><div class="row2"><button class="btn warn" data-act="delete-yes">Delete account</button><button class="btn alt" data-act="close">Keep it</button></div>`);}
 /* ---------------- daily climb ----------------
@@ -671,6 +687,14 @@ const SCENES=[
  {id:'mist',name:'Misty Pinnacles',sky:'#DCEADD',ink:'#1B3327',hot:'#B8322A',far:'#ABCAB3',mid:'#72A387',rockL:'#4F8B6B',rockD:'#2F5E46',fg:'#22462F',tree:'#17351E',trail:'#FFFFFF',acc:'#E0392F',orb:'#FFFFFF',btn:'#1B3327',btnInk:'#DCEADD',mist:1,birds:1,trees:1},
  {id:'autumn',name:'Autumn Ridge',sky:'#A8D3F0',ink:'#12304B',hot:'#A52A1C',far:'#E5A65E',mid:'#CB6830',rockL:'#A7A299',rockD:'#6F6A62',snow:'#FFFFFF',snowD:'#D8DEE6',fg:'#8E2F1F',tree:'#6A2214',trail:'#FFF4C8',acc:'#1D3E94',orb:'#FFF4C8',btn:'#12304B',btnInk:'#FFF4C8',clouds:1,birds:1,trees:1},
  {id:'moon',name:'Moonlit Summit',sky:'#121833',ink:'#F6F1DE',hot:'#FF8A7A',far:'#1C2550',mid:'#273373',rockL:'#AEB6DA',rockD:'#6D78AD',snow:'#F6F1DE',snowD:'#C8CCE6',fg:'#0C1130',tree:'#070B22',trail:'#FDE776',acc:'#FF7A6E',orb:'#F6F1DE',btn:'#FDE776',btnInk:'#121833',stars:1,crescent:1,orbAt:[292,46],trees:1},
+ {id:'blossom',name:'Cherry Blossom Peak',sky:'#E8F2FA',ink:'#1E3148',hot:'#B8322A',far:'#C5D7EA',mid:'#9FB8D3',rockL:'#8A9DBA',rockD:'#5C6E8F',snow:'#FFFFFF',snowD:'#DCE6F2',fg:'#5B8C4E',tree:'#F4A9C6',trunk:'#5B4636',treeShape:'round',trail:'#FFFFFF',acc:'#E0392F',orb:'#FFFFFF',btn:'#1E3148',btnInk:'#FFFFFF',clouds:1,birds:1,trees:1,flakes:'#F7B6CF'},
+ {id:'storm',name:'Thunderhead',sky:'#4A5568',ink:'#F2F5FA',hot:'#FFB4A8',far:'#3B4456',mid:'#2E3646',rockL:'#6F7A8E',rockD:'#454E60',snow:'#DCE3EE',snowD:'#AEB8C8',fg:'#232A36',tree:'#161B24',trail:'#FFE15A',acc:'#FFE15A',orb:'#FFFFFF',noOrb:1,btn:'#FFE15A',btnInk:'#1E2430',storm:1,trees:1},
+ {id:'lavender',name:'Lavender Dusk',sky:'#BCA9D8',ink:'#251C3F',hot:'#9E1F3D',far:'#A08ACA',mid:'#7D68AC',rockL:'#6B58A0',rockD:'#43377A',snow:'#F4EEFF',snowD:'#C9BEE6',fg:'#2D2450',tree:'#1F1838',trail:'#FFF0C2',acc:'#FFB547',orb:'#FFE9A8',orbAt:[92,112],btn:'#251C3F',btnInk:'#FFF0C2',clouds:1,birds:1,trees:1},
+ {id:'tropic',name:'Tropic Isle',sky:'#9EDCF3',ink:'#0F3A4A',hot:'#B8322A',far:'#7CC7DF',mid:'#4FAE8F',rockL:'#4E9C5E',rockD:'#2F6E46',fg:'#F2D59B',sea:'#1F9EB4',tree:'#2F7D3D',trunk:'#8A5A2B',trail:'#FFFFFF',acc:'#E0392F',orb:'#FFF6C9',btn:'#0F3A4A',btnInk:'#FFF6C9',palms:1,clouds:1,birds:1},
+ {id:'snowfall',name:'Snowfall Ridge',sky:'#C8D6E5',ink:'#1B2B40',hot:'#B8322A',far:'#AFC1D6',mid:'#93A9C3',rockL:'#E9EFF6',rockD:'#AEBFD3',snow:'#FFFFFF',snowD:'#D7E1EC',fg:'#EEF3F8',tree:'#3E5A6E',trail:'#5E7690',acc:'#E0392F',orb:'#F4F8FC',btn:'#1B2B40',btnInk:'#FFFFFF',trees:1,flakes:'#FFFFFF'},
+ {id:'rainbow',name:'Rainbow Ridge',sky:'#BFE6F8',ink:'#13324B',hot:'#B8322A',far:'#9ED3A8',mid:'#6DBB7A',rockL:'#58A86A',rockD:'#3A7E50',fg:'#3D8B4B',tree:'#2C6E3A',trunk:'#4A3526',treeShape:'round',trail:'#FFFFFF',acc:'#E0392F',orb:'#FFF6C9',btn:'#13324B',btnInk:'#FFFFFF',rainbow:1,clouds:1,birds:1,trees:1},
+ {id:'harvest',name:'Harvest Moon',sky:'#24183A',ink:'#FCEBD0',hot:'#FF9B7A',far:'#3A2A55',mid:'#2A1F40',rockL:'#5B4A6E',rockD:'#382B4C',snow:'#F3E6D2',snowD:'#CDBDA6',fg:'#B98A2B',wheat:'#E2B54F',tree:'#1A1228',trail:'#FFD27A',acc:'#FFD27A',orb:'#FFA24C',orbAt:[86,62],orbR:22,craters:1,stars:1,btn:'#FFD27A',btnInk:'#24183A'},
+ {id:'coral',name:'Coral Sunset',sky:'#FF9A7A',ink:'#2A1220',hot:'#7A0F1F',far:'#E9746A',mid:'#C9575E',rockL:'#7C3A5A',rockD:'#4F2240',fg:'#2E1530',tree:'#1F0E21',trail:'#FFE3B3',acc:'#FFE3B3',orb:'#FFE3B3',orbAt:[70,120],orbR:26,btn:'#2A1220',btnInk:'#FFE3B3',birds:1,trees:1},
 ];
 function sceneFor(day){const t=Date.parse((day||dk())+'T12:00:00Z'),n=SCENES.length;return SCENES[((Math.floor(t/864e5)%n)+n)%n];}
 function sceneVars(S){return `--sky:${S.sky};--fg:${S.fg};--ink:${S.ink};--hot:${S.hot};--btn:${S.btn};--btnInk:${S.btnInk};--acc:${S.acc}`;}
@@ -682,8 +706,10 @@ function sceneSVG(S,steps,{won=false}={}){const at=Math.max(0,Math.min(CLIMB_N,s
  let g=`<rect width="360" height="220" fill="${S.sky}"/>`;
  if(S.aurora)g+=`<path d="M0 64 L70 38 L140 58 L210 26 L290 50 L360 22 L360 40 L290 70 L210 46 L140 78 L70 58 L0 84Z" fill="#3BD6A0" opacity=".3"/><path d="M0 92 L90 66 L170 88 L250 60 L360 80 L360 92 L250 74 L170 100 L90 80 L0 106Z" fill="#8AF5CF" opacity=".2"/>`;
  if(S.stars)for(let i=0;i<36;i++)g+=`<circle cx="${(r()*360).toFixed(1)}" cy="${(r()*118).toFixed(1)}" r="${(.45+r()*.85).toFixed(2)}" fill="#fff" opacity="${(.45+r()*.5).toFixed(2)}"${i%4?'':' class="tw"'}/>`;
- const[ox,oy]=S.orbAt||[296,50];
- g+=S.crescent?`<circle cx="${ox}" cy="${oy}" r="14" fill="${S.orb}"/><circle cx="${ox+6}" cy="${oy-5}" r="12" fill="${S.sky}"/>`:`<circle cx="${ox}" cy="${oy}" r="${S.moon?24:28}" fill="${S.orb}" opacity=".16"/><circle cx="${ox}" cy="${oy}" r="${S.moon?13:17}" fill="${S.orb}"/>`;
+ const[ox,oy]=S.orbAt||[296,50],orr=S.orbR||(S.moon?13:17);
+ if(S.rainbow)g+=['#E8524A','#F39A3B','#F6D44A','#6CC070','#4C8FD9'].map((c,i)=>`<path d="M${10+i*9} 190 A ${100-i*9} ${100-i*9} 0 0 1 ${210-i*9} 190" fill="none" stroke="${c}" stroke-width="9" opacity=".8"/>`).join('');
+ if(!S.noOrb)g+=S.crescent?`<circle cx="${ox}" cy="${oy}" r="14" fill="${S.orb}"/><circle cx="${ox+6}" cy="${oy-5}" r="12" fill="${S.sky}"/>`:`<circle cx="${ox}" cy="${oy}" r="${orr+11}" fill="${S.orb}" opacity=".16"/><circle cx="${ox}" cy="${oy}" r="${orr}" fill="${S.orb}"/>`+(S.craters?`<circle cx="${ox-7}" cy="${oy-5}" r="4.5" fill="#000" opacity=".1"/><circle cx="${ox+7}" cy="${oy+6}" r="3.2" fill="#000" opacity=".1"/><circle cx="${ox+4}" cy="${oy-9}" r="2" fill="#000" opacity=".1"/>`:'');
+ if(S.storm)g+=`<path class="bolt" d="M76 52 L62 84 L73 84 L58 116 L90 72 L78 72 L90 52Z" fill="#FFE15A"/><g><rect x="14" y="34" width="104" height="20" rx="10" fill="#384152"/><circle cx="52" cy="34" r="14" fill="#384152"/><circle cx="84" cy="30" r="11" fill="#384152"/><rect x="256" y="22" width="100" height="22" rx="11" fill="#2F3747"/><circle cx="288" cy="24" r="15" fill="#2F3747"/><circle cx="320" cy="18" r="18" fill="#2F3747"/></g>`+Array.from({length:42},()=>`<path class="drop" d="M${(r()*380).toFixed(0)} ${(36+r()*150).toFixed(0)} l-4 11" stroke="#C3CFE0" stroke-width="1.2" opacity=".55" style="animation-delay:${(-r()).toFixed(2)}s"/>`).join('');
  if(S.clouds)g+=[[46,44,1],[196,28,.75],[312,86,.9]].map(([x,y,k],i)=>`<g class="cloud" style="animation-delay:${-i*30-6}s"><g transform="translate(${x} ${y}) scale(${k})" opacity=".92"><rect x="-22" y="-6" width="44" height="12" rx="6" fill="#fff"/><circle cx="-6" cy="-7" r="8" fill="#fff"/><circle cx="7" cy="-4" r="6" fill="#fff"/></g></g>`).join('');
  if(S.birds)g+=`<path d="M112 72 l5 3 l5 -3 M128 63 l4 2.4 l4 -2.4 M144 75 l3.5 2 l3.5 -2" stroke="${S.ink}" stroke-width="1.4" fill="none" opacity=".5" stroke-linecap="round" stroke-linejoin="round"/>`;
  g+=`<path d="M0 150 L28 118 L52 132 L86 96 L118 128 L150 104 L176 122 L204 100 L238 134 L272 98 L306 126 L336 108 L360 120 L360 220 L0 220Z" fill="${S.far}"/>`;
@@ -693,8 +719,13 @@ function sceneSVG(S,steps,{won=false}={}){const at=Math.max(0,Math.min(CLIMB_N,s
  if(S.snow)g+=`<path d="M230 30 L205 64 L214 61 L219 72 L229 60Z" fill="${S.snow}"/><path d="M230 30 L229 60 L240 70 L248 62 L258 56Z" fill="${S.snowD}"/>`;
  if(S.lava)g+=`<path d="M223 33 L237 33 L241 43 L219 43Z" fill="${S.lava}"/><path d="M225 43 L213 70 L217 72 L230 44Z M236 43 L247 64 L251 62 L239 43Z" fill="${S.lava}" opacity=".85"/>`+[0,2,4].map(d=>`<circle class="puff" cx="230" cy="24" r="5" fill="#B9A7B8" style="animation-delay:${-d}s"/>`).join('');
  if(S.mist)g+=`<rect class="mistband" x="120" y="168" width="200" height="9" rx="4.5" fill="#fff" opacity=".45" style="animation-delay:-14s"/>`;
- g+=`<path d="M0 220 L0 204 L40 196 L84 206 L130 198 L176 210 L226 204 L276 212 L320 202 L360 208 L360 220Z" fill="${S.fg}"/>`;
- if(S.trees)g+=[[10,197],[22,193],[58,200],[70,203],[300,205],[316,200],[334,203],[348,205]].map(([x,y],i)=>`<path d="M${x} ${y-(i%2?15:19)} L${x-6} ${y} L${x+6} ${y}Z" fill="${S.tree}"/>`).join('');
+ const GROUND='M0 220 L0 204 L40 196 L84 206 L130 198 L176 210 L226 204 L276 212 L320 202 L360 208 L360 220Z';
+ g+=`<path d="${GROUND}" fill="${S.fg}"/>`;
+ if(S.wheat)g+=`<defs><pattern id="wh-${S.id}" width="6" height="7" patternUnits="userSpaceOnUse"><path d="M3 1 v5" stroke="${S.wheat}" stroke-width="1.4" stroke-linecap="round"/></pattern></defs><path d="${GROUND}" fill="url(#wh-${S.id})"/>`;
+ if(S.sea)g+=`<path d="M0 213 L360 213 L360 220 L0 220Z" fill="${S.sea}"/><path d="M14 216.5 h10 M70 217 h14 M150 216.5 h9 M220 217 h12 M300 216.5 h10" stroke="#fff" stroke-width="1.2" opacity=".65" stroke-linecap="round"/>`;
+ if(S.palms)g+=[[18,203],[40,205],[318,206],[342,203]].map(([x,y])=>{const tx=x+2,ty=y-21;return `<path d="M${x} ${y} Q${x+4} ${y-11} ${tx} ${ty}" stroke="${S.trunk}" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M${tx} ${ty} q-7 -3 -12 3 M${tx} ${ty} q7 -3 12 3 M${tx} ${ty} q-4 -6 -10 -7 M${tx} ${ty} q4 -6 10 -7" stroke="${S.tree}" stroke-width="2.2" fill="none" stroke-linecap="round"/>`;}).join('');
+ if(S.trees)g+=[[10,197],[22,193],[58,200],[70,203],[300,205],[316,200],[334,203],[348,205]].map(([x,y],i)=>S.treeShape==='round'?`<rect x="${x-1}" y="${y-8}" width="2" height="8" fill="${S.trunk||S.ink}"/><circle cx="${x}" cy="${y-12}" r="${i%2?5.5:6.5}" fill="${S.tree}"/>`:`<path d="M${x} ${y-(i%2?15:19)} L${x-6} ${y} L${x+6} ${y}Z" fill="${S.tree}"/>`).join('');
+ if(S.flakes)g+=Array.from({length:40},()=>`<circle class="flake" cx="${(r()*360).toFixed(1)}" cy="${(r()*150).toFixed(1)}" r="${(.8+r()*1.3).toFixed(2)}" fill="${S.flakes}" opacity=".9" style="animation-delay:${(-r()*8).toFixed(2)}s"/>`).join('');
  const P=TRAIL,path=n=>P.slice(0,n+1).map((q,i)=>(i?'L':'M')+q[0]+' '+q[1]).join(' ');
  g+=`<path d="${path(10)}" fill="none" stroke="${S.trail}" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round" opacity=".95"/>`;
  if(at)g+=`<path d="${path(at)}" fill="none" stroke="${S.acc}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>`;
@@ -724,14 +755,14 @@ async function paintCurve(el,day,mine){if(!el)return;const d=await climbDist(day
   const note=n<=1?'You’re the first climber today.':mine>=CLIMB_N?`Summit. Only <b>${top}%</b> of today’s players made it to the top.`:below?`You climbed higher than <b>${Math.round(below/(n-1)*100)}%</b> of today’s players.`:`Today’s average is <b>${avg}</b> steps. A new climb drops tomorrow.`;
   el.innerHTML=`<div class="ctitle"><b>How everyone did today</b><span>${n.toLocaleString()} ${n===1?'player':'players'}</span></div>${curveSVG(d.counts,mine)}<p class="cnote">${note}</p>`;}
  else{const best=d.counts.reduce((m,c,i)=>c?i:m,0);
-  el.innerHTML=`<div class="ctitle"><b>Your climbs</b><span>last 30 days</span></div>${curveSVG(d.counts,mine)}<p class="cnote">Your best this month: <b>${best}</b> of ${CLIMB_N}. ${AUTH_ON?'Couldn’t reach today’s results, so this chart shows your own climbs.':'This version charts your own climbs. The app shows how everyone did.'}</p>`;}}
+  el.innerHTML=`<div class="ctitle"><b>Your climbs</b><span>last 30 days</span></div>${curveSVG(d.counts,mine)}<p class="cnote">Your best this month: <b>${best}</b> of ${CLIMB_N}. ${AUTH_ON&&!auth?'Sign in to put your climb on today’s leaderboard and see how everyone did.':AUTH_ON?'Couldn’t reach today’s results, so this chart shows your own climbs.':'This version charts your own climbs. The app shows how everyone did.'}</p>${AUTH_ON&&!auth?'<button class="btn sm csign" data-act="auth-open">Sign in</button>':''}`;}}
 function heroClimb(){settleClimbs();const c=climbToday(),S=sceneFor(dk()),date=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
  if(c&&c.done)return `<section class="hero done" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}</span><span class="kicker dim">New climb in ${untilTomorrow()}</span></div>
   <h1 class="htitle">${c.won?'Summit. Ten for ten.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}
   <div class="curvebox" id="curvebox"><div class="ctitle"><b>Today’s results</b><span>loading…</span></div></div></section>`;
  const going=!!c,ready=bankReady||liveClimb();
  return `<section class="hero" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}</span><span class="kicker dim">${date}</span></div>
-  <h1 class="htitle">${going?`You’re at ${campName(c.steps)}.<br>Nothing’s lost. Keep climbing.`:'10 questions. Each one harder.<br>One miss and you’re out.'}</h1>${hillSVG(going?c.steps:0,{day:dk()})}
+  <h1 class="htitle">${going?`You’re at ${campName(c.steps)}. <br>Nothing’s lost. Keep climbing.`:'10 questions. Each one harder. <br>One miss and you’re out.'}</h1>${hillSVG(going?c.steps:0,{day:dk()})}
   <button class="btn big go" data-act="climb" ${ready?'':'disabled'}>${ICON.bolt}<span>${going?'Resume the climb':ready?'Start today’s climb':'Loading today’s climb…'}</span></button></section>`;}
 /* ---------------- projected LR score ----------------
  Estimates a 120–180 score as if every scored section were Logical Reasoning.
@@ -818,7 +849,7 @@ function toggleExp(k){const it=cur(),orig=it.perm[k],q=Q[it.id],el=$('#exp'+k);i
 /* ---------------- render ---------------- */
 function go(v){view=v;if(['home','drill','learn','stats','log'].includes(v)){try{history.replaceState(null,'',v==='home'?location.pathname+location.search:'#'+v);}catch(e){}}render();window.scrollTo(0,0);}
 const tabOf=v=>({home:'home',session:'home',results:'home',drill:'drill',learn:'learn',lesson:'learn',stats:'stats',log:'log'})[v];
-function render(){stopTick();if(AUTH_REQUIRED&&!auth&&view!=='auth')view='auth';if(view==='auth'&&(!AUTH_REQUIRED||auth))view='home';document.body.dataset.view=view;document.body.classList.remove('hurry');$('#tabs').hidden=view==='session'||view==='auth';$('#act').hidden=true;
+function render(){stopTick();if(AUTH_ON&&!auth&&view!=='auth'&&view!=='session'&&(AUTH_REQUIRED||!authSkipped()))view='auth';if(view==='auth'&&(!AUTH_ON||auth))view='home';document.body.dataset.view=view;document.body.classList.remove('hurry');$('#tabs').hidden=view==='session'||view==='auth';$('#act').hidden=true;
  $$('#tabs button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===tabOf(view)?'page':'false'));
  ({auth:renderAuth,home:renderHome,session:renderSession,results:renderResults,drill:renderDrill,learn:renderLearn,lesson:renderLesson,stats:renderStats,log:renderLog}[view]||renderHome)();if(view==='stats')drawTally();}
 function paintAction(){const a=$('#act');let h='';if(view==='session'&&sess&&sess.kind!=='blitz'){const it=cur();
@@ -988,7 +1019,7 @@ function openSettings(){modal(`<h2>Settings</h2>${accountBlock()}${radio('pace',
 /* ---------------- events ---------------- */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act;
  switch(a){
- case 'start-lr':startLR();break;case 'auth-apple':authApple();break;case 'auth-email':authStep={stage:'email',email:authStep.email,err:'',busy:false};renderAuth();break;case 'auth-back':authStep={stage:'start',email:'',err:'',busy:false};renderAuth();break;case 'see-plans':openPaywall('settings');break;case 'plan':planPick=b.dataset.id;paintPlans();break;case 'buy':buy();break;case 'restore':restorePurchases();break;case 'manage-sub':if(Native)Native.manageSubscriptions().catch(()=>{});break;case 'sign-out':signOut();break;case 'delete-account':confirmDelete();break;case 'delete-yes':deleteAccount();break;case 'hard-set':startLR({n:5,diff:'hard',label:'Hard set'});break;case 'climb':startClimb();break;case 'proj-info':openProjInfo();break;case 'lrsec-del':{state.lrSec=state.lrSec.filter(x=>String(x.t)!==b.dataset.t);save();renderLog();break;}case 'review':startLR({review:true,n:10,label:'Review'});break;case 'blitz':if(!isPro()){openPaywall('blitz');break;}startBlitz();break;
+ case 'start-lr':startLR();break;case 'auth-apple':authApple();break;case 'auth-skip':skipAuth();break;case 'auth-open':openAuth();break;case 'auth-email':authStep={stage:'email',email:authStep.email,err:'',busy:false};renderAuth();break;case 'auth-back':authStep={stage:'start',email:'',err:'',busy:false};renderAuth();break;case 'see-plans':openPaywall('settings');break;case 'plan':planPick=b.dataset.id;paintPlans();break;case 'buy':buy();break;case 'restore':restorePurchases();break;case 'manage-sub':if(Native)Native.manageSubscriptions().catch(()=>{});break;case 'sign-out':signOut();break;case 'delete-account':confirmDelete();break;case 'delete-yes':deleteAccount();break;case 'hard-set':startLR({n:5,diff:'hard',label:'Hard set'});break;case 'climb':startClimb();break;case 'proj-info':openProjInfo();break;case 'lrsec-del':{state.lrSec=state.lrSec.filter(x=>String(x.t)!==b.dataset.t);save();renderLog();break;}case 'review':startLR({review:true,n:10,label:'Review'});break;case 'blitz':if(!isPro()){openPaywall('blitz');break;}startBlitz();break;
  case 'drill':startDrill(b.dataset.d);break;case 'drill-sub':{const ids=Object.values(Q).filter(q=>q.sub===b.dataset.s).map(q=>q.id);startLR({ids,label:SUBS[b.dataset.s][1]});break;}
  case 'drill-type':{const ids=Object.values(Q).filter(q=>q.type===b.dataset.t).map(q=>q.id);startLR({ids,label:TYPES[b.dataset.t].name});break;}
  case 'type':openType=openType===b.dataset.t?null:b.dataset.t;renderDrill();break;

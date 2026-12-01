@@ -15,24 +15,66 @@ Keep "LSAT® Prep" out of every title: LSAT Prep® is its own LSAC registered tr
    - `sustained.pro.monthly`, 1 month, $14.99
    - `sustained.pro.yearly`, 1 year, $39.99
 
-   The paywall reads prices from the App Store, so changing a price later needs no app update. The yearly plan automatically shows its real saving against monthly ("Save 78%"). To show a crossed-out launch price as well, set the yearly regular price higher (for example $79.99) and add a $39.99 pay-up-front introductory offer for the first year. The paywall then shows ~~$79.99~~ $39.99 on its own. A crossed-out price has to be one people actually pay after the offer, or Apple can reject the app and it may break consumer-protection rules.
+   Give each a display name ("Sustained Pro Monthly", "Sustained Pro Yearly"), a description, and a review screenshot of the paywall. The paywall reads prices from the App Store, so changing a price later needs no app update. The yearly plan shows its real saving against monthly ("Save 78%") in smaller type than the price. Apple rejects paywalls where a discount, trial, or per-month figure is more prominent than the amount actually billed, so the billed price is always the largest number. If you add an introductory offer later, the paywall shows it as "Launch offer: $X for your first year, then $Y a year" under the regular price.
 7. **Create an App Store Connect API key** (Users and Access, then Integrations, then App Store Connect API) with **Admin** access, so the cloud Mac can create signing certificates. Download the `.p8` file (you only get one chance) and note the Key ID, the Issuer ID, and your Team ID (shown under Membership at developer.apple.com/account).
 8. **Add the key to GitHub.** In the `sustained` repo, open Settings, then Secrets and variables, then Actions. Add the secrets `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8` (paste the whole file's text), and `APPLE_TEAM_ID`. Never paste the key into a chat.
 9. **Set up accounts (Supabase, free to start).**
    1. Create a project at supabase.com.
    2. In the SQL editor, paste and run `supabase/schema.sql`.
    3. In Authentication, open Providers. Turn on **Apple** and add `com.loganrisch.sustained` under Client IDs. For email sign-in, edit the Magic Link email template so it includes the code, `{{ .Token }}`.
-   4. Before launch, add your own email sender under SMTP settings. Supabase's built-in sender only allows a few emails an hour.
+   4. Before launch, add your own email sender under SMTP settings. Supabase's built-in sender only allows a few emails an hour, and a reviewer whose code never arrives will reject the app.
    5. Copy the Project URL and the anon public key into GitHub repository **variables**: `SUPABASE_URL` and `SUPABASE_ANON_KEY`.
+   6. **Revoking Sign in with Apple on account deletion** (Apple technote TN3194). At developer.apple.com, open Keys, add a key with **Sign in with Apple** enabled, link it to the app's ID, and download the `.p8`. In Supabase, open Edge Functions and deploy `supabase/functions/apple-token` and `supabase/functions/delete-account` by pasting each `index.ts` into the dashboard editor. Then add the secrets `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (the `.p8` text), and `APPLE_CLIENT_ID` = `com.loganrisch.sustained`.
+   7. Keep the project awake. Supabase has paused free projects after about a week without activity, so check its current policy, and keep the project active or on a paid plan while Apple reviews the app.
 10. **Host the legal pages (Vercel, free).** Import the repo as a new project with Root Directory set to `web` and deploy. Add the address it gives you as the GitHub variable `SITE_URL`. Use `SITE_URL/privacy.html` as the Privacy Policy URL and `SITE_URL` as the Support URL in App Store Connect. First, send Claude your support email to put in those pages.
 11. **Build.** In GitHub, open Actions, then iOS build, then Run workflow. About 15 minutes later the build appears in TestFlight. Install it from the TestFlight app on your iPhone.
+
+## Before you submit: the common rejection reasons, checked
+
+No one can promise approval, since a person reviews every app and Apple's own checklist says following it doesn't guarantee a pass. These are the reasons apps get rejected most often, and where Sustained stands on each.
+
+| Common rejection | Where Sustained stands | Your part |
+|---|---|---|
+| Crashes and bugs (2.1) | Automated tests cover the climb, practice, paywall, purchase, restore, sign-in, sign-out, and account deletion. The iOS code compiles on a cloud Mac. | Test the TestFlight build on your iPhone: a full climb, practice, both plans in sandbox, Restore, Sign in with Apple, an email code, Delete account, and airplane mode. |
+| Placeholder content or broken links (2.1, 2.3) | No placeholders in the app. The upload refuses to run while the web pages still say "[support email]" or `SITE_URL` is missing. | Send Claude your support email. Deploy `web/`. |
+| Reviewer can't reach features (2.1) | Sign-in is optional, so no demo account is needed. Paid features unlock with a sandbox purchase. | Paste the review notes below. |
+| In-app purchases not reviewable (2.1(b)) | The paywall opens from Settings, the Drill tab, and after the 5 free questions. | Attach both subscriptions to the first version, each "Ready to Submit" with a paywall screenshot. |
+| Subscription disclosures (3.1.2) | The paywall shows each plan's name, length, and price, with the billed price largest and the renewal terms. It also has Restore purchases and Terms and Privacy links. | End the App Store description with the Terms and Privacy links below. |
+| Misleading pricing (3.1.2, 5.6) | The "Save 78%" figure is computed from live prices and set smaller than the price. | Don't add crossed-out "was" prices that no one pays. |
+| Privacy policy (5.1.1(i)) | Linked in the paywall and in Settings. The policy covers what's collected, who processes it, how long it's kept, and how to delete it. | Put `SITE_URL/privacy.html` in the Privacy Policy field. |
+| App Privacy answers and privacy manifest | The app ships a privacy manifest declaring email, user ID, product interaction, and practice data, all linked to the user, used only for app functionality, and not used for tracking. | Give the same answers in App Store Connect's App Privacy section. |
+| Account sign-in and deletion (5.1.1(v)) | Sign-in is optional. Delete account is in Settings, and Sign in with Apple access is revoked with Apple on deletion. | Do Supabase step 6 above. |
+| Sign in with Apple (4.8) | Offered first, styled the way Apple requires, and limited to name and email. | Turn on the capability (step 4). |
+| Minimum functionality, "just a website" (4.2) | All content works offline. Native purchases, Sign in with Apple, haptics, and reminders. Pinch-zoom and text-selection callouts are off, so it doesn't feel like a web page. | Nothing |
+| Screenshots (2.3.3) | | Show the app in use: the climb, a question with its explanations, the projected score, and the Drill tab. Don't show only the sign-in screen. The app is iPhone-only and portrait-only, so only iPhone screenshots are needed. |
+| Name and keywords (2.3.7) | "SustainedPrep: For the LSAT®" is 28 characters. | Keep prices, "free," and other apps' names out of the name, subtitle, and keywords. |
+| Accuracy of claims (2.3.1) | The app says the questions are original and not official LSAT questions, and that the projected score is an estimate. | Don't claim "official" questions or guaranteed score gains in the listing. |
+| Trademark (5.2) | LSAT® is used only to say what the app prepares for, with LSAC's disclaimer in the app and on the web pages. | Put the disclaimer in the description. If Apple objects, fall back to "SustainedPrep" as the name with LSAT® in the subtitle. |
+| Backend down during review (2.1) | | Keep Supabase and the Vercel site live until approval. |
+| Export compliance | The app declares standard encryption only (HTTPS), so builds skip the export questions. | Nothing |
+| Age rating | No objectionable content. | Answer "None" throughout for a 4+ rating. |
+
+### Review notes (paste into App Review Information)
+
+> Sustained is LSAT® Logical Reasoning practice with original questions. No account is required: tap "Not now" on the first screen. Optional sign-in (Sign in with Apple or an email code) syncs progress and adds the user's Daily Climb to that day's results. Accounts can be deleted in Settings > Delete account.
+>
+> Free users get the Daily Climb (10 questions a day) and 5 practice questions a day. Sustained Pro (monthly or yearly auto-renewing subscription) unlocks unlimited questions, sub-type drills, the Hard set, and Blitz. To reach the paywall, answer 5 practice questions, or open Settings > Sustained Pro, or tap "Go unlimited" in the Drill tab. Restore purchases is on the paywall and in Settings.
+>
+> LSAT® is a registered trademark of the Law School Admission Council, which is not affiliated with and does not endorse this app. "LSAT" is used only to identify the exam the app prepares for, and all practice questions are original.
+
+### End of the App Store description
+
+> LSAT® is a registered trademark of the Law School Admission Council, Inc., which is not affiliated with, and does not endorse, this product. All questions are original practice questions, not official LSAT questions.
+>
+> Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+> Privacy Policy: (your SITE_URL)/privacy.html
 
 ## Already built
 
 - Daily Climb with a mountain that changes every day, hard questions on the top four steps, and live "how everyone did today" results tied to accounts.
-- Accounts: Sign in with Apple and email codes, progress synced to the account, sign out, and account deletion in Settings (required by guideline 5.1.1(v)).
+- Optional accounts: Sign in with Apple and email codes, progress synced to the account, sign out, and account deletion in Settings (required by guideline 5.1.1(v)), with Sign in with Apple revoked on deletion. Without an account, progress stays on the phone and the climb chart shows your own results.
 - Subscriptions: StoreKit 2, with a paywall (prices, terms, renewal wording, Restore purchases, links to the terms and privacy policy) and a free tier of the Daily Climb plus 5 practice questions a day. Pro adds unlimited questions, sub-type drills, the Hard set, and Blitz.
-- App icon, splash screen, haptics, daily reminders, and the export-compliance flag.
+- App icon, splash screen, haptics, daily reminders, the export-compliance flag, a privacy manifest, iPhone-only portrait layout, and fifteen daily mountain scenes.
 - Cloud build that compile-checks native changes and, when run by hand, signs and uploads to TestFlight.
 - Privacy policy, terms, and support pages in `web/`.
 
@@ -43,7 +85,7 @@ Keep "LSAT® Prep" out of every title: LSAT Prep® is its own LSAC registered tr
 | 4.2 Minimum functionality | It can't be "just a website." | Native purchases, Sign in with Apple, haptics, reminders, offline content. Done. |
 | 3.1.1 and 3.1.2 Subscriptions | In-app purchase only, with clear price, period, and renewal terms before purchase, Restore Purchases, and terms and privacy links. | Done in the paywall |
 | 4.8 Login services | An app that offers third-party sign-in must also offer Sign in with Apple. | Done |
-| 5.1.1(v) Account sign-in | Account deletion must be available in the app. Apps without significant account-based features must let people use the app without signing in. | Deletion done. **Risk:** sign-in is required right now. Progress sync and the leaderboard make the case for it, but if review objects, setting the variable `REQUIRE_ACCOUNT=false` makes sign-in optional with no other change. |
+| 5.1.1(v) Account sign-in | Account deletion must be available in the app. Apps without significant account-based features must let people use the app without signing in. | Done. Sign-in is optional: it's offered once at first launch with "Not now," and again in Settings and on the Daily Climb results. Setting the variable `REQUIRE_ACCOUNT=true` would make it required. |
 | 5.1.1 Privacy | A privacy policy URL and accurate App Privacy answers. | Policy written (needs your support email). App Privacy answers: Contact Info (email), Identifiers (user ID), User Content (practice progress), Usage Data (product interaction), all linked to the user, used only for app functionality, and not used for tracking. |
 | 2.3 Accurate metadata | Screenshots must show the real app, and nothing can suggest the questions are official. | To do at submission |
 | 4.3 Spam | Show what's different from other LSAT apps. | The Daily Climb, sub-type drills, an explanation for every choice, and the projected score |

@@ -4,7 +4,7 @@ name: iOS build
 # and upload to TestFlight once the App Store Connect secrets below exist.
 #
 # Repository secrets: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (the full text of the .p8 file), APPLE_TEAM_ID
-# Repository variables: SUPABASE_URL, SUPABASE_ANON_KEY, SITE_URL, REQUIRE_ACCOUNT (optional, "false" to make accounts optional)
+# Repository variables: SUPABASE_URL, SUPABASE_ANON_KEY, SITE_URL, REQUIRE_ACCOUNT (optional, "true" to make sign-in required)
 on:
   workflow_dispatch:
     inputs:
@@ -58,6 +58,14 @@ jobs:
           xcodebuild -project App.xcodeproj -scheme App -configuration Debug \
             -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
             CODE_SIGNING_ALLOWED=NO build | tail -n 60
+
+      - name: Check App Store requirements before uploading
+        if: env.UPLOAD == 'true' && env.HAS_KEY == 'true'
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          if [ -z "$SITE_URL" ]; then echo "::error::Set the SITE_URL variable (the address of the web/ pages) so the app can link its privacy policy."; exit 1; fi
+          if grep -q "\[support email\]" web/*.html; then echo "::error::web/ still has the [support email] placeholder."; exit 1; fi
 
       - name: Archive, sign, and upload to TestFlight
         if: env.UPLOAD == 'true' && env.HAS_KEY == 'true'

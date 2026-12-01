@@ -48,3 +48,12 @@ end;
 $$;
 revoke all on function public.delete_my_account() from public, anon;
 grant execute on function public.delete_my_account() to authenticated;
+
+-- Sign in with Apple refresh tokens, kept only so a deleted account can be revoked with Apple (technote TN3194).
+-- Row-level security is on with no policies, so only the server-side functions in supabase/functions can use it.
+create table if not exists public.apple_tokens (
+  user_id uuid primary key references auth.users (id) on delete cascade,
+  refresh_token text not null,
+  created_at timestamptz not null default now()
+);
+alter table public.apple_tokens enable row level security;

@@ -202,7 +202,8 @@ final class AppleSignInFlow: NSObject, ASAuthorizationControllerDelegate, ASAuth
             call.reject("Apple didn't return an identity token.")
             return
         }
-        call.resolve(["identityToken": token, "user": credential.user, "email": credential.email ?? ""])
+        let code = credential.authorizationCode.flatMap { String(data: $0, encoding: .utf8) } ?? ""
+        call.resolve(["identityToken": token, "authorizationCode": code, "user": credential.user, "email": credential.email ?? ""])
     }
 
     func authorizationController(controller: ASAuthorizationController, didCompleteWithError error: Error) {

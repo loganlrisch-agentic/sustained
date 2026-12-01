@@ -12,14 +12,14 @@ LSAT® Logical Reasoning prep built to keep your attention. Every question is or
   - `build.py` validates everything and writes `site/bank.json`.
 - `site/` is the app itself: a single `index.html` plus the JSON question files. It also runs as a Claude artifact.
 - `app/` is the iOS shell (Capacitor 9, Swift Package Manager). `npm run sync` copies `site/` into the iOS project. `app/ios/App/App/SustainedPlugin.swift` handles subscriptions (StoreKit 2) and Sign in with Apple.
-- `supabase/schema.sql` sets up accounts, synced progress, and Daily Climb results with row-level security.
+- `supabase/schema.sql` sets up accounts, synced progress, and Daily Climb results with row-level security. `supabase/functions/` holds the two server functions that store and revoke Sign in with Apple tokens and delete accounts.
 - `web/` holds the privacy policy, terms, and support pages (static, for Vercel).
 - `.github/workflows/ios.yml` compile-checks native changes and, when run by hand, signs and uploads a build to TestFlight.
 - `LAUNCH.md` is the App Store launch plan and checklist.
 
 ## Daily Climb
 
-Ten questions a day, the same ten for every player: three easy, three medium, then four hard, each picked by a date seed from a difficulty band. A different mountain scene each day. One miss ends the climb, and ten in a row reaches the summit. Leaving mid-climb pauses it, and closing the app after a miss ends it. Signed-in players post one result per day, and the chart shows how everyone did. Without accounts, the chart shows the player's own last 30 days and says so.
+Ten questions a day, the same ten for every player: three easy, three medium, then four hard, each picked by a date seed from a difficulty band. One of fifteen mountain scenes each day. One miss ends the climb, and ten in a row reaches the summit. Leaving mid-climb pauses it, and closing the app after a miss ends it. Signed-in players post one result per day, and the chart shows how everyone did. Without accounts, the chart shows the player's own last 30 days and says so.
 
 ## Accuracy process
 

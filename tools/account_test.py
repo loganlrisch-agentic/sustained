@@ -57,6 +57,12 @@ async def main():
         print("settings account:", (await pg.inner_text(".setacct")).replace("\n"," | "))
         await pg.click("[data-act=delete-account]"); await pg.click("[data-act=delete-yes]"); await pg.wait_for_selector(".auth"); await pg.wait_for_timeout(300)
         await pg.click("[data-act=auth-apple]"); await pg.wait_for_selector(".hero:not(.auth)")
+        # optional sign-in: a fresh visitor can skip, and isn't asked again
+        p3 = await ctx.new_page(); await p3.route("https://sb.example/**", sb)
+        await p3.goto("http://127.0.0.1:8765/index.html?debug")
+        await p3.evaluate("localStorage.clear()"); await p3.reload(); await p3.wait_for_selector(".auth")
+        await p3.click("[data-act=auth-skip]"); await p3.wait_for_selector(".hero:not(.auth)"); await p3.reload(); await p3.wait_for_selector(".hero")
+        print("after skip and reload, sign-in screen shown again:", await p3.evaluate("!!document.querySelector('.auth')"))
         print("apple sign-in ok; supabase calls:", hits)
         print("errors:", errs); await b.close()
 asyncio.run(main())
