@@ -31,7 +31,7 @@ Keep "LSAT® Prep" out of every title: LSAT Prep® is its own LSAC registered tr
 
 - Daily Climb with a mountain that changes every day, hard questions on the top four steps, and live "how everyone did today" results tied to accounts.
 - Accounts: Sign in with Apple and email codes, progress synced to the account, sign out, and account deletion in Settings (required by guideline 5.1.1(v)).
-- Subscriptions: StoreKit 2, with a paywall (prices, terms, renewal wording, Restore purchases, links to the terms and privacy policy) and a free tier of the Daily Climb plus 15 practice questions a day. Pro adds unlimited questions, sub-type drills, the Hard set, and Blitz.
+- Subscriptions: StoreKit 2, with a paywall (prices, terms, renewal wording, Restore purchases, links to the terms and privacy policy) and a free tier of the Daily Climb plus 5 practice questions a day. Pro adds unlimited questions, sub-type drills, the Hard set, and Blitz.
 - App icon, splash screen, haptics, daily reminders, and the export-compliance flag.
 - Cloud build that compile-checks native changes and, when run by hand, signs and uploads to TestFlight.
 - Privacy policy, terms, and support pages in `web/`.

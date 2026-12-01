@@ -592,7 +592,7 @@ document.addEventListener('submit',e=>{if(e.target&&e.target.id==='authform'){e.
 /* ---------------- subscriptions (StoreKit 2 through the app's own plugin) ----------------
  Prices come from the App Store, so they're set in App Store Connect, not here. The yearly plan shows its real saving
  against paying monthly. A crossed-out price appears only when the App Store reports a real introductory offer. */
-const Native=NP('Sustained'),PRO_ON=NATIVE&&!!Native,PRO_IDS=['sustained.pro.yearly','sustained.pro.monthly'],FREE_DAILY=15;
+const Native=NP('Sustained'),PRO_ON=NATIVE&&!!Native,PRO_IDS=['sustained.pro.yearly','sustained.pro.monthly'],FREE_DAILY=5;
 const PREVIEW_PLANS=[{id:'sustained.pro.yearly',price:'$39.99',priceValue:39.99,currency:'USD',period:{unit:'year',value:1}},{id:'sustained.pro.monthly',price:'$14.99',priceValue:14.99,currency:'USD',period:{unit:'month',value:1}}];
 let pro=null;try{pro=JSON.parse(localStorage.getItem('sustained-pro')||'null');}catch(e){}
 function setPro(active){const mine=(active||[]).filter(e=>PRO_IDS.includes(e.id));pro=mine.length?{until:Math.max(...mine.map(e=>e.expires||Date.now()+400*DAY)),id:mine[0].id}:null;try{localStorage.setItem('sustained-pro',JSON.stringify(pro));}catch(e){}}
