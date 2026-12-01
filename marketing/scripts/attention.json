@@ -1,0 +1,59 @@
+{
+ "id": "attention",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "date": "2026-12-01",
+ "lines": [
+  {
+   "say": "Studying for the LSAT, but can't sit through another three-hour session?",
+   "show": "hook",
+   "cap": "Studying for the LSAT, but can't sit through another 3-hour session?"
+  },
+  {
+   "say": "Most prep is long, dry, and stuck on your laptop.",
+   "show": "problem",
+   "cap": "Most prep is long, dry, and stuck on your laptop."
+  },
+  {
+   "say": "SustainedPrep turns Logical Reasoning into quick reps on your phone.",
+   "show": "phone:home",
+   "cap": "SustainedPrep turns Logical Reasoning into quick reps on your phone."
+  },
+  {
+   "say": "A new ten-question climb every day. Miss one, and you're off the mountain.",
+   "show": "phone:climbq,results",
+   "cap": "A new 10-question climb every day. Miss one, and you're off the mountain."
+  },
+  {
+   "say": "Every answer explained, traps and all.",
+   "show": "phone:explain",
+   "cap": "Every answer explained, traps and all."
+  },
+  {
+   "say": "And a projected score that moves as you improve.",
+   "show": "score",
+   "cap": "And a projected score that moves as you improve."
+  },
+  {
+   "say": "Quick prep on the go, or the fun extra next to your main prep.",
+   "show": "fit",
+   "cap": "Quick prep on the go, or the fun extra next to your main prep."
+  },
+  {
+   "say": "SustainedPrep. LSAT prep that keeps your attention. Coming soon to the App Store.",
+   "show": "end",
+   "cap": ""
+  }
+ ],
+ "timer": {
+  "label": "STUDY SESSION",
+  "start": 10800,
+  "dir": -1,
+  "rate": 1
+ },
+ "pains": [
+  "Long",
+  "Dry",
+  "Stuck on your laptop"
+ ]
+}

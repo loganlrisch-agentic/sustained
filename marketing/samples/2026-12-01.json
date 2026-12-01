@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-01",
+  "camp": 7,
+  "stim": "Coach: Every player who makes our varsity team attended summer training camp. Dana attended camp this summer, so she will make the varsity team.",
+  "stem": "The coach’s reasoning is flawed because it",
+  "choices": [
+    "draws a conclusion about every player from one player’s case",
+    "treats something required for making the team as enough to guarantee a spot",
+    "assumes that training camp improves players’ skills",
+    "ignores players who made the team without attending camp",
+    "relies on the coach’s authority instead of evidence"
+  ],
+  "ans": 1,
+  "trap": 3,
+  "why": "Camp is required to make varsity. It doesn’t guarantee a spot, so Dana could still get cut.",
+  "trapWhy": "The coach said every varsity player went to camp, so there’s no one like that to ignore.",
+  "take": "Required isn’t the same as enough."
+}

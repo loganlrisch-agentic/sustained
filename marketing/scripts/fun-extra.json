@@ -1,0 +1,54 @@
+{
+ "id": "fun-extra",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "date": "2026-12-01",
+ "timer": {
+  "label": "VIDEO LESSON 14 OF 62",
+  "start": 3480,
+  "dir": -1,
+  "rate": 1
+ },
+ "pains": [
+  "Hours of video",
+  "Dense PDFs",
+  "Zero fun"
+ ],
+ "lines": [
+  {
+   "say": "Your LSAT course is great. It's just not fun.",
+   "show": "hook",
+   "cap": "Your LSAT course is great. It's just not fun."
+  },
+  {
+   "say": "Hours of video. Dense P D Fs. Zero fun.",
+   "show": "problem",
+   "cap": "Hours of video. Dense PDFs. Zero fun."
+  },
+  {
+   "say": "SustainedPrep is the side of LSAT prep you'll actually look forward to.",
+   "show": "phone:home",
+   "cap": "SustainedPrep is the side of LSAT prep you'll actually look forward to."
+  },
+  {
+   "say": "Climb a new mountain every day. Ten questions, each one harder.",
+   "show": "phone:climbq,results",
+   "cap": "Climb a new mountain every day. Ten questions, each one harder."
+  },
+  {
+   "say": "Every answer explained, so the traps stop working on you.",
+   "show": "phone:explain",
+   "cap": "Every answer explained, so the traps stop working on you."
+  },
+  {
+   "say": "Keep your main prep. Add the fun part.",
+   "show": "fit",
+   "cap": "Keep your main prep. Add the fun part."
+  },
+  {
+   "say": "SustainedPrep. LSAT prep that keeps your attention. Coming soon to the App Store.",
+   "show": "end",
+   "cap": ""
+  }
+ ]
+}

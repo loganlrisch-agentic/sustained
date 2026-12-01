@@ -1,0 +1,54 @@
+{
+ "id": "scroll",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "date": "2026-12-01",
+ "timer": {
+  "label": "SCREEN TIME TODAY",
+  "start": 11520,
+  "dir": 1,
+  "rate": 1
+ },
+ "pains": [
+  "Scroll",
+  "Scroll",
+  "Scroll"
+ ],
+ "lines": [
+  {
+   "say": "You're going to scroll anyway.",
+   "show": "hook",
+   "cap": "You're going to scroll anyway."
+  },
+  {
+   "say": "So make a few minutes of it count toward the LSAT.",
+   "show": "problem",
+   "cap": "So make a few minutes of it count toward the LSAT."
+  },
+  {
+   "say": "SustainedPrep turns spare minutes into Logical Reasoning reps.",
+   "show": "phone:home",
+   "cap": "SustainedPrep turns spare minutes into Logical Reasoning reps."
+  },
+  {
+   "say": "One daily climb. Every answer explained.",
+   "show": "phone:climbq,explain",
+   "cap": "One daily climb. Every answer explained."
+  },
+  {
+   "say": "And a projected score you can watch move.",
+   "show": "score",
+   "cap": "And a projected score you can watch move."
+  },
+  {
+   "say": "Quick prep on the go, or the fun extra next to your main prep.",
+   "show": "fit",
+   "cap": "Quick prep on the go, or the fun extra next to your main prep."
+  },
+  {
+   "say": "SustainedPrep. LSAT prep that keeps your attention. Coming soon to the App Store.",
+   "show": "end",
+   "cap": ""
+  }
+ ]
+}

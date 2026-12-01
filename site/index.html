@@ -146,6 +146,7 @@ h1,h2,h3{text-wrap:balance}
 .chw.struck .x{color:var(--red);border-color:var(--red)}
 .exp{margin:4px 2px 2px 46px;font-size:15px;line-height:1.5}
 .exp p{margin:4px 0}
+.whyt{flex:none;margin-left:auto;align-self:center;font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--muted);border:1.5px solid var(--line);border-radius:999px;padding:3px 9px;background:var(--paper)}
 .trap{display:inline-block;font-size:13px;font-weight:700;color:var(--red);background:var(--red-soft);border-radius:999px;padding:3px 10px}
 .vrow{position:relative;height:60px;margin:2px 0 8px}
 .vrow .stamp{left:4px;top:8px}
@@ -423,9 +424,9 @@ const subName=q=>{const x=SUBS[q.sub];if(!x)return'';const n=TYPES[q.type]?TYPES
 const typeSub=q=>{const sn=subName(q);return TYPES[q.type].name+(sn?' · '+sn:'');};
 
 /* ---------------- state ---------------- */
-function fresh(){return{v:2,created:Date.now(),updatedAt:0,settings:{pace:'off',setLen:5,focus:'cc',notation:'slash',autoNext:true,sound:true,goal:60,remind:'off',allexp:true},lrSec:[],projHist:[],projSeen:0,climb:null,climbHist:[],device:'',
+function fresh(){return{v:2,created:Date.now(),updatedAt:0,settings:{pace:'off',setLen:5,focus:'cc',notation:'slash',autoNext:true,sound:true,goal:60,remind:'off',allexp:false,expTap:1},lrSec:[],projHist:[],projSeen:0,climb:null,climbHist:[],device:'',
  xp:0,xpDays:{},goalDays:{},q:{},att:[],days:{},drill:{},reasons:{},traps:{},log:[],read:{},best:{blitz:0,combo:0},ach:{},stats:{sets:0,perfect:0,whys:0,redos:0}};}
-function normalize(s){const f=fresh();if(!s||typeof s!=='object')return f;const o=Object.assign(f,s);o.settings=Object.assign(fresh().settings,s.settings||{});
+function normalize(s){const f=fresh();if(!s||typeof s!=='object')return f;const o=Object.assign(f,s);o.settings=Object.assign(fresh().settings,s.settings||{});if(!(s.settings&&s.settings.expTap)){o.settings.allexp=false;o.settings.expTap=1;}
  for(const k of['xpDays','goalDays','q','days','drill','reasons','traps','read','ach'])if(!o[k]||typeof o[k]!=='object'||Array.isArray(o[k]))o[k]={};
  for(const k of['att','log'])if(!Array.isArray(o[k]))o[k]=[];
  o.best=Object.assign({blitz:0,combo:0},s.best||{});o.stats=Object.assign({sets:0,perfect:0,whys:0,redos:0},s.stats||{});o.xp=+o.xp||0;return o;}
@@ -844,7 +845,7 @@ function finish(){stopTick();if(sess.climb)endClimb();const r0=sess.res,n=r0.len
 function quit(){if(!sess){go('home');return;}if(sess.climb){const c=state.climb;if(!liveClimb()||c.out||c.steps>=CLIMB_N){finish();return;}go('home');toast('Climb paused. Pick it back up from Play.');return;}if(sess.kind==='blitz'){if(sess.score>0||sess.misses.length)endBlitz();else{sess=null;go('home');}return;}if(sess.res.length)finish();else{sess=null;go('home');}}
 function setReason(r){if(!sess||sess.reason)return;sess.reason=r;state.reasons[r]=(state.reasons[r]||0)+1;state.stats.whys++;const rr=addXP(3);save();
  $$('[data-act=reason]').forEach(b=>{b.classList.toggle('on',b.dataset.r===r);b.disabled=true;});toast('Noted · +3 XP for owning the miss');reward(rr);}
-function toggleExp(k){const it=cur(),orig=it.perm[k],q=Q[it.id],el=$('#exp'+k);if(!el)return;const opening=el.hidden;el.hidden=!opening;
+function toggleExp(k){const it=cur(),orig=it.perm[k],q=Q[it.id],el=$('#exp'+k);if(!el)return;const opening=el.hidden;el.hidden=!opening;const wt=el.previousElementSibling&&el.previousElementSibling.querySelector('.whyt');if(wt)wt.textContent=opening?'Hide':'Why?';
  if(opening&&!sess.open.includes(orig)){sess.open.push(orig);if(orig!==q.ans&&orig!==sess.pick&&sess.extraXP<4){sess.extraXP++;const r=addXP(1);save();reward(r);}}}
 
 /* ---------------- render ---------------- */
@@ -877,11 +878,11 @@ function renderSession(anim=false){if(!sess){go('home');return;}if(sess.kind==='
 function lrCard(q,it,anim){const ch=sess.checked,okNow=sess.pick===q.ans,P=it.perm;
  const rows=P.map((o,k)=>{let cls='ch';if(!ch&&sess.pick===o)cls+=' sel';if(ch){if(o===q.ans)cls+=' right';else if(o===sess.pick)cls+=' wrong';}
   const open=ch&&(state.settings.allexp||o===q.ans||o===sess.pick||sess.open.includes(o));
-  return `<div class="chw ${!ch&&sess.struck.includes(o)?'struck':''}"><button class="${cls}" data-act="${ch?'toggle':'choose'}" data-k="${k}" aria-pressed="${sess.pick===o}"><span class="bub">${LET[k]}</span><span class="ctext">${esc(q.ch[o])}</span>${ch&&o===q.ans?`<span class="mark">${ICON.check}</span>`:ch&&o===sess.pick?`<span class="mark">${ICON.x}</span>`:''}</button>${ch?'':`<button class="x" data-act="strike" data-k="${k}" aria-label="Cross out ${LET[k]}">${ICON.slash}</button>`}</div>${ch?`<div class="exp" id="exp${k}" ${open?'':'hidden'}>${o!==q.ans&&q.trap[o]?`<span class="trap">Trap: ${esc(BANK.traps[q.trap[o]]||q.trap[o])}</span>`:''}<p>${esc(nt(q.why[o]))}</p></div>`:''}`;}).join('');
+  return `<div class="chw ${!ch&&sess.struck.includes(o)?'struck':''}"><button class="${cls}" data-act="${ch?'toggle':'choose'}" data-k="${k}" aria-pressed="${sess.pick===o}"><span class="bub">${LET[k]}</span><span class="ctext">${esc(q.ch[o])}</span>${ch&&o===q.ans?`<span class="mark">${ICON.check}</span>`:ch&&o===sess.pick?`<span class="mark">${ICON.x}</span>`:ch?`<span class="whyt">${open?'Hide':'Why?'}</span>`:''}</button>${ch?'':`<button class="x" data-act="strike" data-k="${k}" aria-label="Cross out ${LET[k]}">${ICON.slash}</button>`}</div>${ch?`<div class="exp" id="exp${k}" ${open?'':'hidden'}>${o!==q.ans&&q.trap[o]?`<span class="trap">Trap: ${esc(BANK.traps[q.trap[o]]||q.trap[o])}</span>`:''}<p>${esc(nt(q.why[o]))}</p></div>`:''}`;}).join('');
  const tl=BANK.typeLesson[q.type],links=[...q.concepts.map(c=>[c,BANK.concepts[c]]),[tl,LES[tl]?LES[tl].title:'']].filter(x=>x[1]);
  return `<article class="qcard ${anim&&ch&&!okNow?'shake':''}">${ch?'':`<p class="tip">Tap a sentence to highlight it. Tap ⊘ to cross out a choice.</p>`}<div class="stim">${stimHTML(q.stim)}</div><p class="stem">${esc(q.stem)}</p>
  <div class="cwrap">${ch?`<div class="vrow"><div class="stamp ${okNow?'':'no'} ${anim?'anim':''}">${okNow?'Sustained':'Overruled'}</div>${anim&&sess.lastXP?`<span class="xpf">+${sess.lastXP} XP</span>`:''}</div>`:''}<div class="choices">${rows}</div></div>
- ${ch?`<p class="hint">${okNow?'':`The answer is (${LET[P.indexOf(q.ans)]}). `}Tap any choice to see why it’s right or wrong${okNow?'':' (+1 XP each)'}.</p>
+ ${ch?`<p class="hint">${okNow?'':`The answer is (${LET[P.indexOf(q.ans)]}). `}${state.settings.allexp?'Tap a choice to hide or show its explanation.':`Tap another choice to see why it’s wrong${okNow?'':' (+1 XP each)'}.`}</p>
  <aside class="take"><span class="hand">Takeaway</span><p>${esc(nt(q.take))}</p></aside>
  <div class="pills">${links.map(([id,t])=>`<button class="pill" data-act="lesson" data-l="${id}">${esc(t)}</button>`).join('')}</div>
  ${okNow?'':`<div class="pills"><p>What went wrong? (+3 XP)</p>${REASONS.map(([k,t])=>`<button class="pill ${sess.reason===k?'on':''}" data-act="reason" data-r="${k}" ${sess.reason?'disabled':''}>${t}</button>`).join('')}</div>`}
@@ -1013,7 +1014,7 @@ function radio(name,label,opts){return `<h3>${esc(label)}</h3>${opts.map(([v,t])
 function openSettings(){modal(`<h2>Settings</h2>${accountBlock()}${radio('pace','Timer for LR questions',[['off','Off (shows elapsed time only)'],['std','Standard pace · about 1:24 per question'],['x15','1.5× pace · about 2:06 per question']])}
  ${radio('setLen','Questions per rapid-fire set',[[5,'5'],[10,'10']])}${radio('focus','What to serve first',[['cc','Conditional and causal reasoning'],['auto','My weakest concepts'],['all','Everything evenly']])}
  ${radio('goal','Daily XP goal',[[40,'40 XP'],[60,'60 XP'],[100,'100 XP']])}${radio('sound','Sound effects',[[true,'On'],[false,'Off']])}${radio('autoNext','Logic reps: jump to the next one after a right answer',[[true,'On'],[false,'Off']])}
- ${radio('allexp','After you answer',[[true,'Explain every choice'],[false,'Explain my pick and the answer (tap others)']])}
+ ${radio('allexp','After you answer',[[false,'Explain my pick and the answer, tap others for why'],[true,'Explain every choice at once']])}
  ${radio('notation','Negation in diagrams',[['slash','/A'],['not','not A']])}
  ${NATIVE?radio('remind','Daily study reminder',[['off','Off'],[8,'8:00 a.m.'],[12,'Noon'],[17,'5:00 p.m.'],[20,'8:00 p.m.']]):''}
  <h3>About</h3><p class="muted tm">LSAT® is a registered trademark of the Law School Admission Council, Inc., which is not affiliated with, and does not endorse, this product. All practice questions here are original and are not official LSAT questions.</p><h3>Reset</h3><p class="muted">Erase all progress, stats, trophies, and your official log.</p><button class="btn warn sm" data-act="reset">Reset progress</button><div class="row2"><button class="btn" data-act="close">Done</button></div>`);}

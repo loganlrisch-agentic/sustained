@@ -1,0 +1,54 @@
+{
+ "id": "five-minutes",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "date": "2026-12-01",
+ "timer": {
+  "label": "WAITING FOR THE BUS",
+  "start": 300,
+  "dir": -1,
+  "rate": 1
+ },
+ "pains": [
+  "In line",
+  "On the bus",
+  "Between classes"
+ ],
+ "lines": [
+  {
+   "say": "Got five minutes? That's enough for a Logical Reasoning set.",
+   "show": "hook",
+   "cap": "Got five minutes? That's enough for a Logical Reasoning set."
+  },
+  {
+   "say": "In line, on the bus, between classes.",
+   "show": "problem",
+   "cap": "In line, on the bus, between classes."
+  },
+  {
+   "say": "SustainedPrep puts quick LSAT practice on your phone.",
+   "show": "phone:home",
+   "cap": "SustainedPrep puts quick LSAT practice on your phone."
+  },
+  {
+   "say": "Every answer is explained, so even a short set teaches you something.",
+   "show": "phone:explain",
+   "cap": "Every answer is explained, so even a short set teaches you something."
+  },
+  {
+   "say": "And a daily ten-question climb keeps you coming back.",
+   "show": "phone:climbq,results",
+   "cap": "And a daily ten-question climb keeps you coming back."
+  },
+  {
+   "say": "Quick prep on the go, or the fun extra next to your main prep.",
+   "show": "fit",
+   "cap": "Quick prep on the go, or the fun extra next to your main prep."
+  },
+  {
+   "say": "SustainedPrep. LSAT prep that keeps your attention. Coming soon to the App Store.",
+   "show": "end",
+   "cap": ""
+  }
+ ]
+}
