@@ -7,16 +7,22 @@ COUNTS=[40,62,75,81,70,55,38,24,14,7,3]
 async def setup(p, scheme="light", global_=False):
     b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
     ctx = await b.new_context(viewport={"width":390,"height":844}, color_scheme=scheme)
-    if global_: await ctx.add_init_script("window.APP_CONFIG={dailyUrl:'https://daily.example/api/daily'};")
+    if global_:
+        await ctx.add_init_script("""window.APP_CONFIG={supabaseUrl:'https://sb.example',supabaseKey:'anon'};
+          localStorage.setItem('sustained-auth',JSON.stringify({access_token:'at',refresh_token:'rt',expires_at:Date.now()+36e5,user:{id:'u1',email:'t@example.com'}}));""")
     pg = await ctx.new_page(); pg.errs=[]; pg.on("pageerror", lambda e: pg.errs.append(str(e))); pg.posted=[]
-    async def daily(route):
-        if route.request.method=="POST":
-            pg.posted.append(json.loads(route.request.post_data)); await route.fulfill(status=200, content_type="application/json", body='{"ok":true}')
-        else:
+    async def sb(route):
+        u, m = route.request.url, route.request.method
+        if "/rest/v1/climb_results" in u:
+            pg.posted.append(json.loads(route.request.post_data)); return await route.fulfill(status=201, body="")
+        if "/rpc/climb_counts" in u:
             c=list(COUNTS)
             for x in pg.posted: c[x["steps"]]+=1
-            await route.fulfill(status=200, content_type="application/json", body=json.dumps({"counts":c}))
-    await pg.route("https://daily.example/**", daily)
+            return await route.fulfill(status=200, content_type="application/json", body=json.dumps(c))
+        if "/rest/v1/progress" in u:
+            return await route.fulfill(status=200 if m=="GET" else 201, content_type="application/json", body="[]" if m=="GET" else "")
+        return await route.fulfill(status=204, body="")
+    await pg.route("https://sb.example/**", sb)
     await pg.goto("http://127.0.0.1:8765/index.html?debug"); await pg.wait_for_selector(".hero")
     await pg.wait_for_function("document.querySelector('[data-act=climb]') && !document.querySelector('[data-act=climb]').disabled", timeout=20000)
     return b, pg

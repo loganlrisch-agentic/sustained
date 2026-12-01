@@ -1,0 +1,26 @@
+# Blind answers (hard set), written before opening hard.json
+
+- hq01: B. The charter makes a two-thirds vote necessary for a tax to take effect; the columnist treats meeting that necessary condition as sufficient ("certain"). E describes the irrelevant reverse, and D is not a flaw (unanimous members = council approval).
+- hq02: D. Base-rate flaw: 60/40 of the injured tells you nothing about relative risk without knowing what share of all cyclists wear helmets.
+- hq03: B. Exercise was controlled for, so A is neutralized; the remaining classic gap is reverse causation (lower heart rate leads people to take the stairs).
+- hq04: E. Call-in vote is self-selected; the sample is large (4,000), so A is the trap, but size does not fix unrepresentativeness.
+- hq05: D. If Varo had a full replacement water source, the lake drop would not explain abandonment; negating D wrecks the argument. B and E only weaken or are irrelevant when negated.
+- hq06: C. Gap is "no complete picture" to "not truly realistic"; C supplies that completeness is necessary for realism.
+- hq07: E. If the drop in accidents was due entirely to less traffic, the cameras did not make the road safer; negation destroys the argument. B weakens when negated but is not required.
+- hq08: A. The principle needs "freely given"; A links "made only because of a threat" to "not freely given," which makes the promise non-obligating. (Note: conclusion says "no obligation" at all, not "no obligation from the promise"; possible wording gap.)
+- hq09: B. Removal experiment shows species decline when muskrats are taken away, supporting causation and ruling out reverse causation (A, which weakens).
+- hq10: E. If attempted fraud more than doubled, catching double means the catch rate did not improve (it fell), so the course need not have helped.
+- hq11: C. Neighbors with unchanged fertilizer also had much bigger harvests, pointing to a common cause (weather, etc.). B actually strengthens.
+- hq12: A. Commuters who live near a station with direct service have a real alternative, so a price hike is more likely to shift them to the train. C weakens.
+- hq13: D. Easier reporting means more burglaries get reported even as fewer occur.
+- hq14: D. Rising operating costs say nothing about why fee revenue fell while visits rose; A, B, C, E each explain more non-paying or low-paying visits.
+- hq15: B. "Most" entails "some" on the LSAT, so at least one top-rated restaurant is family-owned. A is the illegal most+most chain.
+- hq16: C. In-store share fell from 60% to 30% of a smaller total, so in-store sales in 2020 are 0.3*T2 < 0.3*T1 = half of 0.6*T1.
+- hq17: E. Ben says the studies measured one visit, so they do not show the ordinance's long-run effect; he does not attack accuracy (A) or raise other benefits (B).
+- hq18: C. The claim is supported by the "literacy rose first" evidence and in turn supports "those scholars have the relationship backward" (marked by "Thus").
+- hq19: A. The conclusion is that the "always reduces pollution" assumption is mistaken, i.e., replacement does not always reduce pollution; C is the supporting premise.
+- hq20: D. Directly licenses publishing accurate conflict-of-interest information even without evidence of wrongdoing. A and B point the other way.
+- hq21: B. The policy states necessary conditions only; failing one (a late return) properly yields "may not borrow." A and C treat the conditions as sufficient. (D possibly defensible if the special collection is all rare books; flag.)
+- hq22: A. Pre-existing score differences between the two groups of schools would undercut the causal conclusion.
+- hq23: C. Priya cites past repair costs as a reason; Omar says those costs are irrelevant. Neither D nor E is contested by Priya.
+- hq24: A. Most+most does not chain; the climbing members could all be drawn from the under-fifty minority of the club.

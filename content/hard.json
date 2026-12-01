@@ -1,0 +1,799 @@
+[
+ {
+  "id": "hq01",
+  "type": "flaw",
+  "sub": "flaw-rev",
+  "concepts": [
+   "conditional"
+  ],
+  "stim": "Columnist: Under our city’s charter, a new tax can take effect only if at least two-thirds of the full city council votes to approve it. Last night, every member of the council voted to approve the proposed hotel tax. It is therefore certain that the hotel tax will take effect.",
+  "stem": "The reasoning in the columnist’s argument is most vulnerable to criticism on the grounds that the argument",
+  "ch": [
+   "presumes, without providing justification, that a tax approved unanimously must be a beneficial one",
+   "takes a condition that the charter says is required for a new tax to take effect to be enough to ensure that it takes effect",
+   "fails to consider whether the charter’s voting requirement is fair to residents who oppose new taxes",
+   "infers that the council as a whole approved the tax from the fact that each of its members voted for it",
+   "overlooks the possibility that a tax might take effect without a two-thirds vote of the council"
+  ],
+  "ans": 1,
+  "trap": [
+   "wrong-flaw",
+   null,
+   "out-of-scope",
+   "wrong-flaw",
+   "wrong-flaw"
+  ],
+  "why": [
+   "The argument never says or assumes the tax is beneficial. It concludes only that the tax will take effect.",
+   "Correct. ‘Only if’ makes a two-thirds vote necessary, not sufficient. Something else, such as a veto or a court ruling, could still keep the tax from taking effect, so the vote doesn’t make it certain.",
+   "Whether the requirement is fair has nothing to do with whether the tax will take effect.",
+   "That inference is fine: if every member voted yes, the council approved the tax. The argument goes wrong after this step.",
+   "The charter rules this possibility out, and it wouldn’t hurt the argument anyway, since the argument concludes that the tax will take effect."
+  ],
+  "take": "‘Only if’ introduces a requirement. Meeting a requirement makes an outcome possible. It doesn’t make it certain."
+ },
+ {
+  "id": "hq02",
+  "type": "flaw",
+  "sub": "flaw-pct",
+  "concepts": [
+   "numbers"
+  ],
+  "stim": "Public health official: Last year in our county, cyclists who were wearing helmets accounted for 60 percent of the cyclists who suffered head injuries, while cyclists who were not wearing helmets accounted for only 40 percent. So in our county, cyclists who wear helmets are more likely to suffer head injuries than cyclists who do not.",
+  "stem": "The official’s argument is flawed because it",
+  "ch": [
+   "draws a conclusion about all cyclists from data about cyclists in a single county",
+   "fails to consider that some head injuries are more serious than others",
+   "overlooks the possibility that cyclists who suffer head injuries are more likely to begin wearing helmets afterward",
+   "does not take into account what percentage of the county’s cyclists wear helmets",
+   "takes for granted that helmets are the only factor that affects a cyclist’s chance of suffering a head injury"
+  ],
+  "ans": 3,
+  "trap": [
+   "wrong-flaw",
+   "out-of-scope",
+   "wrong-flaw",
+   null,
+   "wrong-flaw"
+  ],
+  "why": [
+   "The conclusion is limited to ‘our county,’ so the argument doesn’t generalize beyond its data.",
+   "The conclusion is about how likely head injuries are, not how serious they are.",
+   "The figures describe whether cyclists were wearing helmets when they were hurt, so what they did afterward can’t explain them.",
+   "Correct. If, say, 90 percent of the county’s cyclists wear helmets, helmet wearers are 90 percent of riders but only 60 percent of head injuries, so they are less likely to be hurt. A group’s share of the injuries means nothing without its share of the riders.",
+   "The conclusion only compares how often the two groups are hurt. It doesn’t say helmets cause anything, so it doesn’t need them to be the only factor."
+  ],
+  "take": "A group’s share of the cases means little until you compare it with that group’s share of everyone at risk."
+ },
+ {
+  "id": "hq03",
+  "type": "flaw",
+  "sub": "flaw-causal",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "A study of office workers found that those who regularly take the stairs at work have lower resting heart rates, on average, than those who regularly take the elevator. The difference held even among workers who exercise the same amount outside of work. The study’s authors concluded that taking the stairs at work lowers workers’ resting heart rates.",
+  "stem": "Which one of the following most accurately describes a flaw in the authors’ reasoning?",
+  "ch": [
+   "It fails to consider that workers who exercise more outside of work may be more likely to take the stairs.",
+   "It overlooks the possibility that having a lower resting heart rate makes workers more inclined to take the stairs.",
+   "It takes for granted that a lower resting heart rate is a sign of better health.",
+   "It does not say how much lower the stair-takers’ average resting heart rate was.",
+   "It presumes that every worker who takes the stairs has a lower resting heart rate than every worker who takes the elevator."
+  ],
+  "ans": 1,
+  "trap": [
+   "wrong-flaw",
+   null,
+   "out-of-scope",
+   "no-effect",
+   "wrong-flaw"
+  ],
+  "why": [
+   "The study already handles this: the difference held among workers who exercise the same amount outside of work.",
+   "Correct. The causation could run the other way. Workers who are already fit, with lower resting heart rates, may find the stairs easier and choose them more often.",
+   "The conclusion is about heart rate, not health, so the argument doesn’t depend on this.",
+   "The size of the difference doesn’t matter to whether the stairs cause it.",
+   "The study compares averages. The argument doesn’t need every stair-taker to beat every elevator rider."
+  ],
+  "take": "When a study controls for one alternative, look for what it leaves open, especially the chance that the effect is causing the supposed cause."
+ },
+ {
+  "id": "hq04",
+  "type": "flaw",
+  "sub": "flaw-sample",
+  "concepts": [
+   "sampling"
+  ],
+  "stim": "Station manager: Our listeners clearly want us to play more jazz. Last month we invited listeners to call in and vote for the genre they would most like to hear more of, and jazz won 58 percent of the more than 4,000 votes cast. With that many votes, the result can’t be a fluke.",
+  "stem": "The station manager’s reasoning is most vulnerable to criticism on the grounds that it",
+  "ch": [
+   "relies on too small a sample to support a conclusion about the station’s listeners",
+   "assumes that listeners who prefer jazz do not also enjoy other genres",
+   "fails to consider that playing more jazz might cost the station advertisers",
+   "presumes that the genre that wins the most votes must be the station’s most profitable genre",
+   "treats the listeners who chose to call in as representative of the station’s listeners in general"
+  ],
+  "ans": 4,
+  "trap": [
+   "wrong-flaw",
+   "wrong-flaw",
+   "out-of-scope",
+   "out-of-scope",
+   null
+  ],
+  "why": [
+   "More than 4,000 votes is plenty. The size of the sample isn’t the problem. Who chose to be in it is.",
+   "The conclusion is only that listeners want more jazz. That doesn’t require jazz fans to dislike other genres.",
+   "Advertisers have nothing to do with what listeners want.",
+   "The argument says nothing about profit.",
+   "Correct. Listeners who bother to call in may feel more strongly than others, and jazz fans might be especially eager to vote. A large self-selected sample can still be unrepresentative."
+  ],
+  "take": "A big sample doesn’t fix a biased one. Ask who chose to be counted."
+ },
+ {
+  "id": "hq05",
+  "type": "na",
+  "sub": "na-defend",
+  "concepts": [
+   "causal",
+   "assumption"
+  ],
+  "stim": "Archaeologist: The ancient city of Varo was abandoned around 600 BCE. Sediment cores from the lake beside Varo show that the lake’s water level dropped sharply around 620 BCE and stayed low for a century. Since Varo depended on the lake for drinking water and irrigation, the drop in the water level must have been what led the city’s inhabitants to abandon it.",
+  "stem": "Which one of the following is an assumption on which the archaeologist’s argument depends?",
+  "ch": [
+   "No other city near the lake was abandoned around 600 BCE.",
+   "Varo’s population did not begin to decline until after the lake’s water level dropped.",
+   "The drop in the lake’s water level was caused by a long drought.",
+   "Varo’s inhabitants did not have access to another source of water that could have fully replaced the lake.",
+   "The lake’s water level had never dropped sharply before 620 BCE."
+  ],
+  "ans": 3,
+  "trap": [
+   "not-assumed",
+   "not-assumed",
+   "out-of-scope",
+   null,
+   "not-assumed"
+  ],
+  "why": [
+   "Other abandonments wouldn’t undercut the argument. If those cities also depended on the lake, they might even support it.",
+   "A decline that began earlier doesn’t rule out the drop as the reason the city was finally abandoned. The argument doesn’t need this.",
+   "What made the water level fall doesn’t matter. The argument is about what the fall caused.",
+   "Correct. Negate it: if another source could have fully replaced the lake, the drop wouldn’t have left the city short of water, and the archaeologist’s explanation loses its basis.",
+   "An earlier drop the city survived might raise questions, but the argument doesn’t require that there was none. Its claim is about this drop and this abandonment."
+  ],
+  "take": "Negate each choice. The required assumption is the one whose negation leaves the argument with no way to work."
+ },
+ {
+  "id": "hq06",
+  "type": "na",
+  "sub": "na-bridge",
+  "concepts": [
+   "assumption"
+  ],
+  "stim": "Critic: Mara Lind’s new novel has been widely praised for its realism, but it is not truly realistic. The entire novel is told from the point of view of a single narrator, and a story told entirely from one character’s point of view cannot give a complete picture of the events it describes.",
+  "stem": "Which one of the following is an assumption required by the critic’s argument?",
+  "ch": [
+   "Most novels told from a single narrator’s point of view are less realistic than novels told from several points of view.",
+   "A novel told from several characters’ points of view always gives a complete picture of the events it describes.",
+   "Giving a complete picture of the events it describes is necessary for a novel to be truly realistic.",
+   "Mara Lind intended her novel to be read as a realistic work.",
+   "The critics who praised the novel’s realism did not notice that it has only one narrator."
+  ],
+  "ans": 2,
+  "trap": [
+   "not-assumed",
+   "not-assumed",
+   null,
+   "not-assumed",
+   "not-assumed"
+  ],
+  "why": [
+   "Comparisons with other novels don’t matter. The argument is about whether this novel is truly realistic.",
+   "The argument is about a novel with one narrator. It needs no claim about novels with several.",
+   "Correct. The premises show only that the novel’s picture is incomplete, and the conclusion is about realism. Negate this choice, and an incomplete picture no longer counts against the novel’s realism.",
+   "The argument concerns whether the novel is realistic, not what Lind intended.",
+   "The argument doesn’t depend on what other critics noticed."
+  ],
+  "take": "When the conclusion uses an idea the premises never mention, the required assumption connects the premises’ idea to it."
+ },
+ {
+  "id": "hq07",
+  "type": "na",
+  "sub": "na-defend",
+  "concepts": [
+   "numbers",
+   "assumption"
+  ],
+  "stim": "Last year the town of Calder installed speed cameras on Ridge Road. In the twelve months after the cameras were installed, the number of accidents on Ridge Road fell by 30 percent compared with the previous twelve months. Clearly, the cameras made Ridge Road safer.",
+  "stem": "The argument depends on assuming which one of the following?",
+  "ch": [
+   "Most drivers on Ridge Road knew that the cameras had been installed.",
+   "The number of accidents on other roads in Calder did not decrease during the same period.",
+   "The speed cameras will continue to reduce accidents on Ridge Road in future years.",
+   "None of the accidents on Ridge Road involved vehicles traveling below the speed limit.",
+   "The decrease in accidents on Ridge Road was not due entirely to a decrease in the amount of traffic on the road."
+  ],
+  "ans": 4,
+  "trap": [
+   "not-assumed",
+   "not-assumed",
+   "out-of-scope",
+   "too-strong",
+   null
+  ],
+  "why": [
+   "Drivers could slow down after getting tickets even if they didn’t know about the cameras at first. The argument doesn’t need this.",
+   "If accidents fell elsewhere too, that might hint at another cause, but the cameras could still have made Ridge Road safer. Not required.",
+   "The conclusion is about what the cameras did, not what they will do.",
+   "Far too strong. The cameras can make a road safer even if some accidents involve slow vehicles.",
+   "Correct. Negate it: if the drop came entirely from fewer cars on the road, each trip was no safer than before, and the cameras deserve no credit."
+  ],
+  "take": "When a count falls, ask whether the total it comes from fell too. Fewer accidents can mean fewer drivers, not safer roads."
+ },
+ {
+  "id": "hq08",
+  "type": "sa",
+  "sub": "sa-cond",
+  "concepts": [
+   "conditional",
+   "assumption"
+  ],
+  "stim": "Ethicist: A promise creates an obligation only if it is freely given and the person making it can reasonably expect to keep it. Tomas promised his landlord that he would repaint his apartment before moving out, but he made that promise only because his landlord threatened to withhold his security deposit. So Tomas’s promise does not obligate him to repaint the apartment.",
+  "stem": "Which one of the following, if assumed, enables the ethicist’s conclusion to be properly drawn?",
+  "ch": [
+   "A promise made only because of a threat is not freely given.",
+   "Any promise that is freely given creates an obligation if the person making it can reasonably expect to keep it.",
+   "Tomas could reasonably expect to keep his promise when he made it.",
+   "Landlords should not threaten tenants in order to obtain promises from them.",
+   "Most promises made under threat are eventually broken."
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "reversal",
+   "no-effect",
+   "out-of-scope",
+   "out-of-scope"
+  ],
+  "why": [
+   "Correct. A promise creates an obligation only if it is freely given. If a promise made because of a threat isn’t freely given, Tomas’s promise fails that requirement, so it creates no obligation.",
+   "This says when a promise does create an obligation. The conclusion needs a reason Tomas’s promise doesn’t, and this gives none.",
+   "This meets one of the requirements for an obligation. It gives no reason that Tomas’s promise fails.",
+   "What landlords should do doesn’t settle whether Tomas’s promise obligates him.",
+   "How often such promises are broken says nothing about whether they create obligations."
+  ],
+  "take": "Under an ‘only if’ principle, proving that something fails takes one unmet requirement. Look for the answer that shows one."
+ },
+ {
+  "id": "hq09",
+  "type": "str",
+  "sub": "str-causal",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Ecologist: Wetland plots in the Marsh River delta where muskrats are abundant contain far more plant species than plots where muskrats are scarce. As they forage, muskrats cut openings through dense stands of cattails, and these openings let sunlight reach the ground. So muskrat foraging increases the number of plant species in the delta’s wetlands.",
+  "stem": "Which one of the following, if true, most strengthens the ecologist’s argument?",
+  "ch": [
+   "Muskrats prefer to settle in wetland areas that already contain many plant species.",
+   "In delta plots from which muskrats were removed, the number of plant species declined over the next five years, while it held steady in nearby plots where muskrats remained.",
+   "Cattails are the most common plant in the Marsh River delta.",
+   "Muskrats are also abundant in some wetlands outside the Marsh River delta.",
+   "The delta’s muskrat population has grown over the past decade."
+  ],
+  "ans": 1,
+  "trap": [
+   "opposite",
+   null,
+   "no-effect",
+   "out-of-scope",
+   "no-effect"
+  ],
+  "why": [
+   "This weakens the argument. It suggests the plants explain where the muskrats live, not the other way around.",
+   "Correct. Removing muskrats led to fewer species while comparison plots held steady. That is direct evidence that the muskrats cause the higher diversity.",
+   "Knowing that cattails are common doesn’t show that muskrats increase the number of species.",
+   "Muskrats elsewhere don’t bear on what muskrats do in the delta.",
+   "A larger population says nothing about whether muskrats cause plant diversity."
+  ],
+  "take": "A correlation leaves the direction of causation open. An experiment with a comparison group, where only the supposed cause changes, settles it."
+ },
+ {
+  "id": "hq10",
+  "type": "wkn",
+  "sub": "wkn-rate",
+  "concepts": [
+   "numbers",
+   "causal"
+  ],
+  "stim": "Last year, Brightline Bank began requiring all of its tellers to complete a two-hour online course on detecting fraud. In the months since, the number of fraudulent transactions that Brightline’s tellers have caught before the transactions went through has doubled. So the course has made Brightline’s tellers better at detecting fraud.",
+  "stem": "Which one of the following, if true, most seriously weakens the argument?",
+  "ch": [
+   "Some of Brightline’s tellers found the online course difficult to follow.",
+   "Other banks that began requiring similar courses saw their tellers catch more fraud, while banks that did not require such courses saw no change.",
+   "The course was designed by a firm that also writes training courses for other banks.",
+   "Fraudulent transactions that tellers miss are often caught later by the bank’s auditors.",
+   "The number of fraudulent transactions attempted at Brightline more than doubled over the same period."
+  ],
+  "ans": 4,
+  "trap": [
+   "no-effect",
+   "opposite",
+   "no-effect",
+   "no-effect",
+   null
+  ],
+  "why": [
+   "Some tellers struggling with the course doesn’t show that it failed to help most of them.",
+   "This strengthens the argument by suggesting that such courses work.",
+   "Who designed the course has no bearing on whether it worked.",
+   "What auditors catch later doesn’t affect what the tellers catch.",
+   "Correct. If attempts more than doubled, the tellers caught a smaller share of them than before. The jump in catches reflects more fraud, not better detection."
+  ],
+  "take": "More catches can just mean more to catch. Compare the catch rate, not the count."
+ },
+ {
+  "id": "hq11",
+  "type": "wkn",
+  "sub": "wkn-alt",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "Gardener: My tomato plants produced far more fruit this year than last year. I planted the same varieties in the same beds and watered them on the same schedule. The only change I made was switching to a new organic fertilizer. So the new fertilizer is responsible for my larger harvest.",
+  "stem": "Which one of the following, if true, most seriously weakens the gardener’s argument?",
+  "ch": [
+   "The new fertilizer is more expensive than the fertilizer the gardener used last year.",
+   "Tomato plants grown in the same beds year after year tend to produce less fruit over time.",
+   "Several gardeners in the same neighborhood who kept using their old fertilizers also had much larger tomato harvests this year than last year.",
+   "The gardener plans to use the new fertilizer on other vegetables next year.",
+   "Some tomato varieties produce more fruit than others."
+  ],
+  "ans": 2,
+  "trap": [
+   "no-effect",
+   "opposite",
+   null,
+   "out-of-scope",
+   "no-effect"
+  ],
+  "why": [
+   "Cost has nothing to do with whether the fertilizer worked.",
+   "If yields usually fall in reused beds, this year’s rise is even more striking, which helps the argument.",
+   "Correct. Neighbors who didn’t switch fertilizers saw a similar jump, so something they all shared, such as the weather, likely explains the bigger harvests.",
+   "Plans for next year say nothing about what caused this year’s harvest.",
+   "The gardener planted the same varieties both years, so differences between varieties can’t explain the change."
+  ],
+  "take": "‘The only change I made’ isn’t the only thing that changed. Look for a factor outside the arguer’s control, and evidence that it was at work."
+ },
+ {
+  "id": "hq12",
+  "type": "str",
+  "sub": "str-plan",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "To reduce traffic congestion downtown, the city plans to raise the price of parking in its downtown garages from $8 to $20 per day. City planners predict that the higher price will lead many commuters who now drive downtown to take the train instead.",
+  "stem": "Which one of the following, if true, most strongly supports the planners’ prediction?",
+  "ch": [
+   "Most commuters who drive downtown live within walking distance of a train station with direct service downtown.",
+   "The train system has had frequent delays over the past year.",
+   "Many downtown employers reimburse their employees for the full cost of parking.",
+   "Downtown garages are usually full by 9 a.m. on weekdays.",
+   "The city will use the extra parking revenue to repave downtown streets."
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "opposite",
+   "opposite",
+   "no-effect",
+   "no-effect"
+  ],
+  "why": [
+   "Correct. Commuters can respond to a higher price only if they have a practical alternative. A nearby station with direct service gives most of them one.",
+   "Delays make the train less attractive, which works against the prediction.",
+   "Commuters whose parking is reimbursed won’t feel the higher price, so many may keep driving.",
+   "Full garages show demand for parking now, not how drivers will respond to a higher price.",
+   "How the city spends the revenue doesn’t affect whether commuters switch to the train."
+  ],
+  "take": "A plan that depends on people changing their behavior needs them to feel the incentive and to have a way to respond."
+ },
+ {
+  "id": "hq13",
+  "type": "par",
+  "sub": "exp-std",
+  "concepts": [
+   "numbers"
+  ],
+  "stim": "In the town of Fenwick, the number of burglaries reported to the police rose by 20 percent last year. Yet a survey of Fenwick households found that fewer households were burglarized last year than in the year before.",
+  "stem": "Which one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+  "ch": [
+   "Burglaries rose last year in several towns near Fenwick.",
+   "Most burglaries in Fenwick occur during the summer months.",
+   "The survey was conducted by a respected polling firm.",
+   "Last year Fenwick’s police department launched an online system that made it much easier for residents to report burglaries.",
+   "Fenwick’s population grew by 5 percent last year."
+  ],
+  "ans": 3,
+  "trap": [
+   "no-effect",
+   "no-effect",
+   "opposite",
+   null,
+   "half-right"
+  ],
+  "why": [
+   "What happened in other towns doesn’t explain the gap between Fenwick’s reports and its survey.",
+   "When burglaries happen doesn’t explain why reports rose while burglaries fell.",
+   "A reliable survey makes the discrepancy harder to explain away, not easier.",
+   "Correct. If reporting became much easier, a larger share of burglaries got reported, so reports could rise even as fewer households were actually burglarized.",
+   "More residents might explain more reports, but not why fewer households were burglarized. It covers only one side."
+  ],
+  "take": "Reports and events are different things. A change in how things get counted can move one without the other."
+ },
+ {
+  "id": "hq14",
+  "type": "par",
+  "sub": "exp-except",
+  "concepts": [
+   "numbers"
+  ],
+  "except": true,
+  "stim": "Over the past decade, the number of visits to Pine Ridge National Park has risen every year, yet the park’s yearly revenue from entrance fees has fallen every year, even though the park has never lowered its entrance fees.",
+  "stem": "Each of the following, if true, contributes to an explanation of the facts described above EXCEPT:",
+  "ch": [
+   "A growing share of visits is made by holders of annual passes, who pay once a year no matter how many times they visit.",
+   "Children under sixteen have always been admitted free, and the share of visitors who are children has grown.",
+   "More and more visitors enter through a new trailhead where no entrance fees are collected.",
+   "The park’s operating costs have risen faster than its revenue from entrance fees.",
+   "A growing number of visitors hold lifetime senior passes, which were sold for a single one-time price."
+  ],
+  "ans": 3,
+  "trap": [
+   "does-task",
+   "does-task",
+   "does-task",
+   null,
+   "does-task"
+  ],
+  "why": [
+   "This explains it: more visits from pass holders add visits without adding fees.",
+   "This explains it: more of the visitors are children who pay nothing.",
+   "This explains it: more visitors are getting in without paying.",
+   "Correct. Rising costs say nothing about why more visits would bring in less fee revenue. This is the one that doesn’t help.",
+   "This explains it: visitors who paid once now visit without paying again."
+  ],
+  "take": "On an EXCEPT question, four answers do the job. Test each against the facts and pick the one that leaves them unexplained."
+ },
+ {
+  "id": "hq15",
+  "type": "mss",
+  "sub": "mss",
+  "concepts": [
+   "quantifiers"
+  ],
+  "stim": "Most of the restaurants in Harbortown that received a top health-inspection rating last year are owned by local families. Most of the restaurants in Harbortown that are owned by local families have been in business for more than twenty years.",
+  "stem": "If the statements above are true, which one of the following is most strongly supported by them?",
+  "ch": [
+   "Most of the restaurants in Harbortown that received a top rating last year have been in business for more than twenty years.",
+   "At least one restaurant in Harbortown that is owned by a local family received a top health-inspection rating last year.",
+   "Restaurants in Harbortown that have been in business for more than twenty years are more likely than others to receive a top rating.",
+   "Most of the restaurants in Harbortown are owned by local families.",
+   "Some restaurants in Harbortown that have been in business for more than twenty years did not receive a top rating last year."
+  ],
+  "ans": 1,
+  "trap": [
+   "unsupported",
+   null,
+   "unsupported",
+   "unsupported",
+   "unsupported"
+  ],
+  "why": [
+   "‘Most’ doesn’t chain. The top-rated family restaurants could all be among the family restaurants that are newer.",
+   "Correct. More than half of the top-rated restaurants are family-owned, so at least one family-owned restaurant got a top rating.",
+   "The statements say nothing about how a restaurant’s age affects its rating.",
+   "The statements describe shares within particular groups. They don’t say what share of all Harbortown restaurants are family-owned.",
+   "Nothing rules out that every restaurant open more than twenty years got a top rating."
+  ],
+  "take": "‘Most A are B’ and ‘most B are C’ don’t give ‘most A are C.’ The A’s that are B might be the B’s that aren’t C."
+ },
+ {
+  "id": "hq16",
+  "type": "mss",
+  "sub": "mss",
+  "concepts": [
+   "numbers"
+  ],
+  "stim": "Ellery Books sells books only online and in its stores. In 2010, 40 percent of the books it sold were sold online. In 2020, 70 percent of the books it sold were sold online, and it sold fewer books in total than it did in 2010.",
+  "stem": "Which one of the following is most strongly supported by the information above?",
+  "ch": [
+   "Ellery Books sold more books online in 2020 than it did in 2010.",
+   "Ellery Books took in less money from book sales in 2020 than in 2010.",
+   "Ellery Books sold less than half as many books in its stores in 2020 as it did in 2010.",
+   "Most of the decline in Ellery Books’ total sales came from a decline in its online sales.",
+   "Fewer people bought books from Ellery Books in 2020 than in 2010."
+  ],
+  "ans": 2,
+  "trap": [
+   "unsupported",
+   "out-of-scope",
+   null,
+   "opposite",
+   "unsupported"
+  ],
+  "why": [
+   "Online sales rose from 40 to 70 percent of a smaller total. Whether the number of books rose depends on how much the total fell, which isn’t given.",
+   "The figures are about numbers of books, not money.",
+   "Correct. In-store sales fell from 60 percent of the 2010 total to 30 percent of a smaller 2020 total. Thirty percent of a smaller number is less than half of sixty percent of the larger one.",
+   "In-store sales fell by more than online sales did, and online sales may even have risen, so most of the decline came from the stores.",
+   "The figures count books, not buyers. Fewer books sold doesn’t mean fewer customers."
+  ],
+  "take": "When a share rises but the total falls, the count can go either way. A share that fell, taken from a smaller total, must have fallen as a count."
+ },
+ {
+  "id": "hq17",
+  "type": "method",
+  "sub": "method-reply",
+  "concepts": [
+   "structure"
+  ],
+  "stim": "Ana: The new ordinance requiring restaurants to post calorie counts is pointless. Studies show that diners who see calorie counts order meals with about as many calories as diners who don’t.\nBen: Those studies measured what diners ordered on a single visit. Diners who regularly see calorie counts change their habits gradually, and the ordinance will remain in effect for years.",
+  "stem": "Ben responds to Ana by",
+  "ch": [
+   "questioning the accuracy of the studies Ana cites by suggesting that they were poorly designed",
+   "arguing that the ordinance will have benefits other than the ones Ana considers",
+   "offering evidence that diners prefer restaurants that post calorie counts",
+   "conceding that the ordinance is pointless in the short run but arguing that it should be kept anyway",
+   "suggesting that the evidence Ana cites does not show what effect the ordinance will have over time"
+  ],
+  "ans": 4,
+  "trap": [
+   "half-right",
+   "unsupported",
+   "unsupported",
+   "unsupported",
+   null
+  ],
+  "why": [
+   "Ben doesn’t say the studies were poorly done. He accepts their results and says they measured the wrong thing.",
+   "Ben is talking about the same effect Ana is, what diners order, just over a longer time.",
+   "Ben offers no evidence about which restaurants diners prefer.",
+   "Ben never grants that the ordinance is pointless, even in the short run.",
+   "Correct. Ben accepts the studies but says they capture a single visit, while the ordinance’s effect would build over years."
+  ],
+  "take": "A reply can accept the other side’s evidence and still undercut it by showing that it measures something other than what the conclusion is about."
+ },
+ {
+  "id": "hq18",
+  "type": "role",
+  "sub": "role",
+  "concepts": [
+   "structure"
+  ],
+  "stim": "Historian: Some scholars claim that the printing press was the main cause of the spread of literacy in early modern Europe. But in several regions, literacy rates rose sharply decades before printed books became affordable there. This suggests that it was rising literacy that created the market for cheap printed books. Thus, those scholars have the relationship backward.",
+  "stem": "The claim that rising literacy created the market for cheap printed books plays which one of the following roles in the historian’s argument?",
+  "ch": [
+   "It is the main conclusion of the argument.",
+   "It is a claim that the historian argues against.",
+   "It is a conclusion supported by other evidence in the argument, and it in turn supports the argument’s main conclusion.",
+   "It is evidence offered to show that literacy rates rose before printed books became affordable.",
+   "It is a premise for which the historian offers no support."
+  ],
+  "ans": 2,
+  "trap": [
+   "wrong-part",
+   "opposing",
+   null,
+   "wrong-part",
+   "wrong-part"
+  ],
+  "why": [
+   "The main conclusion is the last sentence: the scholars have the relationship backward. This claim supports it.",
+   "The historian argues against the scholars’ claim that printing spread literacy, not against this one.",
+   "Correct. The earlier rise in literacy supports it (‘This suggests’), and it supports the final claim that the scholars have things backward (‘Thus’).",
+   "The support runs the other way: the timing of the rise in literacy is the evidence for this claim.",
+   "The historian does support it, with the evidence about timing."
+  ],
+  "take": "An intermediate conclusion is supported by something and supports something else. Look for indicator words on both sides of it."
+ },
+ {
+  "id": "hq19",
+  "type": "mc",
+  "sub": "mc",
+  "concepts": [
+   "structure"
+  ],
+  "stim": "Many people assume that because electric cars produce no tailpipe emissions, replacing gasoline cars with electric cars will always reduce air pollution. That assumption is mistaken, at least for regions that generate most of their electricity by burning coal. In such regions, the extra electricity needed to charge the cars comes from plants that emit pollutants, and per mile driven, those emissions can exceed what gasoline cars emit.",
+  "stem": "Which one of the following most accurately expresses the main conclusion of the argument?",
+  "ch": [
+   "At least in regions that generate most of their electricity by burning coal, replacing gasoline cars with electric cars will not always reduce air pollution.",
+   "Electric cars produce no tailpipe emissions.",
+   "In regions that burn mostly coal for electricity, charging electric cars can produce more pollution per mile than driving gasoline cars does.",
+   "Regions that burn coal for electricity should not encourage drivers to switch to electric cars.",
+   "Electric cars cause more air pollution than gasoline cars do."
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "wrong-part",
+   "premise",
+   "out-of-scope",
+   "too-strong"
+  ],
+  "why": [
+   "Correct. The argument’s point is that the common assumption is mistaken, at least for coal-heavy regions: there, switching to electric cars doesn’t always cut pollution. Everything else supports that.",
+   "This is the fact the common assumption rests on. The author doesn’t dispute it, but it isn’t the conclusion.",
+   "This is the evidence for the conclusion.",
+   "The argument makes no recommendation.",
+   "Far too broad. The argument says only that in coal-heavy regions, electric cars’ emissions can exceed gasoline cars’."
+  ],
+  "take": "When an argument says a common view is mistaken, the conclusion is the denial of that view, stated as narrowly as the argument states it."
+ },
+ {
+  "id": "hq20",
+  "type": "prj",
+  "sub": "prj",
+  "concepts": [
+   "conditional"
+  ],
+  "stim": "Last week a reporter at the Valley Gazette learned that the mayor’s campaign had received a large donation from a company that later won a city contract. The reporter has no evidence that the donation influenced the decision to award the contract. Nevertheless, the Gazette was right to publish a story reporting the donation.",
+  "stem": "Which one of the following principles, if valid, most helps to justify the conclusion above?",
+  "ch": [
+   "A newspaper should publish information about a public official only if it has evidence that the official acted improperly.",
+   "A newspaper should not publish a story that could damage a public official’s reputation unless the story is certain to be true.",
+   "Political campaigns should be required to disclose all donations they receive.",
+   "A newspaper should publish accurate information that helps the public judge whether a public official may have a conflict of interest, even if there is no evidence of wrongdoing.",
+   "A newspaper is justified in publishing a story if most of its readers would find the story interesting."
+  ],
+  "ans": 3,
+  "trap": [
+   "opposite",
+   "no-effect",
+   "out-of-scope",
+   null,
+   "unsupported"
+  ],
+  "why": [
+   "This would condemn the story, since the reporter has no evidence that the mayor acted improperly.",
+   "This only limits what may be published. Even if the story is true, it gives no reason to publish it.",
+   "What campaigns should disclose doesn’t say whether the Gazette was right to publish.",
+   "Correct. The donation is accurate information that bears on a possible conflict of interest, and the principle says to publish such information even without evidence of wrongdoing.",
+   "Nothing indicates that most readers would find the story interesting, so this principle doesn’t apply."
+  ],
+  "take": "A principle justifies a conclusion only if the facts meet its conditions and its outcome matches the conclusion."
+ },
+ {
+  "id": "hq21",
+  "type": "prc",
+  "sub": "prc-nec",
+  "concepts": [
+   "conditional"
+  ],
+  "stim": "Library policy: A patron may borrow a rare book from the special collection only if the patron has held a library card for at least one year and has never returned a book late.",
+  "stem": "Which one of the following judgments conforms most closely to the policy above?",
+  "ch": [
+   "Ines has held a library card for three years and has never returned a book late, so she may borrow a rare book from the special collection.",
+   "Jae returned one book late two years ago, so he may not borrow a rare book from the special collection, even though he has held a library card for ten years.",
+   "Kiri has held a library card for six months and has never returned a book late, so she may borrow a rare book once she has held her card for a year.",
+   "Luis has held a library card for two years but has returned books late, so he may not borrow any book from the library.",
+   "Mei has never borrowed a book from the library, so she may not borrow a rare book from the special collection."
+  ],
+  "ans": 1,
+  "trap": [
+   "reversal",
+   null,
+   "reversal",
+   "too-strong",
+   "unsupported"
+  ],
+  "why": [
+   "The policy gives requirements, not a guarantee. Meeting both doesn’t establish that Ines may borrow, since other rules could still apply.",
+   "Correct. Never having returned a book late is required. Jae fails that requirement, so the policy rules him out.",
+   "Meeting the requirements later still wouldn’t guarantee permission. The policy states only necessary conditions.",
+   "The policy restricts only rare books from the special collection. It gives no grounds for barring Luis from borrowing other books.",
+   "Someone who has never borrowed a book has never returned one late, so Mei hasn’t failed that requirement. Nothing here rules her out."
+  ],
+  "take": "Under an ‘only if’ rule, you can conclude that something is not allowed when a requirement fails. You can never conclude that it is allowed."
+ },
+ {
+  "id": "hq22",
+  "type": "eval",
+  "sub": "eval-causal",
+  "concepts": [
+   "causal"
+  ],
+  "stim": "A school district introduced a new reading curriculum in half of its elementary schools. After two years, students at the schools using the new curriculum scored 12 points higher, on average, on a statewide reading test than students at the district’s other elementary schools. The district concluded that the new curriculum improves students’ reading skills.",
+  "stem": "Which one of the following would be most useful to know in evaluating the district’s conclusion?",
+  "ch": [
+   "whether the schools chosen for the new curriculum had higher reading scores than the other schools before the curriculum was introduced",
+   "whether the new curriculum cost more than the old one",
+   "whether teachers at the schools using the new curriculum liked it",
+   "whether other districts in the state have adopted the new curriculum",
+   "whether the new curriculum includes more nonfiction texts than the old one"
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "out-of-scope",
+   "no-effect",
+   "out-of-scope",
+   "no-effect"
+  ],
+  "why": [
+   "Correct. If the chosen schools already scored about 12 points higher, the curriculum may have done nothing. If they scored the same or lower, the case for the curriculum gets much stronger.",
+   "Cost doesn’t bear on whether the curriculum improves reading.",
+   "Teachers liking the curriculum doesn’t show that it works.",
+   "What other districts do says nothing about whether the curriculum caused this gap.",
+   "Knowing what the curriculum contains doesn’t tell you whether it caused the higher scores."
+  ],
+  "take": "To evaluate a comparison between groups, ask whether the groups were alike before the supposed cause arrived."
+ },
+ {
+  "id": "hq23",
+  "type": "dis",
+  "sub": "dis",
+  "concepts": [
+   "structure"
+  ],
+  "stim": "Priya: The city should replace the old Marlow Bridge rather than repair it yet again. Repairs over the past decade have cost almost as much as a new bridge would, and the bridge still needs constant work.\nOmar: What the city has already spent on repairs is irrelevant to that decision. What matters is whether future repairs would cost more than a new bridge, and engineers estimate that future repairs will be cheap now that the bridge’s main supports have been replaced.",
+  "stem": "Priya and Omar disagree over whether",
+  "ch": [
+   "the bridge has needed frequent repairs over the past decade",
+   "a new bridge would cost about as much as the past decade’s repairs did",
+   "the amount already spent on repairs is relevant to deciding whether to replace the bridge",
+   "the engineers’ estimates of future repair costs are reliable",
+   "the cost of future repairs matters to the decision"
+  ],
+  "ans": 2,
+  "trap": [
+   "one-speaker",
+   "one-speaker",
+   null,
+   "one-speaker",
+   "agree"
+  ],
+  "why": [
+   "Priya says so, and Omar doesn’t deny it.",
+   "Only Priya speaks to this. Omar doesn’t compare a new bridge’s cost with past repairs.",
+   "Correct. Priya rests her case on what past repairs cost. Omar says those costs are irrelevant.",
+   "Only Omar mentions the engineers. Priya says nothing about their estimates.",
+   "Omar says future costs are what matter, and Priya’s point that the bridge ‘still needs constant work’ shows she cares about them too."
+  ],
+  "take": "The point of disagreement is one where each speaker is committed to an answer and the answers conflict."
+ },
+ {
+  "id": "hq24",
+  "type": "flaw",
+  "sub": "flaw-quant",
+  "concepts": [
+   "quantifiers"
+  ],
+  "stim": "Every member of the Kestrel Hiking Club has climbed Mount Avery, and some of the people who have climbed Mount Avery are over seventy years old. So some members of the Kestrel Hiking Club are over seventy years old.",
+  "stem": "The reasoning in the argument is flawed because the argument",
+  "ch": [
+   "overlooks the possibility that none of the people over seventy who have climbed Mount Avery belongs to the club",
+   "treats a characteristic of some club members as a characteristic of every club member",
+   "relies on a sample of climbers that is too small to be representative",
+   "treats having climbed Mount Avery as a requirement for being over seventy",
+   "states that some climbers are over seventy without providing evidence for that claim"
+  ],
+  "ans": 0,
+  "trap": [
+   null,
+   "wrong-flaw",
+   "wrong-flaw",
+   "wrong-flaw",
+   "wrong-flaw"
+  ],
+  "why": [
+   "Correct. The climbers who are over seventy could all be people outside the club. Knowing that every member climbed doesn’t put any of those older climbers in the club.",
+   "The argument draws a conclusion about some members. It doesn’t say anything about every member.",
+   "The argument doesn’t rely on a sample. Its premises are general claims.",
+   "Nothing in the argument treats climbing as a requirement for anything.",
+   "Arguments are entitled to state premises. The problem is what this one infers from them."
+  ],
+  "take": "‘All A are B’ and ‘some B are C’ don’t give ‘some A are C.’ The B’s that are C might all be outside A."
+ }
+]

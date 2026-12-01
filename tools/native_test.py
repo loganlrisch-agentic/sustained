@@ -1,10 +1,10 @@
-# Native-shell checks with a fake Capacitor bridge: reminders, haptics, and Daily Climb results posting.
+# Native-shell checks with a fake Capacitor bridge: reminders and haptics. Accounts and purchases: tools/account_test.py.
 # Run with the site served on port 8765:  cd site && python3 -m http.server 8765
 import asyncio, json
 from playwright.async_api import async_playwright
 FAKE = """
 window.__calls=[];
-window.APP_CONFIG={native:true,dailyUrl:'https://daily.example/api/daily'};
+window.APP_CONFIG={native:true};
 window.Capacitor={isNativePlatform:()=>true,registerPlugin:(n)=>new Proxy({}, {get:(t,m)=>async(...a)=>{window.__calls.push([n,m,a]);return m==='requestPermissions'?{display:'granted'}:{};}})};
 """
 async def main():
@@ -27,15 +27,8 @@ async def main():
         if has: await has.check(); await pg.wait_for_timeout(500)
         print("plugin calls:", await pg.evaluate("window.__calls.map(c=>c[0]+'.'+c[1])"))
         await pg.click("[data-act=close]"); await pg.wait_for_timeout(300)
-        # climb: one right, then a miss -> result posts and the chart says how everyone did
-        await pg.click("[data-act=climb]"); await pg.wait_for_selector(".qcard")
-        for right in (True, False):
-            k = await pg.evaluate("(()=>{const s=__t.sess,it=s.items[s.i],q=__t.Q[it.id];return it.perm.indexOf(q.ans)})()")
-            await pg.click(f".ch >> nth={k if right else (k+1)%5}"); await pg.click("[data-act=check]"); await pg.wait_for_timeout(300)
-            await pg.click("[data-act=next]"); await pg.wait_for_timeout(300)
-        await pg.wait_for_timeout(1200)
-        print("posted:", posted)
-        print("chart:", (await pg.inner_text("#curvebox")).replace("\n"," | ")[-110:])
+        await pg.click("[data-act=start-lr]"); await pg.wait_for_selector(".qcard")
+        await pg.click(".ch >> nth=0"); await pg.click("[data-act=check]"); await pg.wait_for_timeout(400)
         calls = await pg.evaluate("window.__calls.map(c=>c[0]+'.'+c[1])")
         print("haptics used:", any(c.startswith("Haptics") for c in calls))
         print("errors:", errs)

@@ -71,12 +71,15 @@ SUBS = {
  "mbt-num": ["mbt", "Numbers", "Totals, averages, and percentages."],
  "mss": ["mss", "Most strongly supported", "Very likely, with nothing added."],
  "mbf-cond": ["mbf", "Conditional rules", "Find the one claim the rules rule out."],
+ "mbf-quant": ["mbf", "Quantifiers", "Find the one claim that ‘most,’ ‘all,’ and ‘some’ statements make impossible."],
  "exp-std": ["par", "Resolve the discrepancy", "Find the fact that makes both observations true."],
  "exp-except": ["par", "EXCEPT", "Four answers explain; find the one that doesn’t."],
  "prj": ["prj", "Justify with a principle", "Pick the rule that yields the conclusion."],
  "prc-suff": ["prc", "If–then principles", "The rule says what follows when its conditions are met."],
  "prc-nec": ["prc", "Only-if principles", "The rule sets requirements; failing one rules the action out."],
+ "par-quant": ["parallel", "Quantifier patterns", "Match how the argument combines ‘most,’ ‘all,’ and ‘some.’"],
  "par-cond": ["parallel", "Conditional patterns", "Match the logical form of the argument."],
+ "pflaw-quant": ["pflaw", "Quantifier flaws", "Match the same faulty ‘most’ or ‘some’ chain."],
  "pflaw-cond": ["pflaw", "Formal logic errors", "Match the same flaw: a reversal, a negation, or ‘most’ treated as ‘must.’"],
  "dis": ["dis", "Point of disagreement", "One speaker says yes; the other says no."],
  "agr": ["agr", "Point of agreement", "Both speakers are committed to it."],
@@ -110,7 +113,7 @@ def check_struct(q):
     if q["type"] not in TYPE_ORDER: err(f"{i}: type {q['type']} missing from typeOrder")
     if q.get("sub") not in SUBS: err(f"{i}: unknown sub-type {q.get('sub')}")
     elif SUBS[q["sub"]][0] != q["type"]: err(f"{i}: sub-type {q['sub']} does not belong to type {q['type']}")
-    if q["diff"] not in ("easy", "medium"): err(f"{i}: difficulty must be easy/medium")
+    if q["diff"] not in ("easy", "medium", "hard"): err(f"{i}: difficulty must be easy/medium/hard")
     for c in q["concepts"]:
         if c not in CONCEPTS: err(f"{i}: unknown concept {c}")
     if len(q["ch"]) != 5: err(f"{i}: needs 5 choices")
@@ -134,13 +137,13 @@ def check_struct(q):
     if not q.get("take"): err(f"{i}: missing takeaway")
 
 for q in lr: check_struct(q)
-GEN_FILES = [ROOT / "site" / n for n in ("q-formal.json", "q-frames.json")]
+GEN_FILES = [ROOT / "site" / n for n in ("q-formal.json", "q-frames.json", "q-hard.json")]
 gen = []
 for gf in GEN_FILES:
     arr = json.loads(gf.read_text())
     for q in arr:
         check_struct(q)
-        if q.get("src") not in ("gen", "frame"): err(f"{q['id']}: generated item without src")
+        if q.get("src") not in ("gen", "frame", "hand"): err(f"{q['id']}: generated item without src")
     gen += arr
     print(f"structure: {gf.name}: {len(arr)} questions checked")
 print(f"structure: {len(lr)} hand-written questions checked")
