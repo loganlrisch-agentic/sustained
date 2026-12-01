@@ -589,27 +589,27 @@
   "body": [
    {
     "list": [
-     "**Premise:** restates evidence when the question asks for the conclusion.",
-     "**Intermediate:** a supported claim that also supports the main conclusion.",
+     "**Restates a premise:** restates evidence when the question asks for the conclusion.",
+     "**Intermediate conclusion:** a supported claim that also supports the main conclusion.",
      "**Opposing view:** the position the author argues against.",
-     "**Too strong:** more extreme than the passage supports or than the argument needs.",
+     "**Wrong role:** describes what a different part of the argument does.",
+     "**Too strong (extreme):** more extreme than the passage supports or than the argument needs.",
      "**Too weak:** not strong enough to guarantee the conclusion (‘some,’ ‘most’).",
-     "**Reversal:** flips the direction of a conditional, an ‘all’ statement, or a causal claim.",
-     "**Negation:** negates both sides of a conditional without reversing them.",
+     "**Mistaken reversal:** flips the direction of a conditional, an ‘all’ statement, or a causal claim.",
+     "**Mistaken negation:** negates both sides of a conditional without reversing them.",
      "**Out of scope:** about something the argument doesn’t depend on.",
      "**Opposite:** points the wrong way: strengthens instead of weakens, contradicts the passage, or describes the reverse of what the author does or believes.",
      "**Unsupported:** could be true, but the passage doesn’t establish it.",
      "**Could be true:** on CANNOT-be-true questions, a claim the statements leave open. Only a claim that contradicts them is the answer.",
      "**Wrong flaw:** a real flaw, but not one this argument commits.",
-     "**Not assumed:** something the argument doesn’t need.",
-     "**One speaker:** only one speaker addresses it.",
-     "**Agreement:** both speakers accept it.",
-     "**Disputed:** on agreement questions, the point the speakers actually disagree about.",
-     "**No effect:** on topic, but it doesn’t change the support for the conclusion.",
-     "**Half right:** partly accurate, with one wrong detail.",
-     "**Wrong part:** describes a different part of the argument.",
-     "**Different form:** a different logical pattern from the stimulus.",
-     "**Does the task:** on EXCEPT questions, a choice that does what the stem describes."
+     "**Not required:** something the argument doesn’t need.",
+     "**No impact:** on topic, but it doesn’t change the support for the conclusion.",
+     "**Half right, half wrong:** partly accurate, with one wrong detail.",
+     "**Different structure:** a different logical pattern from the stimulus.",
+     "**Only one speaker:** only one speaker addresses it.",
+     "**Both speakers agree:** both speakers accept it.",
+     "**They disagree on this:** on agreement questions, the point the speakers actually disagree about.",
+     "**Does the job (EXCEPT trap):** on EXCEPT questions, a choice that does what the stem describes."
     ]
    }
   ]

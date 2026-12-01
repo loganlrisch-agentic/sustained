@@ -1,8 +1,8 @@
 {
-  "name": "lsat-reps-app",
+  "name": "sustained-app",
   "version": "0.1.0",
   "private": true,
-  "description": "iOS app shell for the LSAT practice app (Capacitor). The web app lives in ../site.",
+  "description": "iOS app shell for Sustained (Capacitor). The web app lives in ../site.",
   "scripts": {
     "build:web": "node scripts/build-web.mjs",
     "sync": "npm run build:web && npx cap sync ios",

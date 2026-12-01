@@ -31,12 +31,13 @@ TYPE_LESSON = {"mc": "t-mc", "role": "t-role", "method": "t-role", "flaw": "t-fl
                "mbf": "t-inference", "par": "t-paradox", "prj": "t-principle", "prc": "t-principle",
                "parallel": "t-parallel", "pflaw": "t-parallel", "dis": "t-disagree", "agr": "t-disagree",
                "eval": "t-evaluate"}
-TRAPS = {"premise": "Premise", "intermediate": "Intermediate conclusion", "opposing": "Opposing view",
-         "too-strong": "Too strong", "too-weak": "Too weak", "reversal": "Reversal", "negation": "Negation",
+TRAPS = {"premise": "Restates a premise", "intermediate": "Intermediate conclusion", "opposing": "Opposing view",
+         "too-strong": "Too strong (extreme)", "too-weak": "Too weak", "reversal": "Mistaken reversal", "negation": "Mistaken negation",
          "out-of-scope": "Out of scope", "opposite": "Opposite", "unsupported": "Unsupported",
-         "wrong-flaw": "Wrong flaw", "not-assumed": "Not assumed", "one-speaker": "One speaker",
-         "agree": "Both agree", "no-effect": "No effect", "half-right": "Half right", "wrong-part": "Wrong part",
-         "different-form": "Different form", "does-task": "Does the task", "disputed": "Disputed", "could-be-true": "Could be true"}
+         "wrong-flaw": "Wrong flaw", "not-assumed": "Not required", "one-speaker": "Only one speaker",
+         "agree": "Both speakers agree", "no-effect": "No impact", "half-right": "Half right, half wrong", "wrong-part": "Wrong role",
+         "different-form": "Different structure", "does-task": "Does the job (EXCEPT trap)", "disputed": "They disagree on this",
+         "could-be-true": "Could be true"}
 LESSON_IDS = {l["id"] for l in lessons}
 CONCEPTS = ["structure", "conditional", "quantifiers", "causal", "sampling", "numbers", "assumption"]
 

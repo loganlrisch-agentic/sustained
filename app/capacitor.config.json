@@ -1,6 +1,6 @@
 {
-  "appId": "com.loganrisch.lsatreps",
-  "appName": "LSAT Reps",
+  "appId": "com.loganrisch.sustained",
+  "appName": "Sustained",
   "webDir": "www",
   "ios": {
     "contentInset": "never",

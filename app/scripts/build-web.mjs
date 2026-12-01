@@ -11,9 +11,9 @@ if (existsSync(www)) rmSync(www, { recursive: true });
 mkdirSync(www, { recursive: true });
 for (const f of ["index.html", "bank.json", "q-formal.json", "q-frames.json"]) cpSync(join(site, f), join(www, f));
 
-// App configuration for the native build. tutorUrl stays empty until the tutor server exists;
-// with no URL the Ask Claude button is hidden in the app.
-const config = { native: true, tutorUrl: process.env.TUTOR_URL || "" };
+// App configuration for the native build. dailyUrl is the deployed Daily Climb results endpoint
+// (server/api/daily.js). Without it, the climb still works and charts the player's own results.
+const config = { native: true, dailyUrl: process.env.DAILY_URL || "" };
 const html = readFileSync(join(www, "index.html"), "utf8")
   .replace("<head>", `<head>\n<script>window.APP_CONFIG=${JSON.stringify(config)};</script>`);
 writeFileSync(join(www, "index.html"), html);
