@@ -26,7 +26,7 @@ Keep "LSAT® Prep" out of every title: LSAT Prep® is its own LSAC registered tr
    5. Copy the Project URL and the anon public key into GitHub repository **variables**: `SUPABASE_URL` and `SUPABASE_ANON_KEY`.
    6. **Revoking Sign in with Apple on account deletion** (Apple technote TN3194). At developer.apple.com, open Keys, add a key with **Sign in with Apple** enabled, link it to the app's ID, and download the `.p8`. In Supabase, open Edge Functions and deploy `supabase/functions/apple-token` and `supabase/functions/delete-account` by pasting each `index.ts` into the dashboard editor. Then add the secrets `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (the `.p8` text), and `APPLE_CLIENT_ID` = `com.loganrisch.sustained`.
    7. Keep the project awake. Supabase has paused free projects after about a week without activity, so check its current policy, and keep the project active or on a paid plan while Apple reviews the app.
-10. **Host the legal pages (Vercel, free).** Import the repo as a new project with Root Directory set to `web` and deploy. Add the address it gives you as the GitHub variable `SITE_URL`. Use `SITE_URL/privacy.html` as the Privacy Policy URL and `SITE_URL` as the Support URL in App Store Connect. First, send Claude your support email to put in those pages.
+10. **Host the legal pages (Vercel, free).** Import the repo as a new project with Root Directory set to `web` and deploy. Add the address it gives you as the GitHub variable `SITE_URL`. Use `SITE_URL/privacy.html` as the Privacy Policy URL and `SITE_URL` as the Support URL in App Store Connect.
 11. **Build.** In GitHub, open Actions, then iOS build, then Run workflow. About 15 minutes later the build appears in TestFlight. Install it from the TestFlight app on your iPhone.
 
 ## Before you submit: the common rejection reasons, checked
@@ -36,7 +36,7 @@ No one can promise approval, since a person reviews every app and Apple's own ch
 | Common rejection | Where Sustained stands | Your part |
 |---|---|---|
 | Crashes and bugs (2.1) | Automated tests cover the climb, practice, paywall, purchase, restore, sign-in, sign-out, and account deletion. The iOS code compiles on a cloud Mac. | Test the TestFlight build on your iPhone: a full climb, practice, both plans in sandbox, Restore, Sign in with Apple, an email code, Delete account, and airplane mode. |
-| Placeholder content or broken links (2.1, 2.3) | No placeholders in the app. The upload refuses to run while the web pages still say "[support email]" or `SITE_URL` is missing. | Send Claude your support email. Deploy `web/`. |
+| Placeholder content or broken links (2.1, 2.3) | No placeholders in the app. The upload refuses to run while the web pages still say "[support email]" or `SITE_URL` is missing. | Deploy `web/`. |
 | Reviewer can't reach features (2.1) | Sign-in is optional, so no demo account is needed. Paid features unlock with a sandbox purchase. | Paste the review notes below. |
 | In-app purchases not reviewable (2.1(b)) | The paywall opens from Settings, the Drill tab, and after the 5 free questions. | Attach both subscriptions to the first version, each "Ready to Submit" with a paywall screenshot. |
 | Subscription disclosures (3.1.2) | The paywall shows each plan's name, length, and price, with the billed price largest and the renewal terms. It also has Restore purchases and Terms and Privacy links. | End the App Store description with the Terms and Privacy links below. |
@@ -86,7 +86,7 @@ No one can promise approval, since a person reviews every app and Apple's own ch
 | 3.1.1 and 3.1.2 Subscriptions | In-app purchase only, with clear price, period, and renewal terms before purchase, Restore Purchases, and terms and privacy links. | Done in the paywall |
 | 4.8 Login services | An app that offers third-party sign-in must also offer Sign in with Apple. | Done |
 | 5.1.1(v) Account sign-in | Account deletion must be available in the app. Apps without significant account-based features must let people use the app without signing in. | Done. Sign-in is optional: it's offered once at first launch with "Not now," and again in Settings and on the Daily Climb results. Setting the variable `REQUIRE_ACCOUNT=true` would make it required. |
-| 5.1.1 Privacy | A privacy policy URL and accurate App Privacy answers. | Policy written (needs your support email). App Privacy answers: Contact Info (email), Identifiers (user ID), User Content (practice progress), Usage Data (product interaction), all linked to the user, used only for app functionality, and not used for tracking. |
+| 5.1.1 Privacy | A privacy policy URL and accurate App Privacy answers. | Policy written. App Privacy answers: Contact Info (email), Identifiers (user ID), User Content (practice progress), Usage Data (product interaction), all linked to the user, used only for app functionality, and not used for tracking. |
 | 2.3 Accurate metadata | Screenshots must show the real app, and nothing can suggest the questions are official. | To do at submission |
 | 4.3 Spam | Show what's different from other LSAT apps. | The Daily Climb, sub-type drills, an explanation for every choice, and the projected score |
 | Trademark | The LSAC disclaimer in the app and on the listing. | Done in the app and on the web pages |

@@ -554,6 +554,7 @@ const AUTH_ON=!!(CFG.supabaseUrl&&CFG.supabaseKey),AUTH_REQUIRED=AUTH_ON&&CFG.re
 const authSkipped=()=>{try{return localStorage.getItem('sustained-auth-skip')==='1';}catch(e){return false;}};
 function skipAuth(){try{localStorage.setItem('sustained-auth-skip','1');}catch(e){}go('home');}
 function openAuth(){closeModal();authStep={stage:'start',email:'',err:'',busy:false};go('auth');}
+const SUPPORT_EMAIL=CFG.supportEmail||'loganlrisch@gmail.com';
 const TERMS_URL=CFG.termsUrl||'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 const PRIVACY_URL=CFG.privacyUrl||(CFG.siteUrl?CFG.siteUrl.replace(/\/$/,'')+'/privacy.html':'');
 let auth=null;try{auth=JSON.parse(localStorage.getItem(AK)||'null');}catch(e){}
@@ -639,7 +640,7 @@ function accountBlock(){let h='';
  h+=PRO_ON?(isPro()?`<div class="setrow"><span><b>Sustained Pro</b> is active.</span><button class="btn alt sm" data-act="manage-sub">Manage</button></div>`:`<div class="setrow"><span>Free plan · ${freeLeft()} of ${FREE_DAILY} questions left today</span><button class="btn sm" data-act="see-plans">Go unlimited</button></div>`)+'<button class="linkbtn" data-act="restore">Restore purchases</button>'
   :`<div class="setrow"><span>Sustained Pro plans</span><button class="btn alt sm" data-act="see-plans">Preview</button></div>`;
  if(AUTH_ON&&auth)h+='<button class="linkbtn danger" data-act="delete-account">Delete account</button>';
- h+=`<div class="setlegal"><a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?`<a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}</div>`;
+ h+=`<div class="setlegal"><a href="mailto:${SUPPORT_EMAIL}?subject=Sustained%20support">Contact support</a><a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?`<a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}</div>`;
  return `<section class="setacct">${h}</section>`;}
 function confirmDelete(){modal(`<h2>Delete your account?</h2><p>This permanently deletes your account and the progress saved to it. It can’t be undone.${PRO_ON&&isPro()?' Deleting your account doesn’t cancel your subscription. You can cancel it in your App Store account settings.':''}</p><div class="row2"><button class="btn warn" data-act="delete-yes">Delete account</button><button class="btn alt" data-act="close">Keep it</button></div>`);}
 /* ---------------- daily climb ----------------
@@ -940,9 +941,9 @@ function renderDrill(){const st=subStats(),order=BANK.typeOrder;const subsOf=t=>
  <h3 class="sect">Logic reps <small>10 quick ones · combos stack XP</small></h3>
  <div class="tiles">${Object.entries(DRILLS).map(([k,d])=>{const s=state.drill[k];return `<button class="tile" data-act="drill" data-d="${k}"><b>${d.name}</b><span>${d.sub}</span>${s&&s.n?`<em>${pct(s.c,s.n)}% · ${s.n} reps</em>`:''}</button>`;}).join('')}</div>
  <h3 class="sect">By question type</h3><p class="lead">${Object.keys(Q).length.toLocaleString()} questions. Pick a type, then drill one sub-type at a time. The sub-types follow the categories LSAT prep courses use.</p>
- ${order.map(t=>{const subs=subsOf(t);if(!subs.length)return'';const tot=subs.reduce((s,[id])=>s+count(id),0),ts=st['t:'+t],open=openType===t;
-  return `<section class="card typecard"><button data-act="type" data-t="${t}" aria-expanded="${open}"><span><b>${esc(TYPES[t].name)}</b><small>${tot} question${tot===1?'':'s'}${subs.length>1?` · ${subs.length} sub-types`:''}</small></span>${ts?`<em class="${ts.c/ts.n<.7?'weak':''}" style="font-style:normal;font-weight:700;color:${ts.c/ts.n<.7?'var(--red)':'var(--blue)'}">${pct(ts.c,ts.n)}%</em>`:''}</button>
-  ${open?`<div class="subs">${subs.length>1?`<div class="subrow"><span><b>All ${esc(TYPES[t].name)}</b><small>Mixed sub-types</small></span><button class="btn sm" data-act="drill-type" data-t="${t}">Start</button></div>`:''}${subs.map(([id,s])=>{const n=count(id),x=st[id];return `<div class="subrow"><span><b>${esc(s[1])}</b><small>${esc(s[2])}</small><span class="cnt">${n?`${n} question${n===1?'':'s'}`:'Coming in the full bank'}${x?` · ${pct(x.c,x.n)}% right`:''}</span></span><button class="btn sm ${n?'':'alt'}" data-act="drill-sub" data-s="${id}" ${n?'':'disabled'}>Start</button></div>`;}).join('')}</div>`:''}</section>`;}).join('')}`;}
+ ${order.map(t=>{const subs=subsOf(t).filter(([id])=>count(id)>=3);if(!subs.length)return'';const tot=subs.reduce((s,[id])=>s+count(id),0),ts=st['t:'+t],open=openType===t;
+  return `<section class="card typecard"><button data-act="type" data-t="${t}" aria-expanded="${open}"><span><b>${esc(TYPES[t].name)}</b><small>${subs.length>1?`${subs.length} sub-types`:esc(TYPES[t].short||'')}</small></span>${ts?`<em class="${ts.c/ts.n<.7?'weak':''}" style="font-style:normal;font-weight:700;color:${ts.c/ts.n<.7?'var(--red)':'var(--blue)'}">${pct(ts.c,ts.n)}%</em>`:''}</button>
+  ${open?`<div class="subs">${subs.length>1?`<div class="subrow"><span><b>All ${esc(TYPES[t].name)}</b><small>Mixed sub-types</small></span><button class="btn sm" data-act="drill-type" data-t="${t}">Start</button></div>`:''}${subs.map(([id,s])=>{const n=count(id),x=st[id];return `<div class="subrow"><span><b>${esc(s[1])}</b><small>${esc(s[2])}</small><span class="cnt">${x?`${pct(x.c,x.n)}% right`:''}</span></span><button class="btn sm ${n?'':'alt'}" data-act="drill-sub" data-s="${id}" ${n?'':'disabled'}>Start</button></div>`;}).join('')}</div>`:''}</section>`;}).join('')}`;}
 
 function lessonStats(){const by={};for(const a of lrAtts(state)){const q=Q[a[2]];if(!q)continue;const keys=new Set([...q.concepts,BANK.typeLesson[q.type]]);if(q.concepts.includes('conditional'))keys.add('cond-words');for(const k of keys)(by[k]=by[k]||[]).push(a[3]);}
  const o={};for(const[k,arr]of Object.entries(by)){const l=arr.slice(-20);o[k]={n:arr.length,c:arr.filter(Boolean).length,acc:l.reduce((s,x)=>s+x,0)/l.length};}return o;}
