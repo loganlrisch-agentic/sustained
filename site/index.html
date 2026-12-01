@@ -34,7 +34,7 @@ h1,h2,h3{text-wrap:balance}
 .sect{font:700 23px/1.1 var(--cond);margin:28px 0 10px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .sect small{font:400 14px/1.2 var(--sans);color:var(--muted)}
 .hand{font:700 24px/1.05 var(--hand);color:var(--red)}
-.muted{color:var(--muted)}.tm{font-size:13px;line-height:1.45;margin:18px 4px 8px}
+.muted{color:var(--muted)}.proj{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;text-align:left;cursor:pointer;font:inherit;color:inherit;margin:14px 0}.proj .pl{display:flex;flex-direction:column;gap:2px}.plabel{font:700 13px/1.2 var(--sans);color:var(--muted)}.pscore{font:700 64px/.95 var(--cond);color:var(--blue);display:inline-block;transform-origin:left center}.proj.locked .pscore{color:var(--muted)}.prange{font:500 14px var(--sans);color:var(--muted)}.proj .pr{display:flex;flex-direction:column;align-items:flex-end;gap:6px;text-align:right;max-width:58%}.proj .pr small{color:var(--muted);line-height:1.35}.pdelta{font:700 14px var(--sans);padding:3px 9px;border-radius:999px;background:var(--line);white-space:nowrap}.pdelta.up{background:rgba(31,160,80,.2)}.pdelta.down{background:rgba(224,57,47,.18)}.pbar{width:140px;max-width:100%;height:8px;border-radius:99px;background:var(--line);overflow:hidden}.pbar i{display:block;height:100%;background:var(--blue)}.projline{display:flex;align-items:center;gap:10px;justify-content:center;margin-top:12px}.projline b{font:700 34px var(--cond);color:var(--blue)}.pscore.bump{animation:pbump .5s ease}@keyframes pbump{50%{transform:scale(1.12)}}@media (prefers-reduced-motion:reduce){.pscore.bump{animation:none}}.seclist{margin-top:10px}.seclist .kv{display:flex;gap:10px;align-items:center;justify-content:space-between}.tm{font-size:13px;line-height:1.45;margin:18px 4px 8px}
 .loading{display:grid;place-items:center;min-height:60vh;font:700 28px var(--cond)}
 /* buttons */
 .btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:54px;padding:10px 16px;border:2px solid var(--blue-d);border-radius:16px;background:var(--blue);color:var(--on-blue);font:700 19px/1.15 var(--sans);box-shadow:0 5px 0 var(--blue-d);transition:transform .07s,box-shadow .07s;text-align:left;text-decoration:none}
@@ -337,19 +337,18 @@ const seal=(label,size=58,fill='var(--blue)',ink='var(--on-blue)')=>{const t=Str
 let BANK=null,Q={},LES={},TYPES={},SUBS={};
 let state=fresh();
 let view='home',lessonId=null,openType=null,sess=null,timerId=null,sync='local';
-let docRef=null,writing=false,dirty=false,wTimer=null,sampleFn,actx=null;
+let docRef=null,writing=false,dirty=false,wTimer=null,actx=null;
 const NATIVE=!!(window.Capacitor&&typeof window.Capacitor.isNativePlatform==='function'&&window.Capacitor.isNativePlatform());
 const CFG=window.APP_CONFIG||{};
 const NP=n=>{try{return NATIVE&&window.Capacitor.registerPlugin?window.Capacitor.registerPlugin(n):null;}catch(e){return null;}};
 const Haptics=NP('Haptics'),Notes=NP('LocalNotifications'),StatusBar=NP('StatusBar');
-async function tutorFetch(msgs,o){const r=await fetch(CFG.tutorUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:msgs}),signal:o&&o.signal});if(!r.ok)throw Object.assign(new Error('tutor'),{code:r.status===429?'rate_limited':'error'});const j=await r.json();const text=String(j.text||'');if(o&&o.onText)o.onText({text});return{text};}
-if(NATIVE)sampleFn=CFG.tutorUrl?tutorFetch:null;
+
 const app=$('#view');
 const subName=q=>{const x=SUBS[q.sub];if(!x)return'';const n=TYPES[q.type]?TYPES[q.type].name:'';return x[1].toLowerCase()===n.toLowerCase()?'':x[1];};
 const typeSub=q=>{const sn=subName(q);return TYPES[q.type].name+(sn?' · '+sn:'');};
 
 /* ---------------- state ---------------- */
-function fresh(){return{v:2,created:Date.now(),updatedAt:0,settings:{pace:'off',setLen:5,focus:'cc',notation:'slash',autoNext:true,sound:true,goal:60,remind:'off',aiOk:false},
+function fresh(){return{v:2,created:Date.now(),updatedAt:0,settings:{pace:'off',setLen:5,focus:'cc',notation:'slash',autoNext:true,sound:true,goal:60,remind:'off',allexp:true},lrSec:[],projHist:[],projSeen:0,
  xp:0,xpDays:{},goalDays:{},q:{},att:[],days:{},drill:{},reasons:{},traps:{},log:[],read:{},best:{blitz:0,combo:0},ach:{},stats:{sets:0,perfect:0,whys:0,redos:0}};}
 function normalize(s){const f=fresh();if(!s||typeof s!=='object')return f;const o=Object.assign(f,s);o.settings=Object.assign(fresh().settings,s.settings||{});
  for(const k of['xpDays','goalDays','q','days','drill','reasons','traps','read','ach'])if(!o[k]||typeof o[k]!=='object'||Array.isArray(o[k]))o[k]={};
@@ -471,6 +470,36 @@ function chooseLR(n,o={}){const now=Date.now(),pool=o.ids||Object.keys(Q);const 
   let id;if(pickFrom.length)id=wpick(pickFrom,qW);else{const old=arr.filter(x=>!stims.has(Q[x].stim));id=(old.length?old:arr).slice().sort((x,y)=>(state.q[x].last||0)-(state.q[y].last||0))[0];}
   out.push(id);stims.add(Q[id].stim);groups[t][s]=arr.filter(x=>x!==id);}
  return shuffle(out);}
+/* ---------------- projected LR score ----------------
+ Estimates a 120–180 score as if every scored section were Logical Reasoning.
+ Practice accuracy on easy and medium questions counts equally; accuracy on hard questions, which the bank doesn't
+ include, is estimated from it. Logged official LR sections count for 70% when present. */
+const SCALE=[[0,120],[.15,120],[.26,130],[.32,135],[.39,140],[.47,145],[.55,150],[.63,155],[.71,160],[.79,165],[.86,170],[.92,175],[.97,180],[1,180]];
+function toScaled(a){a=Math.max(0,Math.min(1,a));for(let i=1;i<SCALE.length;i++){const[x1,y1]=SCALE[i-1],[x2,y2]=SCALE[i];if(a<=x2)return Math.round(y1+(y2-y1)*(a-x1)/(x2-x1||1));}return 180;}
+const PROJ_MIN=20;
+function projection(){const cut=Date.now()-30*DAY,rec=state.att.filter(a=>a[1]==='lr'&&a[0]>=cut&&Q[a[2]]).slice(-150);
+ const off=(state.lrSec||[]).slice(-3);
+ if(rec.length<PROJ_MIN&&!off.length)return{need:PROJ_MIN-rec.length,n:rec.length};
+ let acc=null;
+ if(rec.length){let ew=0,ec=0,mw=0,mc=0;rec.forEach((a,i)=>{const w=Math.pow(.5,(rec.length-1-i)/50);if(Q[a[2]].diff==='easy'){ew+=w;ec+=w*a[3];}else{mw+=w;mc+=w*a[3];}});
+  const e=ew?ec/ew:null,m=mw?mc/mw:null;let em=e!=null&&m!=null?(e+m)/2:e!=null?e-.08:Math.min(1,m+.05);em=Math.max(0,Math.min(1,em));
+  const h=Math.max(.2,Math.min(.5,.2+(em-.5)*.6));acc=(2*em+h)/3;}
+ if(off.length){const oc=off.reduce((t,x)=>t+x.c,0),on=off.reduce((t,x)=>t+x.n,0),oa=oc/on;acc=acc==null||rec.length<PROJ_MIN?oa:.7*oa+.3*acc;}
+ const sc=toScaled(acc),n=rec.length+off.reduce((t,x)=>t+x.n,0),moe=n>=120?2:n>=60?3:n>=35?4:5;
+ return{sc,lo:Math.max(120,sc-moe),hi:Math.min(180,sc+moe),n:rec.length,off:off.length};}
+function noteProjection(){const p=projection();if(p.sc==null)return{p};const today=dk(),h=state.projHist;
+ const best=h.reduce((m,x)=>Math.max(m,x.sc),0),last=h.length?h[h.length-1]:null;
+ if(last&&last.d===today)last.sc=p.sc;else h.push({d:today,sc:p.sc});if(h.length>120)h.splice(0,h.length-120);
+ const weekAgo=dk(new Date(Date.now()-7*DAY)),base=h.filter(x=>x.d<=weekAgo).pop()||h[0];
+ return{p,delta:p.sc-base.sc,best,newBest:best>0&&p.sc>best};}
+function projCard(){const p=projection();
+ if(p.sc==null)return `<button class="card proj locked" data-act="proj-info"><div class="pl"><span class="plabel">Projected LR score</span><b class="pscore">1??</b></div><div class="pr"><div class="pbar"><i style="width:${Math.round(p.n/PROJ_MIN*100)}%"></i></div><small>Answer ${p.need} more LR question${p.need===1?'':'s'} to unlock your projected score.</small></div></button>`;
+ const r=noteProjection(),d=r.delta||0;
+ return `<button class="card proj" data-act="proj-info"><div class="pl"><span class="plabel">Projected LR score</span><b class="pscore" id="pscore" data-to="${p.sc}">${p.sc}</b><span class="prange">${p.lo}–${p.hi}</span></div><div class="pr">${d?`<span class="pdelta ${d>0?'up':'down'}">${d>0?'▲':'▼'} ${Math.abs(d)} this week</span>`:'<span class="pdelta">Holding steady</span>'}<small>Last ${p.n} LR questions${p.off?` + ${p.off} official section${p.off>1?'s':''}`:''}, adjusted for difficulty</small></div></button>`;}
+function openProjInfo(){modal(`<h2>Projected LR score</h2><p>This estimates your score on the 120–180 scale as if every scored section were Logical Reasoning. It only reflects LR.</p><p>It uses your last 150 LR questions from the past 30 days, with recent ones counting more. The bank has only easy and medium questions, so your accuracy on hard questions is estimated from them. That's why the projection tops out around 168 until you log official sections.</p><p>Untimed practice usually runs higher than a timed 35-minute section. To make the projection sharper, log your official LR section results in the Log tab. Your last three count for 70% of the projection.</p><div class="row2"><button class="btn" data-act="tab" data-go="log">Log an official section</button><button class="btn alt sm" data-act="close">Close</button></div>`);}
+function animateProj(){const el=$('#pscore');if(!el)return;const to=+el.dataset.to,from=state.projSeen||0;if(!from||from===to||reduce){state.projSeen=to;return;}
+ const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1100),e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(to-from)*e);if(k<1)requestAnimationFrame(f);};requestAnimationFrame(f);
+ if(to>from){setTimeout(()=>{el.classList.add('bump');buzz(20);},1000);}state.projSeen=to;save();}
 function recordLR(q,pk,ms,flag){const ok=pk===q.ans,now=Date.now(),tom=sod(new Date()).getTime()+DAY;
  const s=state.q[q.id]||(state.q[q.id]={n:0,c:0,box:0,due:0,miss:0,flag:0,last:0});const wasDue=(s.miss||s.flag)&&s.due<=now+36e5;
  s.n++;if(ok)s.c++;s.last=now;
@@ -483,7 +512,7 @@ function recordDrill(k,ok,ms){const d=state.drill[k]||(state.drill[k]={n:0,c:0,m
 
 /* ---------------- sessions ---------------- */
 function lrItem(id){const q=Q[id];return{k:'lr',id,perm:shuffle([0,1,2,3,4])};}
-function beginItem(){Object.assign(sess,{pick:null,checked:false,flag:false,reason:null,open:[],hl:[],struck:[],t0:Date.now(),ms:0,thread:[],lastXP:0,extraXP:0});}
+function beginItem(){Object.assign(sess,{pick:null,checked:false,flag:false,reason:null,open:[],hl:[],struck:[],t0:Date.now(),ms:0,lastXP:0,extraXP:0});}
 function startLR(o={}){const n=o.n||state.settings.setLen,ids=chooseLR(n,o);if(!ids.length){toast('Nothing to practice here yet.');return;}
  sess={kind:'lr',items:ids.map(lrItem),i:0,res:[],combo:0,maxCombo:0,label:o.label||'Rapid fire'};beginItem();go('session');}
 function startDrill(k){sess={kind:'drill',drill:k,items:[],i:0,res:[],combo:0,maxCombo:0,label:DRILLS[k].name};let prev=null;for(let i=0;i<10;i++){prev=genKind(k,prev);sess.items.push(prev);}beginItem();go('session');}
@@ -514,7 +543,7 @@ function bchoose(k){if(!sess||sess.lock)return;const it=cur(),ok=k===it.ans,ms=D
 function endBlitz(){if(!sess||sess.done)return;sess.done=true;stopTick();document.body.classList.remove('hurry');const best=sess.score>state.best.blitz;if(best)state.best.blitz=sess.score;
  sess.xp=sess.score*3+(best&&sess.score>0?25:0);sess.newBest=best&&sess.score>0;state.stats.sets++;const r=addXP(sess.xp);save();go('results');if(sess.newBest){confetti();SFX.level();}reward(r);}
 function next(){if(!sess)return;clearTimeout(sess.autoT);if(sess.i+1<sess.items.length){sess.i++;beginItem();renderSession();window.scrollTo(0,0);}else finish();}
-function finish(){stopTick();const r0=sess.res,n=r0.length,ok=r0.filter(x=>x.ok).length;state.stats.sets++;sess.perfect=n>=5&&ok===n;sess.bonus=sess.perfect?15:0;if(sess.perfect)state.stats.perfect++;
+function finish(){stopTick();const r0=sess.res,n=r0.length,ok=r0.filter(x=>x.ok).length;state.stats.sets++;if(sess.kind==='lr'){sess.proj=noteProjection();if(sess.proj.newBest)setTimeout(()=>{confetti(140);toast('New projected LR high: <b>'+sess.proj.p.sc+'</b>');},900);}sess.perfect=n>=5&&ok===n;sess.bonus=sess.perfect?15:0;if(sess.perfect)state.stats.perfect++;
  const r=addXP(sess.bonus);save();go('results');if(sess.perfect){confetti();SFX.level();}reward(r);}
 function quit(){if(!sess){go('home');return;}if(sess.kind==='blitz'){if(sess.score>0||sess.misses.length)endBlitz();else{sess=null;go('home');}return;}if(sess.res.length)finish();else{sess=null;go('home');}}
 function setReason(r){if(!sess||sess.reason)return;sess.reason=r;state.reasons[r]=(state.reasons[r]||0)+1;state.stats.whys++;const rr=addXP(3);save();
@@ -550,17 +579,16 @@ function renderSession(anim=false){if(!sess){go('home');return;}if(sess.kind==='
  if(anim&&isLR)requestAnimationFrame(()=>{const c=$('.vrow')||$('.cwrap');if(c){const y=c.getBoundingClientRect().top+scrollY-80;window.scrollTo({top:Math.max(0,y),behavior:reduce?'auto':'smooth'});}});}
 function lrCard(q,it,anim){const ch=sess.checked,okNow=sess.pick===q.ans,P=it.perm;
  const rows=P.map((o,k)=>{let cls='ch';if(!ch&&sess.pick===o)cls+=' sel';if(ch){if(o===q.ans)cls+=' right';else if(o===sess.pick)cls+=' wrong';}
-  const open=ch&&(o===q.ans||o===sess.pick||sess.open.includes(o));
+  const open=ch&&(state.settings.allexp||o===q.ans||o===sess.pick||sess.open.includes(o));
   return `<div class="chw ${!ch&&sess.struck.includes(o)?'struck':''}"><button class="${cls}" data-act="${ch?'toggle':'choose'}" data-k="${k}" aria-pressed="${sess.pick===o}"><span class="bub">${LET[k]}</span><span class="ctext">${esc(q.ch[o])}</span>${ch&&o===q.ans?`<span class="mark">${ICON.check}</span>`:ch&&o===sess.pick?`<span class="mark">${ICON.x}</span>`:''}</button>${ch?'':`<button class="x" data-act="strike" data-k="${k}" aria-label="Cross out ${LET[k]}">${ICON.slash}</button>`}</div>${ch?`<div class="exp" id="exp${k}" ${open?'':'hidden'}>${o!==q.ans&&q.trap[o]?`<span class="trap">Trap: ${esc(BANK.traps[q.trap[o]]||q.trap[o])}</span>`:''}<p>${esc(nt(q.why[o]))}</p></div>`:''}`;}).join('');
  const tl=BANK.typeLesson[q.type],links=[...q.concepts.map(c=>[c,BANK.concepts[c]]),[tl,LES[tl]?LES[tl].title:'']].filter(x=>x[1]);
- const askOK=sampleFn!==null;
  return `<article class="qcard ${anim&&ch&&!okNow?'shake':''}">${ch?'':`<p class="tip">Tap a sentence to highlight it. Tap ⊘ to cross out a choice.</p>`}<div class="stim">${stimHTML(q.stim)}</div><p class="stem">${esc(q.stem)}</p>
  <div class="cwrap">${ch?`<div class="vrow"><div class="stamp ${okNow?'':'no'} ${anim?'anim':''}">${okNow?'Sustained':'Overruled'}</div>${anim&&sess.lastXP?`<span class="xpf">+${sess.lastXP} XP</span>`:''}</div>`:''}<div class="choices">${rows}</div></div>
  ${ch?`<p class="hint">${okNow?'':`The answer is (${LET[P.indexOf(q.ans)]}). `}Tap any choice to see why it’s right or wrong${okNow?'':' (+1 XP each)'}.</p>
  <aside class="take"><span class="hand">Takeaway</span><p>${esc(nt(q.take))}</p></aside>
  <div class="pills">${links.map(([id,t])=>`<button class="pill" data-act="lesson" data-l="${id}">${esc(t)}</button>`).join('')}</div>
  ${okNow?'':`<div class="pills"><p>What went wrong? (+3 XP)</p>${REASONS.map(([k,t])=>`<button class="pill ${sess.reason===k?'on':''}" data-act="reason" data-r="${k}" ${sess.reason?'disabled':''}>${t}</button>`).join('')}</div>`}
- ${askOK?`<button class="btn alt sm" data-act="ask" style="margin-top:12px">${ICON.chat} Ask Claude about this question</button>`:''}`:''}</article>`;}
+`:''}</article>`;}
 function drillCard(it,anim){const ch=sess.checked,ok=sess.pick===it.ans;
  return `<article class="qcard drill ${anim&&ch&&!ok?'shake':''}"><span class="hand">${esc(it.pre)}</span><p class="prompt">${esc(it.prompt)}</p>${it.fact?`<p class="fact">You learn: <b>${esc(it.fact)}</b></p>`:''}<p class="stem">${esc(it.ask)}</p>
  <div class="cwrap">${ch?`<div class="vrow"><div class="stamp ${ok?'':'no'} ${anim?'anim':''}">${ok?'Sustained':'Overruled'}</div>${anim&&sess.lastXP?`<span class="xpf">+${sess.lastXP} XP</span>`:''}</div>`:''}<div class="choices ${it.two?'two':''}">${it.choices.map((c,k)=>{let cls='ch';if(ch){if(k===it.ans)cls+=' right';else if(k===sess.pick)cls+=' wrong';}
@@ -580,7 +608,7 @@ function renderResults(){if(!sess){go('home');return;}
  const miss=isLR?r.filter(x=>!x.ok||x.flag).map(x=>x.id):[];
  const lv=levelOf(state.xp),lo=thresh(lv),hi=thresh(lv+1);
  app.innerHTML=`<section class="resh"><span class="big">${ok}/${n}</span><span class="cap">${esc(sess.label)} · best combo ${sess.maxCombo}</span><div class="stamp anim">${sess.perfect?'Flawless':'Case closed'}</div><div class="xpline"><b id="xpc">0</b><span>XP earned${sess.perfect?' · includes +15 flawless bonus':''}</span></div>
- <div class="xpbar"><i id="lvbar" style="width:0%"></i></div><small class="muted">Level ${lv+1} · ${esc(rankOf(lv))} · ${state.xp-lo} / ${hi-lo} XP</small></section>
+ <div class="xpbar"><i id="lvbar" style="width:0%"></i></div><small class="muted">Level ${lv+1} · ${esc(rankOf(lv))} · ${state.xp-lo} / ${hi-lo} XP</small>${isLR&&sess.proj&&sess.proj.p.sc!=null?`<div class="projline"><span>Projected LR</span><b>${sess.proj.p.sc}</b>${sess.proj.newBest?'<span class="pdelta up">New high</span>':sess.proj.delta?`<span class="pdelta ${sess.proj.delta>0?'up':'down'}">${sess.proj.delta>0?'▲':'▼'} ${Math.abs(sess.proj.delta)} this week</span>`:''}</div>`:''}</section>
  <section class="card"><ol class="rlist">${r.map((x,i)=>{const label=isLR?typeSub(Q[x.id]):DRILLS[x.k].name;return `<li class="${x.ok?'ok':'no'}">${x.ok?ICON.check:ICON.x}<span>${esc(label)}${x.flag?'<span class="tag">not sure</span>':''}</span><span class="t">${mmss(x.ms/1000)}</span></li>`;}).join('')}</ol>
  ${miss.length?`<p class="muted" style="font-size:15px">Misses and “not sure” questions come back in Review tomorrow, then on a spaced schedule.</p><button class="btn alt sm" data-act="redo">${ICON.redo} Redo them now</button>`:''}</section>
  <div class="row2"><button class="btn" data-act="again">${ICON.bolt} Next set</button><button class="btn alt" data-act="tab" data-go="home">Done</button></div>`;
@@ -594,6 +622,7 @@ function renderHome(){const lv=levelOf(state.xp),lo=thresh(lv),hi=thresh(lv+1),i
  const now=sod(new Date()),next=DATES.find(d=>d[0]>=now),phase2=now>=new Date(2027,0,1);
  app.innerHTML=`<section class="dash">
  <div class="who">${seal(lv+1)}<div><b class="rank">${esc(rankOf(lv))}</b><div class="xpbar"><i style="width:${Math.round(into/need*100)}%"></i></div><small>${into} / ${need} XP to level ${lv+2}</small></div><div class="streak" title="Day streak">${ICON.flame}<span>${st}</span></div><button class="icon" data-act="settings" aria-label="Settings">${ICON.gear}</button></div>
+ ${projCard()}
  <div class="goal"><div class="ring ${gp>=1?'done':''}"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" class="r0"/>${gp>0?`<circle cx="50" cy="50" r="42" class="r1" stroke-dasharray="${(C*gp).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 50 50)"/>`:''}</svg><span>${today}<small>/ ${goal} XP</small></span></div>
  <div class="gtext"><b>${gp>=1?'Goal done. Bonus banked.':'Today’s goal'}</b><p>${gp>=1?'Anything more is extra credit for your streak and your level.':`${goal-today} XP to go. One rapid-fire set gets you most of the way.`}</p></div></div>
  <button class="btn big" data-act="start-lr">${ICON.bolt}<span>Rapid fire<small>${state.settings.setLen} LR questions · ${esc(focus)}</small></span></button>
@@ -603,7 +632,7 @@ function renderHome(){const lv=levelOf(state.xp),lo=thresh(lv),hi=thresh(lv+1),i
  <section class="card"><div class="cd"><b>${days}</b><span>days to the April LSAT</span></div><p class="hand">${practiced?`${practiced} practice ${practiced===1?'day':'days'} so far. Keep the tally going.`:'Every day you practice gets a tally mark.'}</p><svg class="tally" id="tally" role="img" aria-label="${practiced} days practiced, ${days} days left"></svg></section>
  <section class="card plan"><h2>${phase2?'January to April: game time':'Now through December: accuracy first'}</h2><ul>${phase2?'<li>Turn on Standard pace in Settings.</li><li>Warm up with a Blitz before each LawHub or 7Sage section.</li><li>Clear Review every week.</li>':'<li>Leave the timer off. Accuracy before speed.</li><li>Cross out what you can rule out, and open the explanation for every choice.</li><li>Tag why you missed. Your patterns show up in Stats.</li>'}</ul>${next?`<p class="muted" style="font-size:15px"><b>${next[0].toLocaleDateString(undefined,{month:'short',day:'numeric'})}:</b> ${esc(next[1])}</p>`:''}</section>
  <section class="card"><h2>Official PrepTests</h2><p>Missed a question on an official PrepTest? Log it. It comes back for a re-do at 1, 3, 7, 14, and 30 days, and every log and re-do earns XP.</p><div class="row2"><button class="btn sm" data-act="tab" data-go="log">${ldue?`Re-dos due · ${ldue}`:'Log a miss · +15 XP'}</button></div></section><p class="muted tm">LSAT® is a registered trademark of the Law School Admission Council, Inc., which is not affiliated with, and does not endorse, this product. All practice questions here are original and are not official LSAT questions.</p>`;
- drawTally();}
+ drawTally();animateProj();}
 function drawTally(){const s=$('#tally');if(!s)return;const draw=()=>{if(!s.isConnected)return;const W=s.clientWidth||320,start=sod(new Date(state.created)),today=sod(new Date());
  let total=Math.round((TEST-start)/DAY)+1;if(total<1)total=1;if(total>400)total=400;const gw=36,gap=6.4,rowH=42,h=26,per=Math.max(1,Math.floor((W-24)/(gw+10)));const groups=Math.ceil(total/5),rows=Math.ceil(groups/per),H=rows*rowH+4;
  s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';let o='';for(let r=0;r<rows;r++)o+=`<line class="tr" x1="0" x2="${W}" y1="${r*rowH+7+h+3}" y2="${r*rowH+7+h+3}"/>`;let lx=0,ly=0;
@@ -651,7 +680,11 @@ function renderStats(){const lr=lrAtts(state),n=lr.length,c=lr.filter(a=>a[3]).l
 const INTV=[1,3,7,14,30];
 function renderLog(){const now=Date.now(),items=state.log.slice().sort((a,b)=>(a.done-b.done)||(a.due-b.due)),due=items.filter(e=>!e.done&&e.due<=now).length;
  const typeOpts=[...BANK.typeOrder,...Object.keys(TYPES).filter(t=>!BANK.typeOrder.includes(t))].map(t=>`<option value="${t}">${esc(TYPES[t].name)}</option>`).join('');
+ const secs=state.lrSec.slice(-5).reverse();
  app.innerHTML=`<h1 class="title">Official log</h1><p class="lead">Log the official questions you miss in LawHub or anywhere else you practice. They come back for a re-do after 1, 3, 7, 14, and 30 days. The questions stay in LawHub; this keeps your list, your notes, and your XP.</p>
+ <form class="card" id="secform"><h2>Log an official LR section <span class="muted" style="font:400 15px var(--sans)">+10 XP</span></h2><p class="muted">Your last three official sections count for 70% of your projected LR score.</p>
+ <div class="grid3"><label class="f">Correct<input name="c" inputmode="numeric" maxlength="2" required placeholder="22"></label><label class="f">Out of<input name="n" inputmode="numeric" maxlength="2" required placeholder="26" value="26"></label><button class="btn" type="submit" style="align-self:end">Add</button></div>
+ ${secs.length?`<div class="seclist">${secs.map(x=>`<div class="kv"><span>${new Date(x.t).toLocaleDateString(undefined,{month:'short',day:'numeric'})}</span><b>${x.c} / ${x.n}</b><button type="button" class="link" data-act="lrsec-del" data-t="${x.t}">Remove</button></div>`).join('')}</div>`:''}</form>
  <form class="card" id="logform"><h2>Log a miss <span class="muted" style="font:400 15px var(--sans)">+15 XP</span></h2>
  <label class="f">Source<select name="src"><option>LawHub PrepTest</option><option>Prep course or book</option><option>Other</option></select></label>
  <div class="grid3"><label class="f">PrepTest<input name="pt" inputmode="numeric" maxlength="4" required placeholder="140"></label><label class="f">Section<input name="sec" inputmode="numeric" maxlength="1" required placeholder="2"></label><label class="f">Question<input name="qn" inputmode="numeric" maxlength="2" required placeholder="17"></label></div>
@@ -664,7 +697,8 @@ function renderLog(){const now=Date.now(),items=state.log.slice().sort((a,b)=>(a
  ${e.note?`<p>${esc(e.note)}</p>`:''}<p class="meta">${esc((REASONS.find(r=>r[0]===e.why)||['',''])[1])} · ${e.done?'Mastered':e.due<=now?'Due now':'Next re-do '+new Date(e.due).toLocaleDateString(undefined,{month:'short',day:'numeric'})} · ${e.reps} re-do${e.reps===1?'':'s'}</p>
  ${e.done?'':`<div class="row2"><button class="btn sm" data-act="log-ok" data-id="${esc(e.id)}">${ICON.check} Got it · +10</button><button class="btn alt sm" data-act="log-miss" data-id="${esc(e.id)}">Missed again · +5</button></div>`}<button class="link" data-act="log-del" data-id="${esc(e.id)}">Delete</button></section>`).join(''):'<p class="lead">No entries yet. Your first one unlocks a trophy.</p>'}
  <div class="ext"><a href="https://www.lawhub.org/" target="_blank" rel="noopener">Open LawHub</a></div>`;
- $('#logform').addEventListener('submit',addLog);}
+ $('#logform').addEventListener('submit',addLog);$('#secform').addEventListener('submit',addSec);}
+function addSec(e){e.preventDefault();const f=new FormData(e.target),c=parseInt(f.get('c'),10),n=parseInt(f.get('n'),10);if(!(n>=10&&n<=30&&c>=0&&c<=n)){toast('Enter what you got right and the section length, like 22 of 26.');return;}state.lrSec.push({t:Date.now(),c,n});const r=addXP(10);save();SFX.right(2);toast('Section logged · +10 XP');renderLog();reward(r);}
 function addLog(e){e.preventDefault();const f=new FormData(e.target),num=(v,lo,hi)=>{const n=parseInt(String(v||'').trim(),10);return n>=lo&&n<=hi?String(n):null;};
  const pt=num(f.get('pt'),1,9999),sec=num(f.get('sec'),1,5),qn=num(f.get('qn'),1,40);if(!pt||!sec||!qn){toast('Check the PrepTest, section, and question numbers.');return;}
  state.log.push({id:Date.now().toString(36)+rnd(1e6).toString(36),src:String(f.get('src')),pt,sec,qn,type:String(f.get('type')),why:String(f.get('why')),note:String(f.get('note')||'').slice(0,400),at:Date.now(),stage:0,due:sod(new Date()).getTime()+DAY,reps:0,done:false});
@@ -674,46 +708,19 @@ function logMiss(id){const e=state.log.find(x=>x.id===id);if(!e)return;e.reps++;
 
 /* ---------------- modals ---------------- */
 function modal(html){$('#panel').innerHTML=html;$('#modal').hidden=false;}
-function closeModal(){if(sess&&sess.ctrl){try{sess.ctrl.abort();}catch(e){}}$('#modal').hidden=true;$('#panel').innerHTML='';}
+function closeModal(){$('#modal').hidden=true;$('#panel').innerHTML='';}
 function radio(name,label,opts){return `<h3>${esc(label)}</h3>${opts.map(([v,t])=>`<label class="opt"><input type="radio" name="${name}" value="${v}" data-set="1" ${String(state.settings[name])===String(v)?'checked':''}>${esc(t)}</label>`).join('')}`;}
 function openSettings(){modal(`<h2>Settings</h2>${radio('pace','Timer for LR questions',[['off','Off (shows elapsed time only)'],['std','Standard pace · about 1:24 per question'],['x15','1.5× pace · about 2:06 per question']])}
  ${radio('setLen','Questions per rapid-fire set',[[5,'5'],[10,'10']])}${radio('focus','What to serve first',[['cc','Conditional and causal reasoning'],['auto','My weakest concepts'],['all','Everything evenly']])}
  ${radio('goal','Daily XP goal',[[40,'40 XP'],[60,'60 XP'],[100,'100 XP']])}${radio('sound','Sound effects',[[true,'On'],[false,'Off']])}${radio('autoNext','Logic reps: jump to the next one after a right answer',[[true,'On'],[false,'Off']])}
+ ${radio('allexp','After you answer',[[true,'Explain every choice'],[false,'Explain my pick and the answer (tap others)']])}
  ${radio('notation','Negation in diagrams',[['slash','/A'],['not','not A']])}
- ${NATIVE?radio('remind','Daily study reminder',[['off','Off'],[8,'8:00 a.m.'],[12,'Noon'],[17,'5:00 p.m.'],[20,'8:00 p.m.']]):''}${NATIVE&&CFG.tutorUrl?radio('aiOk','Ask Claude: share questions with Anthropic',[[true,'Allowed'],[false,'Not allowed']]):''}
+ ${NATIVE?radio('remind','Daily study reminder',[['off','Off'],[8,'8:00 a.m.'],[12,'Noon'],[17,'5:00 p.m.'],[20,'8:00 p.m.']]):''}
  <h3>About</h3><p class="muted tm">LSAT® is a registered trademark of the Law School Admission Council, Inc., which is not affiliated with, and does not endorse, this product. All practice questions here are original and are not official LSAT questions.</p><h3>Reset</h3><p class="muted">Erase all progress, stats, trophies, and your official log.</p><button class="btn warn sm" data-act="reset">Reset progress</button><div class="row2"><button class="btn" data-act="close">Done</button></div>`);}
-function openAsk(){if(NATIVE&&!state.settings.aiOk){modal(`<h2>Ask Claude</h2><p>To answer, Ask Claude sends this practice question, its answer key and explanations, and whatever you type to Anthropic, the company that makes Claude. Nothing else about you is sent, and you can turn this off in Settings.</p><div class="row2"><button class="btn" data-act="ai-ok">Allow and continue</button><button class="btn alt sm" data-act="close">Not now</button></div>`);return;}
- const it=cur(),q=Q[it.id],ok=sess.pick===q.ans;const quick=ok?['Why are the other answers wrong?','Walk me through this step by step.','What should I watch for on this sub-type?']:['Why is my answer wrong?','Walk me through the right answer step by step.','What should I watch for on this sub-type?'];
- modal(`<h2>Ask Claude</h2><p class="muted">Answers stick to the verified key and explanations for this question.</p><div class="thread" id="thread"></div><div class="pills">${quick.map(t=>`<button class="pill" data-act="askq" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>
- <form class="askform" id="askform"><textarea id="askin" rows="2" placeholder="Ask anything about this question…"></textarea><button class="btn" type="submit">Send</button></form><div class="row2"><button class="btn alt sm" data-act="close">Close</button></div>`);
- paintThread();$('#askform').addEventListener('submit',e=>{e.preventDefault();const v=$('#askin').value;$('#askin').value='';sendAsk(v);});}
-function paintThread(){const t=$('#thread');if(!t||!sess)return;t.innerHTML='';for(const m of sess.thread){const d=document.createElement('div');d.className='msg '+m.role;d.textContent=m.text||'Thinking…';t.appendChild(d);}}
-function tutorContext(q,it){const P=it.perm,ch=P.map((o,k)=>`(${LET[k]}) ${q.ch[o]}`).join('\n'),why=P.map((o,k)=>`(${LET[k]})${o===q.ans?' [correct]':q.trap[o]?' [trap: '+(BANK.traps[q.trap[o]]||q.trap[o])+']':''} ${q.why[o]}`).join('\n');
- return `You are a precise, patient LSAT Logical Reasoning tutor. A student is reviewing an original practice question written in the style of the LSAT (not an official LSAC question). The answer key and explanations below were checked by independent review, so start from them. If the student argues for a different answer, explain exactly why it fails, pointing to specific words in the stimulus or the answer choice. If careful analysis shows a genuine problem with the key or an explanation (for example, two defensible answers), say so plainly rather than defending it. Use standard LSAT terms (premise, conclusion, sufficient and necessary conditions, contrapositive, assumption, flaw) and standard LSAT notation (→ for "then", / for "not") when you diagram. Keep answers under 170 words unless the student asks for more depth. Write plain sentences with no headings, tables, or markdown symbols.
-
-Question type: ${TYPES[q.type].name} (${SUBS[q.sub]?SUBS[q.sub][1]:''})
-Stimulus: ${q.stim}
-Question: ${q.stem}
-${ch}
-Correct answer: (${LET[P.indexOf(q.ans)]})
-The student picked: (${LET[P.indexOf(sess.pick)]})
-Explanations:
-${why}
-Takeaway: ${q.take}`;}
-async function sendAsk(text){text=String(text||'').trim();if(!text||!sess||sess.asking)return;const it=cur(),q=Q[it.id];
- if(NATIVE&&!state.settings.aiOk){openAsk();return;}
- if(sampleFn===undefined){try{sampleFn=(window.claude&&typeof window.claude.use==='function')?await window.claude.use('sample'):null;}catch(e){sampleFn=null;}}
- if(!sampleFn){sess.thread.push({role:'user',text},{role:'assistant',text:'Asking Claude isn’t available on this page right now. Bring the question to a chat with me instead.'});paintThread();return;}
- sess.thread.push({role:'user',text});const msgs=sess.thread.map((m,i)=>({role:m.role,content:i===0?tutorContext(q,it)+'\n\nStudent: '+m.text:m.text}));const out={role:'assistant',text:''};sess.thread.push(out);paintThread();
- sess.asking=true;sess.ctrl=new AbortController();
- try{const res=await sampleFn(msgs,{modelTier:'complex',cache:false,signal:sess.ctrl.signal,onText:({text})=>{out.text=text;paintThread();}});out.text=res.text||out.text;}
- catch(e){if(e&&e.code==='not_granted'){sampleFn=null;out.text='Asking Claude isn’t available on this page.';}else if(e&&e.code==='rate_limited'){out.text='Too many questions at once. Give it a minute and try again.';}else if(e&&e.name==='AbortError'){out.text=out.text||'Stopped.';}else{out.text=(e&&e.text?e.text+'\n\n':'')+'Something went wrong. Try again.';}}
- sess.asking=false;paintThread();}
-
 /* ---------------- events ---------------- */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act;
  switch(a){
- case 'start-lr':startLR();break;case 'review':startLR({review:true,n:10,label:'Review'});break;case 'blitz':startBlitz();break;
+ case 'start-lr':startLR();break;case 'proj-info':openProjInfo();break;case 'lrsec-del':{state.lrSec=state.lrSec.filter(x=>String(x.t)!==b.dataset.t);save();renderLog();break;}case 'review':startLR({review:true,n:10,label:'Review'});break;case 'blitz':startBlitz();break;
  case 'drill':startDrill(b.dataset.d);break;case 'drill-sub':{const ids=Object.values(Q).filter(q=>q.sub===b.dataset.s).map(q=>q.id);startLR({ids,label:SUBS[b.dataset.s][1]});break;}
  case 'drill-type':{const ids=Object.values(Q).filter(q=>q.type===b.dataset.t).map(q=>q.id);startLR({ids,label:TYPES[b.dataset.t].name});break;}
  case 'type':openType=openType===b.dataset.t?null:b.dataset.t;renderDrill();break;
@@ -725,7 +732,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(
  case 'reason':setReason(b.dataset.r);break;case 'lesson':lessonId=b.dataset.l;go('lesson');break;
  case 'read':{if(state.read[b.dataset.l])break;state.read[b.dataset.l]=Date.now();const r=addXP(15);save();SFX.right(4);buzz(12);toast('Lesson done · +15 XP');renderLesson();reward(r);break;}
  case 'practice-lesson':{const ids=lessonQs(b.dataset.l);startLR({ids,label:LES[b.dataset.l].title});break;}
- case 'ask':openAsk();break;case 'ai-ok':state.settings.aiOk=true;save();openAsk();break;case 'askq':sendAsk(b.dataset.t);break;
+ 
  case 'tab':if(view==='session'&&sess&&sess.res.length){finish();break;}sess=view==='session'?null:sess;go(b.dataset.go);break;
  case 'again':if(sess&&sess.kind==='drill')startDrill(sess.drill);else startLR();break;
  case 'redo':startLR({ids:sess.missIds||[],n:(sess.missIds||[]).length,label:'Redo'});break;
@@ -756,7 +763,7 @@ async function boot(hot){loadLocal();
  const h=(location.hash||'').slice(1);if(['drill','learn','stats','log'].includes(h))view=h;
  if(hot&&hot.view){view=hot.view;sess=hot.sess||null;lessonId=hot.lessonId||null;openType=hot.openType||null;if((view==='session'||view==='results')&&!sess)view='home';if(sess&&sess.kind==='blitz'&&view==='session'){sess=null;view='home';}}
  render();(BANK.files||[]).forEach(loadFile);initDb();checkAch();
- try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>JSON.parse(JSON.stringify({view,lessonId,openType,sess},(k,v)=>k==='ctrl'||k==='autoT'?undefined:v)));}catch(e){}}
+ try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>JSON.parse(JSON.stringify({view,lessonId,openType,sess},(k,v)=>k==='autoT'?undefined:v)));}catch(e){}}
 if(StatusBar){try{StatusBar.setStyle({style:matchMedia('(prefers-color-scheme: dark)').matches?'DARK':'LIGHT'});}catch(e){}}
 const hot=window.claude&&window.claude.hot;
 if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,get Q(){return Q},get state(){return state}};
