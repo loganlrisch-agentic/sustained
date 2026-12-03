@@ -301,6 +301,9 @@ textarea{resize:vertical}
 .hero .btn.go:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.3)}
 .hero .stamp{position:static;display:inline-block;margin:14px 0 6px 2px;font-size:20px;background:transparent;color:var(--ink)}.hero .stamp.red{color:var(--hot)}
 .hero .xpline,.hero .xpline b{color:var(--ink)}
+.hero .btn.again{width:100%;margin-top:12px;min-height:60px;justify-content:flex-start;text-align:left}.hero .btn.again svg{width:26px;height:26px;flex:none}
+.hero .btn.again .protag{margin-left:auto;font:700 12px/1 var(--cond);letter-spacing:.08em;text-transform:uppercase;font-style:normal;padding:6px 9px;border-radius:999px;background:var(--btnInk);color:var(--btn)}
+.againnote{margin:8px 2px 4px;font-size:14px;color:var(--ink);opacity:.85}
 .curvebox{background:rgba(9,13,30,.86);border-radius:14px;padding:12px 12px 10px;margin-top:6px}
 .ctitle{display:flex;justify-content:space-between;align-items:baseline;gap:8px;color:#F6F1DE}.ctitle b{font:700 19px var(--cond)}.ctitle span{font-size:13px;color:#AEB6DA}
 .curve{display:block;width:100%;height:150px;margin-top:6px}
@@ -481,7 +484,8 @@ const ICON={
  sound:svg('<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/>'),mute:svg('<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 5M22 9l-5 5"/>'),
  chat:svg('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"/>',20),back:svg('<path d="M15 18l-6-6 6-6"/>'),
  flame:'<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12.6 2.2c.5 3.3 3.1 5.1 4.6 7.6 1.6 2.7 1.3 6.5-1.2 8.7-2.6 2.4-7 2.3-9.4-.3-2.2-2.3-2.3-6-.3-8.4.3 1.6 1.2 2.8 2.6 3.3-.7-3.8.6-7.6 3.7-10.9z"/></svg>',
- target:svg('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/>',20)
+ target:svg('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/>',20),
+ lock:svg('<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>')
 };
 const SEAL=(()=>{let d='';const n=24;for(let i=0;i<=n*2;i++){const a=i/(n*2)*Math.PI*2,r=i%2?27.4:30;d+=(i?'L':'M')+(32+r*Math.cos(a)).toFixed(2)+' '+(32+r*Math.sin(a)).toFixed(2);}return d+'Z';})();
 const seal=(label,size=58,fill='var(--blue)',ink='var(--on-blue)')=>{const t=String(label);const fs=t.length>3?13:t.length>2?17:24;return `<svg class="seal" viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true"><path d="${SEAL}" fill="${fill}"/><circle cx="32" cy="32" r="21" fill="none" stroke="${ink}" stroke-opacity=".6" stroke-width="1.6" stroke-dasharray="2.5 3"/><text x="32" y="${32+fs*0.36}" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="${fs}" fill="${ink}">${esc(t)}</text></svg>`;};
@@ -500,7 +504,7 @@ const subName=q=>{const x=SUBS[q.sub];if(!x)return'';const n=TYPES[q.type]?TYPES
 const typeSub=q=>{const sn=subName(q);return TYPES[q.type].name+(sn?' · '+sn:'');};
 
 /* ---------------- state ---------------- */
-function fresh(){return{v:2,created:Date.now(),updatedAt:0,settings:{pace:'off',setLen:5,focus:'cc',notation:'slash',autoNext:true,sound:true,goal:60,remind:'off',allexp:false,expTap:1,test:'',testDate:'',textSize:'m'},lrSec:[],projHist:[],projSeen:0,climb:null,climbHist:[],device:'',
+function fresh(){return{v:2,created:Date.now(),updatedAt:0,settings:{pace:'off',setLen:5,focus:'cc',notation:'slash',autoNext:true,sound:true,goal:60,remind:'off',allexp:false,expTap:1,test:'',testDate:'',textSize:'m'},lrSec:[],projHist:[],projSeen:0,climb:null,climbHist:[],climbX:null,device:'',
  xp:0,xpDays:{},goalDays:{},q:{},att:[],days:{},drill:{},reasons:{},traps:{},log:[],read:{},best:{blitz:0,combo:0},ach:{},stats:{sets:0,perfect:0,whys:0,redos:0}};}
 function normalize(s){const f=fresh();if(!s||typeof s!=='object')return f;const o=Object.assign(f,s);o.settings=Object.assign(fresh().settings,s.settings||{});if(!(s.settings&&s.settings.expTap)){o.settings.allexp=false;o.settings.expTap=1;}
  for(const k of['xpDays','goalDays','q','days','drill','reasons','traps','read','ach'])if(!o[k]||typeof o[k]!=='object'||Array.isArray(o[k]))o[k]={};
@@ -686,15 +690,16 @@ const Native=NP('Sustained'),PRO_ON=NATIVE&&!!Native,PRO_IDS=['sustained.pro.yea
 const PREVIEW_PLANS=[{id:'sustained.pro.yearly',price:'$39.99',priceValue:39.99,currency:'USD',period:{unit:'year',value:1}},{id:'sustained.pro.monthly',price:'$14.99',priceValue:14.99,currency:'USD',period:{unit:'month',value:1}}];
 let pro=null;try{pro=JSON.parse(localStorage.getItem('sustained-pro')||'null');}catch(e){}
 function setPro(active){const mine=(active||[]).filter(e=>PRO_IDS.includes(e.id));pro=mine.length?{until:Math.max(...mine.map(e=>e.expires||Date.now()+400*DAY)),id:mine[0].id}:null;try{localStorage.setItem('sustained-pro',JSON.stringify(pro));}catch(e){}}
-function isPro(){return !PRO_ON||!!(pro&&pro.until+3*DAY>Date.now());}
+let dbgFree=false;/* set only from the ?debug test hook, to preview the free plan */
+function isPro(){return !dbgFree&&(!PRO_ON||!!(pro&&pro.until+3*DAY>Date.now()));}
 function freeLeft(){const f=state.free||{};return Math.max(0,FREE_DAILY-(f.d===dk()?f.n:0));}
 function useFree(){if(isPro())return;const f=state.free&&state.free.d===dk()?state.free:{d:dk(),n:0};f.n++;state.free=f;}
 async function refreshPro(){if(!PRO_ON)return;try{const r=await Native.entitlements();setPro(r.active);}catch(e){}if(['home','drill'].includes(view))render();}
 let plans=null,planPick='sustained.pro.yearly';
 const LEGAL='Payment is charged to your Apple Account when you confirm. Your subscription renews automatically unless you cancel at least 24 hours before the end of the current period. A free trial or introductory price renews at the regular price when it ends. Manage or cancel anytime in your App Store account settings.';
 function money(v,p){try{return new Intl.NumberFormat(undefined,{style:'currency',currency:p.currency||'USD'}).format(Math.floor(v*100)/100);}catch(e){return '$'+(Math.floor(v*100)/100).toFixed(2);}}
-async function openPaywall(reason){const head={limit:`You’ve used today’s ${FREE_DAILY} free questions.`,drills:'Sub-type drills and the Hard set are part of Pro.',section:'Timed sections are part of Pro.',blitz:'Blitz is part of Pro.'}[reason]||'Go unlimited.';
- modal(`<div class="pw"><span class="pwkick">Sustained Pro</span><h2>${head}</h2><ul class="pwl"><li>Unlimited LR questions, every day</li><li>Every sub-type drill and the Hard set</li><li>Blitz rounds</li></ul><div id="plans" class="plans"><p class="muted">Loading plans…</p></div>
+async function openPaywall(reason){const head={limit:`You’ve used today’s ${FREE_DAILY} free questions.`,drills:'Sub-type drills and the Hard set are part of Pro.',section:'Timed sections are part of Pro.',climb:'Climbing again is part of Pro.',blitz:'Blitz is part of Pro.'}[reason]||'Go unlimited.';
+ modal(`<div class="pw"><span class="pwkick">Sustained Pro</span><h2>${head}</h2><ul class="pwl"><li>Unlimited LR questions, every day</li><li>Every sub-type drill and the Hard set</li><li>Timed sections</li><li>Replay the Daily Climb with ten new questions</li><li>Blitz rounds</li></ul><div id="plans" class="plans"><p class="muted">Loading plans…</p></div>
   <button class="btn big" id="buybtn" data-act="buy" disabled>Continue</button>${PRO_ON?'':'<p class="muted pwprev">Preview. Purchases work in the iPhone app.</p>'}<p class="legal">${LEGAL}</p>
   <div class="pwlinks"><button class="linkbtn" data-act="restore">Restore purchases</button><a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?`<a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}</div><button class="linkbtn dim" data-act="close">Not now</button></div>`);
  if(!plans){try{plans=PRO_ON?(await Native.getProducts({ids:PRO_IDS})).products:PREVIEW_PLANS;}catch(e){plans=null;}}paintPlans();}
@@ -736,9 +741,12 @@ function climbIds(day){const all=Object.values(Q).filter(q=>q.ch&&q.ch.length===
    let q=null;const ok=[c=>!stims.has(c.stim)&&!seen.has(c.id)&&!usedT[c.type],c=>!stims.has(c.stim)&&!seen.has(c.id),c=>!stims.has(c.stim)];for(const f of ok){for(let s=0;s<n&&!q;s++){const c=perm[(dn+s)%n];if(f(c))q=c;}if(q)break;}q=q||perm[dn%n];out.push(q.id);stims.add(q.stim);usedT[q.type]=1;}}
  return out;}
 function climbToday(){const c=state.climb;return c&&c.d===dk()?c:null;}
-function liveClimb(){const c=state.climb;return !!(c&&sess&&sess.climb&&sess.day===c.d);}
+function liveClimb(){const c=state.climb;return !!(c&&sess&&sess.climb&&!sess.replay&&sess.day===c.d);}
+function todayReplay(){const x=state.climbX;return x&&x.d===dk()?x:null;}
+function liveReplay(){const x=state.climbX;return !!(x&&sess&&sess.replay&&sess.day===x.d&&sess.rn===x.n);}
 /* close out a climb that can't continue: one left open from an earlier day, or one that ended (miss or summit) before its results screen */
-function settleClimbs(){const c=state.climb;if(!c||c.done||liveClimb())return;if(c.d!==dk()||c.out||c.steps>=CLIMB_N)endClimb();}
+function settleClimbs(){const c=state.climb,x=state.climbX;if(c&&!c.done&&!liveClimb()&&(c.d!==dk()||c.out||c.steps>=CLIMB_N))endClimb();
+ if(x&&!x.done&&!liveReplay()&&(x.d!==dk()||x.out||x.steps>=CLIMB_N))endReplay();}
 function startClimb(){settleClimbs();let c=climbToday();if(c&&c.done){go('home');return;}
  if(c&&liveClimb()){go('session');return;}
  if(!bankReady){toast('Loading today’s climb. One second.');return;}
@@ -752,6 +760,34 @@ function endClimb(){const c=state.climb;if(!c||c.done)return;c.won=c.steps>=CLIM
  if(state.climbHist.length>365)state.climbHist.splice(0,state.climbHist.length-365);
  if(c.won){const r=addXP(50);reward(r);}save();climbPost=submitClimb(c.d,c.steps);}
 async function submitClimb(day,steps){if(!AUTH_ON||!auth)return;try{await sb('/rest/v1/climb_results',{method:'POST',prefer:'resolution=ignore-duplicates,return=minimal',body:{day,steps,user_id:auth.user.id}});}catch(e){}}
+/* Climb again (Pro): after today's climb, ten fresh questions on the same mountain, in the same easy-to-Summit bands.
+ It skips today's ladder and anything seen in the last 60 days, today included. Only the first climb of the day goes to
+ the leaderboard and the climb history, and the +50 summit bonus is paid once a day. */
+function replayIds(){const all=Object.values(Q).filter(q=>q.ch&&q.ch.length===5),now=Date.now(),last={},out=[],usedT={};
+ state.att.forEach(a=>{if(a[1]==='lr')last[a[2]]=Math.max(last[a[2]]||0,a[0]);});Object.entries(state.seen||{}).forEach(([id,t])=>{last[id]=Math.max(last[id]||0,t);});
+ const daily=climbIds(dk()),skip=new Set(daily),stims=new Set(daily.map(id=>Q[id]&&Q[id].stim));
+ const hasH=all.some(q=>q.diff==='hard'),hasV=all.some(q=>q.diff==='vhard');
+ const tiers=hasH?(hasV?[['easy',3],['medium',3],['hard',3],['vhard',1]]:[['easy',3],['medium',3],['hard',4]]):[['easy',4],['medium',6]];
+ for(const[d,k]of tiers){const tier=all.filter(q=>q.diff===d).sort((a,b)=>qHard(a)-qHard(b)||(a.id<b.id?-1:1));
+  for(let j=0;j<k;j++){const band=tier.slice(Math.floor(tier.length*j/k),Math.floor(tier.length*(j+1)/k)).filter(c=>!skip.has(c.id)&&!stims.has(c.stim));if(!band.length)continue;
+   const unseenB=band.filter(c=>!(last[c.id]>now-60*DAY)),pool=unseenB.filter(c=>!usedT[c.type]);
+   const q=pool.length?pool[rnd(pool.length)]:unseenB.length?unseenB[rnd(unseenB.length)]:band.slice().sort((a,b)=>(last[a.id]||0)-(last[b.id]||0))[0];
+   out.push(q.id);skip.add(q.id);stims.add(q.stim);usedT[q.type]=1;}}
+ return out;}
+function summitPaid(day){const c=state.climb,x=state.climbX;return !!((c&&c.d===day&&c.won)||(x&&x.d===day&&x.paid));}
+function startReplay(){if(!isPro()){openPaywall('climb');return;}settleClimbs();const c=climbToday();if(!c||!c.done){startClimb();return;}
+ let x=todayReplay();if(x&&!x.done&&liveReplay()){go('session');return;}
+ if(!bankReady){toast('Loading your next climb. One second.');return;}
+ if(x&&!x.done&&x.ids.some(id=>!Q[id])){x.ids=replayIds();x.steps=0;}
+ if(!x||x.done){x=state.climbX={d:dk(),n:(x?x.n:0)+1,ids:replayIds(),steps:0,out:false,won:false,done:false,best:x?x.best:0,paid:x?x.paid:0};}
+ save();const at=Math.min(x.steps,CLIMB_N-1);
+ sess={kind:'lr',climb:true,replay:true,rn:x.n,day:x.d,items:x.ids.map(lrItem),i:at,res:x.ids.slice(0,at).map(id=>({id,ok:true,ms:0,xp:0,prior:true})),combo:0,maxCombo:0,label:'Daily Climb'};
+ beginItem();go('session');}
+function endReplay(){const x=state.climbX;if(!x||x.done)return;x.won=x.steps>=CLIMB_N;x.done=true;x.best=Math.max(x.best||0,x.steps);
+ if(x.won&&!summitPaid(x.d)){x.paid=1;x.paidN=x.n;const r=addXP(50);reward(r);}save();}
+function againHTML(note=true){const x=todayReplay(),going=!!(x&&!x.done),pro=isPro();
+ return `<button class="btn go again" data-act="climb-again">${pro?ICON.redo:ICON.lock}<span>${going?`Resume climb ${x.n+1}`:'Climb again'}<small>${going?`You’re at ${campName(x.steps)} of a fresh ladder.`:'Ten new questions on the same mountain'}</small></span>${pro?'':'<i class="protag">Pro</i>'}</button>`
+  +(note&&x&&x.done?`<p class="againnote">${x.n} extra ${x.n===1?'climb':'climbs'} today · best: ${x.best>=CLIMB_N?'Summit':campName(x.best)}</p>`:'');}
 async function climbDist(day){if(AUTH_ON&&auth){try{if(climbPost)await climbPost;const c=await sb('/rest/v1/rpc/climb_counts',{method:'POST',body:{d:day}});if(Array.isArray(c)&&c.length===CLIMB_N+1)return{global:true,counts:c.map(Number)};}catch(e){}}
  const counts=Array(CLIMB_N+1).fill(0);(state.climbHist||[]).slice(-30).forEach(x=>counts[Math.max(0,Math.min(CLIMB_N,x.steps))]++);return{global:false,counts};}
 function untilTomorrow(){const t=sod(new Date()).getTime()+DAY-Date.now(),h=Math.floor(t/36e5),m=Math.floor(t%36e5/6e4);return h?`${h}h ${m}m`:`${m}m`;}
@@ -837,7 +873,7 @@ async function paintCurve(el,day,mine){if(!el)return;const d=await climbDist(day
   el.innerHTML=`<div class="ctitle"><b>Your climbs</b><span>last 30 days</span></div>${curveSVG(d.counts,mine)}<p class="cnote">Your best this month: <b>${best}</b> of ${CLIMB_N}. ${AUTH_ON&&!auth?'Sign in to put your climb on today’s leaderboard and see how everyone did.':AUTH_ON?'Couldn’t reach today’s results, so this chart shows your own climbs.':'This version charts your own climbs. The app shows how everyone did.'}</p>${AUTH_ON&&!auth?'<button class="btn sm csign" data-act="auth-open">Sign in</button>':''}`;}}
 function heroClimb(){settleClimbs();const c=climbToday(),S=sceneFor(dk()),date=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
  if(c&&c.done)return `<section class="hero done" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}</span><span class="kicker dim">New climb in ${untilTomorrow()}</span></div>
-  <h1 class="htitle">${c.won?'Summit. Ten for ten.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}
+  <h1 class="htitle">${c.won?'Summit. Ten for ten.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}${againHTML()}
   <div class="curvebox" id="curvebox"><div class="ctitle"><b>Today’s results</b><span>loading…</span></div></div></section>`;
  const going=!!c,ready=bankReady||liveClimb();
  return `<section class="hero" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}</span><span class="kicker dim">${date}</span></div>
@@ -925,6 +961,7 @@ function check(){if(!sess||sess.pick==null||sess.checked)return;const it=cur(),q
  const ok=recordLR(q,sess.pick,sess.ms,sess.flag);let g=0;if(ok){sess.combo++;sess.maxCombo=Math.max(sess.maxCombo,sess.combo);g=Math.round((q.diff==='hard'||q.diff==='vhard'?18:q.diff==='medium'?14:10)*mult(sess.combo));}else sess.combo=0;
  if(sess.combo>state.best.combo)state.best.combo=sess.combo;sess.lastXP=g;sess.res.push({id:q.id,ok,ms:sess.ms,flag:sess.flag,pick:sess.pick,xp:g});if(!sess.climb)useFree();
  if(liveClimb()){state.climb.steps=sess.res.filter(x=>x.ok).length;if(!ok)state.climb.out=true;}
+ if(liveReplay()){state.climbX.steps=sess.res.filter(x=>x.ok).length;if(!ok)state.climbX.out=true;}
  const r=addXP(g);save();renderSession(true);
  if(ok){SFX.right(sess.combo);buzz(12);if([3,6,10].includes(sess.combo)){setTimeout(()=>{SFX.combo();toast(`${ICON.flame} ${sess.combo} in a row · ×${mult(sess.combo)} XP`);},250);}}else{SFX.wrong();buzz([25,40,25]);}
  reward(r);}
@@ -942,9 +979,9 @@ function bchoose(k){if(!sess||sess.lock)return;const it=cur(),ok=k===it.ans,ms=D
 function endBlitz(){if(!sess||sess.done)return;sess.done=true;stopTick();document.body.classList.remove('hurry');const best=sess.score>state.best.blitz;if(best)state.best.blitz=sess.score;
  sess.xp=sess.score*3+(best&&sess.score>0?25:0);sess.newBest=best&&sess.score>0;state.stats.sets++;const r=addXP(sess.xp);save();go('results');if(sess.newBest){confetti();SFX.level();}reward(r);}
 function next(){if(!sess)return;clearTimeout(sess.autoT);if(sess.climb&&sess.res.length&&!sess.res[sess.res.length-1].ok){finish();return;}if(sess.i+1<sess.items.length){sess.i++;beginItem();renderSession();window.scrollTo(0,0);}else finish();}
-function finish(){stopTick();if(sess.climb)endClimb();const r0=sess.res,n=r0.length,ok=r0.filter(x=>x.ok).length;state.stats.sets++;if(sess.kind==='lr'){sess.proj=noteProjection();if(sess.proj.newBest)setTimeout(()=>{confetti(140);toast('New projected LR high: <b>'+sess.proj.p.sc+'</b>');},900);}sess.perfect=!sess.climb&&n>=5&&ok===n;sess.bonus=sess.perfect?15:0;if(sess.perfect)state.stats.perfect++;
+function finish(){stopTick();if(sess.climb){if(sess.replay)endReplay();else endClimb();}const r0=sess.res,n=r0.length,ok=r0.filter(x=>x.ok).length;state.stats.sets++;if(sess.kind==='lr'){sess.proj=noteProjection();if(sess.proj.newBest)setTimeout(()=>{confetti(140);toast('New projected LR high: <b>'+sess.proj.p.sc+'</b>');},900);}sess.perfect=!sess.climb&&n>=5&&ok===n;sess.bonus=sess.perfect?15:0;if(sess.perfect)state.stats.perfect++;
  const r=addXP(sess.bonus);save();go('results');if(sess.perfect){confetti();SFX.level();}reward(r);}
-function quit(){if(!sess){go('home');return;}if(sess.exam&&!sess.exam.done){modal(`<h2>Leave the section?</h2><p>Your answers so far will be lost.</p><div class="row2"><button class="btn alt" data-act="close">Keep working</button><button class="btn warn" data-act="exam-leave">Leave</button></div>`);return;}if(sess.exam&&sess.exam.done){go('results');return;}if(sess.climb){const c=state.climb;if(!liveClimb()||c.out||c.steps>=CLIMB_N){finish();return;}go('home');toast('Climb paused. Pick it back up from Play.');return;}if(sess.kind==='blitz'){if(sess.score>0||sess.misses.length)endBlitz();else{sess=null;go('home');}return;}if(sess.res.length)finish();else{sess=null;go('home');}}
+function quit(){if(!sess){go('home');return;}if(sess.exam&&!sess.exam.done){modal(`<h2>Leave the section?</h2><p>Your answers so far will be lost.</p><div class="row2"><button class="btn alt" data-act="close">Keep working</button><button class="btn warn" data-act="exam-leave">Leave</button></div>`);return;}if(sess.exam&&sess.exam.done){go('results');return;}if(sess.replay){const x=state.climbX;if(!liveReplay()||x.out||x.steps>=CLIMB_N){finish();return;}go('home');toast('Climb paused. Pick it back up from Play.');return;}if(sess.climb){const c=state.climb;if(!liveClimb()||c.out||c.steps>=CLIMB_N){finish();return;}go('home');toast('Climb paused. Pick it back up from Play.');return;}if(sess.kind==='blitz'){if(sess.score>0||sess.misses.length)endBlitz();else{sess=null;go('home');}return;}if(sess.res.length)finish();else{sess=null;go('home');}}
 function setReason(r){if(!sess||sess.reason)return;sess.reason=r;state.reasons[r]=(state.reasons[r]||0)+1;state.stats.whys++;const rr=addXP(3);save();
  $$('[data-act=reason]').forEach(b=>{b.classList.toggle('on',b.dataset.r===r);b.disabled=true;});toast('Noted · +3 XP for owning the miss');reward(rr);}
 function toggleExp(k){const it=cur(),orig=it.perm[k],q=Q[it.id],el=$('#exp'+k);if(!el)return;const opening=el.hidden;el.hidden=!opening;const wt=el.previousElementSibling&&el.previousElementSibling.querySelector('.whyt');if(wt)wt.textContent=opening?'Hide':'Why?';
@@ -968,7 +1005,7 @@ function tick(){if(view!=='session'||!sess){stopTick();return;}
  if(sess.kind==='blitz'){const left=Math.max(0,sess.end-Date.now());const b=$('#bbar');if(b)b.style.width=(left/600)+'%';const t=$('#btime');if(t)t.textContent=Math.ceil(left/1000);document.body.classList.toggle('hurry',left<=10000);if(left<=0&&!sess.lock)endBlitz();return;}
  if(sess.exam&&!sess.exam.done){const left=Math.max(0,sess.exam.end-Date.now()),t=$('#timer');if(t){t.textContent=mmss(left/1000);t.classList.toggle('low',left<5*60000);}if(left<=0)finishExam(true);return;}
  if(sess.checked)return;const el=(Date.now()-sess.t0)/1000,t=$('#timer');if(t)t.textContent=mmss(el);const p=PACE[state.settings.pace];if(p){const bar=$('#pace');if(bar){bar.style.width=Math.min(100,el/p*100)+'%';bar.classList.toggle('over',el>p);}}}
-function head(){if(sess.climb){const at=sess.res.filter(x=>x.ok).length,S=sceneFor(sess.day);return `<div class="chead"><button class="icon" data-act="quit" aria-label="Pause the climb">${ICON.back}</button><div class="chm" style="${sceneVars(S)}"><span class="kicker">${esc(S.name)} · Camp ${Math.min(CLIMB_N,sess.i+1)} of ${CLIMB_N}${sess.i>=CLIMB_N-1?' · Summit':sess.i>=6?' · Hard':''}</span>${hillSVG(at,{mini:true,won:at>=CLIMB_N,day:sess.day})}</div></div>`;}
+function head(){if(sess.climb){const at=sess.res.filter(x=>x.ok).length,S=sceneFor(sess.day);return `<div class="chead"><button class="icon" data-act="quit" aria-label="Pause the climb">${ICON.back}</button><div class="chm" style="${sceneVars(S)}"><span class="kicker">${sess.replay?'Climb '+(sess.rn+1):esc(S.name)} · Camp ${Math.min(CLIMB_N,sess.i+1)} of ${CLIMB_N}${sess.i>=CLIMB_N-1?' · Summit':sess.i>=6?' · Hard':''}</span>${hillSVG(at,{mini:true,won:at>=CLIMB_N,day:sess.day})}</div></div>`;}
  const dots=sess.items.map((_,i)=>`<i class="${i<sess.res.length?(sess.res[i].ok?'ok':'no'):(i===sess.i?'cur':'')}"></i>`).join('');
  return `<div class="shead"><button class="icon" data-act="quit" aria-label="End session">${ICON.x}</button><div class="dots">${dots}</div><span class="combo ${sess.lastXP&&sess.combo>=2?'pop':''}" ${sess.combo>=2?'':'hidden'}>${ICON.flame}${sess.combo}</span><button class="icon" data-act="sound" aria-label="Sound ${state.settings.sound?'on':'off'}">${state.settings.sound?ICON.sound:ICON.mute}</button></div>`;}
 function stimHTML(t){let si=0;return t.split('\n').map(par=>{let label='';const m=par.match(/^([A-Z][^:.!?]{1,40}):\s+/);if(m){label=m[1];par=par.slice(m[0].length);}
@@ -1004,10 +1041,12 @@ function renderBlitz(){const it=cur(),left=Math.max(0,sess.end-Date.now());
  <div class="row2"><button class="btn alt sm" data-act="quit">End early</button></div>`;
  startTick();}
 function renderResults(){if(!sess){go('home');return;}if(sess.exam&&sess.exam.done)return renderSectionResults();
- if(sess.climb){const c=state.climb||{steps:0,won:false,d:dk()},xp=sess.res.reduce((t,x)=>t+(x.xp||0),0)+(c.won?50:0);
-  app.innerHTML=`<section class="hero done" style="${sceneVars(sceneFor(c.d))}"><div class="htop"><span class="kicker">Daily Climb · ${esc(sceneFor(c.d).name)}</span><span class="kicker dim">New climb in ${untilTomorrow()}</span></div><div class="stamp anim ${c.won?'':'red'}">${c.won?'Summit':'Out at '+campName(c.steps)}</div><h1 class="htitle">${c.won?'Ten for ten. Sustained.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}${xp?`<div class="xpline"><b id="xpc">0</b><span>XP earned${c.won?' · includes +50 summit bonus':''}</span></div>`:''}<div class="curvebox" id="curvebox"><div class="ctitle"><b>Today’s results</b><span>loading…</span></div></div></section>
+ if(sess.climb){const R=!!sess.replay,X=state.climbX,c=R?(X&&X.n===sess.rn?X:{steps:sess.res.filter(x=>x.ok).length,won:false,d:sess.day,n:sess.rn,best:0}):(state.climb||{steps:0,won:false,d:dk()}),
+  S=sceneFor(c.d),bonus=R?c.paidN===c.n:c.won,xp=sess.res.reduce((t,x)=>t+(x.xp||0),0)+(bonus?50:0),first=state.climb&&state.climb.d===c.d?state.climb:null;
+  const box=R?`<div class="curvebox"><div class="ctitle"><b>Today on ${esc(S.name)}</b><span>${c.n+1} climbs</span></div><p class="cnote">First climb: <b>${first?(first.won?'Summit':campName(first.steps)):'not yet'}</b>. Best extra climb: <b>${(c.best||0)>=CLIMB_N?'Summit':campName(c.best||0)}</b>. ${AUTH_ON?'Only your first climb counts on today’s leaderboard.':'Only your first climb counts in your climb history.'}</p></div>`:'<div class="curvebox" id="curvebox"><div class="ctitle"><b>Today’s results</b><span>loading…</span></div></div>';
+  app.innerHTML=`<section class="hero done" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}${R?' · Climb '+(c.n+1):''}</span><span class="kicker dim">New climb in ${untilTomorrow()}</span></div><div class="stamp anim ${c.won?'':'red'}">${c.won?'Summit':'Out at '+campName(c.steps)}</div><h1 class="htitle">${c.won?'Ten for ten. Sustained.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:R?'This climb ended at base camp.':'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}${xp?`<div class="xpline"><b id="xpc">0</b><span>XP earned${bonus?' · includes +50 summit bonus':''}</span></div>`:''}${box}${againHTML(false)}</section>
   <div class="row2 wide"><button class="btn" data-act="start-lr">${ICON.redo} Keep practicing</button><button class="btn alt" data-act="tab" data-go="home">Done</button></div>`;
-  if(xp)countUp(xp);paintCurve($('#curvebox'),c.d,c.steps);if(c.won&&!sess.cheered){sess.cheered=1;setTimeout(()=>confetti(180),300);}return;}
+  if(xp)countUp(xp);if(!R)paintCurve($('#curvebox'),c.d,c.steps);if(c.won&&!sess.cheered){sess.cheered=1;setTimeout(()=>confetti(180),300);}return;}
  if(sess.kind==='blitz'){app.innerHTML=`<section class="resh"><span class="big">${sess.score}</span><span class="cap">correct in 60 seconds · best ${state.best.blitz}</span>${sess.newBest?'<div class="stamp anim">New record</div>':''}<div class="xpline"><b id="xpc">0</b><span>XP earned</span></div></section>
   ${sess.misses.length?`<h3 class="sect">Your misses <small>Read these. They’re the point.</small></h3><section class="card">${sess.misses.map(m=>`<div class="miss"><b>${esc(DRILLS[m.it.k].name)}</b><p>${esc(m.it.prompt)}</p>${m.it.fact?`<p>You learn: <b>${esc(m.it.fact)}</b></p>`:''}<p><span class="tag">You said</span> ${esc(m.it.choices[m.pick])} · <b>Answer:</b> ${esc(m.it.choices[m.it.ans])}</p><p class="muted">${esc(m.it.why)}</p></div>`).join('')}</section>`:''}
   <div class="row2"><button class="btn" data-act="blitz">${ICON.timer} Run it back</button><button class="btn alt" data-act="tab" data-go="home">Done</button></div>`;countUp(sess.xp);return;}
@@ -1156,7 +1195,7 @@ function openSettings(){const today=sod(new Date());modal(`<h2>Settings</h2>${ac
 /* ---------------- events ---------------- */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act;
  switch(a){
- case 'start-lr':startLR();break;case 'auth-apple':authApple();break;case 'auth-skip':skipAuth();break;case 'auth-open':openAuth();break;case 'auth-email':authStep={stage:'email',email:authStep.email,err:'',busy:false};renderAuth();break;case 'auth-back':authStep={stage:'start',email:'',err:'',busy:false};renderAuth();break;case 'see-plans':openPaywall('settings');break;case 'plan':planPick=b.dataset.id;paintPlans();break;case 'buy':buy();break;case 'restore':restorePurchases();break;case 'manage-sub':if(Native)Native.manageSubscriptions().catch(()=>{});break;case 'sign-out':signOut();break;case 'delete-account':confirmDelete();break;case 'delete-yes':deleteAccount();break;case 'hard-set':startLR({n:5,diff:'hard',label:'Hard set'});break;case 'climb':startClimb();break;case 'proj-info':openProjInfo();break;case 'lrsec-del':{state.lrSec=state.lrSec.filter(x=>String(x.t)!==b.dataset.t);save();renderLog();break;}case 'review':startLR({review:true,n:10,label:'Review'});break;case 'blitz':if(!isPro()){openPaywall('blitz');break;}startBlitz();break;
+ case 'start-lr':startLR();break;case 'auth-apple':authApple();break;case 'auth-skip':skipAuth();break;case 'auth-open':openAuth();break;case 'auth-email':authStep={stage:'email',email:authStep.email,err:'',busy:false};renderAuth();break;case 'auth-back':authStep={stage:'start',email:'',err:'',busy:false};renderAuth();break;case 'see-plans':openPaywall('settings');break;case 'plan':planPick=b.dataset.id;paintPlans();break;case 'buy':buy();break;case 'restore':restorePurchases();break;case 'manage-sub':if(Native)Native.manageSubscriptions().catch(()=>{});break;case 'sign-out':signOut();break;case 'delete-account':confirmDelete();break;case 'delete-yes':deleteAccount();break;case 'hard-set':startLR({n:5,diff:'hard',label:'Hard set'});break;case 'climb':startClimb();break;case 'climb-again':startReplay();break;case 'proj-info':openProjInfo();break;case 'lrsec-del':{state.lrSec=state.lrSec.filter(x=>String(x.t)!==b.dataset.t);save();renderLog();break;}case 'review':startLR({review:true,n:10,label:'Review'});break;case 'blitz':if(!isPro()){openPaywall('blitz');break;}startBlitz();break;
  case 'drill':startDrill(b.dataset.d);break;case 'drill-sub':{const ids=Object.values(Q).filter(q=>q.sub===b.dataset.s).map(q=>q.id);startLR({ids,label:SUBS[b.dataset.s][1]});break;}
  case 'drill-type':{const ids=Object.values(Q).filter(q=>q.type===b.dataset.t).map(q=>q.id);startLR({ids,label:TYPES[b.dataset.t].name});break;}
  case 'type':openType=openType===b.dataset.t?null:b.dataset.t;renderDrill();break;
@@ -1203,7 +1242,7 @@ async function boot(hot){loadLocal();
  try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>JSON.parse(JSON.stringify({view,lessonId,openType,sess},(k,v)=>k==='autoT'?undefined:v)));}catch(e){}}
 if(StatusBar){try{StatusBar.setStyle({style:matchMedia('(prefers-color-scheme: dark)').matches?'DARK':'LIGHT'});}catch(e){}}
 const hot=window.claude&&window.claude.hot;
-if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun}};
+if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;}};
 if(hot&&typeof hot.ready==='function')hot.ready(d=>boot(d||{}));else boot((hot&&hot.data)||{});
 }
 </script>
