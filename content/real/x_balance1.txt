@@ -1,0 +1,256 @@
+# Balancing batch 1: Summit questions for the 11 types that had none, plus regular
+# questions for the least-represented types. Original text, modeled on real LSAT patterns.
+
+=== v-role-01 | role | vhard | structure
+S: Critic: Certain commentators aver that the composer's late quartets are failures, on the ground that they flout the formal conventions her contemporaries revered. Yet transgressing convention is not per se a defect; a great many works now deemed canonical were initially excoriated for precisely that transgression. The quartets ought to be appraised on their own terms, and on those terms they are triumphs.
+Q: The claim that the composer's late quartets are failures plays which one of the following roles in the critic's argument?
+A: It is the main conclusion of the critic's argument. || opposing || The critic argues the opposite.
+B*: It is the conclusion of a line of reasoning that the critic seeks to discredit. || Correct. The commentators draw it from the quartets' break with convention, and the critic attacks that reasoning.
+C: It is a premise offered in support of the claim that the quartets flout formal conventions. || wrong-part || Flouting convention is the commentators' reason for the claim, not something the claim supports.
+D: It is a claim the critic concedes but deems irrelevant. || unsupported || The critic rejects it.
+E: It is an intermediate conclusion of the critic's argument. || wrong-part || The critic draws no such conclusion.
+T: Same pattern as "whose claim is it?" Words: "aver" = assert; "excoriated" = harshly criticized; "per se" = in itself.
+
+=== v-meth-01 | method | vhard | structure
+S: Anthropologist: It is frequently asserted that the Oruvan people, whose lexicon contains no terms for the cardinal directions, are consequently incapable of orienting themselves over unfamiliar terrain. Yet Oruvan herders, conducted blindfolded to locations dozens of kilometers from their encampments, unerringly indicate the direction of home.
+Q: The anthropologist's argument proceeds by
+A: disputing the assertion that the Oruvan lexicon lacks terms for the cardinal directions || unsupported || The anthropologist leaves that claim alone.
+B*: adducing evidence that impugns an inference drawn from a claim, while leaving the claim itself unchallenged || Correct. The vocabulary claim stands. What fails is the leap to "incapable of orienting themselves."
+C: contending that directional vocabulary is indispensable to orientation || opposite || The evidence suggests the reverse.
+D: generalizing from the Oruvan to every people whose language lacks such terms || unsupported || No generalization is drawn.
+E: impugning the credibility of those who made the assertion || unsupported || The argument targets the inference, not the people.
+T: Same premise-versus-inference pattern. Words: "adducing" = citing as evidence; "impugns" = calls into question; "lexicon" = vocabulary.
+
+=== v-dis-01 | dis | vhard | structure
+S: Lena: Dr. Okafor's model accounts for every phenomenon that the prevailing model accounts for, and for several anomalies that have long confounded it. It should, accordingly, supplant the prevailing model forthwith.
+Omar: That the model accommodates more phenomena redounds to its credit. But it also entails that certain isotopes should decay at rates that successive experiments have failed to corroborate. Until that discrepancy is reconciled, the prevailing model ought to remain the orthodoxy.
+Q: Lena and Omar disagree over whether
+A: Okafor's model accounts for more phenomena than the prevailing model does || agree || Omar doesn't dispute this.
+B: accommodating more phenomena counts in a model's favor || agree || Omar says it "redounds to its credit."
+C*: Okafor's model should immediately replace the prevailing model as the accepted standard || Correct. Lena says it should, "forthwith." Omar says the prevailing model should stay until the discrepancy is resolved.
+D: experiments have failed to corroborate the decay rates that Okafor's model entails || one-speaker || Only Omar raises this.
+E: the prevailing model makes erroneous predictions || one-speaker || Neither speaker claims this.
+T: Same concession pattern. Words: "supplant" = replace; "forthwith" = immediately; "redounds to its credit" = counts in its favor; "corroborate" = confirm.
+
+=== v-agr-01 | agr | vhard | causal
+S: Sana: The recent rezoning has exacerbated the dearth of affordable housing in the district, and since lower-income families depend on that housing, the rezoning is driving them out of the district.
+Diego: The rezoning is not what is displacing lower-income families. The dearth of affordable housing began to worsen fully two years before the rezoning took effect.
+Q: Sana's and Diego's statements provide the most support for the claim that they agree that
+A: the rezoning has exacerbated the dearth of affordable housing in the district || disputed || Diego's timeline is meant to clear the rezoning.
+B: lower-income families in the district depend on affordable housing || one-speaker || Only Sana says this.
+C*: the dearth of affordable housing in the district has worsened || Correct. Sana blames the rezoning for making it worse, and Diego says it began worsening before the rezoning. Both take the worsening for granted.
+D: the dearth of affordable housing began to worsen before the rezoning took effect || one-speaker || Only Diego says this.
+E: the rezoning should be repealed || one-speaker || Neither speaker says this.
+T: Same implied-agreement pattern. Words: "exacerbated" = made worse; "dearth" = shortage.
+
+=== v-str-01 | str-causal | vhard | causal
+S: Physiologist: Residents of high-altitude Andean communities exhibit markedly greater lung capacity than lowland populations do. Some researchers impute this to developmental acclimatization: lungs that mature in rarefied air simply grow larger. I contend, rather, that the trait is heritable, the product of many generations of natural selection.
+Q: Which one of the following, if true, most strongly supports the physiologist's hypothesis over the competing one?
+A: Lowland children who relocate to high altitude in infancy develop larger lungs than siblings who remain at sea level. || opposite || This supports developmental acclimatization.
+B: Highland residents also exhibit elevated concentrations of hemoglobin. || no-effect || Another highland trait doesn't decide between the two explanations.
+C*: Children of highland parentage who are born and raised at sea level exhibit lung capacities comparable to those of their highland counterparts. || Correct. These children never matured in thin air, yet they have the trait, which points to inheritance.
+D: Lung capacity diminishes with age in every population. || no-effect || Aging affects both groups alike.
+E: Andean highland communities have been inhabited for millennia. || half-right || Long habitation allows for selection, but it's equally compatible with acclimatization.
+T: Same discriminating-evidence pattern. Words: "impute" = attribute; "rarefied" = thin; "heritable" = passed down genetically.
+
+=== v-eval-01 | eval-causal | vhard | causal
+S: Pharmacologist: In a recent trial, 600 sufferers of chronic migraine were randomly allocated to two cohorts. One cohort received a novel prophylactic compound for six months; the other received nothing. At the trial's conclusion, members of the treated cohort reported markedly fewer migraines. The compound, therefore, is efficacious in forestalling migraines.
+Q: Which one of the following would be most useful to know in evaluating the pharmacologist's argument?
+A: whether the two cohorts were comparable in age and severity of migraine at the trial's outset || no-effect || Random allocation of 600 people already makes the cohorts comparable.
+B: whether the compound is costly to manufacture || out-of-scope || Cost doesn't bear on whether it works.
+C*: whether the participants were apprised of the cohort to which they had been allocated || Correct. The results are self-reports, and people who knew they were treated might report fewer migraines through expectation alone.
+D: how many members of the treated cohort experienced at least one migraine || no-effect || The comparison between cohorts already accounts for this.
+E: whether the compound has deleterious side effects || out-of-scope || Side effects don't bear on whether it prevents migraines.
+T: Same blinding pattern. Words: "prophylactic" = preventive; "efficacious" = effective; "forestalling" = preventing; "apprised" = informed.
+
+=== v-mss-01 | mss | vhard | causal
+S: When the municipality of Arlen curtailed vehicular access to its historic core last year, proprietors forecast a precipitous decline in their receipts. Receipts in the core did diminish modestly in the ensuing months. Receipts at the municipality's peripheral retail parks, which offer copious free parking, diminished by a greater proportion over the same interval, however, and pedestrian traffic in the core increased appreciably.
+Q: The statements above, if true, most strongly support which one of the following?
+A: The curtailment of vehicular access augmented receipts in the historic core. || opposite || Receipts in the core fell.
+B: The curtailment had no effect whatsoever on receipts in the core. || too-strong || It may have had some effect, just not the whole effect.
+C*: Factors other than the curtailment of vehicular access probably contributed to the decline in receipts in the historic core. || Correct. Receipts fell even more where parking was plentiful, which points to a broader slump.
+D: Most visitors to the historic core now arrive on foot. || too-strong || Pedestrian traffic rose appreciably, but nothing says it became a majority.
+E: The proprietors' forecasts rested on a misapprehension of their clientele. || unsupported || The passage doesn't say why they forecast what they did.
+T: Same comparison-group pattern. Words: "curtailed" = cut back; "precipitous" = steep; "receipts" = sales revenue; "copious" = plentiful.
+
+=== v-mbf-01 | mbf-cond | vhard | conditional
+S: The symposium will convene in the amphitheater unless inclement weather is forecast. If it convenes in the amphitheater, the keynote address will be delivered by Professor Aldana rather than by Professor Brandt. If inclement weather is forecast, the symposium will convene in the library, and both Professor Brandt and Professor Cho will speak.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Inclement weather is forecast, and Professor Aldana speaks. || could-be-true || In the library, nothing bars Aldana from speaking.
+B: The symposium convenes in the amphitheater, and Professor Cho speaks. || could-be-true || Nothing rules out Cho in the amphitheater.
+C: Professor Cho does not speak. || could-be-true || That can happen in the amphitheater.
+D: Both Professor Aldana and Professor Brandt speak. || could-be-true || In the library Brandt speaks, and Aldana may too.
+E*: Neither Professor Aldana nor Professor Brandt speaks. || Correct. In the amphitheater Aldana gives the keynote. Anywhere else means inclement weather was forecast, so Brandt speaks. One of them always speaks.
+T: Same case-split pattern. Words: "convene" = meet; "inclement" = bad (of weather).
+
+=== v-prj-01 | prj | vhard | conditional
+S: Ethicist: A physician may disclose a patient's confidential information to a third party only if the disclosure is necessary to avert serious harm to an identifiable person and the physician has documented the grounds for the disclosure in the patient's record. Where the patient has expressly authorized the disclosure, however, only the documentation requirement applies.
+Q: Which one of the following judgments most closely conforms to the principle stated by the ethicist?
+A: Dr. Lund was justified in disclosing a patient's information, since the disclosure was necessary to avert serious harm to an identifiable person and she documented her grounds. || reversal || The principle states only requirements. Meeting them doesn't establish justification.
+B*: Dr. Reyes ought not to have disclosed information that his patient had expressly authorized him to disclose, since he failed to document his grounds in the patient's record. || Correct. Even with authorization, documentation is required, and Reyes didn't document.
+C: Dr. Osei ought not to have disclosed information that his patient had authorized him to disclose and whose grounds he documented, since the disclosure was not necessary to avert serious harm. || half-right || With authorization, the harm requirement no longer applies.
+D: Dr. Chan ought not to have disclosed information whose disclosure was necessary to avert serious harm and whose grounds she documented, since the patient had not authorized it. || unsupported || Authorization isn't required when both conditions are met.
+E: Dr. Park was justified in disclosing information whose disclosure was not necessary to avert serious harm, since the patient had authorized it. || reversal || The principle never says when disclosure is justified.
+T: Same "only if" principle pattern: it can condemn but not approve. Words: "avert" = prevent.
+
+=== v-prc-01 | prc-nec | vhard | conditional
+S: Commissioner: The petition to reopen the decommissioned reservoir for public recreation should be denied. Although recreational access would doubtless prove popular, the agency has not yet ascertained whether the sediments in the reservoir bed are laden with heavy metals.
+Q: Which one of the following principles, if valid, most helps to justify the commissioner's position?
+A: A site ascertained to be free of hazardous contaminants should be opened to the public if doing so would be popular. || negation || This says when to open a site, and this one hasn't been tested.
+B: Agencies should accord priority to reopening sites that have been contaminated. || opposite || This favors reopening, if anything.
+C: Popularity alone does not suffice to warrant granting a petition. || too-weak || Showing that popularity isn't enough doesn't show the petition should be denied.
+D: A site should not be opened to the public if its sediments are laden with heavy metals. || unsupported || No one knows whether they are.
+E*: No petition to open a site to public use should be granted unless it has been ascertained whether the site harbors hazardous contaminants. || Correct. That hasn't been ascertained, so the petition fails a required condition.
+T: Same "we don't know yet" pattern. Words: "ascertained" = found out for certain; "laden" = loaded.
+
+=== v-pfl-01 | pflaw-quant | vhard | quantifiers
+S: The preponderance of the volunteers at the Larkin conservatory are retirees, and the preponderance of retirees in the province subscribe to the symphony. Hence the preponderance of the conservatory's volunteers subscribe to the symphony.
+Q: The flawed pattern of reasoning in which one of the following most closely parallels that in the argument above?
+A*: The preponderance of the members of the Ashgrove cycling club are physicians, and the preponderance of physicians in the region own sailboats. Hence the preponderance of the club's members own sailboats. || Correct. Both chain two "most" claims and shift from a group to a broader population.
+B: The preponderance of the club's members are physicians, and the preponderance of the club's members own sailboats. Hence some physicians in the club own sailboats. || different-form || This is valid: two majorities of one group overlap.
+C: All of the club's members are physicians, and some physicians own sailboats. Hence some of the club's members own sailboats. || different-form || Flawed, but by a different pattern.
+D: The preponderance of the club's members are physicians, and every member who is a physician owns a sailboat. Hence the preponderance of the club's members own sailboats. || different-form || This is valid.
+E: The club surveyed its members and found that the preponderance own sailboats. Hence the preponderance of people in the region own sailboats. || different-form || This is a sampling flaw.
+T: Same chained-"most" flaw. Words: "preponderance" = the greater part.
+
+=== b1-mss-01 | mss | medium | causal
+S: In the decade since the town of Corby began offering free bus service, the number of residents who report driving to work has fallen by a fifth, while the number who report riding the bus to work has more than doubled. Over the same period, traffic congestion in Corby has eased noticeably, even though the town's population has grown slightly.
+Q: Which one of the following is most strongly supported by the information above?
+A: Free bus service always reduces traffic congestion. || too-strong || One town can't show what always happens.
+B: Most Corby residents now ride the bus to work. || unsupported || The number doubled, but we don't know the share.
+C*: The free bus service has probably helped to reduce traffic congestion in Corby. || Correct. Fewer people drive, more ride the bus, and congestion eased despite population growth.
+D: Corby's population would have shrunk without the free bus service. || unsupported || Nothing links the bus to population.
+E: Driving to work costs more in Corby than in neighboring towns. || unsupported || Costs aren't mentioned.
+T: When several facts line up, "probably helped" is the safe inference.
+
+=== b1-mss-02 | mss-blank | medium | structure
+S: Manager: Employees who work from home save the time they would otherwise spend commuting, and surveys show that most of them spend at least part of that time working. They are also interrupted far less often than employees in the office. So, contrary to what some executives fear, letting employees work from home is likely to __________.
+Q: Which one of the following most logically completes the manager's argument?
+A: eliminate distractions entirely || too-strong || Fewer interruptions isn't none.
+B: reduce the company's spending on office space || unsupported || Office costs never come up.
+C*: increase rather than decrease the amount of productive work employees do || Correct. More working time and fewer interruptions both point to more productive work.
+D: make commuting unnecessary for every employee || too-strong || The argument doesn't say everyone will work from home.
+E: be popular with the company's executives || unsupported || Some executives are said to fear it.
+T: The blank answers the fear that "contrary to" names.
+
+=== b1-exp-01 | exp-std | medium | causal
+S: The number of reported cases of Lyme disease in Harlow County has risen sharply over the past decade, even though the county's deer population, which carries the ticks that spread the disease, has declined.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy described above?
+A: Lyme disease can usually be cured with antibiotics. || no-effect || Treatment doesn't affect how many cases occur.
+B: Deer populations have also declined in neighboring counties. || no-effect || This doesn't explain Harlow's rise in cases.
+C*: Over the decade, many new housing developments were built in wooded areas where the ticks are common, bringing more people into contact with them. || Correct. Fewer deer, but far more human exposure to ticks.
+D: Most people who contract Lyme disease recover fully. || no-effect || Recovery doesn't affect the number of cases.
+E: Deer hunting in Harlow County has increased over the decade. || no-effect || This explains fewer deer, not more cases.
+T: A cause can shrink while exposure grows. Look for more contact.
+
+=== b1-exp-02 | exp-std | medium | numbers
+S: Last year, the average price paid for a ticket at the Rialto Theater rose, and attendance was about the same as the year before. Yet the theater's total revenue from ticket sales fell.
+Q: Which one of the following, if true, most helps to explain the situation described above?
+A: The theater raised its prices for snacks and drinks last year. || no-effect || Snack prices aren't ticket revenue.
+B: Several competing theaters opened nearby last year. || no-effect || Attendance held steady anyway.
+C*: The theater gave away many more free tickets last year, and free tickets are not counted in the average price paid. || Correct. Same crowd, but fewer of them paid, so revenue fell while the average among payers rose.
+D: Ticket prices also rose at most other theaters last year. || no-effect || Other theaters don't explain this one's revenue.
+E: The theater showed fewer films last year than the year before. || no-effect || The number of films doesn't explain lower revenue with steady attendance.
+T: Check who's counted in each figure. Attendance and paid tickets can differ.
+
+=== b1-exp-03 | exp-except | medium | causal
+S: Since the city of Dunmore opened a new library branch in its Eastside neighborhood, the number of books borrowed from the city's main library has risen.
+Q: Each of the following, if true, helps to explain the rise in borrowing at the main library EXCEPT:
+A: The new branch lets patrons request books from the main library and pick them up at the branch. || does-task || Those requests count as main-library loans.
+B: The main library extended its weekend hours at about the time the branch opened. || does-task || More hours, more borrowing.
+C: Publicity for the new branch led many residents to get library cards for the first time. || does-task || New cardholders may use the main library too.
+D: The main library added a large collection of popular new novels last year. || does-task || A bigger collection draws borrowers.
+E*: Many Eastside residents who used to travel to the main library now borrow books at the new branch instead. || Correct. This would lower main-library borrowing, so it deepens the puzzle.
+T: The EXCEPT answer points the other way.
+
+=== b1-meth-01 | method | medium | structure
+S: Columnist: The mayor claims that the city's recycling program has been a success because the weight of material collected for recycling has doubled. But last year the program began collecting glass, which is heavy and was never collected before. The weight of paper and plastic collected has barely changed.
+Q: The columnist challenges the mayor's claim by
+A: questioning the accuracy of the figures the mayor cites || unsupported || The columnist accepts the figures.
+B*: showing that the increase the mayor cites can be explained by a change in what is being collected || Correct. The doubling comes from adding heavy glass, not from people recycling more.
+C: arguing that recycling glass is not worthwhile || unsupported || The columnist doesn't judge glass recycling.
+D: attacking the mayor's motives for praising the program || unsupported || Motives never come up.
+E: offering evidence that less paper is being recycled than before || unsupported || Paper has "barely changed."
+T: A change in what's counted can fake a change in behavior.
+
+=== b1-meth-02 | method-reply | medium | structure
+S: Dana: Our school should drop its foreign language requirement. Most of our graduates never use a foreign language after they finish school.
+Eli: By that reasoning, we should also drop the advanced algebra requirement, since most graduates never use algebra either. Yet you've argued for keeping algebra because of how it trains students to reason.
+Q: Eli responds to Dana by
+A: denying that most graduates never use a foreign language || unsupported || Eli doesn't dispute that.
+B: offering evidence that studying a foreign language improves reasoning || unsupported || Eli offers no such evidence.
+C*: showing that Dana's reasoning, applied consistently, would lead to a conclusion she rejects || Correct. Her "graduates never use it" reasoning would also drop algebra, which she wants to keep.
+D: questioning Dana's motives for proposing the change || unsupported || Motives never come up.
+E: arguing that algebra is more useful than a foreign language || unsupported || Eli compares the reasoning, not the subjects.
+T: "By that reasoning..." signals a consistency challenge.
+
+=== b1-prc-01 | prc-suff | medium | conditional
+S: Coach: Mira should be named team captain. Although she is not the team's best player, she has never missed a practice, and her teammates trust her judgment more than anyone else's.
+Q: Which one of the following principles, if valid, most helps to justify the coach's argument?
+A: The team's best player should be named captain. || opposite || That would point away from Mira.
+B: No one who has missed a practice should be named captain. || too-weak || This only rules people out. It doesn't show Mira should be chosen.
+C: Captains should be chosen by a vote of the team. || out-of-scope || This concerns process, and the coach is making the choice.
+D*: A team member who has never missed a practice and whose judgment her teammates trust most should be named captain, even if she is not the best player. || Correct. Mira meets every condition, so the principle requires naming her.
+E: A captain must have the trust of her teammates. || too-weak || A requirement Mira meets doesn't establish that she should be chosen.
+T: To justify "should," find a principle with a sufficient condition the case meets.
+
+=== b1-prc-02 | prc-nec | medium | conditional
+S: Editor: We cannot run this photograph on the front page. It is striking and newsworthy, but we have not been able to confirm that it was taken where the photographer says it was.
+Q: Which one of the following principles, if valid, most helps to justify the editor's position?
+A: Newsworthy photographs should always run on the front page. || opposite || This favors running it.
+B: A photograph known to have been taken somewhere other than where claimed should not be published. || unsupported || No one knows that it was.
+C: Striking photographs attract more readers than ordinary ones. || out-of-scope || Readership doesn't justify the refusal.
+D*: A newspaper should run a photograph on its front page only if it has confirmed where the photograph was taken. || Correct. That hasn't been confirmed, so the photo fails a required condition.
+E: A newspaper should confirm a photographer's identity before publishing his work. || out-of-scope || Identity isn't the issue.
+T: Unconfirmed isn't the same as false. Look for a principle that requires confirmation.
+
+=== b1-eval-01 | eval-causal | medium | causal
+S: Principal: Since our school began starting the day an hour later, students' average grades have risen. Starting later has clearly helped students learn more.
+Q: Which one of the following would be most useful to know in evaluating the principal's argument?
+A: whether students prefer the later start time || out-of-scope || Preferences don't show whether students learn more.
+B: how many students attend the school || no-effect || Size doesn't affect the causal question.
+C*: whether the school changed its grading policies at about the same time || Correct. Easier grading could raise grades without any extra learning.
+D: whether nearby schools start at the same time || out-of-scope || Other schools' schedules don't bear on this one's results.
+E: whether most students eat breakfast before school || out-of-scope || Breakfast habits don't settle the question.
+T: For before-and-after claims, ask what else changed at the same time.
+
+=== b1-eval-02 | eval-plan | medium | causal
+S: Store manager: Customers often walk out without buying anything when the checkout lines are long. If we add two more cashiers during the evening rush, our evening sales will increase.
+Q: The answer to which one of the following questions would be most helpful in evaluating the manager's argument?
+A: How much would the two additional cashiers be paid? || no-effect || Pay affects profit, not whether sales rise.
+B*: Do the long lines that drive customers away occur mainly during the evening rush? || Correct. If the walkouts happen at other times, extra evening cashiers won't recover those sales.
+C: How many different products does the store sell? || out-of-scope || Product range doesn't bear on the plan.
+D: Are the store's prices lower than its competitors'? || out-of-scope || Prices don't affect whether shorter lines help.
+E: Do customers prefer paying with cards rather than cash? || out-of-scope || Payment method is irrelevant.
+T: A plan targets a specific time or place. Check that the problem is actually there.
+
+=== b1-mbf-01 | mbf-cond | medium | conditional
+S: Every member of the Rowan debate club also belongs to the chess club. No member of the chess club plays on the soccer team. Tomas plays on the soccer team.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Tomas belongs to the drama club. || could-be-true || Nothing rules this out.
+B: Some members of the chess club do not belong to the debate club. || could-be-true || Debate members are chess members, but not necessarily the reverse.
+C: Tomas does not belong to the chess club. || could-be-true || In fact this must be true.
+D*: Tomas belongs to the debate club. || Correct. Debate members are chess members, and no chess member plays soccer. Tomas plays soccer.
+E: No member of the debate club plays on the soccer team. || could-be-true || This must be true.
+T: Chain the rules, then test the person against them.
+
+=== b1-mbf-02 | mbf-quant | medium | quantifiers
+S: Most of the students in Professor Lin's seminar are history majors, and every history major in the seminar has taken the department's methods course.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some students in the seminar have not taken the methods course. || could-be-true || The non-history majors might not have.
+B: Every student in the seminar has taken the methods course. || could-be-true || Nothing rules it out.
+C: Some history majors who are not in the seminar have not taken the methods course. || could-be-true || The rule covers only seminar students.
+D: Some students who have taken the methods course are not history majors. || could-be-true || Others can take it too.
+E*: Fewer than half of the students in the seminar have taken the methods course. || Correct. More than half are history majors, and all of them took the course.
+T: "Most" plus "all of those" gives "most."
+
+=== b1-agr-01 | agr | medium | structure
+S: Rina: The new stadium will bring jobs to the city, but the traffic it creates will make downtown miserable on game days. On balance, it's a bad idea.
+Gus: The traffic will be bad on game days, no question. But the jobs and tax revenue will far outweigh that cost.
+Q: Rina and Gus agree that
+A: the stadium is a bad idea || disputed || Gus thinks the benefits outweigh the costs.
+B: the stadium will bring the city tax revenue || one-speaker || Only Gus mentions tax revenue.
+C*: the stadium will make traffic worse on game days || Correct. Rina says the traffic will make downtown miserable on game days, and Gus says "no question."
+D: the benefits of the stadium outweigh its costs || disputed || Rina says the opposite.
+E: downtown will be miserable every day once the stadium opens || one-speaker || Rina limits it to game days.
+T: "No question" marks a concession. That's the agreement.

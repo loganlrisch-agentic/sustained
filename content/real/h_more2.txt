@@ -1,0 +1,196 @@
+# Hard tier, second set (part 2).
+
+=== h-exp-06 | exp-except | hard | causal
+S: Over the past five years, the number of people in Halberd County who carry health insurance has risen substantially. Yet the number of visits to the county's hospital emergency rooms has also risen.
+Q: Each of the following, if true, helps to explain the rise in emergency-room visits EXCEPT:
+A: The county's population has grown substantially over the five years. || does-task || More residents means more visits.
+B: Many people who were previously uninsured had avoided seeking any medical care because of its cost. || does-task || Newly insured people now seek care they once skipped.
+C: Several of the county's walk-in clinics have closed over the five years. || does-task || Patients lost an alternative to the emergency room.
+D: The average age of the county's residents has risen, and older people visit emergency rooms more often. || does-task || An older population makes more visits.
+E*: Insured people are more likely than uninsured people to have a regular doctor they can see instead of going to an emergency room. || Correct. This predicts fewer emergency visits as coverage spreads, so it deepens the puzzle.
+T: The EXCEPT answer often states the very expectation that made the facts look surprising.
+
+=== h-prj-05 | prj | hard | conditional
+S: Principle: A landlord may enter a tenant's apartment without notice only in an emergency. In all other cases, the landlord must give at least 24 hours' notice, unless the tenant has requested the entry, in which case no notice is required.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: Ortiz gave his tenant 48 hours' notice before entering to inspect the smoke detectors, so his entry was permitted by the principle. || reversal || Notice is required, but the principle never says that giving it makes an entry permitted.
+B*: Lin entered her tenant's apartment without notice to inspect the windows, although there was no emergency and the tenant had not requested the entry; her entry violated the principle. || Correct. With no emergency and no request, 24 hours' notice was required, and Lin gave none.
+C: Duval entered without notice because a burst pipe was flooding the unit below; his entry violated the principle. || opposite || That's an emergency, so no notice was needed.
+D: Ames entered with two hours' notice to repair a lock, at the tenant's request; her entry violated the principle. || opposite || A tenant's request removes the notice requirement.
+E: Pratt entered without notice during an emergency, so he had no obligation to tell his tenant about the entry afterward. || unsupported || The principle says nothing about what happens afterward.
+T: Classify the case first (emergency, request, other), then apply that branch of the principle.
+
+=== h-prj-06 | prj-illus | hard | assumption
+S: When the Brennan Library received a donation of rare manuscripts on the condition that they never be publicly displayed, it accepted the gift and keeps the manuscripts in a vault, where scholars may consult them by appointment. The library's director explained that preserving the manuscripts and making them available for research honors both the donor's wishes and the library's mission.
+Q: Which one of the following principles is best illustrated by the library's actions?
+A: Institutions should never accept gifts that come with conditions attached. || opposite || The library accepted a conditional gift.
+B: Rare materials held by libraries should be available to the public at large. || opposite || The manuscripts are not on public display.
+C*: An institution may accept a gift with restrictions, provided it can honor the restrictions while still serving its mission. || Correct. The library kept the donor's condition and still made the manuscripts available for research.
+D: A donor's wishes should take precedence over an institution's mission. || unsupported || The library found a way to serve both.
+E: Scholars should have access to all of a library's holdings. || too-strong || The action concerns one collection.
+T: The illustrated principle must cover both halves of the director's reason.
+
+=== h-prc-05 | prc-suff | hard | conditional
+S: Columnist: The city should not have hired the Cardell consulting firm to evaluate its schools' use of educational software. Cardell's founder sits on the board of a company that sells such software to the schools, so the firm cannot be counted on to judge the software impartially.
+Q: Which one of the following principles, if valid, most helps to justify the columnist's reasoning?
+A: A city should hire only firms with experience evaluating school systems. || out-of-scope || Nothing is said about Cardell's experience.
+B: Consultants should disclose any potential conflicts of interest to their clients. || too-weak || A duty to disclose doesn't show that the hiring was wrong.
+C*: A government should not hire a firm to evaluate a program if someone who controls the firm has ties to a company whose products the program relies on. || Correct. Cardell's founder has exactly such ties, so the principle says the city shouldn't have hired the firm.
+D: A firm should not sell products to a school system that it has been hired to evaluate. || unsupported || Cardell itself sells nothing to the schools.
+E: Educational software should be reviewed by independent experts before schools buy it. || out-of-scope || This concerns purchases, not the hiring of Cardell.
+T: The justifying principle names the very feature the argument relies on: here, the founder's tie.
+
+=== h-prc-06 | prc-nec | hard | conditional
+S: Museum curator: We should not acquire the bronze statue we have been offered, even though experts agree that it is authentic and the price is fair. The seller cannot document where the statue was between 1930 and 1990, and gaps like that often conceal looting.
+Q: Which one of the following principles, if valid, most helps to justify the curator's position?
+A: A museum should acquire any authentic antiquity offered at a fair price. || opposite || This favors buying the statue.
+B: A museum should not acquire an object that is known to have been looted. || unsupported || No one knows that this statue was looted.
+C: Experts' judgments of authenticity should be confirmed by independent laboratory analysis. || out-of-scope || Authenticity isn't the issue.
+D*: A museum should acquire an antiquity only if its ownership history can be documented without significant gaps. || Correct. The statue's history has a sixty-year gap, so it fails a condition for acquisition.
+E: A museum should acquire an object only if it is authentic. || too-weak || The statue meets this condition, so it can't justify refusing it.
+T: Suspicion without proof is enough only under a principle that requires proof of innocence.
+
+=== h-par-06 | par-cond | hard | conditional
+S: The bridge will be repainted this summer only if the council approves the budget, and the council will approve the budget only if the mayor endorses it. The mayor has refused to endorse the budget. So the bridge will not be repainted this summer.
+Q: Which one of the following arguments is most similar in its reasoning to the argument above?
+A: The orchestra will tour Europe next year only if it secures a sponsor, and it will secure a sponsor only if its recordings sell well. Its recordings have sold well. So it will tour Europe next year. || different-form || Meeting the requirements doesn't guarantee the result.
+B*: The orchestra will tour Europe next year only if it secures a sponsor, and it will secure a sponsor only if its recordings sell well. Its recordings have sold poorly. So it will not tour Europe next year. || Correct. A chain of requirements, the last one fails, so the first result can't happen.
+C: If the orchestra secures a sponsor, it will tour Europe, and if its recordings sell well, it will secure a sponsor. Its recordings have sold poorly. So it will not tour Europe. || different-form || These are sufficient conditions, and denying them proves nothing.
+D: The orchestra will tour Europe only if it secures a sponsor. It has secured a sponsor. So it will tour Europe. || different-form || This treats a requirement as a guarantee.
+E: The orchestra will tour Europe only if it secures a sponsor, and it will secure a sponsor only if its recordings sell well. It will not tour Europe next year. So its recordings sold poorly. || different-form || Not touring doesn't show which requirement failed.
+T: Translate each "only if" into an arrow, then check that the failed link is in the same place.
+
+=== h-par-07 | par-gen | hard | structure
+S: A ship's captain may override the crew's wishes in a storm, because the captain has the expertise to judge what safety requires. Likewise, a government may override citizens' preferences during a public health emergency, since its health officials have the relevant expertise.
+Q: Which one of the following arguments is most similar in its reasoning to the argument above?
+A*: A surgeon may proceed without consulting an unconscious patient's relatives during an operation, because she has the expertise to judge what the patient's survival requires. Likewise, a pilot may disregard passengers' requests during an in-flight emergency, since she has the expertise to judge what safety requires. || Correct. Both justify overriding others' wishes in an emergency by appeal to the decision maker's expertise, and both extend that from one case to a parallel one.
+B: Because ship captains have always been allowed to override their crews, governments should be allowed to override their citizens. || different-form || This appeals to tradition, not expertise.
+C: Most citizens trust their health officials, so the government may override citizens' preferences during an emergency. || different-form || This appeals to popularity.
+D: Health officials are experts, so their judgments about public health are always correct. || different-form || This overgeneralizes and draws no analogy.
+E: A captain who ignores the crew sometimes endangers the ship, so governments should never override their citizens. || different-form || This generalizes from a counterexample.
+T: Parallel analogies need the same justification (expertise in an emergency), not just the same topic.
+
+=== h-pfl-06 | pflaw-gen | hard | structure
+S: The Ostrander Report is the most reliable source on the region's economy, since the most respected economists say so, and the most respected economists are the ones whose work the Ostrander Report rates most highly.
+Q: The flawed reasoning in which one of the following is most similar to that in the argument above?
+A*: Dr. Kim's reviews are the most trustworthy in the field, since the most respected critics say so, and the most respected critics are the ones Dr. Kim's reviews praise most. || Correct. Both support a source with endorsements from people whose standing comes from that same source, which is circular.
+B: Dr. Kim's reviews are the most trustworthy in the field, since she has written more reviews than any other critic. || different-form || This confuses quantity with quality.
+C: Most critics trust Dr. Kim's reviews, so most readers do too. || different-form || This shifts from one group to another.
+D: Dr. Kim's reviews must be biased, since she is paid by the publishers whose books she reviews. || different-form || This attacks motives.
+E: No critic has ever shown that Dr. Kim's reviews are inaccurate, so they must be accurate. || different-form || This treats lack of evidence as proof.
+T: Circular support: A vouches for B, and B's authority comes from A.
+
+=== h-pfl-07 | pflaw-cond | hard | conditional
+S: No restaurant that failed its health inspection this year received a top rating from the city's critics. Cafe Ostia did not receive a top rating from the city's critics. So Cafe Ostia must have failed its health inspection this year.
+Q: The pattern of flawed reasoning in which one of the following is most similar to that in the argument above?
+A: No applicant who missed the deadline was offered admission. Petra missed the deadline. So Petra was not offered admission. || different-form || This is valid.
+B*: No applicant who missed the deadline was offered admission. Petra was not offered admission. So Petra must have missed the deadline. || Correct. Both treat lacking the result as proof of the one condition that rules it out. Other reasons could explain the missing result.
+C: Every applicant who met the deadline was offered admission. Petra missed the deadline. So she was not offered admission. || different-form || This denies the condition, a different error.
+D: Most applicants who met the deadline were offered admission. Petra met the deadline. So she was probably offered admission. || different-form || This reasons from a probability and is reasonable.
+E: Some applicants who missed the deadline were offered admission anyway. So the deadline does not matter. || different-form || This overgeneralizes from exceptions.
+T: "No A are B" plus "not B" tells you nothing about A.
+
+=== h-mc-06 | mc | hard | structure
+S: Critic: Defenders of the new opera house claim that its unusual acoustics, which make quiet passages remarkably clear, will attract the world's finest performers. But performers choose venues mainly on the basis of fees and audience size, and the new house has far fewer seats than the old one. Whatever its acoustic merits, then, the house is unlikely to draw the stars its defenders expect, though it may well become a favorite of audiences who value intimacy.
+Q: Which one of the following most accurately expresses the main conclusion of the critic's argument?
+A: Performers choose venues mainly on the basis of fees and audience size. || premise || This is the key reason given.
+B: The new opera house may become a favorite of audiences who value intimacy. || wrong-part || This is a concession tacked onto the conclusion, not the point argued for.
+C*: The new opera house is unlikely to attract the world's finest performers. || Correct. Everything in the argument supports this. The final clause only concedes a possible upside.
+D: The new opera house's acoustics are not as remarkable as its defenders claim. || opposite || The critic grants the acoustic merits.
+E: The old opera house was a better venue than the new one. || unsupported || The critic makes no overall comparison.
+T: A "though" clause after the conclusion is usually a concession, not the main point.
+
+=== h-mc-07 | mc | hard | structure
+S: It is sometimes argued that because juries are made up of laypeople, they are poorly equipped to decide cases that turn on complex scientific evidence, and that such cases should therefore be decided by judges alone. But judges are not scientists either; they too must rely on expert testimony. Moreover, studies of juries that heard complex cases show that their verdicts usually matched the conclusions of independent experts. The proposal to remove such cases from juries, then, rests on a mistaken premise.
+Q: Which one of the following most accurately expresses the main conclusion of the argument?
+A: Judges are not scientists and must rely on expert testimony. || premise || This is one of the reasons offered.
+B: Juries decide cases involving complex scientific evidence better than judges do. || too-strong || The argument says only that juries aren't poorly equipped.
+C*: The proposal to have judges alone decide cases involving complex scientific evidence rests on a false assumption about juries. || Correct. The argument attacks the premise that laypeople juries are poorly equipped for these cases.
+D: Verdicts in complex cases usually match the conclusions of independent experts. || premise || This is evidence for the conclusion.
+E: Cases involving complex scientific evidence should be decided by panels of experts. || unsupported || No such proposal is made.
+T: When the last sentence says a proposal "rests on a mistaken premise," that's the conclusion. Name the premise.
+
+=== h-role-06 | role | hard | structure
+S: Nutritionist: Many people believe that eating fat makes people fat. But dietary fat is digested slowly and makes people feel full sooner, so people who eat moderate amounts of fat tend to eat fewer calories overall. Thus, a diet that includes moderate amounts of fat need not lead to weight gain, and the common advice to avoid fat entirely is misguided.
+Q: The claim that dietary fat makes people feel full sooner plays which one of the following roles in the nutritionist's argument?
+A: It is the argument's main conclusion. || wrong-part || The main conclusion is that the advice to avoid fat is misguided.
+B*: It is offered in support of a claim that is in turn used to support the argument's main conclusion. || Correct. Feeling full sooner supports eating fewer calories, which supports the claim about weight gain and, finally, the conclusion about the advice.
+C: It is a claim the nutritionist attributes to people who hold a mistaken view. || wrong-part || The mistaken view is that fat makes people fat.
+D: It is an intermediate conclusion supported by the claim that people who eat fat eat fewer calories. || reversal || The support runs the other way.
+E: It is a concession that the nutritionist argues is outweighed. || wrong-part || It supports the nutritionist's position.
+T: Draw the chain: premise, then "so," then "thus." Each link supports the next.
+
+=== h-role-07 | role | hard | structure
+S: Economist: Analysts predict that the new trade agreement will cost the region thousands of manufacturing jobs, since it will allow cheaper imports. But the region's manufacturers mostly produce specialized equipment for which there are few foreign competitors, and they will gain access to new export markets under the agreement. The analysts' prediction is therefore unlikely to prove accurate.
+Q: The claim that the agreement will allow cheaper imports plays which one of the following roles in the economist's argument?
+A: It is the economist's main conclusion. || wrong-part || The conclusion is that the prediction is unlikely to be accurate.
+B: It is a claim that the economist argues is false. || unsupported || The economist never disputes that imports will be cheaper.
+C*: It is the analysts' reason for a prediction that the economist challenges. || Correct. The analysts use it to predict job losses, and the economist argues the prediction fails anyway.
+D: It is evidence the economist offers that manufacturers will gain new export markets. || wrong-part || New markets are a separate point.
+E: It is an intermediate conclusion in the economist's argument. || wrong-part || Nothing in the argument supports it, and the economist doesn't use it.
+T: A premise of the other side's argument can be true while their conclusion fails.
+
+=== h-meth-05 | method | hard | causal
+S: Historian: Some claim that the medieval village of Arden was abandoned because of plague. But parish records show that Arden's population was growing during the plague years, and tax rolls show that the village was abandoned only after a neighboring lord enclosed its common fields for sheep pasture.
+Q: The historian responds to the claim by
+A: questioning the reliability of the records on which the claim is based || unsupported || The historian relies on records rather than questioning them.
+B: arguing that plague never affected the region || too-strong || The historian says only that Arden grew during those years.
+C*: citing evidence that is inconsistent with the claim and pointing to a different cause || Correct. Population growth during the plague years undercuts the plague explanation, and the enclosure offers an alternative.
+D: showing that the claim contradicts itself || unsupported || No self-contradiction is identified.
+E: appealing to the authority of the lord who enclosed the fields || unsupported || The lord is part of the explanation, not an authority.
+T: "Evidence against plus a rival cause" is a common way to challenge an explanation.
+
+=== h-meth-06 | method-reply | hard | causal
+S: Rosa: Building more highway lanes won't reduce traffic in the long run. Every time the state has widened Route 12, traffic has returned to its previous levels within a few years.
+Ivan: Traffic returned, yes, but more people now travel on Route 12 than before, and they move at the same speeds as before. The road carries more cars without slowing down, which is exactly what widening is supposed to achieve.
+Q: Ivan responds to Rosa by
+A: denying that traffic on Route 12 returned to its previous levels || opposite || Ivan grants that it did.
+B: offering new evidence that widening highways reduces congestion || unsupported || Ivan doesn't claim congestion fell.
+C*: reinterpreting the evidence Rosa cites as a sign of the policy's success rather than its failure || Correct. Ivan accepts Rosa's facts but argues that carrying more cars at the same speed is the goal widening meets.
+D: questioning Rosa's motives for opposing new highway lanes || unsupported || Motives never come up.
+E: pointing out that Rosa's evidence comes from a single highway || unsupported || Ivan doesn't raise the sample.
+T: "Yes, but that shows success" accepts the evidence and challenges what it means.
+
+=== h-dis-05 | dis | hard | structure
+S: Oren: The new procedure for diagnosing appendicitis should replace the old one. In trials it identified appendicitis correctly 95 percent of the time, compared with 85 percent for the old procedure.
+Bea: The new procedure is more accurate, but it requires a scan that exposes patients to radiation, and appendicitis can usually be treated safely even when diagnosis is delayed. So the old procedure should be kept for most patients.
+Q: Oren and Bea disagree over whether
+A: the new procedure is more accurate than the old one || agree || Bea grants that it is.
+B: the scan required by the new procedure exposes patients to radiation || one-speaker || Only Bea raises this.
+C: appendicitis can usually be treated safely when diagnosis is delayed || one-speaker || Only Bea says this.
+D*: the new procedure should replace the old one for most patients || Correct. Oren says it should. Bea says the old procedure should be kept for most patients.
+E: diagnostic trials accurately measure how procedures perform in practice || one-speaker || Neither speaker discusses this.
+T: The disagreement is usually the conclusion. The concession tells you where they agree.
+
+=== h-dis-06 | dis | hard | causal
+S: Jun: The city's ban on short-term rentals has improved things for renters: the number of apartments available for long-term lease has risen by 12 percent since the ban took effect.
+Mara: That number has risen, but rents have risen even faster, because developers have slowed construction for fear of further regulation. Renters are worse off now than before the ban.
+Q: Jun and Mara disagree over whether
+A: the number of apartments available for long-term lease has risen || agree || Mara grants that it has.
+B*: renters in the city are better off than they were before the ban || Correct. Jun says the ban improved things for renters. Mara says renters are worse off.
+C: rents have risen faster than the supply of apartments || one-speaker || Only Mara addresses rents.
+D: developers have slowed construction || one-speaker || Only Mara mentions developers.
+E: the city should impose further regulation on rentals || one-speaker || Neither speaker proposes this.
+T: Find the claim each speaker takes a side on. Supporting details usually belong to one speaker.
+
+=== h-agr-05 | agr | hard | structure
+S: Pia: The museum should keep the controversial painting on display. Removing it would mean letting a vocal minority decide what everyone else may see.
+Kurt: The painting should stay up, but not for that reason. The objectors aren't a minority at all; most visitors we surveyed found it offensive. It should stay because a museum's job is to show significant art, and this painting is significant.
+Q: Pia and Kurt agree that
+A: the objectors to the painting are a minority || disputed || Kurt denies this.
+B: most visitors find the painting offensive || one-speaker || Only Kurt says this.
+C: a museum's job is to show significant art || one-speaker || Only Kurt says this.
+D*: the painting should remain on display || Correct. Both say it should stay. They differ only on why.
+E: removing the painting would let a minority decide what everyone may see || disputed || Kurt rejects the premise that the objectors are a minority.
+T: Speakers can agree on a conclusion while disagreeing about every reason.
+
+=== h-agr-06 | agr | hard | numbers
+S: Samir: Remote work has made our team more productive. Output per employee is up 10 percent since we started working remotely.
+Lucia: Output per employee is up, but only because our least productive employees quit rather than work remotely. The people who stayed aren't producing any more than they did before.
+Q: Samir and Lucia agree that
+A: remote work has made the team more productive || disputed || Lucia attributes the rise to who left.
+B*: output per employee has risen since the team began working remotely || Correct. Samir reports the rise, and Lucia grants it before explaining it differently.
+C: the team's least productive employees quit || one-speaker || Only Lucia says this.
+D: the employees who stayed produce no more than before || one-speaker || Only Lucia claims this.
+E: the team should continue working remotely || one-speaker || Neither speaker says this.
+T: When one speaker grants a number and disputes its cause, the agreement is the number.

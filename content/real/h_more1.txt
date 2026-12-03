@@ -1,0 +1,192 @@
+# Hard tier, second set (part 1). Same approach: original questions built on the patterns of
+# the hardest real LSAT questions.
+
+=== h-flaw-09 | flaw-choice | hard | assumption
+S: Treasurer: State law requires the town to close next year's budget deficit, and a deficit can be closed only by raising revenue or by reducing spending. Any reduction in spending large enough to close the deficit would eliminate services that residents overwhelmingly value, and eliminating those services would be irresponsible. So the council has no responsible choice but to raise the property tax.
+Q: The treasurer's reasoning is most vulnerable to criticism on the grounds that it
+A: fails to consider that the deficit might be closed by a combination of smaller spending reductions and new revenue || wrong-flaw || A combination still requires some new revenue, so it doesn't undercut the need to raise revenue.
+B*: takes for granted that raising the property tax is the only way the town could raise revenue || Correct. The premises show that the town must raise some revenue. Fees, other taxes or grants could do that without touching the property tax.
+C: presumes that residents' preferences should determine which services the town provides || wrong-flaw || The argument rests on a premise about responsibility, not on letting preferences decide.
+D: treats a legal requirement as though it were a moral obligation || wrong-flaw || The argument uses the law only as a fact about what the town must do.
+E: relies on the claim that cutting valued services would be irresponsible without offering any support for it || wrong-flaw || Unsupported premises are allowed; the reasoning fails even if this one is true.
+T: The premises often force a category (raise revenue). Check whether the conclusion picks one member of it.
+
+=== h-flaw-10 | flaw-shift | hard | conditional
+S: Ethicist: Only actions performed freely can be morally blameworthy. The defendant's action was not performed freely, since he acted under a credible threat to his family's safety. So his action was not morally blameworthy, and he therefore deserves no punishment.
+Q: The ethicist's reasoning is flawed because it
+A: treats a condition necessary for an action to be blameworthy as if it were sufficient || wrong-flaw || The argument uses the condition correctly: not free, so not blameworthy.
+B*: takes for granted that a person deserves punishment only for actions that are morally blameworthy || Correct. The first step is valid. The last step jumps from "not blameworthy" to "deserves no punishment" without support.
+C: fails to consider that the threat to the defendant's family may not have been real || wrong-flaw || The premise says the threat was credible. Doubting it challenges a premise, not the reasoning.
+D: relies on an appeal to sympathy for the defendant's family || wrong-flaw || The family's situation is offered as evidence that the action wasn't free.
+E: draws a general conclusion about all defendants from a single case || wrong-flaw || The conclusion concerns only this defendant.
+T: An argument can start with a valid step that looks flawed. Check every step, especially the last.
+
+=== h-na-06 | na-defend | hard | assumption
+S: Historian: The diary attributed to the explorer Jonas Brekke describes a comet seen over the Arctic in the spring of 1823. Astronomical records confirm that such a comet appeared then and was visible only from high northern latitudes. So the diary's account of that spring must have been written by someone who was in the Arctic at the time.
+Q: The historian's argument depends on assuming which one of the following?
+A: Jonas Brekke was in the Arctic in the spring of 1823. || not-assumed || The conclusion is about whoever wrote the account, not about Brekke.
+B: No comet other than this one was visible over the Arctic in 1823. || not-assumed || Other comets wouldn't undermine the inference.
+C*: The diary's description of the comet was not based entirely on accounts given by other observers. || Correct. If the writer learned of the comet from others' reports, the writer needn't have been in the Arctic at all.
+D: The diary was written by Jonas Brekke. || not-assumed || The historian carefully avoids claiming who wrote it.
+E: Comets visible only from high northern latitudes were rarely recorded in diaries. || out-of-scope || How common such records were doesn't matter.
+T: "Only visible from there, so the writer was there" assumes the writer saw it firsthand.
+
+=== h-na-07 | na-defend | hard | causal
+S: Analyst: Among the company's sales representatives, those who completed the new training program last year increased their sales by an average of 20 percent, while those who did not complete it increased their sales by an average of only 5 percent. Clearly, the program was effective in raising sales.
+Q: Which one of the following is an assumption on which the analyst's argument depends?
+A: Every representative who completed the program increased his or her sales. || too-strong || The figures are averages, so some participants could have done worse.
+B: The program cost the company less than the additional revenue it generated. || out-of-scope || Effective isn't the same as cost-effective.
+C*: The representatives who completed the program were not selected for it because their sales were already rising faster than those of their colleagues. || Correct. If the company sent its rising stars, the gap would reflect who was chosen, not what the program did.
+D: Representatives who did not complete the program were offered the chance to take it. || not-assumed || Who was offered the program doesn't matter unless selection skewed the groups.
+E: The program will be equally effective for representatives hired next year. || out-of-scope || The conclusion concerns last year.
+T: When the comparison groups chose themselves, the needed assumption says the choice didn't create the difference.
+
+=== h-sa-06 | sa-cond | hard | conditional
+S: Several members of the zoning board have conflicts of interest regarding the Harbor Point development, and any member with a conflict of interest regarding a matter before the board is barred from voting on it. Therefore, the board's vote on Harbor Point will not reflect the views of all its members.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Members with conflicts of interest regarding Harbor Point would have voted to approve it. || too-weak || How they would have voted doesn't establish that the vote misses their views.
+B: Every member who votes on Harbor Point is free of conflicts of interest. || too-weak || This follows from the premises and says nothing about whose views the vote reflects.
+C*: A vote of the board reflects the views of all its members only if all its members vote. || Correct. Some members are barred from voting, so not all members vote, and the vote can't reflect everyone's views.
+D: Some members without conflicts of interest will also decline to vote on Harbor Point. || too-weak || More abstentions still need a link between not voting and not being reflected.
+E: Members barred from a vote often share their views privately with other members. || opposite || If anything, this suggests their views could still shape the vote.
+T: A sufficient assumption must connect the premise's idea (not voting) to the conclusion's idea (views not reflected).
+
+=== h-sa-07 | sa-bridge | hard | assumption
+S: Critic: Every great satire exaggerates the vices of its targets. So Morrow's new novel, which treats its targets with scrupulous fairness, is not a great satire.
+Q: Which one of the following, if assumed, enables the critic's conclusion to be properly inferred?
+A: Every work that exaggerates the vices of its targets is a great satire. || reversal || This runs the premise backward and doesn't apply to a fair work.
+B*: No work that treats its targets with scrupulous fairness exaggerates their vices. || Correct. Morrow's novel is scrupulously fair, so it doesn't exaggerate, and every great satire does, so it isn't one.
+C: Some satires that are not great treat their targets fairly. || too-weak || What some lesser satires do says nothing about Morrow's novel.
+D: Great satires are rarely fair to their targets. || too-weak || "Rarely" leaves room for Morrow's novel.
+E: Morrow intended his novel to be read as a satire. || out-of-scope || Intent doesn't settle whether it's a great satire.
+T: Link the conclusion's new term (fairness) to the premise's term (exaggeration).
+
+=== h-str-06 | str-causal | hard | causal
+S: Astronomer: The planet Vexis has an unusually high surface temperature for its distance from its star. Some scientists attribute this to a thick atmosphere that traps heat. But I believe Vexis is still releasing heat left over from its formation, since it is far younger than the other planets in its system.
+Q: Which one of the following, if true, most strongly supports the astronomer's hypothesis over the competing one?
+A: Vexis's atmosphere contains gases known to trap heat. || opposite || This supports the atmosphere hypothesis.
+B: Vexis is the youngest planet in its system. || premise || The astronomer already says this.
+C*: Young planets in other star systems show surface temperatures as elevated as that of Vexis, whatever the thickness of their atmospheres. || Correct. Youth predicts the heat with or without a thick atmosphere, so the atmosphere isn't needed to explain it.
+D: Some planets far from their stars are colder than scientists predicted. || out-of-scope || Cold outliers don't bear on Vexis.
+E: The surface temperature of Vexis has been measured only a few times. || no-effect || Doubting the measurement cuts against both hypotheses equally.
+T: Evidence that favors one hypothesis shows the effect where the rival cause is absent.
+
+=== h-str-07 | str-causal | hard | causal
+S: Sociologist: In a survey of residents of Port Allen, those who reported attending religious services weekly also reported, on average, higher life satisfaction than those who did not. Thus, attending religious services weekly tends to increase people's life satisfaction.
+Q: Which one of the following, if true, most strengthens the sociologist's argument?
+A: Residents who attend services weekly are more likely than others to be married, and married people report higher life satisfaction. || opposite || This offers a rival explanation.
+B: Most residents of Port Allen attend religious services at least occasionally. || no-effect || The overall rate of attendance doesn't bear on the comparison.
+C*: Residents who began attending weekly services during the year before the survey reported higher life satisfaction after they began attending than before. || Correct. The same people became more satisfied after they started attending, which points to attendance as the cause rather than a difference between groups.
+D: Residents with high life satisfaction were more likely than others to start attending services. || opposite || This suggests the cause runs the other way.
+E: Life-satisfaction surveys are widely used by sociologists. || no-effect || Popularity of the method doesn't address the causal gap.
+T: Before-and-after evidence in the same people is strong support for a causal claim.
+
+=== h-wkn-06 | wkn-plan | hard | causal
+S: Mayor: To ease congestion on the Route 9 bridge, we will charge a $5 toll during rush hours. Many drivers who now cross at rush hour will shift their trips to other times or switch to the commuter rail, and congestion will fall.
+Q: Which one of the following, if true, most seriously weakens the mayor's argument?
+A: The toll will generate substantial revenue for the city. || out-of-scope || Revenue doesn't bear on congestion.
+B: Some drivers who cross at rush hour have flexible work schedules. || opposite || This makes shifting easier.
+C: Congestion on the bridge is worst on Friday afternoons. || no-effect || When congestion peaks doesn't affect whether the toll changes behavior.
+D*: Most drivers who cross the bridge at rush hour have their tolls reimbursed by their employers. || Correct. Drivers who don't pay the toll themselves have little reason to change when or how they travel.
+E: The commuter rail has added cars to its rush-hour trains. || opposite || This makes switching easier.
+T: A price-based plan fails if the people it targets don't actually feel the price.
+
+=== h-wkn-07 | wkn-rev | hard | causal
+S: Researcher: Adolescents who spend more than four hours a day on social media are twice as likely as other adolescents to report symptoms of depression. Social media use, therefore, contributes to depression in adolescents.
+Q: Which one of the following, if true, most seriously weakens the researcher's argument?
+A: Some adolescents who spend little time on social media report symptoms of depression. || no-effect || A few exceptions don't touch the pattern.
+B: Many heavy users of social media say it helps them stay in touch with friends. || out-of-scope || Benefits don't rule out harm.
+C*: Adolescents who become depressed tend to withdraw from in-person activities and spend more time online as a result. || Correct. Depression may lead to heavy use, not the other way around.
+D: Social media use is also widespread among adults. || out-of-scope || Adults aren't part of the comparison.
+E: The study's measures of social media use were based on records from participants' phones. || opposite || Accurate measurement makes the correlation more trustworthy.
+T: The classic weakener for a correlation: the effect could be causing the "cause."
+
+=== h-eval-05 | eval-causal | hard | causal
+S: Ecologist: Since wolves were reintroduced to Kessel Park, the park's elk population has fallen by 40 percent, and willows along the park's streams, which elk browse heavily, have rebounded. So the wolves, by reducing the elk population, have allowed the willows to recover.
+Q: Which one of the following would be most useful to know in evaluating the ecologist's argument?
+A: how many wolves were reintroduced to the park || no-effect || The number of wolves doesn't affect how the willows recovered.
+B: whether the wolves also prey on animals other than elk || out-of-scope || Other prey doesn't bear on the willows.
+C*: whether the remaining elk now avoid the open stream banks, where they are more exposed to wolves || Correct. If the elk simply stopped feeding by the streams, the willows could recover because of the elk's fear rather than their reduced numbers.
+D: whether the elk population was larger before the park was established || out-of-scope || The distant past doesn't affect this mechanism.
+E: whether willows grow more slowly in winter than in summer || no-effect || Seasonal growth affects willows every year.
+T: When the conclusion names a mechanism ("by reducing the population"), test the mechanism, not just the result.
+
+=== h-eval-06 | eval-numbers | hard | numbers
+S: Advertisement: In a survey of a random sample of 1,000 dentists, 90 percent said they recommend BrightSmile toothpaste to their patients. Clearly, BrightSmile is the toothpaste that most dentists prefer.
+Q: The answer to which one of the following questions would be most helpful in evaluating the advertisement's argument?
+A: How much does BrightSmile cost compared with other toothpastes? || out-of-scope || Price doesn't bear on dentists' preference.
+B*: Were the dentists surveyed permitted to name more than one toothpaste they recommend? || Correct. If dentists named several brands, 90 percent could recommend BrightSmile while preferring a different one.
+C: How many dentists practice in the country? || no-effect || With a random sample, the total doesn't matter.
+D: Does BrightSmile contain fluoride? || out-of-scope || Its ingredients don't show whether dentists prefer it.
+E: Was the survey conducted within the past year? || no-effect || Timing doesn't affect the gap between recommending and preferring.
+T: "Recommend" isn't "prefer most." Ask whether the answers could overlap.
+
+=== h-mbt-06 | mbt-cond | hard | conditional
+S: No one may serve on the foundation's review panel unless she has published in the field within the past five years. Every panelist who has published in the field within the past five years has received a grant from the foundation. Ilse has never received a grant from the foundation.
+Q: If the statements above are true, which one of the following must be true?
+A: Ilse has not published in the field within the past five years. || unsupported || The grant link applies only to panelists. Ilse could have published and not be on the panel.
+B: Everyone who has received a grant from the foundation serves on the panel. || reversal || Panelists have grants, but grant holders needn't be panelists.
+C: Some panelists have not received a grant from the foundation. || opposite || Every panelist has published, so every panelist has a grant.
+D: Ilse is not eligible to serve on the review panel. || unsupported || Eligibility turns on publishing, which we know nothing about for Ilse.
+E*: Ilse is not a member of the review panel. || Correct. Any panelist has published recently and so has a grant. Ilse has no grant, so she isn't a panelist.
+T: Keep conditions attached to the group they describe. The grant fact applies only to panelists.
+
+=== h-mbt-07 | mbt-num | hard | numbers
+S: Last year at Hollis College, the average number of students per introductory class fell, even though the total number of students enrolled in introductory classes rose.
+Q: If the statements above are true, which one of the following must also be true?
+A: Every introductory class was smaller last year than the year before. || too-strong || An average can fall while some classes grow.
+B: The college hired additional instructors for introductory classes. || unsupported || Existing instructors could have taught the new classes.
+C*: The number of introductory classes grew by a larger proportion than the number of students enrolled in them. || Correct. Average size is students divided by classes. For it to fall while students rise, classes must have grown faster.
+D: Enrollment in the college's advanced classes fell last year. || out-of-scope || Advanced classes aren't mentioned.
+E: Most introductory classes last year were smaller than the average class the year before. || unsupported || The distribution of sizes isn't fixed by the averages.
+T: Average = total ÷ count. If the total rises and the average falls, the count rose faster.
+
+=== h-mss-05 | mss | hard | causal
+S: Linguist: Languages that have been written for many centuries generally change more slowly than languages that acquired writing only recently. Yet some languages that have never been written have remained remarkably stable for centuries, while some long-written languages have changed rapidly during periods of political upheaval.
+Q: The linguist's statements, if true, most strongly support which one of the following?
+A: Writing has no effect on how quickly a language changes. || too-strong || The linguist reports a general tendency for written languages to change more slowly.
+B: Political upheaval is the main cause of language change. || too-strong || Upheaval is shown to matter in some cases, not to be the main cause.
+C*: How long a language has been written is not the only factor that affects how quickly it changes. || Correct. Unwritten languages that stayed stable and written ones that changed fast show that other factors are at work.
+D: Unwritten languages generally change more slowly than written ones. || opposite || This contradicts the general tendency described.
+E: Most languages that have never been written are stable. || unsupported || We're told only that some are.
+T: Exceptions to a tendency support "other factors matter," never "the tendency is false."
+
+=== h-mss-06 | mss-blank | hard | structure
+S: Philosopher: Some say we should never trust our senses, since they sometimes deceive us. But we discover that our senses have deceived us only by relying on further sensory evidence: we learn that the stick in the water is straight by pulling it out and looking at it. So the very cases cited to show that our senses are untrustworthy __________.
+Q: Which one of the following most logically completes the philosopher's argument?
+A: show that our senses never deceive us || too-strong || The philosopher grants that the senses sometimes deceive.
+B: prove that some senses are more reliable than others || unsupported || No comparison among senses is made.
+C*: can be recognized as deceptions only by trusting our senses || Correct. We spot each deception with more sensory evidence, so the skeptic's examples rely on the very trust the skeptic rejects.
+D: are too rare to matter || unsupported || Frequency is never discussed.
+E: can be explained without any reference to the senses || opposite || The point is that they depend on the senses.
+T: Self-undermining arguments: the evidence for the claim presupposes its denial.
+
+=== h-mbf-05 | mbf-cond | hard | conditional
+S: Every film in the festival's competition section was completed within the past year. None of the festival's films that were completed within the past year was made by a director who had previously won the festival's top prize. Hollins, who won the top prize ten years ago, has a film in this year's festival.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Hollins's film was completed more than a year ago. || could-be-true || In fact it must be, since it's a festival film by a past winner.
+B: Some films in the festival are not in the competition section. || could-be-true || Hollins's film is one of them.
+C: No film in the competition section was made by a past winner of the top prize. || could-be-true || This follows from the first two statements.
+D*: Hollins's film is in the competition section. || Correct. Competition films were completed within the past year, and no such festival film is by a past winner. Hollins is a past winner.
+E: Hollins's film is a documentary. || could-be-true || Nothing rules it out.
+T: Run the person through each rule. The one placement that breaks a rule is the answer.
+
+=== h-mbf-06 | mbf-num | hard | numbers
+S: Each of the 30 members of the Millbrook book club read at least one of the club's two selections this month. Eighteen members read the first selection, and 20 read the second.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Exactly 8 members read both selections. || could-be-true || This is the only possible overlap.
+B: Ten members read only the first selection. || could-be-true || Eighteen minus the 8 who read both.
+C: Twelve members read only the second selection. || could-be-true || Twenty minus the 8 who read both.
+D*: Exactly 7 members read both selections. || Correct. With everyone reading at least one, 18 + 20 − both = 30, so exactly 8 read both.
+E: More members read only the second selection than read only the first. || could-be-true || Twelve is more than 10.
+T: When everyone is in at least one group, the overlap is fixed: sum of the groups minus the total.
+
+=== h-exp-05 | exp-std | hard | causal
+S: In the decade since the city of Renwick made its downtown streets pedestrian-only, the number of pedestrians injured by vehicles downtown has fallen sharply. Yet the number of pedestrians injured by vehicles citywide has risen over the same period.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy described above?
+A: Downtown businesses have prospered since the change. || no-effect || Prosperity doesn't explain injuries elsewhere.
+B: Most pedestrian injuries in Renwick occur at night. || no-effect || Timing doesn't explain the shift.
+C*: Traffic that once passed through downtown now travels on residential streets with few crosswalks. || Correct. The cars didn't disappear. They moved to streets where pedestrians are less protected.
+D: Several other cities have created pedestrian-only zones. || out-of-scope || Other cities don't explain Renwick.
+E: New cars sold in Renwick must now have pedestrian-detection systems. || opposite || This would lower injuries everywhere.
+T: When a fix works locally but the total worsens, look for displacement.
