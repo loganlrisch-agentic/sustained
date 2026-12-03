@@ -1,0 +1,251 @@
+# Growth batch 05: Flaw, across the sub-types that had the fewest questions.
+
+=== g05-flaw-01 | flaw-rev | easy | conditional
+S: Everyone who wins the spelling bee has studied the official word list. Maya has studied the official word list. So Maya will win the spelling bee.
+Q: The reasoning in the argument is flawed because the argument
+A: assumes that the word list is difficult || wrong-flaw || Difficulty never comes up.
+B*: treats something every winner has done as though it guarantees winning || Correct. Studying the list is required, but many who study it won't win.
+C: relies on Maya's own claim about her preparation || wrong-flaw || No such claim is mentioned.
+D: concludes that Maya will lose because she studied || opposite || The argument concludes she will win.
+E: generalizes from a single spelling bee to all contests || wrong-flaw || No generalization is drawn.
+T: "All winners did X" doesn't mean "doing X makes you a winner."
+
+=== g05-flaw-02 | flaw-neg | easy | conditional
+S: If it snows tonight, school will be canceled tomorrow. It won't snow tonight. So school will not be canceled tomorrow.
+Q: Which one of the following describes a flaw in the argument?
+A: It assumes the weather forecast is accurate. || wrong-flaw || The argument states as fact that it won't snow.
+B: It confuses snow with other kinds of bad weather. || wrong-flaw || No such confusion appears.
+C*: It overlooks that school could be canceled for some reason other than snow. || Correct. Snow is one way school gets canceled, not the only way.
+D: It assumes school is never canceled. || too-strong || The argument allows cancellation for snow.
+E: It treats a prediction as a certainty. || wrong-flaw || The snow premise is stated as fact. The problem lies in the logic, not the certainty.
+T: Denying the "if" part doesn't deny the "then" part.
+
+=== g05-flaw-03 | flaw-sample | easy | sampling
+S: I asked five of my friends whether they like the new coffee shop downtown, and all five said they love it. So nearly everyone in town must love the new coffee shop.
+Q: The reasoning above is most vulnerable to which one of the following criticisms?
+A: It assumes coffee is popular in town. || wrong-flaw || The argument doesn't rely on that.
+B*: It draws a conclusion about a whole town from a small sample that may not be representative. || Correct. Five friends, who may share tastes, can't speak for the town.
+C: It confuses liking a coffee shop with visiting it. || wrong-flaw || No such confusion.
+D: It relies on the opinions of experts. || wrong-flaw || Friends aren't presented as experts.
+E: It assumes the coffee shop will stay open. || wrong-flaw || The future isn't at issue.
+T: Five friends aren't a town.
+
+=== g05-flaw-04 | flaw-part | easy | structure
+S: Each brick in this wall weighs only two pounds. So the wall itself must be light enough for one person to carry.
+Q: The flaw in the reasoning above is that it
+A: assumes the bricks are all the same size || wrong-flaw || Size isn't the issue.
+B: fails to say how many people could carry the wall || wrong-flaw || That isn't the problem.
+C*: assumes that what is true of each part must be true of the whole || Correct. Many light bricks can add up to a very heavy wall.
+D: relies on an inaccurate measurement || wrong-flaw || The weights are given as fact.
+E: confuses the wall's height with its weight || wrong-flaw || No such confusion.
+T: Light parts can make a heavy whole.
+
+=== g05-flaw-05 | flaw-choice | easy | assumption
+S: Either we cancel the school play or we hold it in the cafeteria, since the auditorium is being repaired. Holding it in the cafeteria would mean poor sound. So we have to cancel the play.
+Q: The reasoning is flawed because it
+A: assumes the auditorium will never be repaired || wrong-flaw || The argument doesn't say that.
+B*: overlooks other possibilities, such as postponing the play or holding it somewhere else || Correct. The argument presents two options as the only ones.
+C: relies on the opinion of the drama teacher || wrong-flaw || No opinion is cited.
+D: assumes the play would be popular || wrong-flaw || Popularity doesn't come up.
+E: confuses poor sound with no sound || wrong-flaw || No such confusion.
+T: "Either A or B" is a flaw when other options exist.
+
+=== g05-flaw-06 | flaw-rev | medium | conditional
+S: Inspector: Every restaurant that fails the health inspection has a dirty kitchen. Rosa's Diner has a dirty kitchen. So Rosa's Diner will fail the health inspection.
+Q: The inspector's reasoning is flawed because it
+A: assumes the inspection is fair || wrong-flaw || Fairness isn't at issue.
+B: overlooks that clean kitchens can still fail inspection || wrong-flaw || The premise says every failing restaurant has a dirty kitchen, so this doesn't apply.
+C*: infers that a restaurant will fail from the fact that it shares a feature with every restaurant that fails || Correct. A dirty kitchen is true of all failures, but some restaurants with dirty kitchens might still pass.
+D: relies on a single inspection result || wrong-flaw || No result is reported.
+E: treats a minor problem as a major one || wrong-flaw || Severity isn't discussed.
+T: "All failures have X" doesn't mean "X causes failure."
+
+=== g05-flaw-07 | flaw-neg | medium | conditional
+S: Economist: If the central bank raises interest rates, inflation will slow. The central bank has decided not to raise interest rates. So inflation will not slow.
+Q: Which one of the following most accurately describes the flaw in the economist's reasoning?
+A: It assumes the central bank's decision is final. || wrong-flaw || The decision is given as fact.
+B*: It treats raising interest rates as though it were the only way inflation could slow. || Correct. Inflation could slow for other reasons, such as falling oil prices.
+C: It confuses interest rates with inflation. || wrong-flaw || The argument keeps them distinct.
+D: It relies on a forecast that may be wrong. || wrong-flaw || The forecast isn't the problem.
+E: It predicts that inflation will speed up. || opposite || The argument says only that it won't slow.
+T: A sufficient condition for X isn't the only route to X.
+
+=== g05-flaw-08 | flaw-sample | medium | sampling
+S: Gym owner: We asked our members whether regular exercise improves their mood, and 92 percent said yes. Clearly, regular exercise improves the mood of most people.
+Q: The gym owner's reasoning is most vulnerable to criticism on the grounds that it
+A: assumes that mood can be measured precisely || wrong-flaw || Precision isn't the issue.
+B: relies on members who may not exercise regularly || wrong-flaw || Gym members likely do exercise. The problem is how they compare with the public.
+C*: generalizes to people in general from a group likely to be unusually positive about exercise || Correct. People who joined a gym are probably more enthusiastic about exercise than most.
+D: confuses exercise with diet || wrong-flaw || Diet isn't mentioned.
+E: draws a conclusion about the gym's profits || wrong-flaw || Profits aren't discussed.
+T: A group that chose the thing will tend to like it.
+
+=== g05-flaw-09 | flaw-pct | medium | numbers
+S: Last year, 40 percent of the town's new homes were built by Hartwell Construction, up from 25 percent the year before. So Hartwell built more new homes last year than the year before.
+Q: The reasoning is flawed because it
+A: assumes Hartwell builds the best homes in town || wrong-flaw || Quality isn't at issue.
+B: overlooks that Hartwell may have raised its prices || wrong-flaw || Prices don't affect the number built.
+C*: fails to consider that far fewer new homes may have been built in town last year overall || Correct. A larger share of a much smaller total can be fewer homes.
+D: relies on data from only one town || wrong-flaw || The conclusion concerns only this town.
+E: confuses homes built with homes sold || wrong-flaw || No such confusion.
+T: A bigger share of a smaller pie can be less pie.
+
+=== g05-flaw-10 | flaw-quant | medium | quantifiers
+S: Most of the students in the drama club are seniors, and most seniors at the school have applied to college. So most of the students in the drama club have applied to college.
+Q: The argument is flawed because it
+A: assumes all seniors are in the drama club || wrong-flaw || The argument doesn't assume this.
+B*: fails to recognize that two "most" claims about different groups don't combine to support a third "most" claim || Correct. The seniors in the drama club could be among those who haven't applied.
+C: relies on a survey of seniors || wrong-flaw || No survey is mentioned.
+D: confuses applying to college with attending college || wrong-flaw || No such confusion.
+E: assumes the drama club is the largest club || wrong-flaw || Size doesn't matter.
+T: "Most A are B" and "most B are C" don't give "most A are C."
+
+=== g05-flaw-11 | flaw-part | medium | structure
+S: Sports writer: The Comets have the league's highest-paid roster, so each player on the Comets must earn more than every player on other teams.
+Q: The sports writer's reasoning is flawed because it
+A: assumes the Comets are the best team || wrong-flaw || Quality isn't at issue.
+B*: assumes that a feature of the team as a whole must belong to each of its members || Correct. The highest total payroll can include low-paid players.
+C: relies on salary figures that may be outdated || wrong-flaw || Accuracy isn't the problem.
+D: confuses salaries with bonuses || wrong-flaw || No such confusion.
+E: overlooks that some players are injured || wrong-flaw || Injuries don't matter.
+T: What's true of a group isn't necessarily true of each member.
+
+=== g05-flaw-12 | flaw-source | medium | assumption
+S: Senator Holt claims that the new highway will hurt local businesses. But Holt owns a trucking company that would benefit from a different route. So we should reject his claim.
+Q: The argument is flawed because it
+A: assumes the highway will be built || wrong-flaw || The argument doesn't depend on that.
+B: relies on evidence that is outdated || wrong-flaw || No evidence is presented.
+C*: rejects a claim because of the motives of the person making it, rather than addressing the claim itself || Correct. Holt's interests don't show his claim is false.
+D: assumes all senators own businesses || too-strong || Only Holt's business is mentioned.
+E: confuses local businesses with national ones || wrong-flaw || No such confusion.
+T: Motives can make you suspicious, but they don't refute a claim.
+
+=== g05-flaw-13 | flaw-shift | medium | structure
+S: Philosopher: A law that is unpopular should be repealed, since in a democracy the people's will should prevail. The new parking law is opposed by a majority of the city council. So it should be repealed.
+Q: The philosopher's reasoning is flawed because it
+A: assumes the parking law is unfair || wrong-flaw || Fairness doesn't come up.
+B*: treats opposition by the city council as though it showed the law was unpopular with the people || Correct. The premise is about the people's will, but the evidence concerns the council.
+C: relies on a principle that applies only to national laws || wrong-flaw || The principle isn't limited that way.
+D: assumes democracy is the best system || wrong-flaw || That's not where the reasoning fails.
+E: overlooks that some council members support the law || wrong-flaw || A majority opposing it is consistent with some supporting it.
+T: Watch for evidence about one group used as if it were about another.
+
+=== g05-flaw-14 | flaw-absence | medium | assumption
+S: Nutritionist: No study has shown that eating eggs every day raises a person's risk of heart disease. So eating eggs every day does not raise that risk.
+Q: The nutritionist's reasoning is flawed because it
+A: relies on studies that were poorly designed || wrong-flaw || No studies are described.
+B*: takes the lack of evidence that something is harmful as proof that it is not harmful || Correct. The question may never have been studied well.
+C: assumes eggs are healthy in every respect || too-strong || The claim is only about heart disease.
+D: confuses eating eggs with eating cholesterol || wrong-flaw || No such confusion.
+E: overlooks that some people are allergic to eggs || wrong-flaw || Allergies aren't at issue.
+T: "Not proven harmful" isn't "proven safe."
+
+=== g05-flaw-15 | flaw-choice | medium | assumption
+S: Manager: Either we hire two new engineers this month or the product launch will be late. We can't afford to hire two engineers this month. So the launch will be late.
+Q: The manager's reasoning is most vulnerable to criticism on the grounds that it
+A: assumes the product will sell well || wrong-flaw || Sales aren't at issue.
+B: relies on an inaccurate budget || wrong-flaw || The budget isn't questioned.
+C*: presents two possibilities as the only ones, overlooking other ways to keep the launch on time, such as hiring one engineer or reassigning current staff || Correct. The first premise is a false choice, so the conclusion rests on it.
+D: confuses hiring engineers with training them || wrong-flaw || Training isn't mentioned.
+E: treats a late launch as worse than overspending || wrong-flaw || The argument doesn't weigh the two.
+T: An "either-or" premise is only as good as the claim that nothing else is possible.
+
+=== g05-flaw-16 | flaw-circular | medium | structure
+S: This medication is safe because it has been approved by the agency, and the agency approves only medications that are safe. We know the agency approves only safe medications because every medication it has approved is safe.
+Q: The flaw in the reasoning is that it
+A: relies on an expert's opinion || wrong-flaw || Relying on the agency isn't itself the problem.
+B*: uses the claim that the medication is safe, in effect, to support a premise that is then used to show it is safe || Correct. "Every approved medication is safe" already includes this medication, so the argument assumes what it sets out to prove.
+C: overlooks side effects || wrong-flaw || Side effects aren't the logical problem.
+D: confuses approval with effectiveness || wrong-flaw || No such confusion.
+E: generalizes from one medication to all || wrong-flaw || The reverse problem: it assumes the general claim.
+T: Circular reasoning hides the conclusion inside a premise.
+
+=== g05-flaw-17 | flaw-compare | medium | assumption
+S: Principal: The four-day school week worked well in Riverton, where test scores rose after it was adopted. So it will work well in our district too.
+Q: The principal's reasoning is flawed because it
+A: assumes test scores are the only measure of success || wrong-flaw || That isn't where the reasoning fails.
+B*: fails to establish that the principal's district is similar to Riverton in the ways that matter for the policy's success || Correct. Riverton's results transfer only if the districts are alike in relevant respects.
+C: relies on test scores from a single year || wrong-flaw || The timing isn't specified as a problem.
+D: confuses a four-day week with a shorter school day || wrong-flaw || No such confusion.
+E: assumes Riverton's teachers support the policy || wrong-flaw || Teachers aren't mentioned.
+T: An analogy is only as good as the similarity between the cases.
+
+=== g05-flaw-18 | flaw-rev | hard | conditional
+S: Critic: Every great novel creates a world the reader can lose herself in. Since Delmar's new novel creates such a world, it is clearly a great novel.
+Q: The critic's reasoning is flawed in that it
+A: relies on the critic's personal taste || wrong-flaw || Taste isn't the logical problem.
+B: overlooks that great novels can be short || wrong-flaw || Length isn't at issue.
+C*: takes a feature shared by all great novels to be enough to make a novel great || Correct. Creating an absorbing world is required for greatness on this view, but other novels could have it without being great.
+D: fails to define "great novel" || wrong-flaw || The argument's problem is its structure, not a missing definition.
+E: assumes that Delmar's earlier novels were great || wrong-flaw || Earlier novels aren't mentioned.
+T: Necessary for greatness isn't sufficient for greatness.
+
+=== g05-flaw-19 | flaw-neg | hard | conditional
+S: Ethicist: A promise made under duress is not binding. Calla's promise to her landlord was not made under duress. So it is binding.
+Q: Which one of the following describes a flaw in the ethicist's reasoning?
+A: It assumes that all promises to landlords are binding. || too-strong || The conclusion is only about Calla's promise.
+B*: It overlooks the possibility that a promise not made under duress could fail to be binding for some other reason. || Correct. Duress is one way a promise fails to bind, but not necessarily the only one.
+C: It confuses making a promise with keeping it. || wrong-flaw || No such confusion.
+D: It relies on a vague definition of duress. || wrong-flaw || Vagueness isn't the logical gap.
+E: It assumes Calla's landlord made a promise too. || wrong-flaw || The landlord's promises aren't mentioned.
+T: "Duress makes a promise non-binding" doesn't mean "no duress makes it binding."
+
+=== g05-flaw-20 | flaw-sample | hard | sampling
+S: Researcher: In a study of 500 people who have lived past 100, most reported drinking a glass of red wine daily. So drinking red wine daily helps people live longer.
+Q: The researcher's reasoning is flawed because it
+A: relies on people's memories of their habits || wrong-flaw || That's a weakness, but not the main flaw.
+B: assumes red wine is the only cause of long life || too-strong || The argument claims wine helps, not that it's the only cause.
+C*: fails to show that daily wine drinking is less common among people who don't live past 100 || Correct. Without a comparison group, we don't know whether centenarians drink wine more than anyone else.
+D: confuses red wine with other alcoholic drinks || wrong-flaw || No such confusion.
+E: draws a conclusion about wine from a study of only 500 people || wrong-flaw || Sample size isn't the main problem.
+T: A trait common in a group means little without knowing how common it is elsewhere.
+
+=== g05-flaw-21 | flaw-quant | hard | quantifiers
+S: Some of the city's parks have playgrounds, and some of the city's parks have dog runs. So some of the city's parks have both playgrounds and dog runs.
+Q: The reasoning in the argument is flawed because it
+A: assumes every park has at least one feature || wrong-flaw || The argument doesn't assume this.
+B: confuses playgrounds with dog runs || wrong-flaw || No such confusion.
+C*: assumes that two groups, each making up some of a larger group, must overlap || Correct. The parks with playgrounds could be entirely different from those with dog runs.
+D: relies on outdated information about the parks || wrong-flaw || Accuracy isn't at issue.
+E: generalizes from a few parks to all parks || wrong-flaw || No generalization to all parks is made.
+T: "Some" and "some" never guarantee overlap.
+
+=== g05-flaw-22 | flaw-part | hard | structure
+S: Economist: Every household in the region is cutting back on spending to save money. So the region's economy as a whole will end up with more savings and greater prosperity.
+Q: The economist's reasoning is flawed in that it
+A: assumes households want to save money || wrong-flaw || That's given, not assumed.
+B: relies on data from only one region || wrong-flaw || The conclusion concerns only this region.
+C*: assumes that what benefits each household individually must benefit the economy as a whole || Correct. When everyone cuts spending, businesses lose sales and incomes fall, so the whole can suffer even as each part saves.
+D: confuses spending with income || wrong-flaw || That's not the reasoning error described.
+E: overlooks that some households have no savings || wrong-flaw || That's not the flaw.
+T: What helps each part can hurt the whole.
+
+=== g05-flaw-23 | flaw-source | hard | assumption
+S: Columnist: The study claiming that the new diet drug is effective was funded by the company that makes the drug. Therefore, the drug is not effective.
+Q: The columnist's reasoning is flawed because it
+A: assumes all funded studies are biased || too-strong || The columnist doesn't say this, though the problem is related.
+B*: treats a reason for scrutinizing the study's findings as though it proved them false || Correct. Funding by the maker is a reason to check the study carefully, not proof that the drug fails.
+C: relies on a study with too few participants || wrong-flaw || The study's size isn't mentioned.
+D: confuses effectiveness with safety || wrong-flaw || Safety isn't discussed.
+E: overlooks that the drug might have side effects || wrong-flaw || Side effects aren't at issue.
+T: A conflict of interest invites suspicion, not a conclusion that the claim is false.
+
+=== g05-flaw-24 | flaw-shift | vhard | structure
+S: Jurist: The statute imposes liability only on parties who act negligently, and negligence, as the courts have construed it, consists in a failure to exercise the care a reasonable person would exercise. Since the defendant exercised all the care that she herself deemed reasonable, she cannot be held liable under the statute.
+Q: The jurist's reasoning is flawed because it
+A: assumes that the courts' construction of negligence is mistaken || wrong-flaw || The jurist relies on that construction.
+B: overlooks that the statute might be repealed || wrong-flaw || Repeal isn't at issue.
+C*: equates the care that the defendant judged reasonable with the care that a reasonable person would exercise || Correct. The legal standard is objective. What she thought reasonable might fall short of what a reasonable person would do.
+D: presumes that the defendant was unaware of the statute || wrong-flaw || Her awareness doesn't come up.
+E: treats a necessary condition for liability as though it were sufficient || wrong-flaw || The jurist uses the condition correctly to deny liability. The error is elsewhere.
+T: Watch for a shift from an objective standard to a personal one. Words: "construed" = interpreted; "negligence" = failure to take proper care.
+
+=== g05-flaw-25 | flaw-neg | vhard | conditional
+S: Epistemologist: A belief that is justified by the believer's evidence may nonetheless be false. Hence, if a belief is unjustified by the believer's evidence, it must be false.
+Q: The epistemologist's reasoning is flawed in that it
+A: confuses being justified with being believed || wrong-flaw || No such confusion appears.
+B: presupposes that every belief is either true or false || wrong-flaw || That's a standard assumption, not the flaw here.
+C*: infers, from the claim that justification does not guarantee truth, that the lack of justification guarantees falsehood || Correct. That justified beliefs can be false says nothing about whether unjustified beliefs can be true. Lucky guesses are unjustified and true.
+D: relies on a definition of justification that is too narrow || wrong-flaw || No definition is offered.
+E: treats a claim about some beliefs as a claim about all beliefs || wrong-flaw || That's not where the reasoning goes wrong.
+T: "A doesn't guarantee B" says nothing about whether "not A" guarantees "not B." Words: "epistemologist" = a philosopher who studies knowledge.

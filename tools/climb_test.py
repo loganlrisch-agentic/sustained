@@ -29,6 +29,8 @@ async def setup(p, scheme="light", global_=False):
 async def closemodal(pg):
     if await pg.evaluate("!!document.querySelector('#modal:not([hidden]) [data-act=close]')"):
         await pg.click("#modal [data-act=close]"); await pg.wait_for_timeout(200)
+async def nxt(pg):
+    await pg.wait_for_timeout(150); await closemodal(pg); await pg.click("[data-act=next]")
 async def answer(pg, right=True):
     await closemodal(pg)
     k = await pg.evaluate("(()=>{const s=__t.sess,it=s.items[s.i],q=__t.Q[it.id];return it.perm.indexOf(q.ans)})()")
@@ -40,9 +42,9 @@ async def run_miss(p, scheme):
     await pg.screenshot(path=SHOTS+f"40-home-{scheme}.png")
     await pg.click("[data-act=climb]"); await pg.wait_for_selector(".qcard")
     await pg.screenshot(path=SHOTS+f"41-step1-{scheme}.png")
-    for i in range(3): await answer(pg); await pg.click("[data-act=next]"); await pg.wait_for_timeout(250)
+    for i in range(3): await answer(pg); await nxt(pg); await pg.wait_for_timeout(250)
     await pg.screenshot(path=SHOTS+f"42-step4-{scheme}.png")
-    await answer(pg, False); lbl = await pg.inner_text("[data-act=next]"); await pg.click("[data-act=next]")
+    await answer(pg, False); lbl = await pg.inner_text("[data-act=next]"); await nxt(pg)
     await pg.wait_for_timeout(3800); await pg.screenshot(path=SHOTS+f"43-out-{scheme}.png", full_page=True)
     print(f"[miss/{scheme}] next label:", lbl, "| results:", await hero(pg))
     await pg.click("[data-act=tab][data-go=home]"); await pg.wait_for_timeout(600)
@@ -56,7 +58,7 @@ async def run_summit(p):
     print("[summit] ladder:", ids)
     await pg.click("[data-act=climb]"); await pg.wait_for_selector(".qcard")
     for i in range(10):
-        await answer(pg); lbl = await pg.inner_text("[data-act=next]"); await pg.click("[data-act=next]"); await pg.wait_for_timeout(250)
+        await answer(pg); lbl = await pg.inner_text("[data-act=next]"); await nxt(pg); await pg.wait_for_timeout(250)
     await pg.wait_for_timeout(3800); await pg.screenshot(path=SHOTS+"45-summit.png", full_page=True)
     print("[summit] last label:", lbl, "| results:", await hero(pg))
     print("[summit] posted:", pg.posted, "| state:", await pg.evaluate("JSON.stringify(__t.state.climb)"), "| xp:", await pg.evaluate("__t.state.xp"))
@@ -65,8 +67,8 @@ async def run_summit(p):
 async def run_global_mid(p):
     b,pg = await setup(p, "light", True)
     await pg.click("[data-act=climb]"); await pg.wait_for_selector(".qcard")
-    for i in range(5): await answer(pg); await pg.click("[data-act=next]"); await pg.wait_for_timeout(200)
-    await answer(pg, False); await pg.click("[data-act=next]"); await pg.wait_for_timeout(3800)
+    for i in range(5): await answer(pg); await nxt(pg); await pg.wait_for_timeout(200)
+    await answer(pg, False); await nxt(pg); await pg.wait_for_timeout(3800)
     await pg.screenshot(path=SHOTS+"46-global-out5.png", full_page=True)
     print("[global] results:", await hero(pg)); print("[global] posted:", pg.posted, "errors:", pg.errs); await b.close()
 
@@ -74,7 +76,7 @@ async def run_pause(p):
     b,pg = await setup(p)
     await pg.click("[data-act=climb]"); await pg.wait_for_selector(".qcard")
     first = await pg.evaluate("__t.sess.items.map(x=>x.id)")
-    for i in range(2): await answer(pg); await pg.click("[data-act=next]"); await pg.wait_for_timeout(200)
+    for i in range(2): await answer(pg); await nxt(pg); await pg.wait_for_timeout(200)
     await pg.click("[data-act=quit]"); await pg.wait_for_timeout(500)
     print("[pause] after back:", await hero(pg))
     await pg.screenshot(path=SHOTS+"47-paused.png")
@@ -83,7 +85,7 @@ async def run_pause(p):
     await pg.click("[data-act=climb]"); await pg.wait_for_selector(".qcard")
     s = await pg.evaluate("({i:__t.sess.i,ids:__t.sess.items.map(x=>x.id),res:__t.sess.res.length})")
     print("[pause] resumed at index", s["i"], "same ladder:", s["ids"]==first, "res:", s["res"], "| header:", (await pg.inner_text(".chm")).strip())
-    await answer(pg, False); await pg.click("[data-act=next]"); await pg.wait_for_timeout(1500)
+    await answer(pg, False); await nxt(pg); await pg.wait_for_timeout(1500)
     print("[pause] results:", await hero(pg))
     # missed, then the app closes before results: must be settled on next load
     await pg.evaluate("""(()=>{const k='lsat-reps-v2',s=JSON.parse(localStorage.getItem(k));const y=new Date(Date.now()-864e5).toLocaleDateString('en-CA');s.climb={d:y,steps:4,done:false,won:false,out:false};s.climbHist=[];localStorage.setItem(k,JSON.stringify(s));})()""")

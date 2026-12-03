@@ -1,0 +1,221 @@
+# Growth batch 12: Main Conclusion.
+
+=== g12-mc-01 | mc | easy | structure
+S: Our school should start a vegetable garden. Students would learn where food comes from, the vegetables could be used in the cafeteria, and caring for the garden would get students outdoors.
+Q: Which one of the following most accurately expresses the conclusion of the argument?
+A: Students would learn where food comes from. || premise || This is one of the reasons.
+B*: The school should start a vegetable garden. || Correct. The other sentences give reasons for this.
+C: The cafeteria needs more vegetables. || unsupported || The argument doesn't say this.
+D: Students should spend more time outdoors. || premise || This is one of the benefits, not the main point.
+E: Gardening is hard work. || unsupported || That isn't claimed.
+T: The conclusion is the claim the other sentences support.
+
+=== g12-mc-02 | mc | easy | structure
+S: Many people think bats are dangerous pests. In fact, bats are valuable to farmers. A single bat can eat thousands of insects in one night, including many that damage crops.
+Q: The main conclusion of the argument is that
+A: many people think bats are dangerous pests || opposing || This is the view the argument rejects.
+B*: bats are valuable to farmers || Correct. "In fact" introduces the point, and the last sentence supports it.
+C: a single bat can eat thousands of insects in one night || premise || This is the evidence.
+D: insects damage crops || premise || This is background for the evidence.
+E: farmers should build bat houses || unsupported || No recommendation is made.
+T: "In fact" after a common belief often signals the conclusion.
+
+=== g12-mc-03 | mc | easy | structure
+S: The city's plan to widen Oak Street will not reduce traffic for long. Wider roads attract more drivers, and within a few years traffic on widened roads usually returns to its earlier levels.
+Q: Which one of the following most accurately expresses the main conclusion?
+A: Wider roads attract more drivers. || premise || This supports the conclusion.
+B: Traffic usually returns to earlier levels. || premise || This supports the conclusion.
+C*: Widening Oak Street will not reduce traffic for long. || Correct. The rest explains why.
+D: The city should not build any new roads. || too-strong || The argument concerns Oak Street only.
+E: Oak Street has too much traffic. || unsupported || That's implied background, not the point.
+T: The first sentence is often the conclusion, with reasons following.
+
+=== g12-mc-04 | mc | easy | structure
+S: Although learning a musical instrument takes years of practice, it is worth the effort. Studies show that children who play instruments develop better memory and concentration, and many adults find playing music deeply relaxing.
+Q: The main conclusion of the argument is that
+A: learning an instrument takes years of practice || premise || The argument concedes this.
+B*: learning a musical instrument is worth the effort || Correct. The studies and the adults' experience support this.
+C: children who play instruments have better memory || premise || This is evidence.
+D: adults find music relaxing || premise || This is evidence.
+E: every child should learn an instrument || too-strong || The argument doesn't go that far.
+T: "Although X, Y": X is conceded, Y is usually the point.
+
+=== g12-mc-05 | mc | easy | structure
+S: Some say electric scooters are too dangerous for city streets. But scooter accident rates are lower than those for bicycles, which the city already allows. So the city should not ban electric scooters.
+Q: Which one of the following most accurately expresses the conclusion?
+A: Electric scooters are too dangerous for city streets. || opposing || This is the view the argument rejects.
+B: Scooter accident rates are lower than bicycle rates. || premise || This is the evidence.
+C: The city allows bicycles. || premise || This is background.
+D*: The city should not ban electric scooters. || Correct. "So" introduces it, and the comparison supports it.
+E: Bicycles are dangerous. || unsupported || The argument doesn't claim this.
+T: "So" usually marks the conclusion.
+
+=== g12-mc-06 | mc | medium | structure
+S: Economist: Rent control is often defended as a way to help low-income tenants. Yet by capping rents, it discourages landlords from maintaining or building housing. The housing supply then shrinks, and low-income tenants end up with fewer places to live. Rent control, in short, tends to hurt the very people it is meant to help.
+Q: Which one of the following most accurately expresses the main conclusion of the economist's argument?
+A: Rent control is defended as a way to help low-income tenants. || opposing || This is the view being challenged.
+B: Rent control discourages landlords from maintaining housing. || intermediate || This is a step toward the conclusion.
+C: The housing supply shrinks under rent control. || intermediate || This is another step.
+D*: Rent control tends to hurt the low-income tenants it is meant to help. || Correct. "In short" signals the summary conclusion.
+E: Landlords should be allowed to set any rent. || unsupported || No such claim is made.
+T: "In short" or "in sum" often introduces the main conclusion.
+
+=== g12-mc-07 | mc | medium | structure
+S: Critics of the new library say it was a waste of money because few people borrow books anymore. But borrowing books is only part of what libraries offer. The new library provides free internet access, job-search help, and meeting space, all of which are heavily used. The library was a sound investment.
+Q: The main conclusion of the argument is that
+A: few people borrow books anymore || opposing || This is the critics' premise.
+B: borrowing books is only part of what libraries offer || intermediate || This sets up the rebuttal.
+C: the library's services are heavily used || premise || This is the evidence.
+D*: the new library was a sound investment || Correct. Everything else supports this rebuttal of the critics.
+E: libraries should stop lending books || unsupported || No such claim is made.
+T: When the argument answers critics, the conclusion is the rebuttal.
+
+=== g12-mc-08 | mc | medium | structure
+S: It's often said that a good leader must be decisive. Decisiveness matters, but a leader who decides quickly without listening will make avoidable mistakes. A good leader must also be willing to hear opposing views before deciding.
+Q: Which one of the following most accurately expresses the main conclusion?
+A: A good leader must be decisive. || opposing || This is the common view the argument adds to.
+B*: A good leader must be willing to hear opposing views before deciding. || Correct. The argument grants decisiveness matters, then adds this as its point.
+C: Decisive leaders make many mistakes. || too-strong || The argument says only that hasty ones make avoidable mistakes.
+D: Leaders should never decide quickly. || too-strong || The argument isn't against speed in general.
+E: Most leaders don't listen. || unsupported || That isn't claimed.
+T: "X matters, but Y" often makes Y the point.
+
+=== g12-mc-09 | mc | medium | structure
+S: The town council's proposal to cut the arts budget is shortsighted. Arts programs draw visitors who spend money at local restaurants and shops, and a study found that every dollar the town spends on the arts brings in three dollars in local spending.
+Q: The main conclusion of the argument is that
+A: arts programs draw visitors || premise || This supports the conclusion.
+B: every dollar spent on the arts brings in three dollars || premise || This is the evidence.
+C*: the proposal to cut the arts budget is shortsighted || Correct. The rest gives reasons for this judgment.
+D: the town should double its arts budget || too-strong || The argument only opposes cuts.
+E: local restaurants depend on arts programs || too-strong || That goes beyond the evidence.
+T: A judgment word ("shortsighted") often marks the conclusion.
+
+=== g12-mc-10 | mc | medium | structure
+S: Nutritionist: Fruit juice is often marketed as a healthy drink. But a glass of juice contains as much sugar as a can of soda, and it lacks the fiber that makes whole fruit filling. People who want the benefits of fruit should eat whole fruit rather than drink juice.
+Q: Which one of the following most accurately expresses the main conclusion of the nutritionist's argument?
+A: Fruit juice is marketed as healthy. || opposing || This is the claim being challenged.
+B: Juice contains as much sugar as soda. || premise || This is evidence.
+C: Juice lacks fiber. || premise || This is evidence.
+D*: People who want the benefits of fruit should eat whole fruit rather than drink juice. || Correct. The facts about sugar and fiber support this recommendation.
+E: Soda is healthier than juice. || unsupported || The argument says they have similar sugar, not that soda is healthier.
+T: A recommendation at the end is often the conclusion.
+
+=== g12-mc-11 | mc | medium | structure
+S: Some historians claim that the printing press caused the Reformation. This overstates the case. Religious dissent was widespread long before printing, and earlier reform movements spread by preaching alone. The press sped the spread of new ideas, but it did not create the demand for reform.
+Q: The main conclusion of the argument is that
+A: the printing press caused the Reformation || opposing || This is the claim being rejected.
+B*: the claim that the printing press caused the Reformation overstates its role || Correct. "This overstates the case" is the conclusion, and the rest supports it.
+C: religious dissent was widespread before printing || premise || This is evidence.
+D: the printing press had no effect on the Reformation || too-strong || The argument grants it sped the spread of ideas.
+E: earlier reform movements spread by preaching || premise || This is evidence.
+T: A conclusion like "this overstates the case" must be paraphrased carefully, neither stronger nor weaker.
+
+=== g12-mc-12 | mc | medium | structure
+S: Biologist: Many assume that animals raised in zoos can't survive in the wild. However, several species bred in zoos, including the California condor and the Arabian oryx, have been successfully released and now breed on their own. Zoo-bred animals can, at least in some cases, survive in the wild.
+Q: Which one of the following most accurately expresses the main conclusion?
+A: Animals raised in zoos can't survive in the wild. || opposing || This is the assumption being challenged.
+B: The California condor now breeds in the wild. || premise || This is an example.
+C*: Zoo-bred animals can, at least in some cases, survive in the wild. || Correct. The examples support this modest claim.
+D: Every zoo should release its animals. || unsupported || No such recommendation is made.
+E: Zoo-bred animals survive as well as wild-born animals. || too-strong || The argument claims only that some survive.
+T: Match the conclusion's strength exactly, here "at least in some cases."
+
+=== g12-mc-13 | mc | hard | structure
+S: Urban planner: Opponents of the new apartment towers say they will worsen traffic. But the towers are next to a train station, and residents of buildings near train stations drive far less than other city residents. Since the towers will mostly house people who would otherwise live farther out and drive in, the towers could actually reduce traffic overall.
+Q: Which one of the following most accurately expresses the main conclusion of the planner's argument?
+A: The towers will worsen traffic. || opposing || This is the opponents' claim.
+B: Residents near train stations drive less. || premise || This is evidence.
+C: The towers will house people who would otherwise drive in. || premise || This supports the conclusion.
+D*: The new towers could reduce traffic overall. || Correct. The planner argues against the opponents and ends with this claim.
+E: Every new building should be near a train station. || unsupported || No such claim is made.
+T: The conclusion here directly contradicts the opposing view. Check that it's hedged the same way ("could").
+
+=== g12-mc-14 | mc | hard | structure
+S: Philosopher: Some argue that we have no duty to future generations, since people who don't yet exist can't have rights. But our duty not to harm others doesn't depend on whether they exist now. If I bury broken glass on a beach, I wrong the child who steps on it years later, even if she wasn't born when I buried it. So we can have duties to future generations.
+Q: The main conclusion of the philosopher's argument is that
+A: people who don't yet exist can't have rights || opposing || This is the opponents' premise.
+B: our duty not to harm others doesn't depend on whether they exist now || intermediate || This principle supports the conclusion.
+C: burying broken glass on a beach wrongs a future child || premise || This is the example.
+D*: we can have duties to future generations || Correct. The principle and the example together support this.
+E: we have a duty to protect the environment || too-strong || The argument is about duties to future people generally.
+T: When a principle and an example both support a claim, that claim is the conclusion.
+
+=== g12-mc-15 | mc | hard | structure
+S: Columnist: The city claims its new recycling program is a success because the tonnage of recycled material has doubled. But much of the increase comes from heavy glass, which the program only recently began accepting. The amount of paper and plastic recycled has barely changed. So the doubling, taken alone, is not good evidence that residents are recycling more.
+Q: Which one of the following most accurately expresses the main conclusion?
+A: The recycling program is a failure. || too-strong || The columnist questions the evidence, not the program.
+B: Much of the increase comes from glass. || premise || This is evidence.
+C*: The doubling of recycled tonnage is not, by itself, good evidence that residents are recycling more. || Correct. The columnist argues that the city's evidence doesn't show what it claims.
+D: Paper and plastic recycling has barely changed. || premise || This is evidence.
+E: The city should stop accepting glass. || unsupported || No such recommendation is made.
+T: Arguments against evidence conclude the evidence is weak, not that the opposite is true.
+
+=== g12-mc-16 | mc | hard | structure
+S: Some scientists believe the Moon formed when a Mars-sized body struck the early Earth. Others think the Moon formed separately and was later captured by Earth's gravity. Rock samples from the Moon have nearly the same chemical makeup as Earth's mantle. A captured moon would be unlikely to match Earth so closely. The impact theory, then, fits the evidence better.
+Q: The main conclusion of the argument is that
+A: rock samples from the Moon match Earth's mantle || premise || This is evidence.
+B: a captured moon would be unlikely to match Earth closely || intermediate || This step links the evidence to the conclusion.
+C*: the impact theory fits the evidence better than the capture theory || Correct. "Then" signals the conclusion, which compares the two theories.
+D: the Moon was definitely formed by an impact || too-strong || The argument says only that the impact theory fits better.
+E: the capture theory is impossible || too-strong || It's only less likely.
+T: Comparative conclusions ("fits better") must stay comparative.
+
+=== g12-mc-17 | mc | hard | structure
+S: Educator: It's tempting to blame low test scores on students' use of smartphones. But scores began falling a decade before smartphones were common, and they have fallen just as much at schools that ban phones. Whatever role phones play, the decline in scores must have other causes as well.
+Q: Which one of the following most accurately expresses the main conclusion of the educator's argument?
+A: Smartphones have no effect on test scores. || too-strong || The educator allows that phones may play some role.
+B: Test scores began falling before smartphones were common. || premise || This is evidence.
+C*: The decline in test scores must have causes other than smartphone use. || Correct. The evidence shows phones can't be the whole explanation.
+D: Schools should ban smartphones. || unsupported || No recommendation is made.
+E: Scores have fallen at schools that ban phones. || premise || This is evidence.
+T: "Whatever role X plays" signals that the conclusion is limited, not a denial of X.
+
+=== g12-mc-18 | mc | hard | structure
+S: Defense lawyer: The prosecution argues that my client's confession should be admitted because he signed a statement waiving his right to a lawyer. But my client reads at a second-grade level, and the waiver was written in dense legal language. A waiver signed by someone who cannot understand it is not a knowing waiver, and only a knowing waiver is valid. The confession should therefore be excluded.
+Q: Which one of the following most accurately expresses the main conclusion of the lawyer's argument?
+A: The defendant signed a waiver. || premise || This is a fact both sides accept.
+B: The waiver was not a knowing waiver. || intermediate || This supports the main conclusion.
+C: Only a knowing waiver is valid. || premise || This is a principle the lawyer relies on.
+D*: The confession should be excluded. || Correct. "Therefore" marks it, and everything else supports it.
+E: The defendant should be found not guilty. || too-strong || The lawyer argues only about the confession.
+T: Separate the intermediate step (invalid waiver) from the final claim (exclude the confession).
+
+=== g12-mc-19 | mc | hard | structure
+S: Some economists claim that automation always creates more jobs than it destroys, pointing to the Industrial Revolution. But the jobs created then required skills workers could learn quickly, while many jobs created by today's automation require years of specialized training. So history may not be a reliable guide to automation's effects today.
+Q: The main conclusion of the argument is that
+A: automation always creates more jobs than it destroys || opposing || This is the claim being questioned.
+B: jobs created by today's automation require years of training || premise || This is evidence.
+C: today's automation will destroy more jobs than it creates || too-strong || The argument claims only that history may not be a guide.
+D*: history may not be a reliable guide to automation's effects today || Correct. The difference between then and now supports this hedged claim.
+E: workers should get more training || unsupported || No recommendation is made.
+T: An attack on an analogy concludes the analogy is unreliable, not the opposite prediction.
+
+=== g12-mc-20 | mc | vhard | structure
+S: Aesthetician: It is frequently asserted that a work of art's value is wholly determined by the pleasure it affords its audience. Yet many works now esteemed as masterpieces initially afforded their audiences little but bewilderment, and some works that delight vast audiences are justly regarded as negligible. Whatever artistic value consists in, therefore, it cannot be identified with the pleasure a work affords.
+Q: Which one of the following most accurately expresses the main conclusion of the aesthetician's argument?
+A: A work's value is wholly determined by the pleasure it affords. || opposing || This is the view being rejected.
+B: Many masterpieces initially bewildered their audiences. || premise || This is evidence.
+C*: Artistic value cannot be identified with the pleasure a work affords. || Correct. "Therefore" marks it, and both kinds of counterexample support it.
+D: Pleasure plays no role in artistic value. || too-strong || The argument denies only that value is identical to pleasure.
+E: Popular works are always negligible. || too-strong || The argument says only that some are.
+T: Rejecting an identity isn't the same as denying any connection. Words: "esteemed" = highly regarded; "negligible" = not worth considering.
+
+=== g12-mc-21 | mc | vhard | structure
+S: Paleontologist: The prevailing hypothesis holds that the sauropods' prodigious necks evolved to reach foliage inaccessible to competitors. But biomechanical analyses indicate that most sauropods could not have raised their necks much above shoulder height, and fossilized stomach contents consist predominantly of low-growing ferns. The neck, it seems, more plausibly served to sweep a wide arc of ground-level vegetation without the animal's moving its massive body.
+Q: The main conclusion of the paleontologist's argument is that
+A: sauropods' necks evolved to reach high foliage || opposing || This is the hypothesis being challenged.
+B: most sauropods couldn't raise their necks above shoulder height || premise || This is evidence.
+C: sauropods ate mostly low-growing ferns || premise || This is evidence.
+D*: the sauropods' necks more plausibly served to sweep a wide arc of low vegetation without moving the body || Correct. Both lines of evidence support this alternative.
+E: sauropods could not eat foliage above shoulder height under any circumstances || too-strong || The argument is about what's more plausible, not an absolute limit.
+T: When evidence knocks down one hypothesis and supports another, the new hypothesis is the conclusion. Words: "prodigious" = enormous; "predominantly" = mainly.
+
+=== g12-mc-22 | mc | vhard | structure
+S: Political theorist: Proponents of compulsory voting contend that it would render electoral outcomes more representative of the citizenry. But compelling the disengaged to vote does not furnish them with informed preferences; it merely converts their indifference into ballots cast more or less at random. An outcome shaped by random ballots is no more representative of considered public opinion than one from which those ballots are absent. Compulsory voting, accordingly, would not achieve the end its proponents claim for it.
+Q: Which one of the following most accurately expresses the main conclusion of the theorist's argument?
+A: Compulsory voting would make outcomes more representative. || opposing || This is the proponents' claim.
+B: Compelling the disengaged to vote doesn't give them informed preferences. || intermediate || This supports the conclusion.
+C: Random ballots don't make outcomes more representative of considered opinion. || intermediate || This also supports the conclusion.
+D*: Compulsory voting would not achieve the greater representativeness its proponents claim for it. || Correct. "Accordingly" marks it, and the steps before it support it.
+E: Compulsory voting should be prohibited. || too-strong || The argument says it wouldn't achieve its goal, not that it should be banned.
+T: The conclusion denies that a policy meets its stated goal. That's narrower than opposing the policy. Words: "compulsory" = required by law; "furnish" = provide.

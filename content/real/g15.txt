@@ -1,0 +1,255 @@
+# Growth batch 15: Principle (illustrate, parallel principle) and Method of Reasoning.
+
+=== g15-prj-01 | prj-illus | easy | assumption
+S: When the bakery accidentally overcharged a customer, the owner not only refunded the difference but also gave the customer a free loaf of bread, explaining that a business should do more than simply undo its mistakes.
+Q: Which one of the following principles is best illustrated by the owner's action?
+A: Customers should check their receipts carefully. || out-of-scope || The action concerns the owner's duty.
+B*: A business that wrongs a customer should go beyond merely correcting the error. || Correct. The refund corrected it, and the free loaf went beyond.
+C: Bakeries should never make mistakes. || too-strong || The principle concerns responding to mistakes.
+D: Refunds should be given only on request. || out-of-scope || The owner volunteered more than a refund.
+E: Free products attract new customers. || out-of-scope || The owner's stated reason is about making amends.
+T: The illustrated principle matches the stated reason behind the action.
+
+=== g15-prj-02 | prj-illus | medium | assumption
+S: The city council voted to keep the neighborhood library open, even though closing it would have saved money, because the library is the only place in the area where residents without home internet can apply for jobs online.
+Q: Which one of the following principles is best illustrated by the council's decision?
+A: Libraries should never be closed. || too-strong || The reason concerns this library's unique role.
+B*: A public service that is the only means of meeting an essential need should be kept even if cutting it would save money. || Correct. The library was the area's only access point for online job applications.
+C: Saving money is the most important goal of government. || opposite || The council chose not to save money.
+D: Everyone should have home internet. || out-of-scope || This isn't what the council decided.
+E: Councils should follow residents' wishes. || out-of-scope || Residents' wishes aren't mentioned.
+T: Look for the feature the decision turned on, here "the only place."
+
+=== g15-prj-03 | prj-illus | medium | assumption
+S: After learning that a supplier used child labor, the clothing company ended its contract with the supplier, even though no other supplier could match its low prices and the company's profits fell as a result.
+Q: Which one of the following principles is best illustrated by the company's action?
+A: Companies should always choose the cheapest supplier. || opposite || The company gave up the cheapest one.
+B: Profits are the best measure of a company's success. || opposite || The company accepted lower profits.
+C*: A company should not do business with suppliers that engage in serious ethical abuses, even at a cost to itself. || Correct. It dropped the supplier despite the financial cost.
+D: Suppliers should be inspected every year. || out-of-scope || Inspections aren't mentioned.
+E: Child labor should be illegal everywhere. || out-of-scope || This is about law, not the company's choice.
+T: The principle should include the cost the actor accepted.
+
+=== g15-prj-04 | prj-illus | hard | assumption
+S: Although she disagreed with the committee's decision, Dr. Okafor carried it out faithfully, saying that when one has agreed to abide by a group's decisions, one must honor them even when one would have chosen differently.
+Q: Which one of the following principles is best illustrated by Dr. Okafor's conduct?
+A: One should never disagree with a committee. || opposite || She did disagree.
+B: Committees always make the right decisions. || unsupported || She thought this one was wrong.
+C*: Having agreed to abide by a group's decisions, one is bound to carry them out even when one disagrees. || Correct. That is exactly her stated reason.
+D: People should resign from committees they disagree with. || opposite || She stayed and complied.
+E: Decisions should be made by majority vote. || out-of-scope || The voting method isn't discussed.
+T: Prior agreement is the key feature here.
+
+=== g15-prj-05 | prj-illus | vhard | assumption
+S: The archivist declined to destroy a collection of letters despite their donor's posthumous request, reasoning that the request, communicated only orally to a single acquaintance years after the bequest, could not override the unconditional deed of gift the donor had executed while living.
+Q: Which one of the following principles is best illustrated by the archivist's reasoning?
+A: A donor's wishes should always be honored, whenever they are expressed. || opposite || The archivist didn't honor the later wish.
+B: Archives should destroy materials only at their donors' request. || out-of-scope || This doesn't address the conflict between the two wishes.
+C*: A formal, unconditional transfer of property is not undone by a later, informally communicated wish of the person who made it. || Correct. The written deed outweighed the later oral request.
+D: Letters are more valuable than other archival materials. || out-of-scope || Value isn't the reason given.
+E: An acquaintance's testimony is never trustworthy. || too-strong || The reasoning doesn't depend on doubting the acquaintance.
+T: The principle concerns formal versus informal expressions of a wish. Words: "posthumous" = after death; "bequest" = gift; "deed of gift" = formal document transferring property.
+
+=== g15-prj-06 | prj-parallel | easy | assumption
+S: Lena found a wallet on the sidewalk and spent an hour tracking down its owner to return it, even though she was late for a movie as a result.
+Q: The principle that Lena's action illustrates is also illustrated by which one of the following?
+A: Raj kept a twenty-dollar bill he found on an empty street. || opposite || He didn't try to return it.
+B*: Tess drove across town to return a phone a stranger had left at her café, though it meant closing early. || Correct. Both returned lost property to its owner at a personal cost.
+C: Omar turned in a lost umbrella because he didn't want it. || half-right || He returned it, but at no cost to himself.
+D: Mia reported a broken streetlight to the city. || out-of-scope || That's civic duty, not returning lost property.
+E: Ben asked his neighbor to return a borrowed ladder. || out-of-scope || That concerns his own property.
+T: Match both parts: the act and the cost accepted.
+
+=== g15-prj-07 | prj-parallel | medium | assumption
+S: The referee reversed her own call after seeing a replay that showed she had been wrong, even though the reversal angered the home crowd.
+Q: Which one of the following most closely conforms to the principle illustrated by the referee's action?
+A: A judge refused to reconsider a ruling despite new evidence. || opposite || He wouldn't correct himself.
+B*: A teacher raised a student's grade after realizing she had misread the student's answer, though other students complained. || Correct. Both corrected their own mistake when shown it, despite displeasing others.
+C: A coach benched a player who argued with the referee. || out-of-scope || That's discipline, not self-correction.
+D: A reporter published a story without checking the facts. || opposite || No correction is involved.
+E: A manager changed a policy because employees demanded it. || half-right || The change came from pressure, not from discovering an error.
+T: The parallel case must share the reason for acting, not just the act.
+
+=== g15-prj-08 | prj-parallel | medium | assumption
+S: The town decided not to build the new highway through the wetland, even though that route was the cheapest, because draining the wetland would destroy the only nesting site of a rare bird.
+Q: The principle illustrated by the town's decision is also illustrated by which one of the following?
+A: A company chose the cheapest site for its factory. || opposite || Cost decided it.
+B: A family bought a house near a park because they like birds. || out-of-scope || That's a preference, not protecting something irreplaceable.
+C*: A university chose a costlier site for its new lab to avoid demolishing the region's only surviving example of a historic building style. || Correct. Both paid more to avoid destroying something irreplaceable.
+D: A city built a park to attract tourists. || out-of-scope || No sacrifice to protect something irreplaceable.
+E: A farmer drained a field to plant more crops. || opposite || He destroyed habitat for gain.
+T: Find the case with the same trade-off: extra cost to save something unique.
+
+=== g15-prj-09 | prj-parallel | hard | assumption
+S: Dr. Patel refused to prescribe a medication a patient requested, explaining that the drug would not help the patient's condition and could cause side effects, even though the patient threatened to switch doctors.
+Q: Which one of the following conforms most closely to the principle that Dr. Patel's conduct illustrates?
+A: A lawyer filed a lawsuit her client demanded, though she thought it would fail. || opposite || She gave in to the client.
+B*: An accountant refused to claim a deduction his client wanted, since the deduction was improper and could lead to penalties, even though the client threatened to take her business elsewhere. || Correct. Both refused a client's request that would harm the client, despite the risk of losing the client.
+C: A mechanic recommended repairs a customer didn't need. || opposite || That serves the mechanic, not the customer.
+D: A teacher gave a student extra help after class. || out-of-scope || No refusal is involved.
+E: A salesperson offered a discount to keep a customer. || opposite || That gives in to keep the customer.
+T: Match the structure: professional refuses a harmful request despite the cost of losing the client.
+
+=== g15-prj-10 | prj-parallel | hard | assumption
+S: The editor ran a correction on the front page, where the original error had appeared, rather than in the small corrections box on page two, saying that a correction should be as visible as the mistake it corrects.
+Q: The principle that guided the editor is also illustrated by which one of the following?
+A: A store posted its holiday hours on its website. || out-of-scope || No correction is involved.
+B: A company issued a quiet apology in its annual report for a product recall. || opposite || The apology was far less visible than the problem.
+C*: A speaker who misstated a fact during a televised debate corrected it during the same broadcast rather than in a later press release. || Correct. The correction reached the same audience as the error.
+D: A teacher handed back graded tests privately. || out-of-scope || No correction of a public error.
+E: A reporter checked her facts before publishing. || out-of-scope || That's prevention, not correction.
+T: The parallel shares the specific rule: the fix must be as visible as the error.
+
+=== g15-prj-11 | prj-parallel | vhard | assumption
+S: The magistrate recused herself from a case involving a company in which her late husband had held shares, reasoning that although she herself had no financial stake, the appearance of partiality could erode public confidence in the court's impartiality.
+Q: Which one of the following most closely conforms to the principle that the magistrate's reasoning illustrates?
+A: A senator voted on a bill affecting an industry in which she held shares, having disclosed her holdings. || opposite || She participated despite an actual stake.
+B: An auditor withdrew from an engagement after discovering that he owned stock in the client firm. || half-right || His withdrawal rested on an actual stake, not on appearances.
+C*: A referee withdrew from officiating a match involving a team his brother had once coached, though he had no connection to the current team, lest spectators doubt the fairness of his calls. || Correct. Both withdrew because of how a past connection would look, not because of any real stake.
+D: A professor graded her own son's exam, having first asked a colleague to check her marks. || opposite || She stayed involved despite the conflict.
+E: A juror concealed her acquaintance with a witness so as to remain on the panel. || opposite || That's concealment, not withdrawal.
+T: The key feature is acting to avoid the appearance of partiality, not an actual conflict. Words: "recused" = withdrew from a case; "partiality" = bias.
+
+=== g15-meth-01 | method | easy | structure
+S: Some people say that video games make children violent. But violent crime among young people has fallen sharply over the same decades in which video games became popular.
+Q: The argument proceeds by
+A: proving that video games reduce violence || too-strong || The argument doesn't claim games reduce violence.
+B*: offering evidence that seems inconsistent with a claim || Correct. Falling youth violence during the rise of games is hard to square with the claim.
+C: attacking the people who make the claim || unsupported || No one is attacked.
+D: defining the term "violent" || unsupported || No definition is offered.
+E: appealing to the opinion of experts || unsupported || No experts are cited.
+T: Counter-evidence doesn't prove the opposite. It just undercuts the claim.
+
+=== g15-meth-02 | method | easy | structure
+S: Everyone agrees that a doctor who lies to a patient about a diagnosis acts wrongly. But a pharmacist who gives a customer a placebo while claiming it is medicine is doing the same thing. So the pharmacist acts wrongly too.
+Q: The argument proceeds by
+A: citing a statistic || unsupported || No statistics appear.
+B: questioning a common belief || opposite || It relies on a common belief.
+C*: drawing an analogy between two cases and applying a judgment about one to the other || Correct. It compares the pharmacist to the lying doctor.
+D: identifying a cause of a problem || unsupported || No cause is identified.
+E: presenting a counterexample to a general claim || unsupported || No general claim is refuted.
+T: "Doing the same thing" signals an argument by analogy.
+
+=== g15-meth-03 | method | medium | structure
+S: Councilor Reyes claims that every new park reduces crime in its neighborhood. But the park built on Fifth Street last year was followed by a rise in neighborhood crime.
+Q: The argument challenges Reyes's claim by
+A: showing that parks are expensive || unsupported || Cost isn't discussed.
+B*: offering a counterexample to a general claim || Correct. One park followed by rising crime undercuts "every new park."
+C: questioning Reyes's motives || unsupported || Motives aren't discussed.
+D: proposing an alternative explanation for falling crime || unsupported || No alternative is offered.
+E: arguing that crime statistics are unreliable || unsupported || The argument relies on the statistics.
+T: One counterexample is enough to sink an "every" claim.
+
+=== g15-meth-04 | method | medium | structure
+S: If the new law truly caused the drop in accidents, we would expect accidents to have fallen most on the roads the law affects. Yet accidents fell just as much on roads the law doesn't cover. So the law probably wasn't the cause.
+Q: The argument proceeds by
+A: appealing to an authority on traffic safety || unsupported || No authority is cited.
+B*: deriving a prediction from a hypothesis and showing that the prediction fails || Correct. If the law caused the drop, affected roads should improve most. They didn't.
+C: questioning the accuracy of accident data || unsupported || The data are relied on.
+D: arguing from a single example || unsupported || It compares groups of roads.
+E: showing that the law's supporters contradict themselves || unsupported || No contradiction is identified.
+T: "If X, we'd expect Y. Not Y. So probably not X."
+
+=== g15-meth-05 | method | medium | structure
+S: Some argue that the town should ban leaf blowers because they are noisy. But by that reasoning the town would also have to ban lawn mowers, chainsaws, and snowblowers, which are just as noisy and which no one wants banned.
+Q: The argument responds to the proposal by
+A: showing that leaf blowers are quieter than claimed || unsupported || Their noise isn't disputed.
+B: offering evidence that noise is harmless || unsupported || No such evidence is offered.
+C*: showing that the reasoning behind the proposal would lead to conclusions its supporters would reject || Correct. The same reasoning would ban equipment no one wants banned.
+D: proposing a compromise || unsupported || No compromise is offered.
+E: attacking the character of those who support the ban || unsupported || No one is attacked.
+T: "By that reasoning..." signals reasoning that leads to an unwanted result.
+
+=== g15-meth-06 | method | medium | structure
+S: The ancient city could have declined because of war, disease, or drought. But records show no wars in the region during that century, and skeletons from the period show no signs of widespread disease. Drought, then, is the most likely cause.
+Q: The argument proceeds by
+A: relying on the testimony of a single witness || unsupported || Records and skeletons aren't one witness.
+B*: ruling out other possible explanations to support the one that remains || Correct. War and disease are eliminated, leaving drought.
+C: showing that drought always causes cities to decline || too-strong || No such general claim is made.
+D: questioning whether the city actually declined || opposite || The decline is accepted.
+E: drawing an analogy to a modern city || unsupported || No analogy is drawn.
+T: Process of elimination: knock out alternatives, keep what's left.
+
+=== g15-meth-07 | method | hard | causal
+S: Historian: Some scholars argue that the treaty failed because its terms were too harsh. But the treaty that ended the earlier war imposed even harsher terms, and it produced decades of peace. So harshness alone cannot explain the later treaty's failure.
+Q: The historian's argument proceeds by
+A: showing that the later treaty's terms were actually lenient || opposite || The historian doesn't dispute that the terms were harsh.
+B: arguing that harsh terms always produce peace || too-strong || One case can't support "always," and the historian doesn't claim it.
+C*: citing a case in which the proposed cause was present but the effect was absent, to argue that the cause is not a sufficient explanation || Correct. Even harsher terms didn't lead to failure before, so harshness alone can't explain this failure.
+D: proposing an alternative explanation for the treaty's failure || unsupported || No alternative is offered.
+E: questioning the reliability of the scholars' sources || unsupported || Sources aren't discussed.
+T: Cause present, effect absent: that cause alone isn't enough.
+
+=== g15-meth-08 | method | hard | structure
+S: Philosopher: Some claim that animals have no feelings because they cannot tell us what they feel. But human infants cannot tell us what they feel either, and no one doubts that infants feel pain.
+Q: The philosopher's argument proceeds by
+A: showing that animals can communicate their feelings || unsupported || The philosopher doesn't claim this.
+B*: presenting a case in which the opponents' criterion would lead to a conclusion they would reject || Correct. If inability to report feelings meant no feelings, infants would have none, which no one accepts.
+C: defining what it means to have feelings || unsupported || No definition is given.
+D: citing scientific studies of animal behavior || unsupported || No studies are cited.
+E: arguing that infants and animals are alike in every respect || too-strong || Only one shared feature is relied on.
+T: A counterexample to the opponent's test, where the test gives an absurd result.
+
+=== g15-meth-09 | method | hard | structure
+S: Economist: Proponents claim the tax cut will pay for itself by spurring growth. But for that to happen, growth would have to rise to levels the economy has not reached in fifty years, during a period when every forecaster predicts slowing growth.
+Q: The economist's argument proceeds by
+A: arguing that tax cuts never spur growth || too-strong || The economist doesn't make this general claim.
+B*: identifying what would have to be true for the proponents' claim to hold and arguing that it is highly unlikely || Correct. Paying for itself requires unprecedented growth, which forecasters don't expect.
+C: questioning the proponents' honesty || unsupported || Honesty isn't discussed.
+D: proposing a different tax policy || unsupported || No alternative is offered.
+E: showing that the tax cut would increase inequality || unsupported || Inequality isn't discussed.
+T: Undermine a claim by showing its necessary condition is implausible.
+
+=== g15-meth-10 | method | vhard | structure
+S: Epistemologist: The skeptic maintains that we cannot know anything about the external world, since we cannot rule out that we are dreaming. Yet the skeptic's own argument presupposes a contrast between dreaming and waking, a contrast we could grasp only if we had some knowledge of waking experience. The skeptic's argument thus undermines itself.
+Q: The epistemologist's argument proceeds by
+A: offering empirical evidence that we are not dreaming || unsupported || No evidence about dreaming is given.
+B: conceding the skeptic's conclusion while rejecting a premise || opposite || The epistemologist rejects the conclusion.
+C*: contending that the skeptic's argument relies on something it denies we can have || Correct. Using the dreaming–waking contrast requires knowledge the skeptic says we lack.
+D: defining knowledge so as to exclude the skeptic's doubts || unsupported || No definition is offered.
+E: appealing to common sense to dismiss the skeptic || unsupported || The argument is about self-undermining, not common sense.
+T: A self-undermining argument presupposes what it denies. Words: "presupposes" = takes for granted.
+
+=== g15-meth-11 | method-reply | easy | structure
+S: Ana: Our town should build a new swimming pool. Lots of residents have asked for one.
+Bo: Lots of residents have also asked for lower taxes, and a new pool would mean raising them.
+Q: Bo responds to Ana by
+A: denying that residents want a pool || unsupported || Bo doesn't dispute this.
+B*: pointing out that meeting one request would conflict with another that residents have made || Correct. A pool would require higher taxes, which residents also don't want.
+C: proposing a cheaper alternative || unsupported || No alternative is offered.
+D: questioning Ana's motives || unsupported || Motives aren't discussed.
+E: arguing that pools are unsafe || unsupported || Safety isn't raised.
+T: Some replies don't deny the premise. They show it pulls against something else.
+
+=== g15-meth-12 | method-reply | medium | structure
+S: Carla: The new diet works. My sister lost twenty pounds on it in two months.
+Dev: My cousin tried the same diet for two months and didn't lose any weight.
+Q: Dev responds to Carla by
+A: arguing that the diet is unhealthy || unsupported || Health isn't discussed.
+B: questioning whether Carla's sister really lost weight || unsupported || Dev doesn't dispute that.
+C*: offering an example that counts against the conclusion Carla draws from her example || Correct. His cousin's failure answers her sister's success.
+D: offering statistics about the diet || unsupported || No statistics are given.
+E: claiming that no diet works || too-strong || Dev doesn't go that far.
+T: Matching one anecdote with another shows the first didn't prove much.
+
+=== g15-meth-13 | method-reply | hard | structure
+S: Inez: Requiring cyclists to wear helmets would make cycling safer.
+Lars: In cities that adopted helmet laws, the number of cyclists dropped sharply, and research shows that cycling becomes more dangerous for each cyclist when there are fewer cyclists on the road, because drivers become less used to watching for them.
+Q: Lars responds to Inez by
+A: denying that helmets protect cyclists' heads || unsupported || Lars doesn't dispute that.
+B*: pointing to a side effect of the proposal that could undercut its intended benefit || Correct. Fewer cyclists could make each one less safe, offsetting the helmets' protection.
+C: arguing that cycling is already safe || unsupported || That isn't claimed.
+D: questioning Inez's knowledge of cycling || unsupported || No personal attack is made.
+E: proposing better bike lanes instead || unsupported || No alternative is offered.
+T: "Unintended consequences" replies grant the mechanism but show an offsetting effect.
+
+=== g15-meth-14 | method-reply | vhard | structure
+S: Hollis: The archaeologist's dating of the hearth to 12,000 years ago must be correct; radiocarbon analysis is the most reliable dating method available.
+Mercer: Radiocarbon analysis is reliable for the material it dates. But the charcoal sampled may have come from ancient wood scavenged by the hearth's builders, in which case it would antedate the hearth itself by centuries.
+Q: Mercer responds to Hollis by
+A: disputing the general reliability of radiocarbon analysis || opposite || Mercer grants that it's reliable.
+B*: granting the reliability of a method while questioning whether its result bears on the conclusion drawn || Correct. The method may date the wood accurately, but the wood may be older than the hearth.
+C: offering an alternative method of dating the hearth || unsupported || No other method is proposed.
+D: arguing that the hearth is younger than 12,000 years || too-strong || Mercer raises a possibility, not a firm date.
+E: questioning the archaeologist's competence || unsupported || No personal attack is made.
+T: An accurate measurement can still measure the wrong thing. Words: "scavenged" = collected from what was left behind; "antedate" = come before.

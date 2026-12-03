@@ -1,0 +1,251 @@
+# Growth batch 06: Flaw (absence, choice, circular, comparison) and Weaken.
+
+=== g06-flaw-01 | flaw-absence | hard | assumption
+S: Astronomer: Decades of searching with radio telescopes have turned up no signals from intelligent life elsewhere in our galaxy. So there is no intelligent life elsewhere in our galaxy.
+Q: The astronomer's reasoning is flawed because it
+A: assumes radio telescopes are the best tools for the search || wrong-flaw || That isn't the logical gap.
+B*: treats the failure to find evidence of something as proof that it does not exist || Correct. Intelligent life might not use radio, or its signals might be too faint or too far away to detect.
+C: relies on the testimony of other astronomers || wrong-flaw || No testimony is cited.
+D: confuses our galaxy with the universe || wrong-flaw || The conclusion is limited to our galaxy.
+E: assumes intelligent life would want to contact us || wrong-flaw || The argument doesn't rely on that.
+T: Absence of evidence isn't evidence of absence unless the search would surely have found it.
+
+=== g06-flaw-02 | flaw-choice | hard | assumption
+S: Columnist: Critics of the mayor's plan say it will raise taxes. But the only alternative they've offered would cut the police budget, which no one wants. So the mayor's plan is the right choice.
+Q: The columnist's reasoning is flawed because it
+A: attacks the critics' motives || wrong-flaw || Their motives aren't discussed.
+B*: assumes that the mayor's plan and the critics' alternative are the only options available || Correct. Rejecting one alternative doesn't make the mayor's plan right if other options exist.
+C: relies on the opinions of police officers || wrong-flaw || No such opinions are cited.
+D: takes for granted that the mayor's plan won't raise taxes || wrong-flaw || The columnist doesn't deny it will.
+E: confuses the police budget with the city budget || wrong-flaw || No such confusion.
+T: Beating the one alternative offered doesn't make a plan the best one possible.
+
+=== g06-flaw-03 | flaw-circular | easy | structure
+S: Our team is the best in the league because no other team is as good as ours.
+Q: The flaw in this reasoning is that it
+A: relies on statistics that may be outdated || wrong-flaw || No statistics are given.
+B*: offers a restatement of the conclusion as the reason for it || Correct. "No team is as good" just repeats "we're the best."
+C: assumes other teams are weak || wrong-flaw || That's part of the restatement, not a separate assumption.
+D: confuses one season with many || wrong-flaw || Seasons aren't mentioned.
+E: attacks other teams' fans || wrong-flaw || No one is attacked.
+T: A premise that just restates the conclusion supports nothing.
+
+=== g06-flaw-04 | flaw-circular | hard | structure
+S: Philosopher: We can trust our memory, since whenever I recall having checked my memory against the facts, I remember that it turned out to be accurate.
+Q: The philosopher's reasoning is most vulnerable to criticism on the grounds that it
+A: relies on too few instances of checking || wrong-flaw || The number of checks isn't the real problem.
+B: confuses memory with perception || wrong-flaw || No such confusion appears.
+C*: relies on the very faculty whose reliability is in question to establish that faculty's reliability || Correct. The evidence that memory is accurate comes from memory itself.
+D: assumes that the facts never change || wrong-flaw || That isn't assumed.
+E: treats an opinion as a fact || wrong-flaw || That doesn't capture the circularity.
+T: You can't vouch for a source using only that source.
+
+=== g06-flaw-05 | flaw-compare | easy | assumption
+S: My older sister got her driver's license at 16 and has never had an accident. So I'll be a safe driver once I get my license at 16 too.
+Q: The reasoning is flawed because it
+A: assumes driving tests are easy || wrong-flaw || Test difficulty isn't mentioned.
+B*: assumes that what was true for one person will be true for another without showing they're alike in relevant ways || Correct. The sister's record doesn't show the speaker will drive the same way.
+C: relies on the sister's own report || wrong-flaw || Her report isn't the issue.
+D: confuses getting a license with buying a car || wrong-flaw || No such confusion.
+E: overlooks that some 16-year-olds have accidents || too-weak || That's related, but the core flaw is the comparison.
+T: One person's experience doesn't transfer to another automatically.
+
+=== g06-flaw-06 | flaw-compare | medium | assumption
+S: Business consultant: The coffee chain Brewline grew rapidly after it began offering free Wi-Fi. A bookstore that offers free Wi-Fi will grow rapidly too.
+Q: The consultant's reasoning is flawed because it
+A: assumes Brewline's growth will continue || wrong-flaw || The future of Brewline isn't the issue.
+B*: overlooks differences between coffee shops and bookstores that may affect whether free Wi-Fi drives growth || Correct. People linger with coffee in ways that may not carry over to bookstores.
+C: relies on Brewline's own sales figures || wrong-flaw || The figures aren't questioned.
+D: confuses free Wi-Fi with fast Wi-Fi || wrong-flaw || No such confusion.
+E: assumes bookstores are less profitable than coffee shops || wrong-flaw || Profitability isn't at issue.
+T: An analogy fails when the cases differ in ways that matter.
+
+=== g06-flaw-07 | flaw-compare | hard | assumption
+S: Medical researcher: A drug that lowered cholesterol in mice by 40 percent should lower cholesterol in humans by about 40 percent, since mice and humans have similar livers.
+Q: The researcher's reasoning is most vulnerable to criticism on the grounds that it
+A: assumes the drug has no side effects || wrong-flaw || Side effects aren't discussed.
+B: relies on a study of too few mice || wrong-flaw || The study's size isn't given.
+C*: takes one similarity between mice and humans to show that the drug will have the same size of effect, ignoring other differences that could matter || Correct. Similar livers don't guarantee similar doses, metabolism, or diets.
+D: confuses lowering cholesterol with curing heart disease || wrong-flaw || No such confusion.
+E: assumes 40 percent is a large reduction || wrong-flaw || The size isn't the logical issue.
+T: One shared feature rarely justifies predicting the same result.
+
+=== g06-wkn-01 | wkn-alt | easy | causal
+S: Since the Main Street Cafe added outdoor seating, its weekend sales have risen by 25 percent. The owner concludes that the outdoor seating attracted more customers.
+Q: Which one of the following, if true, most weakens the owner's conclusion?
+A: Customers say they enjoy eating outside. || opposite || That supports the owner.
+B*: The cafe began offering a popular weekend brunch menu at the same time it added the seating. || Correct. The brunch menu could explain the rise.
+C: Outdoor seating is common at cafes in the area. || no-effect || Whether others have it doesn't matter.
+D: The cafe's weekday sales did not change. || no-effect || That doesn't separate the two causes.
+E: The outdoor seating cost less than expected. || out-of-scope || Cost doesn't bear on sales.
+T: Another change at the same time is the classic weakener.
+
+=== g06-wkn-02 | wkn-alt | medium | causal
+S: Health researcher: Towns with more public swimming pools have lower rates of obesity. Building more public pools, then, would reduce obesity.
+Q: Which one of the following, if true, most seriously weakens the researcher's argument?
+A: Swimming burns many calories. || opposite || That supports the argument.
+B: Many pools are open only in summer. || too-weak || Seasonal use limits the effect but doesn't undercut the link.
+C*: Towns with more public pools tend to be wealthier, and wealthier residents have better access to healthy food and health care. || Correct. Wealth could explain both the pools and the lower obesity.
+D: Some residents of towns with pools never swim. || too-weak || Some non-swimmers don't break the pattern.
+E: Building pools is expensive. || out-of-scope || Cost doesn't bear on effectiveness.
+T: A hidden third factor can produce a correlation.
+
+=== g06-wkn-03 | wkn-alt | medium | causal
+S: Manager: Since we introduced flexible work hours, employee turnover has dropped by a third. Flexible hours have made employees more likely to stay.
+Q: Which one of the following, if true, most weakens the manager's argument?
+A: Employees say they like flexible hours. || opposite || That supports the argument.
+B: Turnover is costly for the company. || out-of-scope || Cost doesn't bear on the cause.
+C*: At the same time, the company raised salaries by 15 percent, well above what competitors pay. || Correct. Higher pay is a rival explanation for employees staying.
+D: Some employees still work traditional hours. || no-effect || That doesn't undercut the link.
+E: Turnover dropped most among employees with children. || opposite || Parents might especially value flexibility.
+T: A simultaneous change can steal the credit.
+
+=== g06-wkn-04 | wkn-alt | hard | causal
+S: Ecologist: Since the dam upstream was removed, salmon returning to spawn in the Kell River have increased fivefold. Removing the dam allowed the salmon to recover.
+Q: Which one of the following, if true, most seriously weakens the ecologist's argument?
+A: The dam had been in place for over fifty years. || no-effect || Its age doesn't affect the causal claim.
+B*: Commercial fishing of salmon in the ocean near the river's mouth was banned the same year the dam came down. || Correct. A fishing ban could explain the salmon's recovery instead.
+C: Salmon need cool, clear water to spawn. || no-effect || That doesn't separate the explanations.
+D: The removal of the dam was expensive. || out-of-scope || Cost doesn't matter.
+E: Salmon also returned to rivers that never had dams. || no-effect || Returns elsewhere don't show anything about the change in this river.
+T: Look for a rival cause that began at the same time.
+
+=== g06-wkn-05 | wkn-alt | hard | causal
+S: Economist: In the year after the state lowered its gasoline tax, the number of miles driven by state residents rose by 4 percent. So the lower tax encouraged people to drive more.
+Q: Which one of the following, if true, most seriously weakens the economist's argument?
+A: The gasoline tax had been unchanged for a decade before the cut. || no-effect || The tax's history doesn't matter.
+B: Gas stations reported higher profits after the tax cut. || opposite || That fits more driving.
+C*: World oil prices fell sharply that year, lowering gas prices in every state by far more than the tax cut did. || Correct. If prices fell everywhere and by much more, the tax cut is unlikely to be the main cause.
+D: Some residents drove less after the tax cut. || too-weak || Some exceptions don't undercut the overall rise.
+E: The tax cut reduced the state's road maintenance budget. || out-of-scope || The budget doesn't explain driving.
+T: A larger, simultaneous cause can make a smaller one irrelevant.
+
+=== g06-wkn-06 | wkn-alt | vhard | causal
+S: Sociologist: Neighborhoods in which community gardens have been established exhibit markedly lower rates of property crime than comparable neighborhoods without such gardens. Evidently, the gardens foster a vigilance among residents that deters would-be offenders.
+Q: Which one of the following, if true, most seriously undermines the sociologist's inference?
+A: Community gardens are typically tended by retirees. || no-effect || Who tends them doesn't separate the explanations.
+B*: Municipal authorities establish community gardens chiefly in neighborhoods where residents have already organized effective neighborhood-watch associations. || Correct. The vigilance came first, and the gardens followed it, so the gardens don't explain the low crime.
+C: Property crime has declined citywide over the past decade. || no-effect || A citywide decline affects both kinds of neighborhood.
+D: Some neighborhoods with gardens have high rates of violent crime. || out-of-scope || The claim concerns property crime.
+E: Residents of neighborhoods with gardens report greater satisfaction with their surroundings. || opposite || If anything, this fits the sociologist's story.
+T: Reverse the arrow: maybe the trait produced the gardens, not the other way around. Words: "vigilance" = watchfulness; "deters" = discourages.
+
+=== g06-wkn-07 | wkn-rev | easy | causal
+S: Students who sit in the front row of the classroom earn higher grades than students who sit in the back. So sitting in the front row helps students earn higher grades.
+Q: Which one of the following, if true, most weakens the argument?
+A: Front-row seats are closer to the board. || opposite || That suggests a way front seats could help.
+B*: Students who are already the most motivated tend to choose front-row seats. || Correct. Motivation might cause both the seat choice and the grades.
+C: Some back-row students earn high grades. || too-weak || Exceptions don't undercut the pattern.
+D: Classrooms have more back-row seats than front-row seats. || no-effect || Seat counts don't matter.
+E: Teachers call on front-row students more often. || opposite || That suggests the seat itself matters.
+T: When people choose their group, the choosing may explain the outcome.
+
+=== g06-wkn-08 | wkn-rev | medium | causal
+S: Researcher: People who own dogs exercise more than people who don't. So owning a dog leads people to exercise more.
+Q: Which one of the following, if true, most seriously weakens the researcher's argument?
+A: Dogs need to be walked every day. || opposite || That's a way dogs could cause exercise.
+B: Some dog owners rarely walk their dogs. || too-weak || Some exceptions don't break the pattern.
+C*: People who already enjoy exercise are much more likely to choose to get a dog. || Correct. Active people may get dogs, rather than dogs making people active.
+D: Dog ownership has risen over the past decade. || no-effect || Trends don't bear on the cause.
+E: Cats require less exercise than dogs. || out-of-scope || Cats aren't at issue.
+T: Could the "effect" have come first and caused the "cause"?
+
+=== g06-wkn-09 | wkn-rev | hard | causal
+S: Economist: Companies that spend more on employee training are more profitable than companies that spend less. So spending more on training increases a company's profits.
+Q: Which one of the following, if true, most seriously weakens the economist's argument?
+A: Training programs vary widely in quality. || too-weak || Variation doesn't undercut the overall link.
+B*: Companies tend to increase their training budgets after they become more profitable, since they then have money to spare. || Correct. Profits may cause training spending, not the reverse.
+C: Some unprofitable companies spend heavily on training. || too-weak || Exceptions don't break the pattern.
+D: Employees value training opportunities. || opposite || That suggests training could help.
+E: Training costs are tax-deductible. || out-of-scope || Tax treatment doesn't affect the direction of cause.
+T: Money to spend can follow success rather than cause it.
+
+=== g06-wkn-10 | wkn-rev | vhard | causal
+S: Psychologist: Individuals who report possessing an extensive network of close friendships enjoy demonstrably better health than those who report few such ties. It follows that cultivating friendships is salutary to one's health.
+Q: Which one of the following, if true, most seriously undermines the psychologist's conclusion?
+A: The individuals surveyed resided in a single metropolitan area. || too-weak || A narrow sample limits generality but doesn't undercut the causal claim.
+B: Close friendships are more common among women than among men. || no-effect || Gender differences don't explain the health link.
+C*: Chronic illness frequently compels its sufferers to withdraw from social life, so that their friendships atrophy. || Correct. Poor health may shrink people's friendships, which reverses the claimed direction of cause.
+D: Friendships formed in adulthood tend to be less intimate than those formed in childhood. || out-of-scope || The age of the friendships doesn't matter.
+E: Health is difficult to measure with precision. || too-weak || Imprecision cuts both ways.
+T: Reverse causation: the outcome may shape the supposed cause. Words: "salutary" = good for health; "atrophy" = waste away.
+
+=== g06-wkn-11 | wkn-sample | easy | sampling
+S: A magazine asked its readers to vote online for their favorite vacation spot. Over 10,000 readers voted, and 60 percent chose beaches. So most Americans prefer beach vacations.
+Q: Which one of the following, if true, most weakens the argument?
+A: The magazine has readers in every state. || opposite || That suggests broad reach.
+B*: The magazine focuses mainly on beach travel and water sports. || Correct. Its readers likely favor beaches more than Americans in general.
+C: Some readers voted more than once. || too-weak || A few duplicate votes wouldn't change much.
+D: Beach vacations are more expensive than mountain vacations. || out-of-scope || Cost doesn't bear on the survey.
+E: Over 10,000 readers is a large number. || opposite || That suggests the sample is big enough.
+T: A sample drawn from fans of one thing will overstate how popular it is.
+
+=== g06-wkn-12 | wkn-sample | medium | sampling
+S: City official: We surveyed residents at the downtown farmers' market about the new bike lanes, and 75 percent approved. So most city residents approve of the bike lanes.
+Q: Which one of the following, if true, most seriously weakens the official's argument?
+A: The survey was conducted on a Saturday. || too-weak || The day alone doesn't show bias.
+B: The bike lanes cost less than expected. || out-of-scope || Cost doesn't affect approval.
+C*: People who shop at the downtown farmers' market are far more likely than other residents to bike downtown. || Correct. The sample overrepresents people who benefit from the lanes.
+D: Some residents had not heard of the bike lanes. || too-weak || Some unaware residents don't undercut the result.
+E: The farmers' market is popular. || no-effect || Popularity doesn't show the sample is unrepresentative.
+T: Ask whether the place you surveyed attracts people with a stake in the answer.
+
+=== g06-wkn-13 | wkn-sample | medium | sampling
+S: Researcher: In a survey of 1,000 college graduates, 80 percent said their degree helped them find a job. So college degrees help most people find jobs.
+Q: Which one of the following, if true, most weakens the researcher's argument?
+A: College tuition has risen sharply. || out-of-scope || Cost doesn't bear on the claim.
+B*: The survey was sent only to graduates who had joined their schools' alumni associations, who tend to have had successful careers. || Correct. The sample is skewed toward graduates who did well.
+C: Some graduates found jobs unrelated to their degrees. || too-weak || That doesn't undercut the 80 percent.
+D: The survey asked graduates about their current salaries. || no-effect || Salary questions don't bias the result described.
+E: Most employers require a degree for professional jobs. || opposite || That supports the conclusion.
+T: Successful people are more likely to answer surveys about their success.
+
+=== g06-wkn-14 | wkn-sample | hard | sampling
+S: Nutritionist: Among 500 people who followed the Harvest Diet for a year and responded to our follow-up survey, the average weight loss was 25 pounds. So the Harvest Diet produces substantial weight loss.
+Q: Which one of the following, if true, most seriously weakens the nutritionist's argument?
+A: The Harvest Diet emphasizes vegetables and whole grains. || no-effect || The diet's content doesn't affect the sampling problem.
+B: Some respondents lost more than 50 pounds. || opposite || That fits the conclusion.
+C*: Of the 3,000 people who started the diet, most of those who did not respond to the survey had quit the diet within a few months. || Correct. The results come mostly from people for whom the diet worked, so they overstate its effect.
+D: The survey asked respondents to weigh themselves at home. || too-weak || Self-weighing might add error, but it isn't the main problem.
+E: Weight loss diets are popular. || no-effect || Popularity is irrelevant.
+T: Dropouts disappear from the results. That makes the program look better than it is.
+
+=== g06-wkn-15 | wkn-sample | vhard | sampling
+S: Educational researcher: Alumni of the Thornbury Academy who responded to our questionnaire overwhelmingly attest that the academy's rigorous curriculum was instrumental to their subsequent professional attainments. The curriculum is therefore efficacious in fostering professional success.
+Q: Which one of the following, if true, most seriously undermines the researcher's argument?
+A: Thornbury's curriculum emphasizes classical languages. || no-effect || The content of the curriculum doesn't bear on the sampling problem.
+B: Several prominent alumni have publicly praised the academy. || opposite || That fits the researcher's conclusion.
+C*: The questionnaire was distributed solely through the academy's fundraising list, which comprises alumni whose careers have been notably lucrative. || Correct. Only the successful were asked, so their testimony can't show that the curriculum produced success.
+D: Some alumni found the curriculum excessively demanding. || too-weak || Some complaints don't undercut the reported pattern.
+E: The academy admits students by competitive examination. || too-weak || Selective admission is a concern, but this choice doesn't show the respondents were skewed.
+T: Asking only the winners whether the program made them win proves little. Words: "attest" = state as true; "instrumental" = important in bringing something about; "efficacious" = effective; "lucrative" = profitable.
+
+=== g06-wkn-16 | wkn-plan | easy | causal
+S: To reduce crowding on the morning buses, the transit agency will add two more buses to each morning route. With more buses, each one will carry fewer passengers.
+Q: Which one of the following, if true, most weakens the agency's argument?
+A: The new buses are more fuel-efficient. || out-of-scope || Fuel use doesn't affect crowding.
+B*: Many people who now drive to work say they would switch to the bus if buses were less crowded. || Correct. New riders could fill the added buses, leaving crowding the same.
+C: Bus drivers support adding more buses. || out-of-scope || Their support doesn't affect crowding.
+D: Some routes are more crowded than others. || too-weak || Uneven crowding doesn't undercut the plan.
+E: The agency has enough money to buy the buses. || opposite || That makes the plan feasible.
+T: Adding capacity can attract new demand that fills it.
+
+=== g06-wkn-17 | wkn-plan | medium | causal
+S: Principal: To improve reading scores, we will give every student a tablet loaded with e-books. With so many books at their fingertips, students will read more and their scores will rise.
+Q: Which one of the following, if true, most seriously weakens the principal's argument?
+A: The tablets will cost less than expected. || out-of-scope || Cost doesn't bear on reading.
+B: E-books can be updated easily. || out-of-scope || That doesn't affect reading habits.
+C*: In schools that gave students tablets, students mostly used them for games and videos rather than reading. || Correct. Access to books didn't lead to more reading elsewhere.
+D: Some students already own tablets. || too-weak || That doesn't show the plan will fail.
+E: Students prefer printed books to e-books. || too-weak || Preference alone doesn't show they won't read on tablets.
+T: Access isn't use. Evidence that people won't use the new tool weakens the plan.
+
+=== g06-wkn-18 | wkn-plan | hard | numbers
+S: Theater director: Our ticket sales are down. If we cut ticket prices by 30 percent, we'll sell enough additional tickets to increase our total ticket revenue.
+Q: Which one of the following, if true, most seriously weakens the director's argument?
+A: The theater's costs have risen. || out-of-scope || Costs don't affect ticket revenue.
+B*: Most of the theater's performances already sell out, and the drop in sales comes from a few unpopular shows. || Correct. Cheaper tickets can't sell more seats for shows that already sell out, so revenue would mostly fall by 30 percent.
+C: Other theaters in town charge less. || opposite || That suggests price matters to customers.
+D: Some customers buy season tickets. || too-weak || That doesn't show the plan will fail.
+E: The theater recently renovated its lobby. || out-of-scope || The lobby doesn't affect revenue.
+T: A price cut raises revenue only if there's room to sell more.

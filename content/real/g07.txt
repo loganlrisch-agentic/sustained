@@ -1,0 +1,251 @@
+# Growth batch 07: Weaken (plan, rate, measure, analogy, EXCEPT) and Evaluate.
+
+=== g07-wkn-01 | wkn-plan | medium | causal
+S: Mayor: To reduce shoplifting downtown, the city will install bright streetlights along the main shopping street. Shoplifters avoid well-lit areas, so shoplifting there will drop.
+Q: Which one of the following, if true, most seriously weakens the mayor's argument?
+A: Bright streetlights use more electricity. || out-of-scope || Energy use doesn't affect shoplifting.
+B*: Nearly all shoplifting downtown happens inside stores during business hours, when the street is already well lit by daylight. || Correct. Streetlights won't affect thefts that happen inside stores during the day.
+C: Some shop owners support the plan. || out-of-scope || Their support doesn't affect the result.
+D: Streetlights reduced car break-ins in another city. || opposite || That suggests lighting can deter crime.
+E: The new lights will be installed next year. || no-effect || Timing doesn't undercut the plan.
+T: A plan fails if it acts where the problem isn't.
+
+=== g07-wkn-02 | wkn-rate | easy | numbers
+S: More car accidents in the state involve drivers between 25 and 45 than drivers over 65. So drivers between 25 and 45 are more dangerous than older drivers.
+Q: Which one of the following, if true, most weakens the argument?
+A: Older drivers have slower reaction times. || opposite || That suggests older drivers might be riskier.
+B*: There are many times more drivers between 25 and 45 than drivers over 65, and they drive far more miles. || Correct. More accidents may simply reflect more drivers and more driving, not a higher rate.
+C: Most accidents happen during rush hour. || no-effect || Timing doesn't affect the comparison.
+D: Drivers over 65 must renew their licenses more often. || out-of-scope || Renewal rules don't matter.
+E: Some drivers under 25 are very cautious. || out-of-scope || Under-25s aren't compared.
+T: A bigger count can come from a bigger group. Compare rates, not totals.
+
+=== g07-wkn-03 | wkn-rate | medium | numbers
+S: Safety analyst: Most drownings at Lake Holt happen at the north beach. So the north beach is the most dangerous beach at the lake.
+Q: Which one of the following, if true, most seriously weakens the analyst's argument?
+A: The north beach has a lifeguard on duty. || opposite || A lifeguard would make high drownings even more alarming.
+B*: The north beach draws about ninety percent of the lake's swimmers. || Correct. Most drownings there could simply reflect most swimming there, not a higher risk per swimmer.
+C: The south beach has rocky areas. || too-weak || Rocks suggest danger, but don't compare rates.
+D: Drownings at the lake have fallen over the past decade. || no-effect || The trend doesn't affect the comparison.
+E: The north beach is the oldest beach at the lake. || out-of-scope || Its age doesn't matter.
+T: "Most cases happen at X" means little until you know how many people go there.
+
+=== g07-wkn-04 | wkn-rate | hard | numbers
+S: Hospital spokesperson: More patients die at Mercy Hospital each year than at any other hospital in the county. Mercy, therefore, provides the worst care in the county.
+Q: Which one of the following, if true, most seriously weakens the spokesperson's argument?
+A: Mercy has the county's newest equipment. || opposite || Better equipment would make high deaths more puzzling.
+B: Mercy's staff work longer shifts than staff elsewhere. || opposite || That fits worse care.
+C*: Mercy is the county's only trauma center and treats far more critically ill patients than any other hospital. || Correct. Sicker patients die more often regardless of care, so the raw count says little about quality.
+D: Some patients at other hospitals also die. || no-effect || That's trivially true.
+E: Mercy's parking is inadequate. || out-of-scope || Parking doesn't affect deaths.
+T: Raw death counts mislead when one place treats more, or sicker, patients.
+
+=== g07-wkn-05 | wkn-measure | easy | numbers
+S: Since the school started a new anti-bullying program, the number of bullying incidents reported to teachers has doubled. So bullying at the school has gotten worse.
+Q: Which one of the following, if true, most weakens the argument?
+A: Bullying is a problem at many schools. || out-of-scope || Other schools don't matter.
+B*: The program encourages students to report bullying, and many incidents that once went unreported are now reported. || Correct. More reports may reflect more reporting, not more bullying.
+C: The program costs the school very little. || out-of-scope || Cost doesn't bear on bullying.
+D: Some students say they feel safer. || too-weak || That conflicts with the conclusion but doesn't explain the numbers.
+E: Bullying incidents are more common in middle school. || out-of-scope || Grade level doesn't matter.
+T: A rise in reports can mean better reporting, not more of the problem.
+
+=== g07-wkn-06 | wkn-measure | medium | numbers
+S: Health official: The number of autism diagnoses in the region has tripled over twenty years. So autism has become far more common.
+Q: Which one of the following, if true, most seriously weakens the official's argument?
+A: The region's population has grown slightly. || too-weak || Slight growth can't explain tripling.
+B*: Over the twenty years, the criteria for diagnosing autism were broadened, and screening for it became routine. || Correct. Broader criteria and more screening can raise diagnoses without any rise in the condition.
+C: Autism affects boys more often than girls. || no-effect || The sex ratio doesn't explain the change.
+D: Some diagnosed children were later rediagnosed. || too-weak || A few changed diagnoses wouldn't explain tripling.
+E: Researchers disagree about the causes of autism. || out-of-scope || Causes don't affect the counting issue.
+T: When the definition or detection changes, the count can change without the thing changing.
+
+=== g07-wkn-07 | wkn-measure | hard | numbers
+S: Economist: The official unemployment rate fell from 8 percent to 5 percent over the past two years. So the job market has improved substantially.
+Q: Which one of the following, if true, most seriously weakens the economist's argument?
+A: Wages rose slightly over the two years. || opposite || That fits an improving job market.
+B: Some industries added more jobs than others. || no-effect || Uneven growth doesn't undercut the claim.
+C*: Over the two years, many unemployed people gave up looking for work, and the official rate counts only those actively looking. || Correct. The rate can fall because people stopped looking, not because they found jobs.
+D: The unemployment rate is reported monthly. || out-of-scope || Frequency doesn't matter.
+E: Most new jobs were full-time. || opposite || That supports improvement.
+T: Check who the statistic counts. People can drop out of the count.
+
+=== g07-wkn-08 | wkn-analogy | easy | assumption
+S: Coach: Elite marathon runners train by running over 100 miles a week. So our high school cross-country team should also run over 100 miles a week.
+Q: Which one of the following, if true, most weakens the coach's argument?
+A: Elite runners often have professional coaches. || too-weak || That's a difference, but not one that bears on mileage.
+B*: High school runners' bodies are still developing and are far more prone to injury from very high mileage. || Correct. A relevant difference means what works for elites could harm teenagers.
+C: Some high school runners want to run marathons. || out-of-scope || Their goals don't affect the analogy.
+D: Many elite marathoners first ran competitively in high school. || no-effect || Where elites started doesn't show what teenagers should do.
+E: Elite runners also lift weights. || no-effect || That doesn't bear on mileage.
+T: Weaken an analogy with the difference that matters most.
+
+=== g07-wkn-09 | wkn-analogy | medium | assumption
+S: Business owner: Our downtown store increased sales by staying open until 10 p.m. So our store in the suburban mall should stay open until 10 p.m. as well.
+Q: Which one of the following, if true, most seriously weakens the owner's argument?
+A: The downtown store is larger than the mall store. || no-effect || Size doesn't affect the effect of late hours.
+B*: The mall closes at 8 p.m., and few shoppers are in its parking lots after that. || Correct. The mall store won't get evening customers the downtown store gets.
+C: Staffing late hours costs extra. || out-of-scope || Cost bears on profit, not on whether sales increase.
+D: Some downtown customers come from the suburbs. || no-effect || That doesn't affect the mall's evening traffic.
+E: The downtown store sells the same products as the mall store. || opposite || That makes the stores more alike.
+T: A difference in circumstances breaks an analogy.
+
+=== g07-wkn-10 | wkn-analogy | hard | assumption
+S: Policy analyst: When Nordland introduced a four-day workweek for government employees, productivity rose and absenteeism fell. Our country should therefore expect the same results if we adopt a four-day week for government employees.
+Q: Which one of the following, if true, most seriously weakens the analyst's argument?
+A: Nordland's government employees earn high salaries. || too-weak || Salaries alone don't show the results won't transfer.
+B: Nordland's experiment was widely praised. || opposite || Praise doesn't weaken the argument.
+C*: Nordland kept the total weekly hours the same by lengthening each workday, while our proposal would cut total hours by a fifth. || Correct. The two plans aren't the same policy, so Nordland's results don't predict ours.
+D: Absenteeism in our government is already low. || too-weak || That limits one benefit, but not productivity.
+E: Some Nordland employees preferred a five-day week. || too-weak || Some preferences don't undo the results.
+T: Make sure the two cases are actually the same policy.
+
+=== g07-wkn-11 | wkn-analogy | vhard | assumption
+S: Ecologist: The reintroduction of beavers into the Ardoch watershed restored its wetlands within a decade, as their dams impounded water and raised the water table. The degraded Selby watershed may therefore be restored with equal dispatch by a comparable reintroduction.
+Q: Which one of the following, if true, most seriously undermines the ecologist's argument?
+A: Beavers are protected by statute in both watersheds. || no-effect || Legal protection is the same in both.
+B: The Ardoch reintroduction was generously funded. || too-weak || Funding helps, but it doesn't show the ecology differs.
+C*: The Selby watershed's streams flow over porous bedrock that drains impounded water far more rapidly than Ardoch's impermeable clay. || Correct. If dammed water drains away, beaver dams won't raise the water table there.
+D: Beavers in the Ardoch watershed have multiplied considerably. || no-effect || Population growth doesn't distinguish the two watersheds.
+E: Some residents near the Selby watershed oppose the reintroduction. || out-of-scope || Opposition doesn't affect the ecology.
+T: An analogy breaks on a difference in the mechanism itself. Words: "impounded" = held back; "dispatch" = speed; "porous" = letting water pass through.
+
+=== g07-wkn-12 | wkn-except | medium | causal
+S: Researcher: Children who attend preschool score higher on kindergarten readiness tests than children who don't. So preschool improves children's readiness for kindergarten.
+Q: Each of the following, if true, weakens the researcher's argument EXCEPT:
+A: Families who send children to preschool tend to have higher incomes and more books at home. || does-task || Income and books are rival causes.
+B: Parents who choose preschool tend to spend more time teaching their children at home. || does-task || Home teaching is a rival cause.
+C: Children who seem more ready are more likely to be enrolled in preschool. || does-task || This reverses the direction of cause.
+D*: Preschool teachers spend much of the day on activities designed to build early reading and math skills. || Correct. This explains how preschool could build readiness, so it strengthens the argument.
+E: The readiness test measures skills that are taught mainly at home. || does-task || This suggests home, not preschool, produces the scores.
+T: In Weaken EXCEPT questions, the answer is usually a strengthener or irrelevant.
+
+=== g07-wkn-13 | wkn-except | hard | causal
+S: Analyst: Since the city introduced a congestion charge for driving downtown, air quality downtown has improved markedly. So the charge, by reducing traffic, improved downtown air quality.
+Q: Each of the following, if true, weakens the analyst's argument EXCEPT:
+A: A large factory just outside downtown closed shortly before the charge began. || does-task || The closure is a rival cause.
+B: Air quality improved just as much in parts of the city the charge doesn't cover. || does-task || The improvement wasn't limited to the charge zone.
+C: Traffic downtown did not decline after the charge began. || does-task || The claimed mechanism didn't happen.
+D: New rules requiring cleaner bus engines took effect the same month. || does-task || Cleaner buses are a rival cause.
+E*: Traffic downtown fell by 30 percent after the charge began, and most of the drop was in diesel trucks. || Correct. This supports the mechanism, so it strengthens the argument.
+T: Weakeners include rival causes, failed mechanisms, and effects that showed up without the cause.
+
+=== g07-wkn-14 | wkn-except | vhard | causal
+S: Historian: The precipitous decline of the medieval town of Wareham was occasioned by the silting of its harbor, which rendered the town inaccessible to seagoing vessels.
+Q: Each of the following, if true, undermines the historian's claim EXCEPT:
+A: Wareham's population had begun to dwindle a generation before any silting is recorded. || does-task || The decline started before the alleged cause.
+B: Neighboring ports whose harbors remained navigable declined just as precipitously. || does-task || The decline happened without silting.
+C: A virulent plague ravaged Wareham shortly before its decline. || does-task || Plague is a rival cause.
+D*: Customs records show that maritime commerce at Wareham collapsed in the very decade its harbor silted. || Correct. Commerce falling exactly when the harbor silted supports the historian.
+E: Wareham's principal trade was in wool carried overland to inland markets. || does-task || If its trade didn't depend on the sea, losing the harbor wouldn't explain the decline.
+T: The EXCEPT answer here confirms the timing and mechanism. Words: "occasioned" = caused; "virulent" = severe; "dwindle" = shrink.
+
+=== g07-eval-01 | eval-causal | easy | causal
+S: Office manager: Since we put plants in every office, employees have taken fewer sick days. The plants must be improving employees' health.
+Q: Which one of the following would be most useful to know in evaluating the manager's argument?
+A: whether the plants need much watering || out-of-scope || Upkeep doesn't bear on health.
+B*: whether anything else that could affect health, such as the air filters, changed around the same time || Correct. Another change could explain fewer sick days.
+C: how much the plants cost || out-of-scope || Cost doesn't affect the cause.
+D: whether employees like the plants || out-of-scope || Liking them doesn't show they improve health.
+E: how many offices are in the building || out-of-scope || The number of offices doesn't matter.
+T: For "since we changed X," ask what else changed.
+
+=== g07-eval-02 | eval-causal | medium | causal
+S: Researcher: Cities with more parks have lower rates of depression. So adding parks to a city would lower its depression rate.
+Q: The answer to which one of the following questions would be most useful in evaluating the researcher's argument?
+A: How large is the average park in these cities? || no-effect || Size doesn't settle the causal question.
+B: Do people in cities with more parks report enjoying them? || too-weak || Enjoyment doesn't show parks lower depression.
+C*: Do cities with more parks also differ in other ways, such as income or employment, that affect depression rates? || Correct. If so, those differences might explain the lower rates instead.
+D: How many parks does the average city have? || no-effect || The average doesn't matter.
+E: Are parks expensive to maintain? || out-of-scope || Cost doesn't bear on the cause.
+T: For correlations, ask whether the groups differ in other ways.
+
+=== g07-eval-03 | eval-sample | easy | sampling
+S: Restaurant owner: We left comment cards on every table last month, and 90 percent of the cards returned praised our food. So nearly all of our customers love our food.
+Q: Which one of the following would be most useful to know in evaluating the owner's argument?
+A: how many tables the restaurant has || no-effect || Table count doesn't matter.
+B*: what proportion of customers filled out comment cards || Correct. If only a few happy customers bothered to fill them out, the cards don't represent all customers.
+C: whether the restaurant serves dessert || out-of-scope || The menu doesn't matter.
+D: how long the restaurant has been open || out-of-scope || Its history doesn't matter.
+E: whether the cards were printed in color || out-of-scope || Printing is irrelevant.
+T: Ask how many people answered, and whether they differ from those who didn't.
+
+=== g07-eval-04 | eval-sample | medium | sampling
+S: Pollster: In a survey conducted on a popular fitness website, 70 percent of respondents said they would support a city tax to fund new bike paths. So most city residents would support the tax.
+Q: Which one of the following would be most useful to know in evaluating the pollster's argument?
+A: whether the fitness website has many advertisers || out-of-scope || Advertising doesn't bear on representativeness.
+B*: whether the website's visitors are representative of the city's residents in their views on bike paths || Correct. Fitness enthusiasts may favor bike paths more than most residents.
+C: how much the tax would cost each resident || out-of-scope || The size of the tax doesn't test the survey.
+D: whether bike paths reduce traffic || out-of-scope || Benefits don't affect what residents would support.
+E: how long the survey was available online || no-effect || Duration doesn't matter if the audience is skewed.
+T: Online surveys reach a particular crowd. Ask whether it's the crowd the conclusion is about.
+
+=== g07-eval-05 | eval-sample | hard | sampling
+S: Researcher: Among 300 retirees surveyed at a senior center, those who volunteered regularly reported higher life satisfaction than those who did not. So volunteering increases retirees' life satisfaction.
+Q: The answer to which one of the following questions would be most useful in evaluating the researcher's argument?
+A: How many senior centers are in the city? || no-effect || The number of centers doesn't matter.
+B: Do retirees enjoy the activities offered at the senior center? || out-of-scope || That doesn't bear on volunteering's effect.
+C*: Were the retirees who volunteer already more satisfied with life before they began volunteering? || Correct. If so, satisfaction may lead to volunteering rather than result from it.
+D: What kinds of volunteer work did the retirees do? || too-weak || The type of work doesn't settle the direction of cause.
+E: Are senior centers well funded? || out-of-scope || Funding is irrelevant.
+T: Ask whether the "effect" was there before the "cause."
+
+=== g07-eval-06 | eval-plan | easy | causal
+S: Librarian: To get more teenagers to visit the library, we'll add a gaming room with video games. Teenagers love video games, so they'll come to the library more often.
+Q: Which one of the following would be most useful to know in evaluating the librarian's plan?
+A: how much the gaming equipment costs || out-of-scope || Cost doesn't show whether teens will come.
+B: whether adults also play video games || out-of-scope || Adults aren't the target.
+C*: whether teenagers in the area already have easy access to video games at home || Correct. If they can play at home, a library gaming room may not draw them.
+D: how many books the library owns || out-of-scope || The book collection doesn't matter here.
+E: whether video games improve reading skills || out-of-scope || The plan's goal is visits, not reading.
+T: An incentive works only if people don't already have it.
+
+=== g07-eval-07 | eval-plan | medium | numbers
+S: Factory manager: Our machines break down often, causing costly delays. If we replace our old machines with new ones, we will save money overall, since new machines break down far less often.
+Q: The answer to which one of the following questions would be most helpful in evaluating the manager's argument?
+A: Do workers prefer the new machines? || out-of-scope || Preferences don't affect savings.
+B*: Will the savings from fewer breakdowns exceed the cost of buying and installing the new machines? || Correct. The plan saves money only if the reduced delays outweigh the price of the machines.
+C: Are the new machines made in this country? || out-of-scope || Origin doesn't matter.
+D: How old are the current machines? || too-weak || Age alone doesn't settle the cost comparison.
+E: Do other factories use the new machines? || out-of-scope || Others' choices don't settle this.
+T: "We'll save money" needs costs and savings compared directly.
+
+=== g07-eval-08 | eval-plan | hard | causal
+S: City planner: To reduce traffic on Elm Street, we will build a bypass road around the downtown area. Drivers who now use Elm Street to get through downtown will take the bypass instead.
+Q: Which one of the following would be most useful to know in evaluating the planner's argument?
+A: how many lanes the bypass will have || too-weak || Lane count matters less than who uses it.
+B: whether Elm Street has many shops || out-of-scope || Shops don't affect the plan's logic.
+C*: what proportion of Elm Street's traffic is passing through downtown rather than going to destinations there || Correct. A bypass helps only with through traffic. If most drivers are headed downtown, Elm Street stays busy.
+D: whether the bypass will be finished on schedule || out-of-scope || Timing doesn't test whether the plan works.
+E: how much the bypass will cost || out-of-scope || Cost doesn't bear on effectiveness.
+T: A plan aimed at one kind of traffic works only if that kind is most of the problem.
+
+=== g07-eval-09 | eval-numbers | easy | numbers
+S: Last year, 30 percent of the students at Lakeside High played a school sport, up from 25 percent the year before. So more Lakeside students played school sports last year.
+Q: Which one of the following would be most useful to know in evaluating the argument?
+A: which sports are most popular || out-of-scope || Popularity doesn't affect the count.
+B*: whether Lakeside's enrollment fell sharply last year || Correct. A bigger share of a much smaller school could mean fewer athletes.
+C: whether the school added new sports || out-of-scope || New sports don't settle the numbers.
+D: how many coaches the school has || out-of-scope || Coaches don't affect the count.
+E: whether students enjoy playing sports || out-of-scope || Enjoyment isn't the question.
+T: Shares need totals before you can compare counts.
+
+=== g07-eval-10 | eval-numbers | medium | numbers
+S: Car company: Our new model has 20 percent fewer reported defects per thousand cars sold than our old model did. So the new model is more reliable.
+Q: The answer to which one of the following questions would be most helpful in evaluating the company's argument?
+A: How many new models have been sold? || too-weak || The rate already adjusts for sales volume.
+B*: Have the new cars been on the road for as long as the old ones had been when their defects were counted? || Correct. Newer cars have had less time to develop defects, so their rate may rise later.
+C: Is the new model more expensive? || out-of-scope || Price doesn't affect reliability.
+D: Do customers prefer the new model's design? || out-of-scope || Design preferences don't matter.
+E: Are the defects reported by owners or dealers? || too-weak || Who reports matters less than how long the cars have been driven.
+T: Compare like with like, including how long each group has had to show problems.
+
+=== g07-eval-11 | eval-numbers | vhard | numbers
+S: Actuary: The mortality rate among policyholders who purchased our premium health plan is markedly lower than among those who purchased our basic plan. The premium plan, which affords access to superior physicians, evidently prolongs its holders' lives.
+Q: Which one of the following would it be most useful to ascertain in evaluating the actuary's inference?
+A: whether the premium plan's physicians are board-certified || too-weak || Their credentials don't separate the effect of the plan from the type of buyer.
+B*: whether purchasers of the premium plan were, at the time of purchase, younger or healthier than purchasers of the basic plan || Correct. If healthier people buy the premium plan, their lower mortality may owe nothing to the plan.
+C: what proportion of policyholders purchased the premium plan || no-effect || The rates already adjust for group size.
+D: whether the premium plan is more profitable for the insurer || out-of-scope || Profitability doesn't bear on mortality.
+E: whether policyholders renew their plans annually || out-of-scope || Renewal habits don't settle the causal question.
+T: When buyers choose the product, ask whether the buyers differed to begin with. Words: "actuary" = insurance statistician; "ascertain" = find out.

@@ -1,0 +1,251 @@
+# Growth batch 02: Necessary Assumption and Sufficient Assumption.
+
+=== g02-na-01 | na-bridge | easy | assumption
+S: The county fair's pie contest is judged on taste alone. Hal's apple pie won first prize last year, so it must be the best-tasting pie he has ever baked.
+Q: The argument relies on which one of the following assumptions?
+A: Hal entered the pie contest every year. || not-assumed || His other entries don't matter.
+B: Apple pie is the most popular kind of pie at the fair. || out-of-scope || Popularity isn't the issue.
+C*: Winning the contest shows that a pie tastes better than any other pie its baker has made. || Correct. Winning only shows the pie beat the other entries. The conclusion compares it with all of Hal's pies.
+D: The judges were experienced bakers. || not-assumed || Their experience isn't required.
+E: Hal's pie won by a wide margin. || not-assumed || A narrow win would make no difference.
+T: Beating the other entries is a different comparison from beating your own past work.
+
+=== g02-na-02 | na-defend | easy | causal
+S: After the town of Elm Ridge lowered its speed limit on Main Street from 35 to 25 miles per hour, the number of accidents on Main Street fell by a third. So the lower speed limit made Main Street safer.
+Q: Which one of the following is an assumption on which the argument depends?
+A: Most drivers on Main Street obey the speed limit. || too-strong || Some drivers slowing down could be enough.
+B*: The number of cars using Main Street did not drop sharply at about the time the speed limit was lowered. || Correct. If far fewer cars used the street, accidents could fall without the street becoming any safer.
+C: Accidents at 25 miles per hour are never serious. || too-strong || The argument doesn't need this.
+D: Other towns have also lowered their speed limits. || out-of-scope || Other towns don't matter.
+E: Main Street has more accidents than any other street in town. || not-assumed || Its rank doesn't matter.
+T: Fewer accidents can mean less traffic. A safety claim assumes traffic didn't drop.
+
+=== g02-na-03 | na-bridge | medium | assumption
+S: Biologist: Animals that cannot regulate their own body temperature are inactive in cold weather. Alligators cannot regulate their own body temperature. So alligators will be inactive during the cold snap expected next week in the Everglades.
+Q: The biologist's argument depends on which one of the following assumptions?
+A: Alligators prefer warm weather. || not-assumed || Preference doesn't matter.
+B: No animal that can regulate its body temperature is inactive in cold weather. || reversal || The argument concerns animals that can't.
+C*: The cold snap will bring weather cold enough to count as cold weather for alligators. || Correct. A mild dip might not be "cold weather" in the sense that makes them inactive.
+D: All animals in the Everglades will be inactive next week. || too-strong || Only alligators are at issue.
+E: Alligators have lived in the Everglades for thousands of years. || out-of-scope || Their history doesn't matter.
+T: Check that the case really meets the principle's condition, here that a "cold snap" is actually cold weather.
+
+=== g02-na-04 | na-defend | medium | causal
+S: Over the past ten years, sales of home exercise equipment have tripled while gym memberships in the country have fallen by 20 percent. Evidently, many people who once belonged to gyms now exercise at home instead.
+Q: The argument assumes that
+A: home exercise equipment is cheaper than a gym membership || not-assumed || Cost might explain it, but the argument doesn't need it.
+B: everyone who bought home equipment used to belong to a gym || too-strong || Many buyers being former members is enough.
+C*: the drop in gym memberships is not explained mainly by former members giving up exercise altogether || Correct. If people who left gyms simply stopped exercising, the shift to home exercise didn't happen.
+D: gyms will continue to lose members || out-of-scope || The future isn't at issue.
+E: most home exercise equipment is used every day || too-strong || Regular use by former members is enough.
+T: Two trends can move together without one feeding the other. The assumption links them.
+
+=== g02-na-05 | na-bridge | medium | conditional
+S: The library's rare book room may be used only by registered researchers, and registration requires a letter from a sponsoring institution. Since Owen has no letter from a sponsoring institution, he cannot use the rare book room this week.
+Q: Which one of the following is an assumption required by the argument?
+A: Owen is not a graduate student. || not-assumed || Being a student doesn't matter without a letter.
+B*: Owen is not already a registered researcher. || Correct. If he registered earlier, he wouldn't need a letter now.
+C: The rare book room is open every day this week. || out-of-scope || Its hours don't bear on Owen's eligibility.
+D: Every registered researcher uses the rare book room. || reversal || That isn't needed.
+E: Sponsoring institutions rarely write letters. || out-of-scope || How often letters are written doesn't matter.
+T: "He lacks what registration requires" assumes he isn't registered already.
+
+=== g02-na-06 | na-defend | medium | sampling
+S: A study of 1,000 adults who regularly drink green tea found that they had lower average blood pressure than adults who rarely drink it. The study's authors concluded that drinking green tea lowers blood pressure.
+Q: The authors' conclusion depends on which one of the following assumptions?
+A: Green tea is the only drink that lowers blood pressure. || too-strong || Other drinks could too.
+B: Every participant who drinks green tea has low blood pressure. || too-strong || The finding concerns averages.
+C*: The green-tea drinkers did not, as a group, have other habits, such as exercising more, that fully account for their lower blood pressure. || Correct. If other habits explain the difference, the tea may do nothing.
+D: The study lasted for more than a year. || not-assumed || Its length doesn't matter to this inference.
+E: Most adults would drink green tea if told it lowers blood pressure. || out-of-scope || Future behavior is irrelevant.
+T: Correlation arguments assume no other factor fully explains the difference.
+
+=== g02-na-07 | na-bridge | medium | assumption
+S: Editor: Readers who send letters to the editor are among our most engaged readers. Since most letters we received this month criticized the new crossword format, most of our engaged readers dislike the new format.
+Q: The editor's reasoning requires assuming which one of the following?
+A: The crossword is the most popular feature in the paper. || not-assumed || Its popularity doesn't matter.
+B*: The readers who wrote in about the crossword are representative of the paper's engaged readers on that subject. || Correct. People who dislike a change are more likely to write in. If letter writers aren't representative, their complaints don't show what most engaged readers think.
+C: Every engaged reader sends letters to the editor. || too-strong || Being representative is enough.
+D: The new crossword format is harder than the old one. || not-assumed || The reason for disliking it doesn't matter.
+E: The paper will change the crossword back. || out-of-scope || What happens next isn't at issue.
+T: Letter writers choose themselves. The assumption says they speak for the larger group.
+
+=== g02-na-08 | na-defend | hard | causal
+S: Botanist: Tomato plants grown with the new organic fertilizer produced 30 percent more fruit than plants grown without any fertilizer. Since the organic fertilizer contains no synthetic chemicals, farmers can raise their yields substantially without synthetic chemicals by switching to it.
+Q: The botanist's argument depends on assuming which one of the following?
+A: Organic fertilizer is cheaper than synthetic fertilizer. || out-of-scope || Cost isn't part of the claim.
+B: Synthetic fertilizers harm the soil. || out-of-scope || Their harms don't matter here.
+C*: The farmers who would switch are not already using a fertilizer that produces yields as high as the organic one. || Correct. The test compared the organic fertilizer with no fertilizer at all. Farmers already using a good fertilizer might gain nothing.
+D: Every tomato farmer would switch to the organic fertilizer. || too-strong || The claim is that farmers can raise yields, not that all will.
+E: The organic fertilizer works equally well on every crop. || too-strong || The argument is about tomatoes.
+T: Watch what the comparison group was. "Better than nothing" isn't "better than what they use now."
+
+=== g02-na-09 | na-bridge | hard | conditional
+S: Every applicant who scores above 170 on the entrance exam is offered a scholarship, and every applicant who is offered a scholarship is invited to the spring visit day. So every applicant who scores above 170 will attend the spring visit day.
+Q: The conclusion of the argument relies on which one of the following assumptions?
+A: Every applicant invited to the spring visit day will attend it. || too-strong || Only the high scorers need to attend.
+B: Every applicant who attends the visit day was offered a scholarship. || reversal || That runs the chain backward.
+C: Most applicants score below 170. || out-of-scope || How many score high doesn't matter.
+D*: No applicant who scores above 170 will decline the invitation to the spring visit day. || Correct. The premises get every high scorer an invitation. The conclusion fails if even one of them doesn't go.
+E: Applicants who score above 170 are more likely than others to enroll. || out-of-scope || Enrollment isn't at issue.
+T: Invited isn't attending. The needed assumption covers exactly the group in the conclusion.
+
+=== g02-na-10 | na-defend | hard | numbers
+S: Hospital administrator: Our hospital's rate of readmissions within 30 days of discharge fell from 18 percent to 12 percent after we began calling every patient two days after discharge. The calls, therefore, have reduced readmissions.
+Q: Which one of the following is an assumption on which the administrator's argument depends?
+A: Every patient who was called answered the phone. || too-strong || Reaching many patients would be enough.
+B: The calls were made by nurses rather than administrative staff. || not-assumed || Who made the calls doesn't matter.
+C*: Over the same period, the hospital did not begin sending more of its sickest patients to other facilities after discharge. || Correct. If the highest-risk patients went elsewhere, readmissions to this hospital could fall without the calls helping.
+D: Other hospitals have readmission rates above 18 percent. || out-of-scope || Other hospitals don't matter.
+E: The calls cost less than the readmissions they prevented. || out-of-scope || Cost isn't part of the claim.
+T: A falling rate can reflect who's being counted. The assumption rules out a change in the patients.
+
+=== g02-na-11 | na-bridge | easy | assumption
+S: The new phone has the largest battery of any phone on the market. So it will last longer on a single charge than any other phone.
+Q: The argument depends on which one of the following assumptions?
+A: The new phone is the most expensive on the market. || out-of-scope || Price doesn't matter.
+B*: The new phone does not use power so much faster than other phones that its larger battery is used up first. || Correct. A big battery in a power-hungry phone could still run out sooner.
+C: Most people charge their phones every night. || out-of-scope || Charging habits don't matter.
+D: Every phone with a large battery is heavy. || out-of-scope || Weight isn't at issue.
+E: Battery size is the only feature buyers care about. || out-of-scope || Buyers' priorities don't matter.
+T: Bigger supply doesn't mean longer lasting if use is faster.
+
+=== g02-na-12 | na-defend | medium | causal
+S: Since the Mayfield School District introduced a later start time for its high schools, average attendance at first-period classes has risen by 9 percent. The later start time, then, has improved first-period attendance.
+Q: The argument assumes which one of the following?
+A: Students prefer later start times. || not-assumed || Preference isn't required.
+B: Attendance in all periods has risen by 9 percent. || not-assumed || Only first period is at issue.
+C*: The district did not, at the same time, begin a new policy that penalizes students for missing first period. || Correct. A new penalty could explain the rise instead of the later start.
+D: Later start times improve students' grades. || out-of-scope || Grades aren't part of the conclusion.
+E: Most students in the district live far from school. || out-of-scope || Distance doesn't matter.
+T: When a change follows a new policy, assume no other policy changed at the same time.
+
+=== g02-na-13 | na-defend | medium | quantifiers
+S: Some of the city's bridges were built before 1950, and every bridge built before 1950 needs seismic reinforcement. So the city will have to spend money on seismic reinforcement.
+Q: The argument relies on which one of the following assumptions?
+A: Every bridge in the city needs seismic reinforcement. || too-strong || Only the older bridges need it.
+B: Most of the city's bridges were built before 1950. || too-strong || "Some" is enough.
+C*: The cost of reinforcing the city's pre-1950 bridges will not be paid entirely by someone other than the city. || Correct. If the state or federal government paid the whole bill, the city wouldn't spend anything.
+D: Bridges built after 1950 never need reinforcement. || not-assumed || Newer bridges don't matter.
+E: Seismic reinforcement is the city's largest expense. || out-of-scope || Its size isn't at issue.
+T: "Needs work" doesn't mean "we pay." The assumption closes that gap.
+
+=== g02-na-14 | na-defend | hard | causal
+S: Economist: When the country of Velland raised its minimum wage by 15 percent, employment in its restaurant industry did not fall. So a similar increase in the neighboring country of Ostria would not reduce restaurant employment there.
+Q: The economist's argument depends on which one of the following assumptions?
+A: Ostria's minimum wage is currently lower than Velland's was before its increase. || not-assumed || The starting levels needn't match exactly.
+B: Restaurant owners in Ostria support raising the minimum wage. || out-of-scope || Their views don't affect the outcome.
+C*: Ostria's restaurant industry does not differ from Velland's in some way that would make it much more sensitive to labor costs. || Correct. If Ostrian restaurants run on much thinner margins, the same increase could cut jobs there.
+D: Employment in Velland's other industries also held steady. || not-assumed || Other industries aren't at issue.
+E: A 15 percent increase is the largest increase either country has considered. || out-of-scope || That doesn't matter.
+T: Analogies assume no relevant difference between the two cases.
+
+=== g02-na-15 | na-bridge | hard | assumption
+S: Philosopher: An action is courageous only if the person performing it recognizes the danger involved. The firefighters who entered the burning warehouse knew the roof might collapse. So their action was courageous.
+Q: Which one of the following is an assumption on which the philosopher's argument depends?
+A: Firefighters are more courageous than most people. || out-of-scope || A general comparison isn't needed.
+B: The roof of the warehouse did in fact collapse. || not-assumed || Whether it collapsed doesn't matter.
+C*: Recognizing the danger, together with the other features of the firefighters' action, is enough to make that action courageous. || Correct. The principle gives only a requirement. The conclusion needs something sufficient, and this supplies it for this case.
+D: Every action that involves recognizing danger is courageous. || too-strong || The argument needs this only for the firefighters' action.
+E: Nobody who acts without recognizing the danger is courageous. || premise || That just restates the principle.
+T: When a principle states only a requirement, an argument that concludes "so it is X" needs a hidden sufficient condition.
+
+=== g02-na-16 | na-defend | easy | causal
+S: Jen started drinking more water three weeks ago, and since then she has had far fewer headaches. She concludes that drinking more water has reduced her headaches.
+Q: Jen's conclusion depends on which one of the following assumptions?
+A: Jen used to drink no water at all. || too-strong || She only had to drink more.
+B*: Jen did not also make some other change three weeks ago, such as sleeping more, that accounts for the drop in her headaches. || Correct. Another change could be the real cause.
+C: Drinking water cures every kind of headache. || too-strong || Far more than needed.
+D: Jen's friends also drink a lot of water. || out-of-scope || Others' habits don't matter.
+E: Jen will never have another headache. || out-of-scope || The future isn't at issue.
+T: Personal "it worked for me" claims assume nothing else changed.
+
+=== g02-na-17 | na-bridge | medium | assumption
+S: Columnist: A politician who changes positions in response to new evidence should be admired, not criticized. Senator Tran recently reversed her position on the bridge project. So Senator Tran should be admired for the reversal.
+Q: The columnist's argument requires assuming which one of the following?
+A: Senator Tran has reversed her positions often. || not-assumed || How often doesn't matter.
+B*: Senator Tran's reversal was a response to new evidence. || Correct. The principle covers only changes made because of new evidence. A reversal for other reasons isn't covered.
+C: The bridge project is a good idea. || not-assumed || The merits of the project don't matter.
+D: Most politicians never change their positions. || out-of-scope || Others' behavior doesn't matter.
+E: Voters admire politicians who change positions. || out-of-scope || What voters think isn't the issue.
+T: Applying a principle assumes the case fits its condition.
+
+=== g02-na-18 | na-defend | medium | numbers
+S: Car dealer: Our new hybrid model gets 50 miles per gallon, compared with 30 for our standard model. Because gas savings will make up the hybrid's higher price within three years, buyers who keep a car longer than that will save money with the hybrid.
+Q: The dealer's argument assumes which one of the following?
+A: Gas prices will rise over the next three years. || too-strong || Prices could stay the same and the savings still add up.
+B*: Owning the hybrid will not involve other added costs, such as more expensive repairs, large enough to cancel the gas savings. || Correct. Extra costs elsewhere could wipe out the savings.
+C: Most buyers keep their cars longer than three years. || not-assumed || The conclusion is about buyers who do.
+D: The hybrid is more popular than the standard model. || out-of-scope || Popularity doesn't matter.
+E: Hybrid cars are better for the environment. || out-of-scope || Environmental impact isn't the issue.
+T: Payback claims assume no other costs offset the savings.
+
+=== g02-na-19 | na-defend | hard | causal
+S: Analyst: The number of violent crimes reported in Corrigan fell 10 percent last year, while the number reported nationally rose 4 percent. Corrigan's new policing strategy, introduced at the start of last year, must therefore be responsible for the decline.
+Q: Which one of the following is an assumption required by the analyst's argument?
+A: Corrigan's population did not grow last year. || opposite || Growth would make the decline more impressive, so the argument doesn't need this.
+B: The new strategy has been adopted by several other cities. || out-of-scope || Other cities don't matter.
+C: Violent crime in Corrigan had been rising before last year. || not-assumed || The earlier trend isn't needed.
+D*: The decline does not merely reflect residents' becoming less willing to report violent crimes. || Correct. If fewer crimes were reported but just as many happened, the strategy reduced nothing.
+E: The strategy will keep reducing crime in coming years. || out-of-scope || The conclusion is about last year.
+T: "Reported" crime can fall without crime falling. The assumption rules that out.
+
+=== g02-na-20 | na-defend | vhard | causal
+S: Sociolinguist: In communities where the regional dialect has been supplanted by the standard variety, older residents invariably attribute the dialect's decline to the advent of national broadcasting. Yet broadcasting penetrated these communities fully two decades after the dialect's decline had become conspicuous. It follows that broadcasting cannot have been the proximate cause of the decline.
+Q: The sociolinguist's reasoning presupposes which one of the following?
+A: The older residents' recollections are generally unreliable. || not-assumed || The argument rests on the dates, not on doubting the residents.
+B*: A cause cannot be proximate to an effect that had already become conspicuous before the cause was present. || Correct. The argument moves from "the decline came first" to "broadcasting wasn't the proximate cause." That works only if causes can't come after the effect they produce.
+C: The standard variety was disseminated chiefly through schooling. || not-assumed || The argument doesn't need to name the true cause.
+D: Broadcasting has had no influence whatever on regional speech. || too-strong || The conclusion concerns only the proximate cause of this decline.
+E: Dialects decline at a uniform rate once their decline begins. || not-assumed || The rate of decline isn't at issue.
+T: Timing arguments assume causes come before effects. Words: "supplanted" = replaced; "proximate" = most immediate; "conspicuous" = clearly visible.
+
+=== g02-na-21 | na-bridge | vhard | assumption
+S: Aesthetician: A forgery, however indistinguishable from its exemplar, cannot possess the exemplar's artistic value, for artistic value inheres in the achievement a work embodies, and the forger achieves only replication.
+Q: The aesthetician's argument depends on the assumption that
+A: experts can always distinguish a forgery from its exemplar || opposite || The argument grants that a forgery may be indistinguishable.
+B: forgers seldom possess genuine artistic talent || not-assumed || Talent isn't the issue. Achievement is.
+C*: the achievement embodied in replicating a work is not the same achievement as that embodied in creating it || Correct. If replicating counted as the same achievement, the forgery would embody it too and could share the work's value.
+D: the market value of a forgery is always lower than that of its exemplar || out-of-scope || Market value isn't artistic value.
+E: every original work of art embodies some achievement || too-strong || The argument concerns only works with artistic value worth copying.
+T: Look for the step where two things are assumed to differ. Words: "exemplar" = the original; "inheres in" = belongs to by nature.
+
+=== g02-sa-01 | sa-cond | easy | conditional
+S: If the museum receives the grant, it will open a new wing. If it opens a new wing, it will hire more guides. So the museum will hire more guides.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: The museum hired more guides last year. || out-of-scope || The past doesn't settle this.
+B*: The museum will receive the grant. || Correct. Grant, then new wing, then more guides.
+C: The new wing will be popular with visitors. || out-of-scope || Popularity doesn't trigger the chain.
+D: If the museum hires more guides, it will open a new wing. || reversal || That runs the chain backward.
+E: Most museums with new wings hire more guides. || too-weak || "Most museums" doesn't guarantee this one.
+T: For a conditional chain, the sufficient assumption is the first link's trigger.
+
+=== g02-sa-02 | sa-bridge | medium | assumption
+S: Chef: Every dish on our new menu uses at least one ingredient from a local farm. Therefore, every dish on our new menu supports the local economy.
+Q: Which one of the following, if assumed, enables the chef's conclusion to be properly drawn?
+A: Most of the restaurant's customers live nearby. || out-of-scope || Customers' homes don't link ingredients to the economy.
+B: Local farms produce the freshest ingredients. || out-of-scope || Freshness isn't the issue.
+C*: Any dish that uses an ingredient from a local farm supports the local economy. || Correct. Every dish uses such an ingredient, so every dish supports the economy.
+D: Some dishes that support the local economy use no local ingredients. || out-of-scope || This doesn't help show the conclusion.
+E: The restaurant buys more from local farms than any other restaurant does. || too-weak || Comparing restaurants doesn't establish the claim about each dish.
+T: Link the premise's feature directly to the conclusion's feature.
+
+=== g02-sa-03 | sa-cond | hard | quantifiers
+S: Most of the players on the Westfield soccer team are juniors. So at least one junior on the team will play in Saturday's game.
+Q: Which one of the following, if assumed, allows the conclusion to be properly drawn?
+A: Most juniors at Westfield play soccer. || too-weak || This is about juniors in general, not the team.
+B: At least one player on the team will play in Saturday's game. || too-weak || That player might be a non-junior.
+C*: More than half of the players on the team will play in Saturday's game. || Correct. Two groups that each make up more than half of the team must overlap, so some junior plays.
+D: Juniors are the team's best players. || too-weak || Being the best doesn't guarantee playing.
+E: No senior on the team will play on Saturday. || too-weak || The players could all be sophomores.
+T: Two majorities of one group always share a member.
+
+=== g02-sa-04 | sa-bridge | vhard | assumption
+S: Philosopher of science: Any hypothesis that forbids no conceivable observation is devoid of empirical content. The hypothesis that the cosmos was created, complete with apparent traces of a lengthy past, five minutes ago forbids no conceivable observation. Hence that hypothesis lacks scientific standing.
+Q: The philosopher's conclusion follows logically if which one of the following is assumed?
+A: Most scientists reject the five-minute hypothesis. || too-weak || Majority opinion doesn't settle scientific standing.
+B: The five-minute hypothesis is false. || out-of-scope || Being false and lacking standing are different things.
+C*: No hypothesis devoid of empirical content possesses scientific standing. || Correct. The hypothesis forbids no observation, so it lacks empirical content, so it lacks standing.
+D: Any hypothesis that forbids some conceivable observation has scientific standing. || reversal || This is about hypotheses that forbid something, which this one doesn't.
+E: Hypotheses about the distant past are inherently untestable. || too-weak || Even granting this, it doesn't connect empirical content to scientific standing.
+T: Link the premise's term (empirical content) to the conclusion's term (scientific standing). Words: "devoid of" = without; "standing" = status as legitimate.

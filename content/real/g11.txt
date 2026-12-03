@@ -1,0 +1,231 @@
+# Growth batch 11: Most Strongly Supported (regular and fill-in-the-blank).
+
+=== g11-mss-01 | mss | easy | causal
+S: The Willow Creek trail was closed for repairs all of last month. During that month, the number of hikers using the nearby Ridge trail nearly doubled.
+Q: The statements above most strongly support which one of the following?
+A: The Ridge trail is more scenic than the Willow Creek trail. || unsupported || Scenery isn't mentioned.
+B*: Some hikers who would have used the Willow Creek trail used the Ridge trail instead. || Correct. The timing strongly suggests hikers shifted to the open trail.
+C: The Ridge trail will stay busy after Willow Creek reopens. || unsupported || The future isn't covered.
+D: The repairs to Willow Creek took longer than planned. || unsupported || Nothing about the schedule is given.
+E: All the Willow Creek hikers moved to the Ridge trail. || too-strong || "Some" is supported. "All" isn't.
+T: Modest, cautious answers usually win in Most Strongly Supported questions.
+
+=== g11-mss-02 | mss | easy | numbers
+S: Every pie at the Harvest Fair bake sale sold out by noon, while cakes were still available at closing time. The sale offered equal numbers of pies and cakes.
+Q: Which one of the following is most strongly supported by the information above?
+A: Pies are always more popular than cakes. || too-strong || One sale can't show "always."
+B*: More pies than cakes were sold at the bake sale. || Correct. Equal numbers were offered, and the pies sold out while cakes didn't.
+C: The cakes were priced too high. || unsupported || Prices aren't mentioned.
+D: The sale should offer only pies next year. || unsupported || No recommendation follows.
+E: Most shoppers arrived before noon. || unsupported || Timing of shoppers isn't given.
+T: Same supply, different sellout times: the safe inference is about quantity sold.
+
+=== g11-mss-03 | mss | easy | causal
+S: In the town of Bayside, houses near the new train station have risen in value faster than houses elsewhere in town since the station opened.
+Q: The information above most strongly supports which one of the following?
+A: Every house near the station has risen in value. || too-strong || The claim is about a general pattern.
+B*: Being near the train station has probably made houses more attractive to buyers. || Correct. Faster price growth near the station points to its appeal.
+C: Bayside's population has doubled. || unsupported || Population isn't mentioned.
+D: The train station was built to raise house prices. || unsupported || Its purpose isn't given.
+E: Houses far from the station have lost value. || unsupported || They rose more slowly, not necessarily fell.
+T: "Probably" answers fit patterns without overclaiming.
+
+=== g11-mss-04 | mss | medium | causal
+S: Biologist: Coral reefs near river mouths, where the water carries soil washed from farmland, have fewer living corals than reefs far from rivers. In laboratory tests, corals covered by fine soil particles grew more slowly and often died.
+Q: The biologist's statements most strongly support which one of the following?
+A: All coral reefs near rivers will die. || too-strong || The evidence shows harm, not certain death.
+B*: Soil washed from farmland probably contributes to the poorer condition of reefs near river mouths. || Correct. The field pattern and the lab results point the same way.
+C: Farmers should stop using fertilizer. || unsupported || Fertilizer isn't mentioned.
+D: Reefs far from rivers are completely healthy. || too-strong || They're only healthier by comparison.
+E: Coral grows faster in muddy water. || opposite || The lab tests show the reverse.
+T: When field and lab evidence agree, "probably contributes" is well supported.
+
+=== g11-mss-05 | mss | medium | numbers
+S: Last year, the town of Elmore built 50 new homes, and its population grew by 400 people. The average household in Elmore has 2.5 people.
+Q: Which one of the following is most strongly supported by the information above?
+A: Every new home is occupied by a family of four. || unsupported || Occupancy isn't given.
+B*: Some of Elmore's population growth was housed in homes that already existed. || Correct. Fifty new homes at a typical 2.5 people would house about 125 people, far fewer than 400.
+C: Elmore will build more homes next year. || unsupported || Plans aren't mentioned.
+D: Elmore's average household size has fallen. || unsupported || No change in household size is indicated.
+E: Most of the 400 newcomers were children. || unsupported || Ages aren't given.
+T: Do the quick arithmetic. 50 × 2.5 is far short of 400.
+
+=== g11-mss-06 | mss | medium | causal
+S: Over the past five years, the number of bookstores in Carver City has fallen by half, while the number of people in the city who report reading at least one book a month has stayed about the same.
+Q: The statements above most strongly support which one of the following?
+A: Carver City residents read less than they used to. || opposite || The share reading monthly stayed the same.
+B*: Many Carver City readers are probably getting their books from sources other than local bookstores. || Correct. Reading held steady while bookstores vanished, so readers are getting books elsewhere.
+C: Bookstores closed because they were poorly managed. || unsupported || Causes of closure aren't given.
+D: The city's library is the most popular source of books. || too-strong || Nothing identifies which source.
+E: Reading will decline as more bookstores close. || unsupported || The data suggest otherwise.
+T: When behavior holds steady but one source vanishes, people found another source.
+
+=== g11-mss-07 | mss | medium | causal
+S: Researchers found that bees exposed to a common garden pesticide took twice as long to find their way back to their hives as unexposed bees. Bees that fail to return to the hive die within a day.
+Q: Which one of the following is most strongly supported by the information above?
+A: The pesticide kills bees on contact. || unsupported || The finding concerns navigation, not direct poisoning.
+B*: Exposure to the pesticide may increase the number of bees that die before returning to their hives. || Correct. Slower navigation raises the chance of not making it back, and bees that don't return die.
+C: Gardeners should stop using all pesticides. || too-strong || This goes far beyond one pesticide.
+D: Most bee deaths are caused by pesticides. || too-strong || The data don't compare causes.
+E: Bees can't survive in gardens. || too-strong || That's far beyond the evidence.
+T: Connect the two facts modestly: slower return plus the cost of not returning.
+
+=== g11-mss-08 | mss | medium | causal
+S: In the decade after Lindale began requiring new buildings to have green roofs, the average summer temperature downtown fell slightly, while summer temperatures in surrounding rural areas rose slightly.
+Q: The statements above most strongly support which one of the following?
+A: Green roofs are the only way to cool a city. || too-strong || Nothing shows they're the only way.
+B: Rural areas should install green roofs. || unsupported || No recommendation follows.
+C*: Something about Lindale's downtown, such as its green roofs, may have offset the regional warming. || Correct. Downtown cooled while the region warmed, which points to a local cooling factor.
+D: Lindale's downtown is cooler than its rural areas. || unsupported || Only the trends are given, not the levels.
+E: Every building in Lindale now has a green roof. || too-strong || Only new buildings needed them.
+T: When a local trend runs against the regional one, something local is likely at work.
+
+=== g11-mss-09 | mss | hard | causal
+S: Historian: Letters written by soldiers in the Kestrel War rarely mention combat, though diaries kept by the same soldiers describe it in detail. Military censors read all outgoing letters but never examined diaries.
+Q: The historian's statements most strongly support which one of the following?
+A: The soldiers saw little combat. || opposite || The diaries describe combat in detail.
+B: The diaries are more reliable than the letters on every subject. || too-strong || The evidence concerns combat only.
+C*: The soldiers may have avoided mentioning combat in their letters because they knew the letters would be read by censors. || Correct. The difference matches exactly what the censors examined.
+D: Military censors removed all references to combat from the letters. || too-strong || The letters "rarely" mention combat, which suggests self-restraint as much as removal.
+E: The soldiers did not want their families to worry. || unsupported || That could be true, but nothing points to it over the censorship explanation.
+T: Choose the explanation that matches the one difference the facts identify.
+
+=== g11-mss-10 | mss | hard | numbers
+S: In a citywide survey, 60 percent of residents said they would use a new public pool at least once a month. Yet attendance records from the city's existing pool show that fewer than 10 percent of residents have visited it even once in the past year.
+Q: Which one of the following is most strongly supported by the information above?
+A: The city should not build a new pool. || unsupported || No recommendation follows.
+B: The existing pool is poorly maintained. || unsupported || Its condition isn't mentioned.
+C*: Residents' predictions about how often they would use a pool may greatly overstate how often they would actually use it. || Correct. Stated intentions far exceed what residents actually do with the pool they already have.
+D: Most residents have never learned to swim. || unsupported || Swimming ability isn't covered.
+E: A new pool would attract 60 percent of residents. || opposite || The data cast doubt on this.
+T: Stated plans versus actual behavior: the gap is what's supported.
+
+=== g11-mss-11 | mss | hard | causal
+S: When the Halsey Corporation moved its headquarters from downtown to a suburban office park, the number of its employees who commute by public transit fell from 40 percent to 8 percent. The suburban office park is not served by any bus or train line.
+Q: The information above most strongly supports which one of the following?
+A: Halsey's employees prefer driving to public transit. || unsupported || The move removed the option. It doesn't reveal a preference.
+B*: The lack of transit service at the new site probably contributed to the decline in transit commuting among Halsey's employees. || Correct. The drop coincided with a move to a site with no transit service.
+C: Every Halsey employee now drives to work. || too-strong || Eight percent still use transit somehow.
+D: Halsey moved to reduce its employees' commuting costs. || unsupported || The reason for the move isn't given.
+E: Downtown traffic decreased after Halsey moved. || unsupported || Traffic effects aren't covered.
+T: Pick the answer that ties the outcome to the change the facts point to.
+
+=== g11-mss-12 | mss | vhard | causal
+S: Ethnomusicologist: In each of the three isolated valleys surveyed, the indigenous lullabies share a distinctive descending interval found in no other musical genre practiced there. The valleys' communities have had no documented contact for at least four centuries, and their languages are mutually unintelligible.
+Q: The ethnomusicologist's statements most strongly support which one of the following?
+A: The three communities were once a single community. || too-strong || A common origin is possible, but other explanations remain.
+B: The descending interval is universal in lullabies worldwide. || too-strong || Only three valleys were surveyed.
+C*: The interval's presence in the valleys' lullabies is not readily explained by recent cultural exchange among the communities. || Correct. Four centuries without contact makes recent borrowing unlikely.
+D: Lullabies are the oldest musical genre in each valley. || unsupported || Age of genres isn't covered.
+E: The communities' languages descend from a common ancestor. || unsupported || Unintelligibility says nothing about ancestry.
+T: The safest inference rules out an explanation rather than asserting a new one. Words: "mutually unintelligible" = speakers can't understand each other.
+
+=== g11-mss-13 | mss | vhard | numbers
+S: Demographer: Although the nation's birth rate has declined in each of the past fifteen years, its population of children under five has grown over that period, and net immigration of young children has been negligible.
+Q: The demographer's statements most strongly support which one of the following?
+A: The nation's death rate among young children has risen. || opposite || A rising child death rate would shrink the under-five population.
+B*: The number of women of childbearing age in the nation has increased substantially over the period. || Correct. Fewer births per woman can still mean more births overall if there are many more women having children.
+C: The birth rate will soon begin to rise. || unsupported || Future trends aren't covered.
+D: Immigration has been the chief source of population growth. || opposite || Immigration of young children was negligible.
+E: Families in the nation are larger than they were fifteen years ago. || opposite || A declining birth rate suggests smaller families.
+T: A falling rate times a growing base can still mean a bigger total. Words: "negligible" = too small to matter.
+
+=== g11-mss-14 | mss-blank | easy | causal
+S: The town's only grocery store closed last spring, and since then many residents have been driving forty minutes to shop in the next town. A new grocery store opening downtown would therefore __________.
+Q: Which one of the following most logically completes the argument?
+A: be unpopular with residents || opposite || It would save them long drives.
+B*: save many residents a long drive to buy groceries || Correct. Residents now drive forty minutes, and a local store would end that.
+C: lower food prices across the region || unsupported || Prices aren't discussed.
+D: cause the store in the next town to close || unsupported || That's not supported.
+E: reduce traffic downtown || unsupported || It would probably bring traffic downtown.
+T: The blank answers the problem the premises describe.
+
+=== g11-mss-15 | mss-blank | easy | causal
+S: Plants need sunlight to grow, and the north side of the Garcias' house gets almost no direct sun. So if the Garcias plant tomatoes on the north side of their house, __________.
+Q: Which one of the following most logically completes the argument?
+A: the tomatoes will grow faster than usual || opposite || Less sun means slower growth.
+B*: the tomatoes are unlikely to grow well || Correct. Without sun, plants struggle.
+C: the tomatoes will need less water || unsupported || Water isn't discussed.
+D: the Garcias should move their house || unsupported || That's absurd and unsupported.
+E: no other plants will grow there either || too-strong || The claim is about these tomatoes.
+T: Apply the premise's rule to the case, and stay modest.
+
+=== g11-mss-16 | mss-blank | medium | structure
+S: Critics say the new city bike-share program is a failure because only 5 percent of residents use it. But the program was designed for downtown commuters, who make up about 6 percent of residents, and most of them now use it regularly. Judged by its actual purpose, the program __________.
+Q: Which one of the following most logically completes the argument?
+A: should be expanded to every neighborhood || unsupported || No recommendation follows.
+B: is used by most residents || opposite || Only 5 percent use it.
+C*: appears to be succeeding || Correct. Most of its intended users now ride, which is what the program aimed for.
+D: costs too much to operate || unsupported || Cost isn't discussed.
+E: should be judged by the share of all residents who use it || opposite || The argument rejects this standard.
+T: When the argument redefines the standard, the conclusion applies the new standard.
+
+=== g11-mss-17 | mss-blank | medium | causal
+S: Doctors once advised patients with back pain to rest in bed for weeks. But studies now show that patients who stay active recover faster than those who rest. So doctors who advise long bed rest for back pain may be __________.
+Q: Which one of the following most logically completes the argument?
+A: right to do so || opposite || The studies point the other way.
+B*: slowing their patients' recovery || Correct. Activity speeds recovery, so long bed rest likely slows it.
+C: unaware of any medical research || too-strong || The claim concerns this advice only.
+D: harming every patient they see || too-strong || The claim concerns back pain only.
+E: recommending surgery too often || unsupported || Surgery isn't discussed.
+T: The completion follows from the comparison the evidence makes.
+
+=== g11-mss-18 | mss-blank | medium | structure
+S: A museum's value to its community depends on how many people it serves, not only on how many objects it holds. The Riverside Museum has a small collection, but its free admission and evening hours draw more visitors than any other museum in the region. So, by the measure that matters most, the Riverside Museum __________.
+Q: Which one of the following most logically completes the argument?
+A: should buy more objects || unsupported || No such recommendation follows.
+B: has the region's best collection || opposite || Its collection is small.
+C*: may be one of the most valuable museums in the region || Correct. It serves the most visitors, which the first sentence says is what counts most.
+D: will soon have to close || unsupported || Nothing suggests that.
+E: charges too little for admission || unsupported || The argument treats free admission as a strength.
+T: Plug the case into the standard the first sentence sets.
+
+=== g11-mss-19 | mss-blank | hard | causal
+S: Economist: Raising the price of cigarettes reduces smoking more among young people than among older adults, because young people have less money and are less addicted. So a sharp increase in cigarette taxes would likely __________.
+Q: Which one of the following most logically completes the economist's argument?
+A: end smoking among older adults || too-strong || The effect on older adults is smaller.
+B: have no effect on young people || opposite || The effect on them is larger.
+C*: reduce smoking among young people more than among older adults || Correct. The economist's reasons point to a larger effect on the young.
+D: raise more revenue than any other tax || unsupported || Revenue isn't discussed.
+E: make cigarettes illegal || unsupported || A tax isn't a ban.
+T: Carry the reasons forward, not just the example.
+
+=== g11-mss-20 | mss-blank | hard | structure
+S: Philosopher: Some people argue that because we can't be completely certain of anything, we should never act on our beliefs. But every choice, including the choice not to act, is itself an action based on beliefs. So the advice never to act on our beliefs __________.
+Q: Which one of the following most logically completes the philosopher's argument?
+A: is good advice for most people || opposite || The philosopher argues against it.
+B*: is impossible to follow || Correct. Even refusing to act is acting on a belief, so no one can avoid it.
+C: should apply only to important decisions || unsupported || No such limitation is argued.
+D: shows that certainty is possible || unsupported || The argument doesn't address certainty itself.
+E: was first proposed by ancient philosophers || unsupported || History isn't discussed.
+T: Self-defeating advice: the premises show it can't be followed.
+
+=== g11-mss-21 | mss-blank | hard | causal
+S: Ecologist: Wolves were reintroduced to the park to control the elk population. The elk now avoid the riverbanks, where wolves can easily ambush them, and willows along the river, which elk once ate heavily, are recovering. So the wolves' effect on the willows may depend less on how many elk they kill than on __________.
+Q: Which one of the following most logically completes the ecologist's argument?
+A: how fast the willows grow in winter || unsupported || Growth rates aren't discussed.
+B*: how they change where the elk choose to feed || Correct. The willows are recovering because the elk avoid the riverbanks, not because fewer elk exist.
+C: how many wolves were reintroduced || unsupported || Numbers of wolves aren't the point.
+D: whether the park allows hunting || unsupported || Hunting isn't discussed.
+E: how many elk were in the park originally || unsupported || Original numbers aren't the point.
+T: The completion names the mechanism the evidence highlights.
+
+=== g11-mss-22 | mss-blank | vhard | structure
+S: Jurisprudential scholar: Those who maintain that judges merely apply the law, rather than make it, must contend with the fact that statutes are frequently silent or ambiguous on the very questions litigants dispute. Where the text furnishes no answer, a judge who decides the case cannot be said merely to apply what the text contains. Hence, in such cases at least, judicial decision __________.
+Q: Which one of the following most logically completes the scholar's argument?
+A: is wholly arbitrary || too-strong || Going beyond the text isn't the same as having no basis.
+B*: involves something more than the application of existing law || Correct. Where the text gives no answer, deciding the case requires going beyond what the text contains.
+C: should be left to the legislature || unsupported || No recommendation is argued.
+D: is indistinguishable from legislation || too-strong || "More than applying" isn't "identical to legislating."
+E: rarely affects the outcome of litigation || unsupported || Outcomes aren't discussed.
+T: Stop exactly where the premises stop. Words: "litigants" = parties in a lawsuit; "furnishes" = provides.
+
+=== g11-mss-23 | mss-blank | vhard | causal
+S: Pharmacologist: The compound suppresses the enzyme that allows the parasite to digest hemoglobin, and in laboratory cultures it kills the parasite within hours. Yet in infected patients, the parasite rapidly evolves a variant of the enzyme that the compound cannot bind. Administered alone, therefore, the compound is likely to __________.
+Q: Which one of the following most logically completes the pharmacologist's argument?
+A: cure the infection more quickly than any existing drug || opposite || Resistance undermines its effect in patients.
+B: be harmful to patients || unsupported || Toxicity isn't discussed.
+C*: lose its effectiveness against the parasite in patients over time || Correct. The parasite quickly evolves an enzyme the compound can't block.
+D: be ineffective in laboratory cultures || opposite || It works in cultures.
+E: prevent the parasite from evolving resistance || opposite || The parasite does evolve resistance.
+T: The blank follows from the obstacle the premises raise. Words: "suppresses" = holds back; "variant" = altered version.

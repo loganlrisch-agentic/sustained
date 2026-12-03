@@ -1,0 +1,251 @@
+# Growth batch 08: Paradox (resolve the discrepancy, and EXCEPT).
+
+=== g08-exp-01 | exp-std | easy | causal
+S: Sales of umbrellas at Corner Hardware were higher in June, a dry month, than in March, the rainiest month of the year.
+Q: Which one of the following, if true, most helps to explain the sales pattern?
+A: March was unusually rainy this year. || opposite || That makes the pattern more surprising.
+B*: In June, the store started selling large patio umbrellas for shade. || Correct. Shade umbrellas sell in dry, sunny weather.
+C: The store is closed on Sundays. || no-effect || It was closed on Sundays in both months.
+D: Umbrella prices rose in June. || opposite || Higher prices would lower sales.
+E: Most customers own more than one umbrella. || no-effect || That doesn't explain the months.
+T: Check whether the "same" product is really the same in both cases.
+
+=== g08-exp-02 | exp-std | easy | causal
+S: The town of Brixton's new recycling program has increased the amount of material collected for recycling, yet the amount of trash sent to the landfill has not decreased.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: Recycling is popular with Brixton residents. || no-effect || Popularity doesn't explain the landfill numbers.
+B*: Brixton's population has grown substantially since the program began. || Correct. More people make more waste overall, so recycling can rise while landfill trash stays the same.
+C: The recycling program is free for residents. || no-effect || Cost doesn't explain the totals.
+D: Recycling trucks come once a week. || no-effect || Frequency doesn't resolve it.
+E: Some materials can't be recycled. || too-weak || That's always true and doesn't explain the change.
+T: When one amount rises and another stays flat, check whether the total grew.
+
+=== g08-exp-03 | exp-std | easy | numbers
+S: Last year, Ridgeway Bakery sold more loaves of bread than ever, yet its revenue from bread sales fell.
+Q: Which one of the following, if true, most helps to explain this?
+A: The bakery added a new pastry line. || out-of-scope || Pastries aren't bread revenue.
+B*: The bakery cut the price of its bread by a third to compete with a new supermarket. || Correct. More loaves at a much lower price can bring in less money.
+C: The bakery's rent went up. || out-of-scope || Rent is a cost, not revenue.
+D: Most customers buy bread on weekends. || no-effect || Timing doesn't explain revenue.
+E: The bakery hired more staff. || out-of-scope || Staff costs don't affect revenue.
+T: Revenue is price times quantity. If quantity rose and revenue fell, price fell more.
+
+=== g08-exp-04 | exp-std | easy | causal
+S: The Elmwood Library extended its hours last year, but the number of visitors fell.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: The library bought many new books. || opposite || That should draw more visitors.
+B*: The library's main parking lot was closed for repairs for most of the year. || Correct. Losing parking could keep visitors away despite longer hours.
+C: The extended hours were in the evening. || no-effect || That alone doesn't explain fewer visitors.
+D: Many visitors come to use the computers. || no-effect || That doesn't explain the drop.
+E: Other libraries also extended their hours. || no-effect || Other libraries don't matter.
+T: Look for a new obstacle that outweighed the improvement.
+
+=== g08-exp-05 | exp-std | easy | causal
+S: Since the city installed red-light cameras at its busiest intersections, the number of crashes at those intersections has risen.
+Q: Which one of the following, if true, most helps to explain the rise?
+A: The cameras were expensive to install. || out-of-scope || Cost doesn't explain crashes.
+B: Most drivers support the cameras. || no-effect || Support doesn't explain crashes.
+C*: Drivers now often brake suddenly at yellow lights to avoid tickets, causing more rear-end collisions. || Correct. The cameras changed driver behavior in a way that causes a different kind of crash.
+D: The cameras photograph license plates. || no-effect || That's just how they work.
+E: Traffic at those intersections is lighter at night. || no-effect || Night traffic doesn't explain the rise.
+T: A fix for one problem can create another.
+
+=== g08-exp-06 | exp-std | medium | causal
+S: Hospital records show that patients treated in the hospital's newest, best-equipped intensive care unit have a higher death rate than patients treated in its older ICU.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: The newer unit has more nurses per patient. || opposite || That should lower deaths.
+B*: The hospital sends its most critically ill patients to the newer unit. || Correct. Sicker patients die more often, even with better care.
+C: The older unit was renovated recently. || no-effect || Renovation doesn't explain the gap.
+D: Both units are open around the clock. || no-effect || That's the same for both.
+E: The newer unit is larger. || no-effect || Size doesn't explain the rate.
+T: Better facilities with worse outcomes often means harder cases.
+
+=== g08-exp-07 | exp-std | medium | numbers
+S: The average income of Harlow County residents rose last year, yet the number of Harlow residents living in poverty also rose.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: The county's cost of living fell. || opposite || That would reduce poverty.
+B*: Most of last year's income gains went to a small number of very high earners, while incomes for many others fell. || Correct. An average can rise even as more people fall into poverty.
+C: Poverty rates rose in neighboring counties too. || no-effect || That doesn't explain Harlow's numbers.
+D: The county's unemployment rate was unchanged. || no-effect || Steady unemployment doesn't explain it.
+E: Many residents work in agriculture. || no-effect || Industry alone doesn't explain it.
+T: An average can rise while most people do worse.
+
+=== g08-exp-08 | exp-std | medium | causal
+S: When a city in the region banned cars from its downtown core, downtown businesses reported higher sales, even though fewer people drove downtown.
+Q: Which one of the following, if true, most helps to explain the higher sales?
+A: Parking downtown used to be expensive. || too-weak || That suggests people avoided driving, not why sales rose.
+B*: Foot traffic downtown more than doubled after the ban, as pedestrians found the area more pleasant to walk and shop in. || Correct. More shoppers on foot made up for fewer drivers.
+C: Some businesses moved out of downtown. || opposite || That would hurt downtown sales.
+D: The ban was opposed by some business owners. || no-effect || Opposition doesn't explain sales.
+E: The ban was introduced in the spring. || no-effect || Timing alone doesn't explain it.
+T: Losing one group of customers can be outweighed by gaining another.
+
+=== g08-exp-09 | exp-std | medium | causal
+S: Doctors in Cardell County prescribe antibiotics less often than doctors in any other county in the state, yet Cardell has the state's highest rate of antibiotic-resistant infections.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: Cardell's doctors are well trained. || no-effect || Training doesn't explain the resistance.
+B: Antibiotic resistance is a national problem. || no-effect || That doesn't explain Cardell's rate.
+C*: Cardell has the state's largest concentration of livestock farms, which use antibiotics heavily and spread resistant bacteria. || Correct. The resistance comes from farm use, not prescriptions.
+D: Cardell's population is younger than average. || no-effect || Age doesn't explain resistance.
+E: Some Cardell residents see doctors in other counties. || too-weak || A few visits elsewhere wouldn't explain the highest rate.
+T: Look for a second source of the problem.
+
+=== g08-exp-10 | exp-std | medium | causal
+S: Over the past decade, Americans have eaten less red meat, yet the number of cattle raised in the United States has increased.
+Q: Which one of the following, if true, most helps to explain this?
+A: Red meat prices have risen. || no-effect || Higher prices fit eating less, but not raising more cattle.
+B*: Exports of American beef to other countries have grown greatly over the decade. || Correct. The extra cattle are being eaten abroad.
+C: Chicken has become more popular. || no-effect || That explains less red meat, not more cattle.
+D: Cattle farms have become larger. || no-effect || Farm size doesn't explain the total.
+E: Some Americans have stopped eating meat entirely. || no-effect || That fits less consumption only.
+T: When local demand falls but production rises, look for demand elsewhere.
+
+=== g08-exp-11 | exp-std | medium | causal
+S: A study found that people who use sunscreen regularly are more likely to develop skin cancer than people who rarely use it.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: Sunscreen must be reapplied often. || too-weak || That suggests protection can lapse, but doesn't explain higher rates.
+B*: People who use sunscreen regularly tend to spend far more time in strong sun than people who rarely use it. || Correct. More sun exposure, not the sunscreen, explains the higher rate.
+C: Sunscreen is sold in many strengths. || no-effect || Strengths don't explain the finding.
+D: Skin cancer is more common in older people. || no-effect || Age alone doesn't explain it.
+E: Some sunscreens irritate the skin. || no-effect || Irritation isn't cancer.
+T: People who use protection may be the ones most exposed.
+
+=== g08-exp-12 | exp-std | medium | numbers
+S: Last year, the percentage of Hamlin's residents who own a car fell, yet the number of cars registered in Hamlin rose.
+Q: Which one of the following, if true, most helps to explain this?
+A: Car prices rose last year. || no-effect || That fits fewer owners, not more cars.
+B*: Many car-owning households in Hamlin bought a second or third car. || Correct. Fewer people can own more cars if owners are buying several.
+C: Hamlin built new bike lanes. || no-effect || That fits fewer owners only.
+D: Some residents lease rather than buy cars. || no-effect || Leased cars are still registered.
+E: Hamlin's bus service improved. || no-effect || That fits fewer owners only.
+T: Fewer owners can still mean more of the thing owned.
+
+=== g08-exp-13 | exp-std | hard | causal
+S: Cities that hire more police officers tend to have higher crime rates than cities with fewer officers per resident.
+Q: Which one of the following, if true, most helps to explain this?
+A: Police officers are well trained. || no-effect || Training doesn't explain the pattern.
+B*: Cities typically hire more officers in response to high crime rates. || Correct. High crime leads to hiring, so the pattern reflects the reverse of police causing crime.
+C: Police salaries vary by city. || no-effect || Salaries don't explain the correlation.
+D: Some cities use private security. || no-effect || That doesn't explain the pattern.
+E: Crime rates are falling nationally. || no-effect || A national trend doesn't explain the comparison.
+T: The "solution" may be a response to the problem.
+
+=== g08-exp-14 | exp-std | hard | causal
+S: After the state raised the minimum age for a full driver's license from 16 to 17, the number of crashes involving 17-year-old drivers rose.
+Q: Which one of the following, if true, most helps to explain the rise?
+A: Most 16-year-olds supported the change. || no-effect || Support doesn't explain crashes.
+B*: Under the new law, 17 is the age at which most new drivers start driving alone, and new drivers of any age crash most often in their first year. || Correct. The riskiest first year simply moved from 16 to 17.
+C: Car insurance for teenagers is expensive. || no-effect || Cost doesn't explain crashes at 17.
+D: The state's roads were repaired last year. || opposite || Better roads would lower crashes.
+E: Most crashes happen on weekends. || no-effect || Timing doesn't explain the shift.
+T: When a risk is tied to inexperience, moving the start age moves the risk.
+
+=== g08-exp-15 | exp-std | hard | numbers
+S: Every one of the company's sales regions reported a higher average sale per customer this year than last year. Yet the company's overall average sale per customer fell.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: The company raised its prices this year. || opposite || Higher prices would raise averages, not lower them.
+B*: Most of the company's new customers this year came from its lowest-spending region. || Correct. Each region's average can rise while the overall average falls if the low-spending region grows much faster.
+C: The company opened a new office. || no-effect || That doesn't explain the averages.
+D: Some customers bought from several regions. || too-weak || That doesn't explain the mixed trends.
+E: Sales were highest in December. || no-effect || Timing doesn't explain it.
+T: A mix shift toward the low group can drag the whole average down.
+
+=== g08-exp-16 | exp-std | hard | causal
+S: Since the national park began charging an entrance fee, the number of visitors has dropped by 20 percent, yet the amount of litter collected in the park has risen.
+Q: Which one of the following, if true, most helps to explain this?
+A: The entrance fee is the same for every visitor. || no-effect || A flat fee doesn't explain the litter.
+B*: The fee revenue paid for new cleanup crews, who now collect litter from remote trails that were never cleaned before. || Correct. More litter is collected because more of the park is being cleaned, not because visitors drop more.
+C: The park is busiest in summer. || no-effect || Seasonality doesn't explain the change.
+D: Most visitors arrive by car. || no-effect || How visitors travel doesn't explain litter.
+E: Litter is a problem in many national parks. || no-effect || Other parks don't explain this one.
+T: "Collected" can rise because collection expanded.
+
+=== g08-exp-17 | exp-std | vhard | causal
+S: Epidemiological surveys indicate that the incidence of asthma among children has risen appreciably in affluent nations over the past half century, even though ambient levels of the air pollutants traditionally implicated in respiratory disease have fallen markedly in those same nations.
+Q: Which one of the following, if true, most helps to reconcile the findings described above?
+A: Asthma is more readily diagnosed in children than in adults. || no-effect || The comparison is across time, not ages.
+B: Air pollution remains severe in many developing nations. || no-effect || Other nations don't explain the trend in affluent ones.
+C*: Children in affluent nations now spend the overwhelming majority of their time indoors, where allergens such as dust mites are concentrated and where outdoor pollution levels are largely irrelevant. || Correct. Exposure shifted indoors to different triggers, so asthma can rise while outdoor pollution falls.
+D: Treatments for asthma have improved substantially. || no-effect || Better treatment doesn't explain more cases.
+E: Pollutant levels are measured with greater precision than formerly. || no-effect || Better measurement doesn't explain rising asthma.
+T: When the old cause fades but the problem grows, look for a new exposure. Words: "ambient" = surrounding (outdoor) air; "implicated" = linked to blame.
+
+=== g08-exp-18 | exp-std | vhard | numbers
+S: Over the past decade, the proportion of the nation's physicians who are women has risen substantially in every medical specialty. Nonetheless, the proportion of women among all the nation's physicians has scarcely changed.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: Women physicians retire earlier on average than men. || too-weak || That would lower the share everywhere, not explain the mismatch.
+B*: The specialties in which women have long been least represented have grown far faster than those in which they have long been well represented. || Correct. The share rises within each specialty, but growth in the specialties with the fewest women holds the overall share down.
+C: Medical schools have admitted more women in recent years. || opposite || That should raise the overall share.
+D: The total number of physicians has risen. || no-effect || Growth alone doesn't explain the mismatch.
+E: Some physicians practice in more than one specialty. || too-weak || Overlap wouldn't explain the pattern.
+T: When every part changes one way and the whole doesn't, the weights of the parts shifted.
+
+=== g08-exp-19 | exp-except | easy | causal
+S: The Grand Hotel was fully booked every weekend last summer, yet its summer profits were lower than the year before.
+Q: Each of the following, if true, helps to explain the lower profits EXCEPT:
+A: The hotel cut its room rates to stay competitive. || does-task || Lower rates mean less money per room.
+B: The hotel's energy costs rose sharply. || does-task || Higher costs cut profit.
+C: The hotel was nearly empty on weekdays. || does-task || Weekday losses offset full weekends.
+D*: The hotel was also fully booked every weekend the summer before. || Correct. That shows the weekends were the same, so it explains nothing.
+E: The hotel paid for a major renovation over the summer. || does-task || A big expense lowers profit.
+T: The EXCEPT answer often just restates a fact that's the same in both years.
+
+=== g08-exp-20 | exp-except | medium | causal
+S: Even though the town of Lindale lowered its bus fares by half, the number of people riding its buses fell.
+Q: Each of the following, if true, helps to explain the decline EXCEPT:
+A: The town cut the number of bus routes in half. || does-task || Fewer routes means fewer convenient trips.
+B: A large employer near the main bus line moved out of town. || does-task || Fewer commuters need the bus.
+C: Gas prices fell sharply, making driving cheaper. || does-task || More people chose to drive.
+D*: Riders in other towns also responded strongly to lower fares. || Correct. How riders elsewhere responded to fare cuts doesn't explain why Lindale's ridership fell.
+E: Buses began running only once an hour instead of every fifteen minutes. || does-task || Less frequent service drives riders away.
+T: Look for the choice about some other place or time that doesn't touch this case.
+
+=== g08-exp-21 | exp-except | medium | causal
+S: Although the Sunbright solar panel company doubled its advertising budget last year, its sales declined.
+Q: Each of the following, if true, helps to explain the decline EXCEPT:
+A: A competitor began selling similar panels at a much lower price. || does-task || Customers went to the cheaper option.
+B: The government ended a tax credit for buying solar panels. || does-task || Panels became more expensive for buyers.
+C: Sunbright's new ads were widely criticized as misleading. || does-task || Bad ads could hurt sales.
+D: A defect in Sunbright's panels was widely reported in the news. || does-task || Bad press hurts sales.
+E*: Sunbright's ads ran mostly on television and online. || Correct. Where the ads ran doesn't explain why sales fell.
+T: The non-explanation is often a neutral detail.
+
+=== g08-exp-22 | exp-except | hard | causal
+S: Since the state began requiring motorcyclists to wear helmets, the number of motorcyclists treated in hospitals for head injuries has fallen, but the number treated for neck and spine injuries has risen.
+Q: Each of the following, if true, helps to explain the rise in neck and spine injuries EXCEPT:
+A: Motorcyclists who would have died of head injuries now survive with neck and spine injuries. || does-task || Survivors appear in the hospital numbers.
+B: Heavy helmets can strain the neck in a crash. || does-task || The helmets themselves may cause some neck injuries.
+C: Hospitals now scan crash victims' spines routinely, catching injuries once missed. || does-task || Better detection raises the count.
+D*: The helmet law was supported by most motorcyclists. || Correct. Support for the law doesn't explain more neck and spine injuries.
+E: The number of motorcyclists in the state has grown. || does-task || More riders mean more injuries of some kinds.
+T: Explanations include survivors, side effects, detection, and more people.
+
+=== g08-exp-23 | exp-except | hard | numbers
+S: The average price of a home in Westvale rose last year, even though the price of nearly every individual home in Westvale fell.
+Q: Each of the following, if true, contributes to an explanation of these facts EXCEPT:
+A: Many large luxury homes were built and sold in Westvale last year. || does-task || New expensive homes raise the average of homes sold.
+B: Most homes sold last year were in Westvale's most expensive neighborhood. || does-task || The mix of homes sold shifted toward pricier ones.
+C: Few of Westvale's inexpensive homes changed hands last year. || does-task || Fewer cheap sales raise the average.
+D*: Home prices fell in neighboring towns too. || Correct. Neighboring towns don't explain how Westvale's average could rise.
+E: Several small homes were combined into larger, more valuable properties before being sold. || does-task || The homes sold became more valuable as a group.
+T: Averages of what's sold depend on which items are sold.
+
+=== g08-exp-24 | exp-except | vhard | causal
+S: Although the municipal government of Corvale substantially augmented its expenditures on public libraries over the past decade, the proportion of residents who report having visited a library in the preceding year has steadily diminished.
+Q: Each of the following, if true, helps to account for the discrepancy EXCEPT:
+A: The augmented expenditures were devoted chiefly to digital collections that residents access remotely. || does-task || Residents use the library without visiting it.
+B: Corvale's population has expanded chiefly through an influx of residents who work long hours far from the city's libraries. || does-task || Newcomers rarely visit, lowering the share.
+C: Several branch libraries were consolidated into a single central facility. || does-task || Fewer, farther libraries reduce visits.
+D*: Libraries in comparable municipalities have experienced similar declines in visitation despite stable budgets. || Correct. A similar decline elsewhere doesn't explain why spending more in Corvale failed to raise visits.
+E: Most of the increased expenditure covered rising building maintenance costs. || does-task || More spending didn't improve service.
+T: The EXCEPT answer often describes other places rather than this one. Words: "augmented" = increased; "consolidated" = combined.
+
+=== g08-exp-25 | exp-except | vhard | numbers
+S: In the decade since Valmont instituted universal preschool, the proportion of its kindergartners who meet the state's readiness benchmarks has declined, notwithstanding that preschool attendees outperform nonattendees on those benchmarks in every cohort.
+Q: Each of the following, if true, helps to explain these findings EXCEPT:
+A: The state progressively raised its readiness benchmarks over the decade. || does-task || A higher bar lowers the passing share.
+B: Valmont's population of children for whom English is a second language grew substantially over the decade. || does-task || A shift in who is tested can lower the average.
+C: A growing share of Valmont's kindergartners moved to the city from regions that offer no preschool. || does-task || More children arrive without preschool, which lowers the share meeting the benchmarks.
+D*: Preschool attendees in Valmont are more likely than nonattendees to enroll in full-day kindergarten. || Correct. This bears on later outcomes, not on why the share meeting the benchmarks fell.
+E: Kindergarten assessments in Valmont became stricter in how they scored borderline cases. || does-task || Stricter scoring lowers the share.
+T: Explanations of a falling share include a higher bar, a different population, and stricter scoring. Words: "notwithstanding" = despite; "cohort" = a group of the same age or year.

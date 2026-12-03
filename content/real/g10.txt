@@ -1,0 +1,241 @@
+# Growth batch 10: Must Be True and Must Be False.
+
+=== g10-mbt-01 | mbt-quant | easy | quantifiers
+S: Every student in Ms. Reyes's art class has a sketchbook. Some students in her art class are in the chess club.
+Q: If the statements above are true, which one of the following must also be true?
+A: Every chess club member has a sketchbook. || too-strong || Only the art students are covered.
+B*: Some chess club members have a sketchbook. || Correct. The art students in the chess club have sketchbooks.
+C: Most of the art class is in the chess club. || unsupported || Only "some" are.
+D: Some art students don't have a sketchbook. || opposite || Every art student has one.
+E: The chess club requires sketchbooks. || unsupported || Nothing says so.
+T: All A are B, some A are C, so some C are B.
+
+=== g10-mbt-02 | mbt-quant | medium | quantifiers
+S: No one who works the night shift at the hospital also works weekends. Most of the hospital's nurses work the night shift.
+Q: If the statements above are true, which one of the following must also be true?
+A: No nurse at the hospital works weekends. || too-strong || Day-shift nurses might.
+B*: Most of the hospital's nurses do not work weekends. || Correct. More than half work nights, and no night worker works weekends.
+C: Most weekend workers are not nurses. || could-be-true || The weekend staff might include many day-shift nurses.
+D: Some night-shift workers are not nurses. || unsupported || Possibly, but not required.
+E: The hospital has more nurses than doctors. || unsupported || Doctors aren't mentioned.
+T: Most A are B, no B are C, so most A are not C.
+
+=== g10-mbt-03 | mbt-quant | hard | quantifiers
+S: All of the members of the board who approved the budget are long-time residents of the town. Some members of the board who are long-time residents opposed the new library. At least one member of the board approved the budget.
+Q: If the statements above are true, which one of the following must also be true?
+A: Some members who approved the budget opposed the new library. || could-be-true || The library opponents could be other long-time residents.
+B*: At least one member of the board is a long-time resident of the town. || Correct. Someone approved the budget, and everyone who did is a long-time resident.
+C: Every long-time resident on the board approved the budget. || reversal || That runs the first statement backward.
+D: No member who approved the budget supported the new library. || unsupported || Nothing connects approving the budget to the library.
+E: Most members of the board are long-time residents. || unsupported || Only "at least one" follows.
+T: Don't link two groups just because they share a third. Stick to what the premises force.
+
+=== g10-mbt-04 | mbt-num | easy | numbers
+S: In January, the Hilltop Gym had 400 members. By March, it had 500 members.
+Q: If the statements above are true, which one of the following must also be true?
+A: The gym raised its fees in March. || unsupported || Fees aren't mentioned.
+B*: At least 100 people joined the gym between January and March. || Correct. Membership grew by 100, so at least that many joined, more if some members quit.
+C: The gym will have 600 members by May. || unsupported || The future isn't covered.
+D: Most new members joined in February. || unsupported || Timing isn't given.
+E: Exactly 100 people joined the gym. || could-be-true || More could have joined if some members quit.
+T: Net growth sets a minimum for how many joined, not an exact number.
+
+=== g10-mbt-05 | mbt-num | medium | numbers
+S: Last year, the price of a movie ticket at the Rialto rose by 10 percent, and the number of tickets the Rialto sold fell by 10 percent.
+Q: If the statements above are true, which one of the following must also be true?
+A: The Rialto's ticket revenue was unchanged. || unsupported || A 10 percent rise on 90 percent of the tickets is 99 percent of the old revenue.
+B*: The Rialto's ticket revenue fell slightly. || Correct. Price times quantity went from 1.0 to 1.1 × 0.9 = 0.99 of last year's.
+C: The Rialto showed fewer movies. || unsupported || The number of movies isn't covered.
+D: Most Rialto customers stopped going to movies. || too-strong || Sales fell only 10 percent.
+E: The Rialto's costs rose. || unsupported || Costs aren't covered.
+T: Percent up and percent down by the same amount don't cancel out.
+
+=== g10-mbt-06 | mbt-num | hard | numbers
+S: The average age of the members of the city orchestra is 45. This year, three members left the orchestra, and no new members joined, yet the average age of the orchestra's members is now lower than 45, even though everyone remaining is one year older.
+Q: If the statements above are true, which one of the following must also be true?
+A: The orchestra is younger than most orchestras. || unsupported || Other orchestras aren't covered.
+B*: The members who left were, on average, older than the members who remained. || Correct. Everyone left aged a year, yet the average fell, so the departures must have removed older people.
+C: All three members who left were over 60. || too-strong || They only needed to be older on average.
+D: The orchestra will hire younger members next year. || unsupported || The future isn't covered.
+E: The orchestra's youngest member left. || opposite || That would raise the average.
+T: An average can fall without anyone getting younger if older people leave.
+
+=== g10-mbt-07 | mbt-fact | medium | structure
+S: The ferry to Gull Island runs only on days when the wind is below 30 miles per hour. The island's lighthouse tour runs only on days the ferry runs. On Tuesday, the lighthouse tour ran.
+Q: If the statements above are true, which one of the following must also be true?
+A: On Tuesday, many people took the lighthouse tour. || unsupported || Attendance isn't covered.
+B*: On Tuesday, the wind was below 30 miles per hour. || Correct. The tour ran, so the ferry ran, so the wind was below 30.
+C: The ferry runs every day the wind is below 30 miles per hour. || reversal || Low wind is required, not enough.
+D: The lighthouse tour runs every day the ferry runs. || reversal || The ferry running is required, not enough.
+E: On Wednesday, the ferry did not run. || unsupported || Wednesday isn't covered.
+T: Run "only on days" chains backward from what happened.
+
+=== g10-mbt-08 | mbt-fact | vhard | structure
+S: Of the four bronzes recovered from the wreck, exactly two bear inscriptions. Every inscribed bronze from the wreck was cast in Corinth, and no bronze cast in Corinth weighs less than forty kilograms. The bronze of the charioteer weighs thirty-two kilograms.
+Q: If the statements above are true, which one of the following must also be true?
+A: Exactly two of the bronzes were cast in Corinth. || could-be-true || Uninscribed bronzes might also be Corinthian.
+B: Both uninscribed bronzes weigh less than forty kilograms. || unsupported || Only the charioteer's weight is given.
+C: Every bronze weighing more than forty kilograms is inscribed. || reversal || That runs the rules backward.
+D: The inscribed bronzes are the two heaviest bronzes recovered. || unsupported || The fourth bronze could outweigh them.
+E*: The bronze of the charioteer bears no inscription. || Correct. An inscribed bronze would be Corinthian and so weigh at least forty kilograms. The charioteer weighs thirty-two.
+T: Chain the rules backward from the measured fact. Words: "inscriptions" = carved writing; "cast" = made by pouring metal into a mold.
+
+=== g10-mbf-01 | mbf-cond | easy | conditional
+S: If the river floods, the bike path will close. If the bike path closes, the race will be moved to the high school track.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The river does not flood, and the race is moved to the track. || could-be-true || The race could move for other reasons.
+B: The bike path closes, but the river doesn't flood. || could-be-true || The path could close for repairs.
+C*: The river floods, and the race is not moved to the track. || Correct. Flooding closes the path, which moves the race.
+D: The river doesn't flood, and the bike path stays open. || could-be-true || That's consistent with the rules.
+E: The race is held on the bike path. || could-be-true || That can happen if the path stays open.
+T: The impossible case is the trigger without the final result.
+
+=== g10-mbf-02 | mbf-cond | medium | conditional
+S: Every employee who works on the Delta project has security clearance. No employee with security clearance may share files with outside contractors. Sam shares files with outside contractors.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Sam has worked at the company for many years. || could-be-true || Tenure isn't restricted.
+B: Sam does not have security clearance. || could-be-true || In fact this must be true.
+C*: Sam works on the Delta project. || Correct. Delta workers have clearance, and those with clearance can't share files with contractors, which Sam does.
+D: Some employees without clearance share files with contractors. || could-be-true || Sam is one.
+E: Some employees with clearance don't work on the Delta project. || could-be-true || Clearance isn't limited to Delta.
+T: Follow the person through the rules to the conflict.
+
+=== g10-mbf-03 | mbf-cond | medium | conditional
+S: The concert will be held outdoors unless it rains. If the concert is held outdoors, food trucks will be present. If it rains, the concert will be held in the gym, and no food trucks will be present.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: It rains, and the concert is held in the gym. || could-be-true || That's what the rules require.
+B: It doesn't rain, and food trucks are present. || could-be-true || That's what the rules require.
+C: The concert is held outdoors, and many people attend. || could-be-true || Attendance isn't restricted.
+D*: It rains, and food trucks are present at the concert. || Correct. Rain means no food trucks.
+E: Food trucks are present, and the concert is outdoors. || could-be-true || That's the no-rain case.
+T: Find the combination the rules forbid outright.
+
+=== g10-mbf-04 | mbf-cond | hard | conditional
+S: A student may enroll in Advanced Chemistry only if she has passed Chemistry I and has the instructor's approval. The instructor approves only students who have also passed Algebra II.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: A student who passed Chemistry I and Algebra II is not enrolled in Advanced Chemistry. || could-be-true || She might not have sought approval.
+B: A student who passed Algebra II has not taken Chemistry I. || could-be-true || That's allowed.
+C*: A student who never passed Algebra II is enrolled in Advanced Chemistry. || Correct. Enrollment requires approval, and approval requires passing Algebra II.
+D: A student with the instructor's approval failed Chemistry I. || could-be-true || Approval requires Algebra II, not Chemistry I.
+E: Every student enrolled in Advanced Chemistry passed Chemistry I. || could-be-true || In fact this must be true.
+T: Chain the requirements to find the person who can't exist.
+
+=== g10-mbf-05 | mbf-cond | vhard | conditional
+S: The tribunal will hear the appeal only if the appellant files a brief within thirty days and the respondent waives its right to a stay. The respondent will waive that right only if the appellant posts a bond.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The appellant posts a bond, and the tribunal declines to hear the appeal. || could-be-true || A bond is required for the waiver, but it guarantees nothing.
+B: The appellant files a brief within thirty days but posts no bond. || could-be-true || Filing a brief doesn't require a bond.
+C: The respondent waives its right to a stay, and the appellant files no brief. || could-be-true || The waiver doesn't depend on the brief.
+D*: The tribunal hears the appeal, though the appellant never posts a bond. || Correct. A hearing requires the waiver, and the waiver requires a bond.
+E: The appellant posts a bond and files a brief within thirty days, but the respondent does not waive its right. || could-be-true || The bond is required for the waiver, not a guarantee of it.
+T: Requirements chain: a hearing can't happen without every step behind it. Words: "stay" = a pause in legal proceedings; "waives" = gives up.
+
+=== g10-mbf-06 | mbf-quant | easy | quantifiers
+S: All of the books on the top shelf are paperbacks. Some of the books on the top shelf are mysteries.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some paperbacks are mysteries. || could-be-true || In fact this must be true.
+B: Some mysteries are not on the top shelf. || could-be-true || Mysteries could be elsewhere too.
+C*: None of the mysteries on the top shelf is a paperback. || Correct. Every book on the top shelf is a paperback, including its mysteries.
+D: Most paperbacks are not on the top shelf. || could-be-true || The shelf may hold only a few of them.
+E: The top shelf holds only mysteries. || could-be-true || Nothing rules this out.
+T: Everything in the group has the trait, so no part of the group can lack it.
+
+=== g10-mbf-07 | mbf-quant | medium | quantifiers
+S: Most of the members of the hiking club are teachers. Every teacher in the hiking club has a summer break.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some club members don't have a summer break. || could-be-true || The non-teachers might not.
+B: Every club member has a summer break. || could-be-true || Nothing rules it out.
+C*: Most of the hiking club's members lack a summer break. || Correct. More than half are teachers, and every teacher in the club has a summer break.
+D: Some teachers outside the club lack a summer break. || could-be-true || The rule covers only club teachers.
+E: Some club members with a summer break are not teachers. || could-be-true || Others can have breaks too.
+T: If most have it, most can't lack it.
+
+=== g10-mbf-08 | mbf-quant | medium | quantifiers
+S: No member of the debate team is a freshman. Some members of the debate team are on the student council.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some freshmen are on the student council. || could-be-true || Other council members could be freshmen.
+B*: Every member of the student council is a freshman. || Correct. Some council members are on the debate team, and none of them is a freshman.
+C: No freshman is on the student council. || could-be-true || That's allowed.
+D: Some student council members are not on the debate team. || could-be-true || Nothing rules it out.
+E: Most debate team members are seniors. || could-be-true || Class years beyond freshman aren't restricted.
+T: Find the "all" claim that a known exception contradicts.
+
+=== g10-mbf-09 | mbf-quant | hard | quantifiers
+S: More than half of the residents of Pine Hollow own a dog. More than half of the residents of Pine Hollow own a cat.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Most dog owners in Pine Hollow do not own a cat. || could-be-true || The overlap could be small.
+B: Some residents own neither a dog nor a cat. || could-be-true || That's possible if the overlap is large.
+C*: No resident of Pine Hollow owns both a dog and a cat. || Correct. Two groups that each include more than half the residents must overlap.
+D: Every resident owns at least one pet. || could-be-true || Nothing rules it out.
+E: Most cat owners also own a dog. || could-be-true || The overlap could be large.
+T: Two majorities can't be disjoint.
+
+=== g10-mbf-10 | mbf-quant | hard | quantifiers
+S: Every painting in the gallery's east wing was painted before 1900. Most of the paintings in the gallery are in the east wing.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some paintings in the gallery were painted after 1900. || could-be-true || They'd be outside the east wing.
+B: Every painting in the gallery was painted before 1900. || could-be-true || Nothing rules it out.
+C: Most paintings painted before 1900 are in the east wing. || could-be-true || That depends on the rest of the gallery.
+D*: Most of the paintings in the gallery were painted after 1900. || Correct. More than half are in the east wing, and all of those predate 1900.
+E: The east wing holds the gallery's oldest painting. || could-be-true || Nothing rules it out.
+T: Most A are B, all B are C, so most A can't fail to be C.
+
+=== g10-mbf-11 | mbf-quant | vhard | quantifiers
+S: The preponderance of the delegates to the convention are jurists, and every jurist among the delegates endorsed the resolution. No delegate who endorsed the resolution abstained from the final vote.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some delegates who are not jurists abstained from the final vote. || could-be-true || Non-jurists may have abstained.
+B: Every delegate endorsed the resolution. || could-be-true || Nothing rules it out.
+C*: The preponderance of the delegates abstained from the final vote. || Correct. More than half are jurists, all of them endorsed the resolution, and no endorser abstained.
+D: Some jurists outside the convention opposed the resolution. || could-be-true || The rule covers only delegates.
+E: Some delegates who endorsed the resolution are not jurists. || could-be-true || Others could have endorsed it.
+T: Most delegates did one thing, so most can't have done its opposite. Words: "preponderance" = majority; "abstained" = didn't vote.
+
+=== g10-mbf-12 | mbf-num | easy | numbers
+S: A class of 30 students took a quiz. Every student scored either 8 or 10 out of 10. The class average was 9.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Exactly 15 students scored 10. || could-be-true || In fact this must be true.
+B: Half the class scored 8. || could-be-true || That's forced by the average.
+C*: Twenty students scored 10. || Correct. With only 8s and 10s and an average of 9, the class must split evenly, 15 and 15.
+D: No student scored 9. || could-be-true || Only 8s and 10s were possible.
+E: The class average was the midpoint of the two scores. || could-be-true || It was.
+T: With two possible values, the average fixes the split.
+
+=== g10-mbf-13 | mbf-num | medium | numbers
+S: Of the 50 members of a book club, 30 read the June selection and 35 read the July selection.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some members read both selections. || could-be-true || In fact at least 15 must have.
+B: Exactly 20 members read both selections. || could-be-true || That fits the numbers.
+C*: Only 10 members read both selections. || Correct. Thirty plus 35 is 65, which is 15 more than 50, so at least 15 read both.
+D: Some members read neither selection. || could-be-true || That's possible if the overlap is above 15.
+E: Every member read at least one selection. || could-be-true || That works with an overlap of exactly 15.
+T: Minimum overlap = sum of the groups − total.
+
+=== g10-mbf-14 | mbf-num | medium | numbers
+S: The Corner Market raised the price of apples from $2.00 to $2.50 per pound, and its revenue from apples rose.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The market sold fewer pounds of apples. || could-be-true || A small drop in sales can still bring in more money.
+B: The market sold more pounds of apples. || could-be-true || That would raise revenue too.
+C*: The market sold only half as many pounds of apples as before. || Correct. Half the pounds at a 25 percent higher price brings in 62.5 percent of the old revenue, which is less.
+D: The market sold the same number of pounds. || could-be-true || That raises revenue by 25 percent.
+E: Apple prices rose at other stores too. || could-be-true || Other stores aren't restricted.
+T: Revenue up after a price rise caps how far sales can fall.
+
+=== g10-mbf-15 | mbf-num | hard | numbers
+S: In the student council election, every student voted for exactly one of three candidates. Ana received more votes than Ben, and Ben received more votes than Cole. Ana received fewer than half of the votes.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Ben received more than a quarter of the votes. || could-be-true || For example, Ana 45, Ben 35, Cole 20.
+B: Cole received fewer than a tenth of the votes. || could-be-true || For example, Ana 48, Ben 45, Cole 7.
+C*: Cole received more than a third of the votes. || Correct. Cole got the fewest votes, so Cole can't have more than a third.
+D: Ana won the election. || could-be-true || In fact she got the most votes.
+E: Ben and Cole together received more than half the votes. || could-be-true || In fact this must be true, since Ana got less than half.
+T: The smallest of three shares can't exceed a third.
+
+=== g10-mbf-16 | mbf-num | vhard | numbers
+S: Over the past decade, the municipal orchestra's subscriber base has contracted by a fifth, while the average expenditure per subscriber has risen by a quarter. Subscriptions are the orchestra's sole source of revenue.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The orchestra's revenue is exactly what it was a decade ago. || could-be-true || Four-fifths of the subscribers times five-fourths of the spending equals the old total.
+B: Some subscribers spend less than they did a decade ago. || could-be-true || The average rose, but individuals vary.
+C*: The orchestra's revenue has risen over the decade. || Correct. Four-fifths times five-fourths is exactly 1, so revenue is unchanged and can't have risen.
+D: The orchestra has raised its ticket prices. || could-be-true || That could explain the higher spending.
+E: Most current subscribers were subscribers a decade ago. || could-be-true || Nothing rules it out.
+T: Multiply the factors: 0.8 × 1.25 = 1. Words: "contracted" = shrunk; "sole" = only.

@@ -90,6 +90,7 @@ SUBS = {
  "exp-except": ["par", "EXCEPT", "Four answers explain; find the one that doesn’t."],
  "prj": ["prj", "Justify with a principle", "Pick the rule that yields the conclusion."],
  "prj-illus": ["prj", "Name the principle", "Pick the principle a situation or judgment illustrates."],
+ "prj-parallel": ["prj", "Parallel principle", "Find the case that follows the same principle as the one described."],
  "prc-suff": ["prc", "If–then principles", "The rule says what follows when its conditions are met."],
  "prc-nec": ["prc", "Only-if principles", "The rule sets requirements; failing one rules the action out."],
  "par-quant": ["parallel", "Quantifier patterns", "Match how the argument combines ‘most,’ ‘all,’ and ‘some.’"],

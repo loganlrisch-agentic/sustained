@@ -1,0 +1,81 @@
+# Growth batch 19: Parallel flaw (final top-up).
+
+=== g19-pfl-01 | pflaw-quant | easy | quantifiers
+S: Very few of the restaurant's dishes contain shellfish. Ana ordered one of the restaurant's dishes. So Ana's dish doesn't contain shellfish.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Very few of the restaurant's dishes contain shellfish. Ana ordered one of them. So her dish probably doesn't contain shellfish. || different-form || This is reasonable. It concludes only "probably."
+B*: Very few of the books in the library are rare editions. Leo checked out one of the library's books. So the book Leo checked out is not a rare edition. || Correct. Both treat "very few" as if it meant "none."
+C: None of the restaurant's dishes contains shellfish. Ana ordered one of them. So her dish doesn't contain shellfish. || different-form || This is valid.
+D: Very few of the library's books are rare editions. So most of the library's books are not rare editions. || different-form || This is valid.
+E: Very few of the library's books are rare editions. So the library's rare editions must be very valuable. || different-form || This jumps to a claim about value, a different gap.
+T: "Very few" isn't "none." The one you picked could be one of the few.
+
+=== g19-pfl-02 | pflaw-quant | medium | quantifiers
+S: All the employees at the downtown branch speak Spanish. Kofi doesn't work at the downtown branch. So Kofi doesn't speak Spanish.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Every member of the jazz band can read music. Elena can read music. So Elena is in the jazz band. || reversal || This reverses the "every" statement, a different error.
+B: Every member of the jazz band can read music. Elena can't read music. So Elena isn't in the jazz band. || different-form || This is valid.
+C*: Every member of the jazz band can read music. Elena isn't in the jazz band. So Elena can't read music. || Correct. Both assume that anyone outside the group lacks the group's trait.
+D: Every member of the jazz band can read music. Elena is in the jazz band. So Elena can read music. || different-form || This is valid.
+E: Most members of the jazz band can read music. Elena is in the jazz band. So Elena can read music. || different-form || This treats "most" as "all," a different error.
+T: "All A are B" says nothing about things that aren't A.
+
+=== g19-pfl-03 | pflaw-quant | hard | quantifiers
+S: Not every member of the debate team is a senior. It follows that not every senior is a member of the debate team.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Some members of the debate team are seniors. It follows that some seniors are members of the debate team. || different-form || This is valid.
+B: Not every member of the debate team is a senior. It follows that some members of the debate team are seniors. || different-form || This is flawed differently: "not every" doesn't guarantee that any are.
+C: No member of the debate team is a senior. It follows that no senior is a member of the debate team. || different-form || This is valid.
+D*: Not all of the trees in the orchard are apple trees. It follows that not all apple trees are in the orchard. || Correct. Both turn "not every A is B" into "not every B is A," which doesn't follow.
+E: Every member of the debate team is a senior. It follows that every senior is a member of the debate team. || reversal || This reverses an "every" statement, a different pattern.
+T: "Not every A is B" can't be flipped. Every apple tree there is could still be in the orchard.
+
+=== g19-pfl-04 | pflaw-cond | easy | conditional
+S: If Kim takes the early train, she'll be on time. Kim didn't take the early train. So she won't be on time.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: If the team practices on Saturday, it will be ready for the game. The team is ready. So it practiced on Saturday. || reversal || This reverses the conditional, a different error.
+B*: If the team practices on Saturday, it will be ready for the game. The team didn't practice on Saturday. So it won't be ready for the game. || Correct. Both assume that without the condition, the result can't happen.
+C: If the team practices on Saturday, it will be ready for the game. It practiced on Saturday. So it will be ready. || different-form || This is valid.
+D: If the team practices on Saturday, it will be ready for the game. It won't be ready. So it didn't practice on Saturday. || different-form || This is valid.
+E: The team will be ready for the game only if it practices on Saturday. It didn't practice on Saturday. So it won't be ready. || different-form || This is valid. "Only if" makes practice a requirement.
+T: "If A then B" doesn't mean "if not A, then not B."
+
+=== g19-pfl-05 | pflaw-cond | medium | conditional
+S: A painting can be displayed in the main gallery only if the curator approves it. The curator approved Ruiz's painting. So it will be displayed in the main gallery.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: A student can join the honors program only if she has a 3.5 GPA. Dara doesn't have a 3.5 GPA. So she can't join. || different-form || This is valid.
+B: A student can join the honors program only if she has a 3.5 GPA. Dara joined the program. So she has a 3.5 GPA. || different-form || This is valid.
+C*: A student can join the honors program only if she has a 3.5 GPA. Dara has a 3.5 GPA. So Dara will join the honors program. || Correct. Both treat a requirement as if meeting it guarantees the outcome.
+D: If a student has a 3.5 GPA, she can join the honors program. Dara doesn't have a 3.5 GPA. So she can't join. || negation || This denies a sufficient condition, a different error.
+E: A student can join the honors program only if she has a 3.5 GPA and a teacher's recommendation. Dara has both. So she meets the program's requirements. || different-form || This is valid. It concludes only that she meets the requirements.
+T: A requirement is necessary, not enough. Meeting it doesn't guarantee the result.
+
+=== g19-pfl-06 | pflaw-cond | vhard | conditional
+S: Should the ministry ratify the accord, the tariff schedule will be revised; and should the schedule be revised, the domestic textile industry will contract. The ministry, however, will not ratify the accord. Hence the domestic textile industry will not contract.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: If the diocese consolidates its parishes, several churches will be decommissioned; and if churches are decommissioned, their organs will be auctioned. The organs will not be auctioned. Hence the diocese will not consolidate its parishes. || different-form || This is valid.
+B: If the diocese consolidates its parishes, several churches will be decommissioned; and if churches are decommissioned, their organs will be auctioned. The organs were auctioned. Hence the diocese consolidated its parishes. || reversal || This runs the chain backward, a different error.
+C*: If the diocese consolidates its parishes, several churches will be decommissioned; and if churches are decommissioned, their organs will be auctioned. The diocese will not consolidate its parishes. Hence the organs will not be auctioned. || Correct. Both deny the first condition of a chain and conclude that the last result won't happen, though it could happen some other way.
+D: If the diocese consolidates its parishes, several churches will be decommissioned. The diocese will not consolidate its parishes. Hence no churches will be decommissioned. || different-form || This makes a similar error with one conditional instead of a chain.
+E: If the diocese consolidates its parishes, several churches will be decommissioned; and if churches are decommissioned, their organs will be auctioned. The diocese will consolidate its parishes. Hence the organs will be auctioned. || different-form || This is valid.
+T: Denying the first link of a chain doesn't block the last result, which could come about another way. Words: "ratify" = formally approve; "accord" = agreement; "contract" = shrink; "diocese" = church district; "decommissioned" = taken out of service.
+
+=== g19-pfl-07 | pflaw-gen | medium | structure
+S: My doctor told me to cut back on salt. But she eats salty snacks all the time. So her advice must be wrong.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: My doctor told me to cut back on salt, and she's been practicing medicine for thirty years. So her advice must be right. || different-form || This appeals to experience, a different pattern.
+B*: The coach told us to get more sleep before games. But he stays up late every night himself. So his advice can't be right. || Correct. Both reject advice because the person giving it doesn't follow it.
+C: Most of my friends ignore advice about salt. So it can't be important. || different-form || This appeals to popularity.
+D: People who eat less salt tend to live longer. So salt shortens lives. || different-form || This infers a cause from a correlation.
+E: My doctor's advice is good because it comes from a good doctor, and she's a good doctor because her advice is good. || different-form || This is circular.
+T: Whether advice is sound doesn't depend on whether the adviser follows it.
+
+=== g19-pfl-08 | pflaw-gen | hard | numbers
+S: The Ridgeway bookstore's share of the town's book sales rose from 20 percent to 30 percent over the past five years. So the store is selling more books than it was five years ago.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: The city's bus system carries more commuters than it did a decade ago. So it now carries a larger share of all commuters. || reversal || This runs the error the other way, from a number to a share.
+B: The bus system's share of commuters rose from 25 to 40 percent while the total number of commuters stayed the same. So more people ride the buses than a decade ago. || different-form || This is valid. It rules out a shrinking total.
+C*: The city's bus system now carries 40 percent of all commuters, up from 25 percent a decade ago. So more people ride the city's buses to work now than a decade ago. || Correct. Both infer a bigger number from a bigger share, ignoring that the total may have shrunk.
+D: The bus system's share of commuters rose after it added express routes. So the express routes caused the rise. || different-form || This infers a cause from timing.
+E: Riders surveyed on the buses said they prefer buses to driving. So most commuters prefer buses. || different-form || This generalizes from a biased sample.
+T: A bigger slice of a shrinking pie can still be a smaller slice.

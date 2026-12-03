@@ -1,0 +1,306 @@
+# Growth batch 16: Responses in a dialogue, Point of disagreement, plus top-ups for thin sub-types.
+
+=== g16-meth-01 | method-reply | easy | structure
+S: Pat: We should get a dog. Dogs are great company.
+Sam: Dogs need to be walked several times a day, and we both work long hours. Who would walk it?
+Q: Sam responds to Pat by
+A: denying that dogs are good company || unsupported || Sam doesn't dispute this.
+B*: raising a practical problem with Pat's proposal || Correct. Their work hours leave no one to walk a dog.
+C: suggesting a different pet || unsupported || No other pet is mentioned.
+D: questioning Pat's honesty || unsupported || Honesty isn't raised.
+E: agreeing with Pat's proposal || opposite || Sam raises an objection.
+T: Some replies leave the reasons alone and attack whether the plan can work.
+
+=== g16-meth-02 | method-reply | medium | causal
+S: Ruth: Chess should be taught in all public schools. Studies show that students who play chess get better math grades.
+Val: Students who choose to play chess may already be the ones who are good at math. Those studies don't show that chess improves anyone's grades.
+Q: Val responds to Ruth by
+A: denying that chess players get better math grades || unsupported || Val doesn't dispute the link.
+B: arguing that math is more important than chess || unsupported || No such comparison is made.
+C*: suggesting that the evidence Ruth cites could reflect a different relationship than the one she assumes || Correct. Good math students may choose chess, rather than chess improving math.
+D: proposing that chess be offered only as an elective || unsupported || No other policy is proposed.
+E: claiming that chess harms students' grades || too-strong || Val makes no such claim.
+T: Reversing the direction of cause is a common answer to a correlation.
+
+=== g16-meth-03 | method-reply | medium | causal
+S: Wade: The new manager has been a disaster. Sales have fallen every month since she arrived.
+Xia: Sales have fallen at every store in the chain since then, including stores whose managers haven't changed. The whole region is in a slump.
+Q: Xia responds to Wade by
+A: questioning whether sales have actually fallen || opposite || Xia grants the fall.
+B: praising the new manager's performance || unsupported || Xia doesn't praise her.
+C*: offering evidence that the decline Wade cites has a cause other than the one he assumes || Correct. Sales fell everywhere, so the manager probably isn't the cause.
+D: arguing that sales are the wrong measure of a manager's performance || unsupported || Xia doesn't dispute the measure.
+E: predicting that sales will soon recover || unsupported || No prediction is made.
+T: A comparison group with the same result undercuts a proposed cause.
+
+=== g16-meth-04 | method-reply | hard | structure
+S: Yusuf: Our town should ban gas-powered leaf blowers. They're loud, and they pollute far more than their size would suggest.
+Zoe: By your reasoning, we'd have to ban gas lawn mowers too, and most residents rely on them. A ban on leaf blowers alone would be arbitrary.
+Yusuf: Not at all. Leaf blowers produce far more noise and pollution per hour of use than mowers do, and quiet electric blowers are cheap and widely available, while affordable electric mowers are not.
+Q: In his second statement, Yusuf responds to Zoe by
+A: conceding that lawn mowers should also be banned || opposite || Yusuf rejects that implication.
+B*: pointing to relevant differences between two cases that Zoe treats as alike || Correct. More pollution per hour and cheap alternatives set blowers apart from mowers.
+C: arguing that residents don't actually rely on gas mowers || unsupported || Yusuf doesn't dispute this.
+D: abandoning his original reasons in favor of new ones || unsupported || He keeps noise and pollution, stated more precisely.
+E: questioning Zoe's motives for opposing the ban || unsupported || Motives aren't raised.
+T: To answer "then you'd also have to...," show how the two cases differ.
+
+=== g16-meth-05 | method-reply | vhard | causal
+S: Aldana: The committee's conclusion that the bridge collapse resulted from metal fatigue is unassailable. Three independent laboratories, using different methods, all identified fatigue fractures in the failed girders.
+Brecht: I don't impugn the laboratories' findings. But such fractures are a common sequela of a collapse, not merely a precursor; girders torn apart in a failure often exhibit them. That the fractures are present does not establish that they preceded, much less precipitated, the collapse.
+Q: Brecht responds to Aldana by
+A: disputing the accuracy of the laboratories' findings || opposite || Brecht says he doesn't challenge them.
+B: proposing an alternative cause of the collapse || unsupported || Brecht offers no other cause.
+C*: granting the evidence while arguing that it is equally consistent with the fractures having resulted from the collapse || Correct. The fractures could be an effect of the collapse, not its cause.
+D: arguing that results from different laboratory methods cannot be compared || unsupported || Brecht doesn't question the methods.
+E: contending that metal fatigue never causes bridge collapses || too-strong || Brecht only says the evidence doesn't establish it here.
+T: Granting the data but questioning which came first is a sharp reply to a causal claim. Words: "unassailable" = beyond dispute; "impugn" = challenge; "sequela" = aftereffect; "precipitated" = brought about suddenly.
+
+=== g16-dis-01 | dis | easy | structure
+S: Kim: Our school should start classes an hour later. Teenagers who get more sleep do better in school.
+Raj: Starting later would mean sports practices run past dark, which isn't safe. Classes should start at the current time.
+Q: Kim and Raj disagree over whether
+A: teenagers who get more sleep do better in school || one-speaker || Only Kim addresses this.
+B: sports practices would run past dark || one-speaker || Only Raj raises this.
+C*: the school should start classes an hour later || Correct. Kim says it should, and Raj says classes should start at the current time.
+D: sports are more important than classes || out-of-scope || Neither speaker says this.
+E: the school day is too long || out-of-scope || Neither discusses the length of the day.
+T: When both speakers state a conclusion about the same plan, that's usually the issue.
+
+=== g16-dis-02 | dis | easy | causal
+S: Lia: The bakery's sales went up after it started posting photos online. The photos brought in new customers.
+Tom: Sales went up, but that's because the bakery down the street closed the same month. Its customers came here.
+Q: Lia and Tom disagree about
+A: whether the bakery's sales went up || agree || Tom grants that they did.
+B*: what caused the bakery's sales to go up || Correct. Lia credits the photos, and Tom credits the rival's closing.
+C: whether the bakery down the street closed || one-speaker || Only Tom mentions it.
+D: whether the bakery should keep posting photos || out-of-scope || Neither says what it should do.
+E: whether posting photos online is expensive || out-of-scope || Cost isn't discussed.
+T: Agreeing on what happened but not on why is a common pattern.
+
+=== g16-dis-03 | dis | easy | structure
+S: Ms. Ortiz: The town should plant trees along Main Street. They'd make the street cooler in summer and more pleasant to walk.
+Mr. Hale: Trees would be nice, but their roots would crack the sidewalks within a few years, and repairs would cost more than the town can afford. We shouldn't plant them.
+Q: Ms. Ortiz and Mr. Hale disagree over whether
+A: trees would make Main Street more pleasant || agree || Mr. Hale says trees would be nice.
+B: tree roots would crack the sidewalks || one-speaker || Only Mr. Hale says this.
+C: the town can afford sidewalk repairs || one-speaker || Only Mr. Hale addresses this.
+D*: the town should plant trees along Main Street || Correct. Ms. Ortiz says it should, and Mr. Hale says it shouldn't.
+E: Main Street is unpleasantly hot in summer || out-of-scope || Neither says this.
+T: "Would be nice, but..." grants a point before disagreeing.
+
+=== g16-dis-04 | dis | easy | structure
+S: Nina: Everyone in the club should pay the same dues. That's the only fair system.
+Owen: Members who earn more can afford more, so it's fairer for them to pay higher dues.
+Q: Nina and Owen disagree over whether
+A: the club needs more money || out-of-scope || Neither discusses the club's finances.
+B*: it is fairest for all members to pay the same dues || Correct. Nina says equal dues are the only fair system, and Owen says graduated dues are fairer.
+C: members who earn more can afford more || one-speaker || Only Owen says this.
+D: members should vote on the dues || out-of-scope || Voting isn't mentioned.
+E: the club should lower its dues || out-of-scope || Neither discusses lowering them.
+T: Disagreements about fairness often turn on a single standard.
+
+=== g16-dis-05 | dis | medium | causal
+S: Paula: The drop in the lake's fish population is due to pollution from the new factory upstream. Fish numbers began falling the year it opened.
+Victor: The decline did begin that year. But that was also the year of the worst drought in decades, and low water levels are known to kill fish. The factory isn't the cause.
+Q: Paula and Victor disagree over whether
+A: the lake's fish population has declined || agree || Both accept the decline.
+B: the decline began the year the factory opened || agree || Victor grants this.
+C: low water levels kill fish || one-speaker || Only Victor says this.
+D*: pollution from the factory caused the decline in the fish population || Correct. Paula says it did, and Victor says the factory isn't the cause.
+E: the drought was the worst in decades || one-speaker || Only Victor mentions the drought.
+T: When the second speaker grants the timing but offers another cause, the issue is the cause.
+
+=== g16-dis-06 | dis | medium | structure
+S: Gwen: The novel deserves the prize. Its characters are vivid, and its plot never drags.
+Henry: The characters are vivid, I'll grant you. But the prize is for literary innovation, and the novel does nothing that hasn't been done before.
+Q: The dialogue provides the most support for the claim that Gwen and Henry disagree over whether
+A: the novel's characters are vivid || agree || Henry grants this.
+B: the novel's plot never drags || one-speaker || Only Gwen says this.
+C*: the novel deserves the prize || Correct. Gwen says it does, and Henry's point that it isn't innovative implies it doesn't.
+D: the prize is for literary innovation || one-speaker || Only Henry says this. Gwen never says what the prize is for.
+E: vivid characters are what make a novel good || out-of-scope || Neither speaker takes up this general claim.
+T: The second speaker's conclusion can be implied. Henry never says "it doesn't deserve the prize," but his point requires it.
+
+=== g16-dis-07 | dis | medium | numbers
+S: Ivan: The new bus line is a failure. Only 300 people ride it each day, far fewer than the city projected.
+Jill: Three hundred riders a day is fewer than projected, but it's the line's first month. Ridership on the city's other lines took a year to reach projected levels, so it's too early to call this one a failure.
+Q: Ivan and Jill disagree over whether
+A: the bus line has fewer riders than the city projected || agree || Jill grants this.
+B*: the bus line can already be judged a failure || Correct. Ivan says it's a failure, and Jill says it's too early to say.
+C: ridership on other lines took a year to reach projections || one-speaker || Only Jill mentions other lines.
+D: the city's projection was too optimistic || out-of-scope || Neither disputes or defends the projection itself.
+E: the city should cancel the bus line || out-of-scope || Neither speaker proposes canceling it.
+T: "Too early to say" rejects a firm verdict without asserting the opposite.
+
+=== g16-dis-08 | dis | medium | sampling
+S: Kara: Most people in our town support the new park. A survey of shoppers at the farmers' market found that 80 percent approve of it.
+Leon: People who shop at the farmers' market tend to care a lot about green space, so they're more likely to favor a park. That survey doesn't show what most people in town think.
+Q: Kara and Leon disagree over whether
+A: 80 percent of the surveyed shoppers approve of the park || agree || Leon doesn't dispute the result.
+B: farmers' market shoppers care a lot about green space || one-speaker || Only Leon says this.
+C*: the survey shows that most people in town support the park || Correct. Kara treats the survey as showing majority support, and Leon says it doesn't.
+D: most people in town support the park || one-speaker || Leon never says whether most people support it, only that the survey doesn't show it.
+E: the town should build the park || out-of-scope || Neither speaker addresses whether to build it.
+T: Leon attacks the evidence, not the conclusion. Don't assume he believes the opposite.
+
+=== g16-dis-09 | dis | medium | structure
+S: Mona: Schools should stop assigning homework to elementary students. Studies show that homework at that age doesn't improve test scores.
+Ned: Those studies are right about test scores. But homework teaches young children to manage their time and work on their own, and those habits matter later. Schools should keep assigning it.
+Q: Mona and Ned disagree over whether
+A: homework improves elementary students' test scores || agree || Ned grants that it doesn't.
+B: homework teaches young children to manage their time || one-speaker || Only Ned says this.
+C: habits learned early matter later in school || one-speaker || Only Ned says this.
+D*: schools should continue assigning homework to elementary students || Correct. Mona says they should stop, and Ned says they should keep assigning it.
+E: elementary students have too many tests || out-of-scope || Neither discusses the number of tests.
+T: Ned grants Mona's evidence but adds a benefit she ignored.
+
+=== g16-dis-10 | dis | medium | causal
+S: Omar: The new traffic light at Pine and Fifth has made the intersection safer. There were twelve accidents there the year before it was installed and only four the year after.
+Pia: The year after the light went in, the city also closed the nearby highway exit, so far fewer cars used that intersection. With so much less traffic, accidents would have dropped with or without the light.
+Q: Omar and Pia disagree over whether
+A: there were fewer accidents at the intersection after the light was installed || agree || Pia doesn't dispute the numbers.
+B: the nearby highway exit was closed || one-speaker || Only Pia mentions it.
+C*: the traffic light is responsible for the drop in accidents at the intersection || Correct. Omar credits the light, and Pia says the drop would have happened anyway.
+D: the city should close more highway exits || out-of-scope || Neither proposes this.
+E: traffic lights generally make intersections safer || out-of-scope || Pia doesn't deny this in general, only that it explains this case.
+T: Another cause disputes the causal claim, not the data.
+
+=== g16-dis-11 | dis | medium | structure
+S: Quinn: Our firm should let employees work from home two days a week. It would save them hours of commuting, and they'd be happier.
+Rosa: People would be happier, sure. But our best ideas come from people running into each other in the hallway. Fewer days in the office means fewer of those ideas, and that would hurt the firm more than happier employees would help it.
+Q: Quinn and Rosa disagree over whether
+A: employees would be happier working from home two days a week || agree || Rosa grants this.
+B: working from home would save employees commuting time || one-speaker || Only Quinn says this, and Rosa doesn't dispute it.
+C: the firm's best ideas come from chance meetings in the office || one-speaker || Only Rosa says this.
+D*: the firm should let employees work from home two days a week || Correct. Quinn says it should, and Rosa says the policy would hurt the firm more than it helps.
+E: employee happiness matters more than anything else to the firm || out-of-scope || Neither says this.
+T: Rosa grants the benefit and argues that the cost outweighs it.
+
+=== g16-dis-12 | dis | medium | conditional
+S: Sean: Anyone who wants to become a good writer has to read widely. You can't learn what good writing looks like without seeing a lot of it.
+Tara: Reading widely helps, but it isn't required. My grandfather barely read at all, and he wrote beautiful letters that people still treasure.
+Q: Sean and Tara disagree over whether
+A: reading widely helps people become good writers || agree || Tara says it helps.
+B*: reading widely is necessary for becoming a good writer || Correct. Sean says one has to read widely, and Tara says it isn't required.
+C: Tara's grandfather wrote beautiful letters || one-speaker || Only Tara mentions him.
+D: good writing can be taught in school || out-of-scope || Neither discusses school.
+E: letters are harder to write well than stories || out-of-scope || Neither compares them.
+T: "Helps" versus "required" is a classic split.
+
+=== g16-dis-13 | dis | hard | structure
+S: Ula: The documentary misled viewers. By including only interviews with critics of the dam, it gave the impression that the dam had no supporters.
+Vik: The documentary did include only critics. But it said plainly in its opening minutes that it was presenting the case against the dam, so no reasonable viewer would think the dam had no supporters.
+Q: Ula and Vik disagree over whether
+A: the documentary included only interviews with critics of the dam || agree || Vik grants this.
+B: the documentary stated at the start that it was presenting the case against the dam || one-speaker || Only Vik mentions the opening statement.
+C*: the documentary gave viewers the impression that the dam had no supporters || Correct. Ula says it did, and Vik says no reasonable viewer would get that impression.
+D: documentaries should present both sides of a controversy || out-of-scope || Neither states this general standard.
+E: the dam has many supporters || out-of-scope || Neither says how many supporters it has.
+T: Find the claim the second speaker denies. Vik denies the impression, not the facts.
+
+=== g16-dis-14 | dis | hard | causal
+S: Wes: The museum's attendance fell after it began charging admission. To win back visitors, it should go back to free admission.
+Yara: The fee isn't what drove visitors away. Attendance fell just as much that year at the free museums across town, because the subway line serving the museum district was closed for repairs. Still, the museum should drop the fee, since it brings in less money than it costs to collect.
+Q: Wes and Yara disagree over whether
+A: the museum should go back to free admission || agree || Both say it should, for different reasons.
+B*: charging admission caused the museum's attendance to fall || Correct. Wes treats the fee as the cause, and Yara says the subway closure was.
+C: the subway line serving the museum district was closed || one-speaker || Only Yara mentions it.
+D: the admission fee brings in less money than it costs to collect || one-speaker || Only Yara says this.
+E: the museum's attendance fell || agree || Both say it fell.
+T: Speakers can agree on a conclusion and still disagree about a reason.
+
+=== g16-dis-15 | dis | hard | sampling
+S: Zane: The new reading program works. In the twelve schools that adopted it, reading scores rose an average of 15 percent in two years.
+Abby: Those schools volunteered for the program, and schools that volunteer for new programs tend to have motivated principals who are already making other improvements. Scores at those schools would likely have risen anyway. That said, I don't doubt that the program has helped some students.
+Q: Zane and Abby disagree over whether
+A: the reading program has helped some students || agree || Abby says she doesn't doubt it has.
+B: reading scores rose at the twelve schools || agree || Abby doesn't dispute the rise.
+C*: the score increases at the twelve schools show that the program works || Correct. Zane cites them as proof, and Abby says scores would likely have risen anyway.
+D: schools that volunteer for new programs have motivated principals || one-speaker || Only Abby says this.
+E: other schools should adopt the program || out-of-scope || Neither speaker addresses wider adoption.
+T: A late concession ("I don't doubt it helped some") often sets an agreement trap.
+
+=== g16-dis-16 | dis | hard | conditional
+S: Bianca: A law that cannot be enforced shouldn't be passed. The proposed ban on fireworks can't be enforced, since fireworks are sold legally in the neighboring state and are easy to hide. So the council shouldn't pass the ban.
+Cyrus: I agree that unenforceable laws shouldn't be passed. But this ban can be enforced: police can respond to noise complaints and fine whoever is setting off fireworks, as other towns have done successfully.
+Q: Bianca and Cyrus disagree over whether
+A: laws that cannot be enforced should not be passed || agree || Cyrus explicitly agrees.
+B: fireworks are sold legally in the neighboring state || one-speaker || Only Bianca mentions this, and Cyrus doesn't dispute it.
+C*: the proposed fireworks ban can be enforced || Correct. Bianca says it can't, and Cyrus says it can.
+D: other towns have enforced fireworks bans successfully || one-speaker || Only Cyrus says this.
+E: the council should pass the ban || one-speaker || Bianca says it shouldn't, but Cyrus never says it should. He only says it could be enforced.
+T: When speakers share a principle, they usually disagree about whether the case meets it.
+
+=== g16-dis-17 | dis | medium | numbers
+S: Dina: Our city spends more per student than the state average, yet our test scores are below average. The money is clearly being wasted.
+Eli: Our spending is above average, but our city also has far more students who are still learning English, and teaching them costs more. Given that, our scores are about what you'd expect, and the money isn't being wasted.
+Q: Dina and Eli disagree over whether
+A: the city spends more per student than the state average || agree || Eli grants this.
+B: teaching students who are still learning English costs more || one-speaker || Only Eli says this.
+C*: the city's education money is being wasted || Correct. Dina says it clearly is, and Eli says it isn't.
+D: the city should cut its education spending || out-of-scope || Neither proposes a cut.
+E: test scores are the only measure of school quality || out-of-scope || Neither says this.
+T: Granting the numbers while adding context is a common way to reject a conclusion.
+
+=== g16-dis-18 | dis | vhard | structure
+S: Fennimore: The restorers' removal of the overpainting from the fresco was indefensible. Whatever its provenance, the overpainting had been integral to how the work was apprehended for three centuries; to excise it was to efface part of the fresco's history.
+Gallardo: The overpainting was assuredly part of the fresco's history, but so are the cracks and the soot, and no one proposes to preserve those. A restorer's obligation is to the artist's conception, and the overpainting, executed by a lesser hand decades later, obscured it. Its removal was warranted.
+Q: Fennimore and Gallardo disagree over whether
+A: the overpainting was part of the fresco's history || agree || Gallardo grants that it was.
+B: the overpainting was done by a different painter decades after the fresco || one-speaker || Only Gallardo says this. Fennimore's "whatever its provenance" sets the question aside.
+C: cracks and soot are part of the fresco's history || one-speaker || Only Gallardo raises cracks and soot.
+D*: the removal of the overpainting was justified || Correct. Fennimore calls it indefensible, and Gallardo says it was warranted.
+E: the fresco should be repainted to match the artist's original design || out-of-scope || Neither proposes repainting.
+T: The clash is easiest to see when the second speaker grants the first speaker's key premise. Words: "provenance" = origin; "apprehended" = perceived; "excise" = cut out; "efface" = erase; "assuredly" = certainly.
+
+=== g16-dis-19 | dis | vhard | causal
+S: Halvorsen: The ostensible rise in the incidence of the disorder is an artifact of diagnostic practice. Clinicians now apply criteria far more capacious than those of a generation ago, so cases that would once have gone unrecorded are now tallied.
+Ibarra: The criteria have indeed broadened. But even when contemporary records are reassessed under the older, narrower criteria, the incidence has risen markedly. The increase is not merely an artifact.
+Q: Halvorsen and Ibarra disagree over whether
+A: the diagnostic criteria for the disorder have broadened || agree || Ibarra grants that they have.
+B: contemporary records can be reassessed under the older criteria || one-speaker || Only Ibarra relies on this.
+C*: the rise in the recorded incidence of the disorder is entirely due to changes in diagnostic practice || Correct. Halvorsen says it is an artifact of diagnosis, and Ibarra says the rise holds even under the older criteria.
+D: the disorder is more severe than it was a generation ago || out-of-scope || Severity isn't discussed.
+E: clinicians should return to the narrower criteria || out-of-scope || Neither recommends this.
+T: "Merely an artifact" is the target. Ibarra grants a partial effect but denies that it explains everything. Words: "ostensible" = apparent; "artifact" = a false result created by the method; "capacious" = broad; "tallied" = counted.
+
+=== g16-prj-01 | prj-parallel | medium | assumption
+S: Although her store was busy, Joan closed it for a day so that all her employees could attend a coworker's funeral, saying that some obligations to the people one works with matter more than a day's income.
+Q: Which one of the following most closely conforms to the principle illustrated by Joan's action?
+A: A restaurant owner stayed open on a holiday to earn extra money. || opposite || He put income first.
+B*: A contractor paused a profitable job for a week so his crew could help a fellow worker rebuild after a fire. || Correct. Both gave up income to meet an obligation to coworkers.
+C: A shop owner gave her employees a raise to keep them from quitting. || half-right || She spent money, but for her own business's benefit, not out of obligation.
+D: A farmer sold his crops early to pay off a debt. || out-of-scope || Coworkers aren't involved.
+E: A bakery closed early because business was slow. || out-of-scope || Closing cost it little, and no obligation was involved.
+T: Match the sacrifice and the reason: income given up for coworkers' sake.
+
+=== g16-prj-02 | prj-parallel | hard | assumption
+S: The professor declined to write a recommendation for a student she barely knew, explaining that a recommendation is worth something only if the writer can speak from direct knowledge of the person, and that a vague letter would mislead the committee.
+Q: The principle that guided the professor is also illustrated by which one of the following?
+A: A coach wrote glowing letters for every player on his team to help them all get into college. || opposite || He wrote regardless of how well he knew each player.
+B: An editor refused to review a book because she disliked its author. || out-of-scope || Her reason is dislike, not lack of knowledge.
+C*: A contractor declined to give a reference for a subcontractor he had never worked with directly, since anything he said would be guesswork that might mislead the client. || Correct. Both refused to vouch without firsthand knowledge, to avoid misleading others.
+D: A manager gave an honest but critical reference for a former employee. || half-right || He spoke from knowledge, but he didn't decline for lack of it.
+E: A teacher asked a colleague to co-sign a recommendation letter. || out-of-scope || That doesn't involve refusing for lack of knowledge.
+T: The parallel shares both the reason (no direct knowledge) and the concern (misleading the reader).
+
+=== g16-flaw-01 | flaw-absence | medium | assumption
+S: Councilor: Critics claim that the new stadium will increase traffic in the neighborhood, but none of them has produced any data showing that it will. We can therefore be confident that the stadium will not increase traffic.
+Q: The reasoning in the councilor's argument is flawed because the argument
+A: attacks the critics' character rather than their claim || unsupported || No personal attack is made.
+B*: treats the lack of evidence for a claim as proof that the claim is false || Correct. No data showing more traffic doesn't show there won't be more traffic.
+C: relies on data from an unrepresentative sample || unsupported || The councilor cites no data at all.
+D: assumes that what is true of the neighborhood is true of the city || unsupported || There's no part-to-whole move.
+E: confuses a cause with an effect || unsupported || No cause and effect are reversed.
+T: No evidence for a claim isn't evidence against it, especially when no one has looked.
+
+=== g16-flaw-02 | flaw-circular | hard | structure
+S: Columnist: Voters can trust Ms. Grant. She has promised repeatedly that she will always tell them the truth, and that promise can be relied on, because a trustworthy person like Ms. Grant would not make such a promise unless she meant to keep it.
+Q: The columnist's reasoning is most vulnerable to criticism on the grounds that it
+A: draws a general conclusion from a single example || unsupported || The argument isn't a generalization.
+B: attacks Ms. Grant's opponents instead of supporting her || unsupported || Opponents aren't mentioned.
+C*: uses the claim that Ms. Grant is trustworthy to support the reliability of the very promise offered as evidence that she is trustworthy || Correct. The promise shows she's trustworthy only if we already assume she is.
+D: confuses what voters want with what is true || unsupported || Voters' wishes aren't discussed.
+E: assumes that voters care more about honesty than about policy || unsupported || Voters' priorities aren't discussed.
+T: Circular reasoning hides the conclusion inside the support for its own evidence.

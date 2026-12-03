@@ -1,0 +1,251 @@
+# Growth batch 03: Strengthen (causal, sample, plan, evidence, EXCEPT).
+
+=== g03-str-01 | str-causal | easy | causal
+S: Since the city painted bike lanes on Grove Avenue, bicycle accidents there have dropped by half. The city's traffic engineer concludes that the painted lanes made cycling on Grove Avenue safer.
+Q: Which one of the following, if true, most strengthens the engineer's conclusion?
+A: Many cyclists say they enjoy riding on Grove Avenue. || no-effect || Enjoyment doesn't show greater safety.
+B*: The number of cyclists using Grove Avenue has risen since the lanes were painted. || Correct. Accidents halved even with more riders, so the drop isn't explained by fewer cyclists.
+C: Painted bike lanes are cheaper than protected bike lanes. || out-of-scope || Cost doesn't bear on safety.
+D: Bicycle accidents also dropped on streets without new lanes. || opposite || That suggests some other cause.
+E: Grove Avenue is one of the city's busiest streets. || no-effect || Busyness alone doesn't show the lanes helped.
+T: Rule out "fewer people doing it" when a count of accidents falls.
+
+=== g03-str-02 | str-sample | easy | sampling
+S: A survey of 300 students at Lakeview High found that 80 percent want the school to offer a computer science class. The principal concludes that most Lakeview students want such a class.
+Q: Which one of the following, if true, most strengthens the principal's conclusion?
+A: Computer science classes are popular at other high schools. || out-of-scope || Other schools don't show what Lakeview students want.
+B: Most of the surveyed students were members of the robotics club. || opposite || That suggests the sample was skewed toward fans of computing.
+C*: The 300 students were chosen at random from the school's enrollment list. || Correct. A random sample is likely to reflect the whole student body.
+D: The school has a teacher qualified to teach computer science. || out-of-scope || That doesn't show students want the class.
+E: Some students said they would take the class only if it were optional. || no-effect || This doesn't affect how many want it.
+T: Random selection is the cleanest strengthener for a survey.
+
+=== g03-str-03 | str-plan | easy | causal
+S: To cut down on food waste, the school cafeteria plans to let students choose their own side dishes instead of giving every student the same sides. Students will take only what they like, so less food will be thrown away.
+Q: Which one of the following, if true, most strengthens the argument?
+A: The cafeteria's side dishes are cheaper than its main dishes. || out-of-scope || Cost doesn't bear on waste.
+B*: Most of the food students throw away now is side dishes they didn't want. || Correct. The plan targets exactly the food that's being wasted.
+C: Some students skip lunch in the cafeteria altogether. || no-effect || They don't affect waste either way.
+D: The cafeteria will offer more side dishes than before. || no-effect || More options don't by themselves show less waste.
+E: Students at other schools also waste food. || out-of-scope || Other schools don't matter.
+T: A plan is strongest when the problem it fixes is the main source of trouble.
+
+=== g03-str-04 | str-evidence | easy | assumption
+S: Archaeologist: The pottery found at the hilltop site is decorated in a style that was used only by the Tarvic people. So the Tarvic people must have lived at the site.
+Q: Which one of the following, if true, most strengthens the archaeologist's argument?
+A: The Tarvic people made pottery for cooking. || no-effect || That doesn't connect them to this site.
+B: The hilltop site was occupied for several centuries. || no-effect || Long occupation doesn't say by whom.
+C*: The Tarvic people did not trade their pottery with neighboring groups. || Correct. If the pottery couldn't have arrived by trade, the most likely explanation is that the Tarvic lived there.
+D: Other sites nearby contain pottery in different styles. || no-effect || Other sites don't bear on who lived here.
+E: The pottery was found in large quantities. || too-weak || Lots of pottery helps a little, but trade could still explain it.
+T: Rule out the obvious alternative path for the evidence to get there.
+
+=== g03-str-05 | str-except | easy | causal
+S: Since the Westside Library began offering free coding classes for teenagers, the number of teenagers with library cards has doubled. The librarian believes the classes drew the new teenage cardholders.
+Q: Each of the following, if true, strengthens the librarian's belief EXCEPT:
+A: Most of the new teenage cardholders signed up for a coding class within a week of getting a card. || does-task || This ties the new cards to the classes.
+B: A library card is required to enroll in the coding classes. || does-task || The classes give teens a reason to get cards.
+C: Teenage cardholders at libraries without coding classes held steady over the same period. || does-task || The rise happened only where the classes were.
+D*: The library also extended its evening hours at about the time the classes began. || Correct. This offers another possible reason for the new cards, so it weakens rather than strengthens.
+E: Many new teenage cardholders mentioned the classes when they applied. || does-task || Their own reasons point to the classes.
+T: In Strengthen EXCEPT questions, the answer may weaken the argument or be irrelevant.
+
+=== g03-str-06 | str-causal | medium | causal
+S: Botanist: Oak trees near the old copper mine have far fewer leaves than oaks elsewhere in the valley. The mine leaks copper into the soil, and copper in high concentrations damages tree roots. So copper from the mine is stunting the nearby oaks.
+Q: Which one of the following, if true, most strengthens the botanist's argument?
+A: The oaks near the mine are older than other oaks in the valley. || opposite || Age could be the real reason.
+B: Copper is used in many industrial products. || out-of-scope || Uses of copper don't matter.
+C*: Soil samples from under the stunted oaks show copper concentrations high enough to damage roots. || Correct. This confirms the oaks are actually exposed to damaging levels.
+D: Some oaks near the mine have normal amounts of leaves. || opposite || That cuts against a uniform effect.
+E: The mine stopped operating ten years ago. || no-effect || It still leaks, according to the botanist.
+T: Confirming that the cause is actually present at the right level strengthens a causal claim.
+
+=== g03-str-07 | str-causal | medium | causal
+S: Psychologist: People who keep a daily gratitude journal report being happier than people who do not. This suggests that keeping such a journal increases happiness.
+Q: Which one of the following, if true, most strengthens the psychologist's argument?
+A: Happier people are more likely to start a gratitude journal. || opposite || That suggests the causation runs the other way.
+B*: In a study where people were randomly assigned to keep a gratitude journal or not, the journal keepers became happier over two months. || Correct. Random assignment rules out the possibility that happier people simply choose to journal.
+C: Many people stop keeping a journal after a few weeks. || no-effect || Quitting doesn't bear on whether it works.
+D: Gratitude journals are popular among college students. || out-of-scope || Popularity isn't evidence of effect.
+E: Some people who keep gratitude journals are unhappy. || no-effect || A few exceptions don't matter.
+T: An experiment with random assignment is the strongest support for a causal claim.
+
+=== g03-str-08 | str-sample | medium | sampling
+S: Nutritionist: In a study of 200 office workers, those who took a ten-minute walk after lunch reported feeling more alert in the afternoon than those who did not. So a short walk after lunch improves afternoon alertness for office workers generally.
+Q: Which one of the following, if true, most strengthens the nutritionist's argument?
+A: Most of the office workers in the study worked at the same company. || opposite || That makes the sample less representative of office workers generally.
+B: Walking is good for heart health. || out-of-scope || Heart health isn't alertness.
+C*: Alertness was measured with a reaction-time test as well as self-reports, and both showed the same result. || Correct. An objective measure backs up the self-reports, which might otherwise reflect expectations.
+D: The workers who walked chose to do so on their own. || opposite || Self-selection suggests a rival explanation.
+E: Some workers in the study took longer walks. || no-effect || Walk length doesn't affect the comparison.
+T: Objective measures strengthen findings that rest on self-reports.
+
+=== g03-str-09 | str-plan | medium | numbers
+S: Mayor: Our downtown parking garage is often full by 9 a.m. If we raise the hourly rate from $2 to $4, some all-day parkers will switch to the bus, freeing spaces for shoppers who park for an hour or two.
+Q: Which one of the following, if true, most strengthens the mayor's argument?
+A: Downtown shops have seen sales fall over the past year. || no-effect || This shows a reason to act, not that the plan will work.
+B: The bus system has had budget problems. || opposite || If anything, this raises doubts about the bus alternative.
+C*: Most all-day parkers in the garage live along bus routes that reach downtown before 9 a.m. || Correct. They have a realistic alternative, so the higher rate can actually move them.
+D: The garage was built thirty years ago. || out-of-scope || Its age doesn't matter.
+E: Shoppers would be willing to pay $4 an hour. || half-right || This helps the shoppers' side but doesn't show all-day parkers will leave.
+T: Price plans work only if the targeted people have somewhere else to go.
+
+=== g03-str-10 | str-evidence | medium | assumption
+S: Art historian: The unsigned portrait in the museum's collection was painted by Clara Weiss. It uses the same unusual blue pigment that Weiss used in all her known works, and its brushwork matches hers.
+Q: Which one of the following, if true, most strengthens the art historian's argument?
+A: Weiss painted mostly landscapes. || opposite || If anything, a portrait would be unusual for her.
+B*: No other painter of Weiss's time is known to have used that blue pigment. || Correct. The pigment then points to Weiss specifically rather than to any painter of the period.
+C: The portrait is valued at more than any other unsigned work in the museum. || out-of-scope || Value doesn't bear on who painted it.
+D: Weiss signed most of her paintings. || opposite || That makes an unsigned work less likely to be hers.
+E: The portrait was acquired by the museum in 1950. || out-of-scope || When it was acquired doesn't matter.
+T: Evidence strengthens most when it's unique to the claimed source.
+
+=== g03-str-11 | str-causal | medium | causal
+S: Over the past decade, the bat population around Glen Lake has fallen sharply, and the mosquito population there has risen. Ecologists conclude that the loss of bats, which eat mosquitoes, has allowed mosquitoes to multiply.
+Q: Which one of the following, if true, most strengthens the ecologists' conclusion?
+A: Bats eat many kinds of insects besides mosquitoes. || no-effect || Other prey doesn't affect the argument.
+B: Mosquito populations have also risen in areas where bat numbers are stable. || opposite || That points to some other cause.
+C: Glen Lake's water level has risen over the decade. || opposite || More standing water could explain more mosquitoes.
+D*: In nearby areas where bat populations have stayed stable, mosquito numbers have not changed. || Correct. Where the bats remained, the mosquitoes didn't rise, which links the two.
+E: The decline in bats was caused by a fungal disease. || no-effect || Why bats declined doesn't matter.
+T: A matching comparison area where the cause didn't change is strong support.
+
+=== g03-str-12 | str-sample | medium | sampling
+S: Restaurant owner: When we offered a new vegetarian burger for one week, 40 percent of our customers ordered it. Clearly, adding it to our permanent menu would be popular.
+Q: Which one of the following, if true, most strengthens the owner's argument?
+A: The burger was offered at half price during the trial week. || opposite || A discount may have inflated orders.
+B: Many customers said they ordered it out of curiosity. || opposite || Curiosity fades, so sales may drop.
+C*: During a second trial week at full price, a similar share of customers ordered the burger, and many were repeat buyers. || Correct. Steady orders at full price, including from returning customers, suggest lasting popularity.
+D: Vegetarian food has become more popular nationally. || too-weak || A national trend says little about this restaurant's customers.
+E: The restaurant's regular burger is its best seller. || out-of-scope || That doesn't bear on the new burger.
+T: Rule out one-time effects like novelty or a discount.
+
+=== g03-str-13 | str-plan | medium | causal
+S: Hospital administrator: Patients often miss follow-up appointments, which delays their recovery. Starting next month, we will send a text reminder to every patient two days before each follow-up appointment. Fewer appointments will be missed.
+Q: Which one of the following, if true, most strengthens the administrator's argument?
+A: Some patients miss appointments because they lack transportation. || opposite || Reminders won't fix transportation problems.
+B: The hospital has more follow-up appointments than ever. || no-effect || The volume doesn't show the plan will work.
+C*: When patients who missed appointments were asked why, most said they had simply forgotten. || Correct. Forgetting is exactly what a reminder fixes.
+D: Text messages are cheaper than phone calls. || out-of-scope || Cost doesn't bear on effectiveness.
+E: Patients who miss follow-up appointments tend to be younger than other patients. || no-effect || Who misses appointments doesn't show that reminders will help.
+T: The best plan strengtheners show the plan targets the main cause of the problem.
+
+=== g03-str-14 | str-evidence | medium | causal
+S: Geologist: The canyon was carved by a river, not by a glacier. Glaciers carve valleys with U-shaped cross sections, while rivers carve V-shaped ones, and the canyon has a V-shaped cross section.
+Q: Which one of the following, if true, most strengthens the geologist's argument?
+A: The canyon is more than a million years old. || out-of-scope || Age doesn't decide how it was carved.
+B: Some U-shaped valleys are found in the same region. || no-effect || Other valleys don't decide this canyon's history.
+C*: No process other than river erosion is known to produce V-shaped canyons of this size. || Correct. This removes other possible causes of the shape.
+D: The canyon's walls contain fossils of marine animals. || out-of-scope || That speaks to the rock's origin, not the canyon's shape.
+E: Glaciers once covered much of the surrounding area. || opposite || That makes a glacier at least possible.
+T: Diagnostic evidence strengthens most when nothing else could produce it.
+
+=== g03-str-15 | str-except | medium | causal
+S: Economist: The town of Fennick's decision to cut its business tax rate last year caused the jump in new businesses opening there this year.
+Q: Each of the following, if true, strengthens the economist's claim EXCEPT:
+A: Owners of many of the new businesses said the lower tax rate was why they chose Fennick. || does-task || Their stated reasons point to the tax cut.
+B: Neighboring towns that kept their tax rates saw no jump in new businesses. || does-task || The jump happened only where taxes fell.
+C: Fennick changed nothing else affecting businesses last year. || does-task || This rules out other policy causes.
+D*: A large new highway connecting Fennick to the nearest city opened last year. || Correct. The highway is a rival reason for new businesses, so it weakens the claim.
+E: Most of the new businesses are in industries that pay high business taxes. || does-task || Those businesses gain the most from the cut.
+T: Look for the choice that introduces another possible cause.
+
+=== g03-str-16 | str-causal | hard | causal
+S: Researcher: Students at schools that start later in the morning earn higher grades, on average, than students at schools that start earlier. Some attribute this to the fact that later-starting schools are concentrated in wealthier districts. But I believe the later start itself, by letting adolescents get more sleep, improves their grades.
+Q: Which one of the following, if true, most strengthens the researcher's position over the alternative?
+A: Wealthier districts spend more on tutoring programs. || opposite || That supports the wealth explanation.
+B: Adolescents tend to fall asleep later at night than adults do. || half-right || This explains why a later start might help, but it doesn't rule out wealth.
+C*: When several low-income districts moved their start times later, their students' grades rose. || Correct. The grades rose with no change in wealth, which separates the start time from the district's wealth.
+D: Students at later-starting schools report sleeping about the same amount as other students. || opposite || That undercuts the sleep mechanism.
+E: Later-starting schools are found in every region of the country. || no-effect || Location doesn't separate the two explanations.
+T: To favor one explanation, find a case where the rival factor stays fixed and the result still changes.
+
+=== g03-str-17 | str-sample | hard | sampling
+S: Pollster: Of 1,500 likely voters we contacted by phone, 54 percent said they would vote for Ortega for mayor. So Ortega will probably win.
+Q: Which one of the following, if true, most strengthens the pollster's argument?
+A: Ortega has more campaign funding than her opponent. || too-weak || Money helps but doesn't support the poll's accuracy.
+B: Voters contacted by phone are more likely than others to support Ortega. || opposite || That means the poll overstates her support.
+C*: In the last three mayoral races, this pollster's phone surveys predicted each winner's share within two percentage points. || Correct. The method has proven accurate in this kind of race, so its 54 percent is likely close to the truth.
+D: Many voters have not yet decided whom to vote for. || opposite || Undecided voters could swing the race.
+E: Ortega's opponent has more experience in government. || out-of-scope || Experience isn't evidence about the vote.
+T: A track record of accuracy strengthens a poll's conclusion.
+
+=== g03-str-18 | str-plan | hard | causal
+S: Water authority: To reduce water use during the drought, we will charge households a higher rate for every gallon above 5,000 per month. Households that now use more than 5,000 gallons will cut back to avoid the higher rate.
+Q: Which one of the following, if true, most strengthens the authority's argument?
+A: Most households use less than 5,000 gallons per month. || no-effect || The plan targets the heavy users, so the light users don't matter.
+B: The higher rate will raise substantial revenue. || out-of-scope || Revenue doesn't show that use will fall.
+C*: Most of the water that heavy-use households use above 5,000 gallons goes to lawn watering, which they can easily reduce. || Correct. The extra use is discretionary, so the higher price can actually change it.
+D: Some households will pay the higher rate rather than cut back. || opposite || That suggests the plan will work less well.
+E: Neighboring towns have not adopted tiered rates. || out-of-scope || Other towns don't matter.
+T: Price incentives work best on uses people can easily give up.
+
+=== g03-str-19 | str-evidence | hard | assumption
+S: Historian: The famous letter attributed to General Ames, urging surrender, was forged by his political rivals. The letter's paper bears a watermark from a mill that, according to the mill's records, did not begin production until three years after Ames died.
+Q: Which one of the following, if true, most strengthens the historian's argument?
+A: Ames's rivals had a motive to damage his reputation. || half-right || A motive fits the theory, but it doesn't show forgery.
+B*: The mill's records are complete and have been confirmed by other documents from the period. || Correct. The argument rests on the mill's records, and this makes their dates reliable.
+C: Ames wrote many letters during his career. || no-effect || How many he wrote doesn't bear on this one.
+D: Some historians believe the letter is authentic. || opposite || That cuts against the historian.
+E: The letter's handwriting resembles Ames's. || opposite || That suggests authenticity.
+T: When the argument rests on a key source, confirming that source strengthens it.
+
+=== g03-str-20 | str-causal | hard | causal
+S: Economist: Countries that adopted the new accounting standard saw a rise in foreign investment over the following five years. The standard, which makes companies' finances easier for foreign investors to understand, attracted that investment.
+Q: Which one of the following, if true, most strengthens the economist's argument?
+A: The new standard is more expensive for companies to follow. || out-of-scope || Cost to companies doesn't bear on investment.
+B: Foreign investment rose worldwide during the same five years. || opposite || A global rise suggests the standard wasn't the cause.
+C*: Within those countries, foreign investment rose most in the industries that switched to the standard first. || Correct. Investment tracked the standard industry by industry, which points to the standard as the cause.
+D: Some countries that adopted the standard later abandoned it. || no-effect || Abandoning it later doesn't affect the five-year result.
+E: Foreign investors prefer countries with stable governments. || opposite || That suggests another reason for investment.
+T: A dose-response pattern (more exposure, more effect) strengthens a causal claim.
+
+=== g03-str-21 | str-sample | medium | sampling
+S: A study found that among 2,000 adults over age 60, those who regularly did crossword puzzles were less likely to develop memory problems over the next ten years. The researchers concluded that doing crossword puzzles helps protect memory in older adults.
+Q: Which one of the following, if true, most strengthens the researchers' conclusion?
+A: The adults who did crossword puzzles were also more likely to be college graduates. || opposite || Education is a rival explanation.
+B*: The puzzle-doers and non-puzzle-doers had similar memory test scores at the start of the study. || Correct. The groups started out alike, so the later difference is more likely due to the puzzles.
+C: Crossword puzzles are popular among older adults. || no-effect || Popularity isn't evidence of effect.
+D: Some adults who did puzzles still developed memory problems. || no-effect || A few exceptions don't matter.
+E: Memory problems are more common in people over 80 than in people in their 60s. || no-effect || Age patterns don't bear on the puzzle comparison.
+T: Showing the groups started out alike rules out the obvious alternative.
+
+=== g03-str-22 | str-plan | medium | causal
+S: Park manager: To reduce litter in Riverbend Park, we will place a trash can at every picnic table. Most litter in the park is left by picnickers who don't want to carry trash to the cans near the entrance.
+Q: Which one of the following, if true, most strengthens the manager's argument?
+A: The park's maintenance staff has been reduced. || opposite || Fewer staff could mean overflowing cans.
+B*: In a section of the park where cans were placed at each table last year, litter dropped by more than half. || Correct. The plan already worked in part of the park.
+C: Many visitors to the park don't have picnics. || no-effect || The plan targets picnickers, who leave most litter.
+D: Trash cans attract raccoons. || opposite || That suggests a new problem.
+E: The park is busiest on summer weekends. || no-effect || Timing doesn't show whether the plan works.
+T: A small-scale trial that worked strengthens a plan.
+
+=== g03-str-23 | str-except | hard | causal
+S: Biologist: The coral reefs off Pallas Island have recovered from bleaching much faster than other reefs in the region. The island's ban on fishing near the reefs, which protects the fish that keep algae from smothering coral, explains the faster recovery.
+Q: Each of the following, if true, strengthens the biologist's argument EXCEPT:
+A: Fish that graze on algae are far more plentiful around Pallas Island than around other reefs. || does-task || This confirms the protected fish are present.
+B: Reefs where algae was removed by hand recovered as quickly as Pallas Island's reefs. || does-task || Removing algae speeds recovery, which supports the mechanism.
+C: Pallas Island's reefs were no less damaged by bleaching than the other reefs. || does-task || They started from the same damage.
+D*: The waters around Pallas Island stayed several degrees cooler than the region's other reef waters during the recovery period. || Correct. Cooler water is a rival explanation for faster recovery, so it weakens the argument.
+E: Other reefs that adopted similar fishing bans also recovered faster. || does-task || The ban works elsewhere too.
+T: An alternative cause is the classic non-strengthener in Strengthen EXCEPT questions.
+
+=== g03-str-24 | str-causal | vhard | causal
+S: Epidemiologist: Municipalities that fluoridate their water supplies exhibit markedly lower incidences of dental caries among children than those that do not. Skeptics impute the disparity to the greater affluence of fluoridating municipalities, whose residents can better afford dental care. I maintain, however, that fluoridation itself is the operative factor.
+Q: Which one of the following, if true, most strongly corroborates the epidemiologist's position over that of the skeptics?
+A: Affluent residents are more likely to purchase fluoride toothpaste. || opposite || This makes affluence a likely source of fluoride exposure, which helps the skeptics.
+B*: Among municipalities of comparable affluence, those that fluoridate exhibit markedly lower incidences of caries than those that do not. || Correct. Holding affluence constant, the difference remains, so fluoridation does the work.
+C: Fluoridation is inexpensive relative to other public health measures. || out-of-scope || Cost doesn't bear on whether it works.
+D: Children in affluent municipalities visit dentists more frequently. || opposite || This supports the affluence explanation.
+E: Fluoride occurs naturally in some groundwater. || no-effect || That doesn't separate the two explanations.
+T: Hold the rival factor constant and see whether the difference survives. Words: "impute" = attribute; "operative" = actually producing the effect; "corroborates" = supports.
+
+=== g03-str-25 | str-evidence | vhard | assumption
+S: Philologist: The anonymous treatise on rhetoric must have been composed by Quintus Varro. Its idiosyncratic syntax, notably the habitual postponement of the main verb to a clause's terminus, pervades Varro's authenticated orations and is otherwise unattested among his contemporaries.
+Q: Which one of the following, if true, most strengthens the philologist's argument?
+A: Varro's authenticated orations were widely admired in antiquity. || opposite || Admiration might invite imitation, which works against the argument.
+B: The treatise addresses topics on which Varro is known to have lectured. || too-weak || This fits, but many teachers lectured on the same topics.
+C*: None of Varro's pupils or later admirers is known to have imitated his syntactic peculiarities. || Correct. This removes the main alternative, that an imitator wrote the treatise in Varro's style.
+D: The treatise's vocabulary is typical of its period. || no-effect || Typical vocabulary doesn't point to any one author.
+E: Several of Varro's authenticated works are lost. || no-effect || Lost works don't strengthen the attribution.
+T: Stylistic attribution is strongest when imitation can be ruled out. Words: "idiosyncratic" = peculiar to one person; "terminus" = end; "unattested" = not found in surviving records.

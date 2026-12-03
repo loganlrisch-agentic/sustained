@@ -1,0 +1,251 @@
+# Growth batch 18: Parallel reasoning (all three kinds) and Parallel flaw.
+
+=== g18-par-01 | par-quant | easy | quantifiers
+S: None of the hikers on today's tour has climbed the summit before. Some of the people at the trailhead are hikers on today's tour. So some of the people at the trailhead have not climbed the summit before.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: None of the volunteers has worked a shift before. Some of the volunteers are students. So no students have worked a shift before. || too-strong || Only some students are volunteers, so "no students" overreaches.
+B*: None of the paintings in the sale has been appraised. Some of the items in the back room are paintings in the sale. So some of the items in the back room have not been appraised. || Correct. Same form: no A are B, some C are A, so some C are not B.
+C: None of the rooms on the third floor has a view. Some rooms with a view are suites. So none of the rooms on the third floor is a suite. || different-form || This doesn't follow. Third-floor suites without a view could exist.
+D: Most of the singers in the choir read music. Some people in the audience are singers in the choir. So some people in the audience read music. || different-form || The singers in the audience could all be ones who don't read music.
+E: None of the cars on the lot has been inspected. This truck is not on the lot. So this truck has been inspected. || negation || Being off the lot says nothing about inspection.
+T: Map it: no A are B, some C are A, so some C are not B.
+
+=== g18-par-02 | par-quant | medium | quantifiers
+S: Only employees who have completed safety training are allowed on the factory floor. Marcus is allowed on the factory floor. So Marcus has completed safety training.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Only seniors may run for class president. Ana is a senior. So Ana may run for class president. || reversal || Being a senior is required, not enough.
+B*: Only members with a valid pass are permitted to use the pool. Jen is permitted to use the pool. So Jen has a valid pass. || Correct. Same form: only A are B, this one is B, so it's A.
+C: Only students who attended the review session passed the exam. Raj didn't pass the exam. So Raj didn't attend the review session. || negation || Failing doesn't show that he skipped the session.
+D: Only registered voters may sign the petition. Lee is not a registered voter. So Lee may not sign the petition. || different-form || This is valid, but it reasons from a missing requirement, not from permission.
+E: Every guest at the inn received a welcome basket. Tomas received a welcome basket. So Tomas is a guest at the inn. || reversal || "Every guest got a basket" doesn't mean everyone with a basket is a guest.
+T: "Only A are B" means every B is an A. Match the direction.
+
+=== g18-par-03 | par-quant | hard | quantifiers
+S: Every candidate the committee interviewed had published at least two articles, and everyone who has published two articles has been reviewed by the editorial board. Since no one reviewed by the editorial board is eligible for the junior fellowship, none of the candidates the committee interviewed is eligible for it.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Every runner in the relay trained at altitude, and every athlete who trained at altitude was tested for anemia. Since some athletes tested for anemia were cleared to compete, some runners in the relay were cleared to compete. || different-form || A "some" at the end can't be passed back to the runners.
+B: Every apartment in the complex has a balcony, and every unit with a balcony on the east side gets morning sun. Since no apartment that gets morning sun is cold in winter, no apartment in the complex is cold in winter. || different-form || The second link covers only east-side units, so the chain doesn't reach every apartment.
+C*: Each vintage in the cellar was aged in oak, and every wine aged in oak was bottled before 2015. Since no wine bottled before 2015 is on the restaurant's current list, none of the cellar's vintages is on the current list. || Correct. Same form: all A are B, all B are C, no C are D, so no A are D.
+D: No member of the orchestra plays a brass instrument, and every member of the marching band plays one. Since everyone in the marching band is a student, no student is a member of the orchestra. || different-form || Students outside the marching band could still be in the orchestra.
+E: Every guide at the park is certified in first aid, and everyone certified in first aid has completed a course. So everyone who has completed a course is a guide at the park. || reversal || This runs the chain backward.
+T: Follow the chain link by link, and check that each "every" covers the whole group being passed along.
+
+=== g18-par-04 | par-cond | medium | conditional
+S: Either the package was delivered to the wrong address or it is still at the post office. The post office says it isn't there. So it was delivered to the wrong address.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Either the meeting is in Room 4 or it's in the library. Ana says it's in Room 4. So it isn't in the library. || different-form || This assumes both options can't hold and reasons from one being true.
+B*: Either Mia left her keys at the gym or they're in her car. She checked her car, and they aren't there. So she left them at the gym. || Correct. Same form: A or B, not B, so A.
+C: If the printer is out of ink, it won't print. The printer is printing. So it isn't out of ink. || different-form || This is valid, but it uses a conditional, not two options.
+D: Either the game was canceled or it was moved indoors. It wasn't canceled. So it wasn't moved indoors either. || negation || Ruling out one option should leave the other, not rule it out.
+E: The dog can't be both in the yard and in the house. It isn't in the yard. So it's in the house. || different-form || "Can't be both" doesn't mean it must be one of them.
+T: Either A or B, not B, so A. The answer must offer two options and eliminate one.
+
+=== g18-par-05 | par-cond | medium | conditional
+S: The bridge will open on schedule only if the steel arrives by March. The steel won't arrive until May. So the bridge won't open on schedule.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: The concert will sell out only if the band announces a new album. The band has announced a new album. So the concert will sell out. || reversal || Meeting a requirement doesn't guarantee the result.
+B: If the store has a sale, it will be crowded. The store isn't having a sale. So it won't be crowded. || negation || It could be crowded for other reasons.
+C*: Ines will make the varsity team only if she improves her serve. She hasn't improved her serve. So she won't make the varsity team. || Correct. Same form: A only if B, not B, so not A.
+D: The flight will leave on time only if the crew arrives. The flight left on time. So the crew arrived. || different-form || This is valid, but it reasons from the outcome happening, not from the requirement failing.
+E: The park will reopen only if repairs are finished, and repairs will be finished only if funding comes through. Funding didn't come through. So the park won't reopen. || different-form || This is valid, but it chains two requirements.
+T: "Only if" names a requirement. When the requirement fails, the outcome fails.
+
+=== g18-par-06 | par-cond | hard | conditional
+S: If the startup secures funding and hires an engineer, it will launch its app this year. The startup has secured funding, but it won't launch its app this year. So it must not have hired an engineer.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: If the bakery raises prices and keeps its quality, its profits will rise. The bakery didn't raise prices. So its profits won't rise. || negation || Failing one condition doesn't prevent the result.
+B: If Leah studies and gets enough sleep, she'll pass. She passed. So she studied and got enough sleep. || reversal || The result doesn't prove the conditions.
+C*: If the soil is rich and the summer is wet, the farm will have a large harvest. The summer was wet, but the farm won't have a large harvest. So the soil must not be rich. || Correct. Same form: if A and B then C, B holds, C fails, so A fails.
+D: If the team wins or ties, it will make the playoffs. The team tied. So it will make the playoffs. || different-form || This is valid, but it uses "or" and reasons forward from a condition.
+E: If the play gets good reviews and sells out, it will be extended. It won't be extended. So it neither got good reviews nor sold out. || too-strong || At least one condition failed, but not necessarily both.
+T: When two conditions together guarantee a result and the result fails, one condition failed. If you know one held, the other failed.
+
+=== g18-par-07 | par-gen | easy | causal
+S: Two identical plots of tomatoes were planted in the same soil and watered the same amount. Only the first plot got a new fertilizer, and it produced twice as many tomatoes. So the fertilizer probably caused the bigger harvest.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Students who use flashcard apps tend to score higher on finals. So flashcard apps cause higher scores. || different-form || There's no controlled comparison, just a correlation.
+B*: Two classes at the same school had the same teacher and the same textbook. Only the first class used a new flashcard app, and its students scored much higher on the final. So the app probably caused the higher scores. || Correct. Same form: two matched groups differ in one way, their results differ, so that difference is the likely cause.
+C: Most garden experts recommend the new fertilizer. So it will probably produce a bigger harvest. || different-form || This relies on expert opinion.
+D: Ravi's garden and Tess's garden get the same sun. Ravi's tomatoes are thriving. So Tess's tomatoes are probably thriving too. || different-form || This is an analogy from one case to another, not a test of a cause.
+E: The first plot produced more tomatoes than the second. So the second plot must have poorer soil. || different-form || This assumes a cause without comparing matched groups.
+T: Matched groups, one difference, different results: that's a controlled comparison.
+
+=== g18-par-08 | par-gen | medium | structure
+S: The missing file must have been deleted by Ann, Ben, or Cy, the only people with access. Ann was on vacation all week, and Ben's account shows no activity. So Cy deleted the file.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: The prize went to Dana, Eli, or Fay. Dana didn't enter the contest. So Fay won. || different-form || Eli was never ruled out.
+B: The noise came from the furnace, the pipes, or the fridge. The furnace is the oldest appliance in the house. So the noise came from the furnace. || different-form || This picks the most suspicious option instead of ruling out the others.
+C*: The broken window was caused by the storm, the neighbor's kids, or the old frame giving way. The storm never reached our street, and the neighbor's kids were away at camp. So the old frame gave way. || Correct. Same form: three possible causes, two ruled out, so the third.
+D: Ann, Ben, and Cy all had access to the file. So any of them could have deleted it. || different-form || This draws no conclusion about who did it.
+E: Most break-ins on our street happen at night. The shed was broken into. So it was probably broken into at night. || different-form || This applies a general pattern instead of eliminating options.
+T: Elimination works only when every option but one is ruled out.
+
+=== g18-par-09 | par-gen | medium | structure
+S: In each of the last six summers, the lake has had an algae bloom by mid-July. So the lake will probably have an algae bloom by mid-July this summer.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: The coin has landed heads five times in a row. So it will probably land tails next time. || different-form || This predicts that a pattern will break, not continue.
+B*: For the past seven Thanksgivings, Aunt Rosa has brought a pumpkin pie. So she'll probably bring one this Thanksgiving too. || Correct. Same form: a consistent track record supports a prediction that it will continue.
+C: Algae blooms are caused by warm water. The lake is warm this summer. So it will have an algae bloom. || different-form || This applies a causal rule, not a track record.
+D: Lakes near farms often have algae blooms. This lake is near a farm. So it probably has algae blooms. || different-form || This applies a general pattern to one case, not a track record.
+E: The lake has had algae blooms in each of the last six summers. So algae blooms must be harmless to fish. || different-form || The conclusion isn't a prediction about the next summer.
+T: A track record supports "probably again." Watch for answers that predict a change instead.
+
+=== g18-par-10 | par-gen | medium | structure
+S: The town lets food trucks park on Main Street for free. Ice-cream carts serve food from the street in the same way, take up less space, and draw the same customers. So the town should let ice-cream carts park there for free too.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: The town lets food trucks park on Main Street for free. So it should let every vehicle park there for free. || too-strong || This leaps to all vehicles without showing they're alike in the relevant ways.
+B: Food trucks and ice-cream carts both sell food, but carts don't need electrical hookups. So the town should charge carts less. || different-form || This argues from a difference, not a likeness.
+C*: The library lets students reserve study rooms online. Reserving a laptop works the same way, takes no more staff time, and serves the same students. So the library should let students reserve laptops online too. || Correct. Same form: a policy covers one case, a second case is alike in the relevant ways, so the policy should cover it too.
+D: Most residents want ice-cream carts on Main Street. So the town should allow them. || different-form || This appeals to popularity.
+E: The town lets food trucks park on Main Street for free, and food trucks have been popular. So the policy has been a success. || different-form || This judges a policy instead of extending it to a similar case.
+T: Extending a rule by analogy requires spelling out the relevant likenesses.
+
+=== g18-par-11 | par-gen | hard | causal
+S: Some say the new mayor's policies revived downtown business. But downtown sales had already begun climbing six months before she took office. So her policies can't be what started the revival.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Sales rose after the store hired a new manager. So the new manager caused the rise. || different-form || This infers a cause from timing instead of ruling one out.
+B: The new coach's methods are credited with the team's success, but teams across the league improved this year too. So his methods probably weren't the cause. || different-form || This points to a comparison group, not to the effect starting first.
+C*: Critics claim that the new coach's training methods turned the team around. But the team had already won eight of its last ten games before he was hired. So his methods can't be what started the turnaround. || Correct. Same form: the effect began before the proposed cause, so that cause didn't start it.
+D: Some say a new drug cured Ms. Lo's headaches. But she also started sleeping more that month. So the drug probably didn't cure them. || different-form || This offers another cause at the same time, not an effect that came first.
+E: Several towns adopted the mayor's policies, and business revived in only some of them. So the policies can't cause revivals. || different-form || This cites cases where the cause appeared without the effect.
+T: A cause can't come after the effect it supposedly started.
+
+=== g18-par-12 | par-gen | hard | causal
+S: Tomás's sneezing whenever he visits his aunt is taken as a sign that he's allergic to her cat. But his aunt also keeps a garden full of ragweed, which would cause the same sneezing. So the sneezing doesn't show that he's allergic to the cat.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: The cracked foundation was taken as a sign of unstable soil. But the house also has a burst pipe under the slab, which can crack a foundation. So the burst pipe, not the soil, caused the crack. || too-strong || This concludes that the other cause is the real one, not just that the evidence is inconclusive.
+B*: Inspectors took the cracked foundation as a sign that the house was built on unstable soil. But the house also has a burst pipe under the slab, and leaking water would crack a foundation the same way. So the crack doesn't show that the soil is unstable. || Correct. Same form: a sign fits another cause equally well, so it doesn't establish the first.
+C: The cracked foundation must be caused by unstable soil, since nothing else in the house could crack it. || different-form || This argues that only one explanation is possible.
+D: Several houses on the street have cracked foundations. So the soil under the whole street must be unstable. || different-form || This generalizes from several cases.
+E: The inspectors said the soil is unstable, and inspectors are experts. So the soil is unstable. || different-form || This relies on authority.
+T: Showing that evidence fits another explanation undercuts it without proving the alternative.
+
+=== g18-par-13 | par-gen | vhard | structure
+S: Were it true that any undertaking whose consequences cannot be foreseen ought to be forgone, then the cultivation of new crops, the founding of universities, and indeed marriage itself would be impermissible. Since none of these is impermissible, the precept is untenable.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: The maxim that promises may never be broken has been defended by eminent moralists for centuries. Its longevity attests to its soundness. || different-form || This appeals to authority and tradition.
+B: Many undertakings whose outcomes could not be foreseen have ended in calamity. Hence prudence counsels forgoing all such undertakings. || different-form || This generalizes from past cases to a rule.
+C*: If it were wrong ever to break a promise, then a physician who had promised to meet a friend for lunch would be obliged to abandon a patient in cardiac arrest to keep the engagement. Since there is no such obligation, the maxim that promises may never be broken is indefensible. || Correct. Same form: a principle implies something everyone rejects, so the principle is rejected.
+D: If it were wrong ever to break a promise, then breaking a promise would always incur blame. Breaking a promise does always incur blame. Hence it is wrong ever to break a promise. || reversal || This treats a consequence of the principle as proof of it.
+E: The precept that unforeseeable undertakings ought to be forgone would forbid founding universities. But some universities have been badly run. So the precept is sometimes correct. || different-form || This doesn't reject the principle by its consequences.
+T: Refute a principle by showing that it forbids what everyone accepts. Words: "undertaking" = project; "forgone" = given up; "precept" = rule; "untenable" = indefensible; "maxim" = rule of conduct.
+
+=== g18-pfl-01 | pflaw-quant | easy | quantifiers
+S: All the cookies Grandma bakes have walnuts in them. This cookie has walnuts in it. So Grandma baked this cookie.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A*: All the cars Mr. Park sells are red. This car is red. So Mr. Park sold this car. || Correct. Both reverse an "all" statement. All A are B doesn't mean every B is an A.
+B: All the cookies Grandma bakes have walnuts. This cookie wasn't baked by Grandma. So it has no walnuts. || negation || This denies the condition, a different error.
+C: All the cars Mr. Park sells are red. This car was sold by Mr. Park. So it's red. || different-form || This is valid.
+D: Most of Grandma's cookies have walnuts. This is one of Grandma's cookies. So it probably has walnuts. || different-form || This is reasonable, not flawed.
+E: Some of the cars on the lot are red. This car is on the lot. So it's red. || different-form || This is flawed, but it overreads "some," a different error.
+T: "All A are B" doesn't mean "all B are A."
+
+=== g18-pfl-02 | pflaw-quant | medium | quantifiers
+S: Most of the members of the town's rowing club live on the east side. So most people on the east side are members of the rowing club.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Most of the regulars at the corner café are writers. Ida is a regular there. So Ida is probably a writer. || different-form || This is reasonable, not flawed.
+B*: Most of the regulars at the corner café are writers. So most writers in the city are regulars at the corner café. || Correct. Both flip a "most" statement, assuming most B are A because most A are B.
+C: Most of the regulars at the café are writers, and most writers drink espresso. So most of the regulars drink espresso. || different-form || This chains two "most" statements, a different flaw.
+D: Some of the regulars at the café are writers. So some writers are regulars at the café. || different-form || This is valid.
+E: Most of the regulars at the café are writers. So spending time at the café makes people become writers. || different-form || This infers a cause, a different flaw.
+T: "Most A are B" says nothing about how many B are A.
+
+=== g18-pfl-03 | pflaw-quant | hard | quantifiers
+S: Exactly half of the students in the program are studying abroad this fall, and exactly half are enrolled in the advanced seminar. So at least one student in the program is both studying abroad and enrolled in the seminar.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: More than half of the paintings in the collection are landscapes, and more than half were acquired before 1900. So at least one painting is a landscape acquired before 1900. || different-form || This is valid, since two groups each bigger than half must overlap.
+B*: Half of the paintings in the collection are landscapes, and half were acquired before 1900. So at least one painting in the collection is a landscape acquired before 1900. || Correct. Both assume two halves must overlap, when they could be opposite halves.
+C: Half of the paintings in the collection are landscapes. So half of the paintings are not landscapes. || different-form || This is valid.
+D: Most of the paintings in the collection are landscapes, and most landscapes in the region were painted by locals. So most of the collection was painted by locals. || different-form || This chains "most" claims across groups, a different flaw.
+E: Half of the paintings in the collection are landscapes, and every landscape in the collection was acquired before 1900. So at least half of the paintings were acquired before 1900. || different-form || This is valid.
+T: Two halves can split a group with no overlap. Only groups bigger than half must overlap.
+
+=== g18-pfl-04 | pflaw-quant | vhard | quantifiers
+S: Most of the manuscripts in the monastery's library are palimpsests, and most of the library's manuscripts are written in Syriac. It follows that most of the palimpsests in the library are written in Syriac.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Most of the synod's delegates are bishops, and most are from the eastern provinces. Hence at least one bishop at the synod is from the eastern provinces. || different-form || This is valid: two majorities of one group must overlap.
+B: Most of the synod's delegates are bishops, and most bishops in the church are from the eastern provinces. Hence most of the delegates are from the eastern provinces. || different-form || This chains a majority of delegates with a majority of all bishops, a different flaw.
+C*: Most of the delegates to the synod are bishops, and most of the synod's delegates are from the eastern provinces. Hence most of the bishops at the synod are from the eastern provinces. || Correct. Both take two majorities of one group and conclude that most of one majority falls in the other. The overlap could be small.
+D: Most of the synod's delegates are bishops. Hence most of the church's bishops are delegates to the synod. || different-form || This reverses a "most" statement, a different flaw.
+E: Most of the synod's delegates are bishops, and some delegates are from the eastern provinces. Hence some bishops at the synod are from the eastern provinces. || different-form || This is flawed differently: the "some" might fall entirely outside the bishops.
+T: Two majorities guarantee some overlap, not that the overlap is most of either one. Words: "palimpsests" = manuscripts written over erased earlier text; "Syriac" = an ancient Middle Eastern language; "synod" = church council.
+
+=== g18-pfl-05 | pflaw-cond | easy | conditional
+S: If it rained last night, the grass is wet. The grass is wet. So it rained last night.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: If the oven is on, the kitchen is warm. The oven is on. So the kitchen is warm. || different-form || This is valid.
+B: If the oven is on, the kitchen is warm. The oven is off. So the kitchen isn't warm. || negation || This denies the condition, a different error.
+C*: If the oven is on, the kitchen is warm. The kitchen is warm. So the oven is on. || Correct. Both treat the result as proof of the condition.
+D: If the oven is on, the kitchen is warm. The kitchen isn't warm. So the oven isn't on. || different-form || This is valid.
+E: Whenever the oven is on, the kitchen is warm, and whenever the kitchen is warm, the cat naps. The oven is on. So the cat is napping. || different-form || This is a valid chain.
+T: "If A then B" plus B doesn't give you A.
+
+=== g18-pfl-06 | pflaw-cond | medium | conditional
+S: The festival will be canceled if it storms. The forecast says it won't storm. So the festival won't be canceled.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Ming will get a bonus only if she lands the Tilden account. She didn't land it. So she won't get a bonus. || different-form || This is valid. "Only if" sets a requirement, and she failed it.
+B*: Ming will get a bonus if she lands the Tilden account. She didn't land it. So she won't get a bonus. || Correct. Both treat one way to get a result as the only way.
+C: Ming will get a bonus if she lands the Tilden account. She got a bonus. So she landed the account. || reversal || This reverses the conditional, a different error.
+D: Ming will get a bonus if she lands the Tilden account. She landed it. So she'll get a bonus. || different-form || This is valid.
+E: Ming will get a bonus if she lands the Tilden account, and she'll get a raise if she gets a bonus. So if she lands the account, she'll get a raise. || different-form || This is a valid chain.
+T: "If" gives one route to a result. Blocking that route doesn't block the result.
+
+=== g18-pfl-07 | pflaw-cond | medium | conditional
+S: The store will close early unless the new shipment arrives. The shipment arrived. So the store won't close early.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Jonah will miss the bus unless he leaves by 7:30. He didn't leave by 7:30. So he'll miss the bus. || different-form || This is valid.
+B: Jonah will miss the bus unless he leaves by 7:30. He didn't miss the bus. So he left by 7:30. || different-form || This is valid.
+C*: Jonah will miss the bus unless he leaves by 7:30. He left by 7:30. So he won't miss the bus. || Correct. Both treat "unless" as if meeting the condition guarantees the opposite result.
+D: Jonah always misses the bus when it rains. It's raining. So he'll miss the bus. || different-form || This is valid.
+E: Jonah catches the bus whenever he leaves by 7:30, and he usually leaves by 7:30. So he usually catches the bus. || different-form || This is reasonable.
+T: "A unless B" means "if not B, then A." When B happens, the rule says nothing.
+
+=== g18-pfl-08 | pflaw-cond | hard | conditional
+S: Making the honor roll guarantees a student a certificate, as does perfect attendance. Hence any student who makes the honor roll must have perfect attendance.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Winning a regional title guarantees a team a spot in the national tournament, and a spot guarantees travel funding. Hence any team that wins a regional title gets travel funding. || different-form || This is a valid chain.
+B: Winning a regional title guarantees a team a spot in the national tournament. The Hawks have a spot. Hence the Hawks won a regional title. || reversal || This reverses one conditional, a simpler error.
+C: Winning a regional title guarantees a spot in the national tournament, as does an at-large selection. The Hawks have no spot. Hence they neither won a regional title nor received an at-large selection. || different-form || This is valid.
+D*: Winning a regional title guarantees a team a spot in the national tournament, as does an at-large selection. Hence any team that wins a regional title must have received an at-large selection. || Correct. Both treat two separate routes to the same result as if one required the other.
+E: Winning a regional title guarantees a spot in the national tournament, as does an at-large selection. Hence every team in the tournament either won a regional title or received an at-large selection. || reversal || This assumes those are the only routes in, a different error.
+T: Two conditions that each lead to the same result say nothing about how they relate to each other.
+
+=== g18-pfl-09 | pflaw-gen | easy | causal
+S: People who eat breakfast every day tend to have healthier weights than people who skip it. So eating breakfast helps people keep a healthy weight.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A*: Children who have many books at home tend to read better than children who don't. So having books at home makes children better readers. || Correct. Both treat a correlation as proof that one thing causes the other.
+B: Most nutritionists recommend eating breakfast. So eating breakfast is healthy. || different-form || This appeals to authority.
+C: Everyone in my running club eats breakfast, and they're all fit. So most people who eat breakfast are fit. || different-form || This generalizes from an unrepresentative group.
+D: Each ingredient in this cereal is healthy. So the cereal is healthy. || different-form || This reasons from parts to the whole.
+E: Eating breakfast didn't help my brother lose weight. So it doesn't help anyone. || different-form || This generalizes from one case.
+T: A link between two things doesn't show that either causes the other.
+
+=== g18-pfl-10 | pflaw-gen | medium | structure
+S: Every player on the all-star team is among the best in the league. So the all-star team will surely beat any team in the league.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: The orchestra is the best in the city. So each of its musicians must be among the best in the city. || different-form || This reasons from the whole to its parts, the reverse error.
+B*: Each musician in the new orchestra is a celebrated soloist. So the orchestra will surely give the finest performances in the city. || Correct. Both assume that a group made of excellent individuals will be excellent as a group.
+C: The orchestra sold out every concert this season. So it must be the best orchestra in the city. || different-form || This treats popularity as proof of quality.
+D: Orchestras that rehearse more tend to perform better. So rehearsing makes orchestras better. || different-form || This infers a cause from a correlation.
+E: Critics praised the orchestra's last concert. So critics will praise its next one. || different-form || This predicts from one past event.
+T: Great parts don't guarantee a great whole. How the parts work together matters.
+
+=== g18-pfl-11 | pflaw-gen | medium | sampling
+S: A poll of a magazine's print subscribers found that 90 percent prefer reading on paper to reading on screens. So most people prefer reading on paper.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Studies show that people who read on paper remember more. So reading on paper improves memory. || different-form || This infers a cause from a correlation.
+B: A well-known author says reading on paper is better. So most people should read on paper. || different-form || This appeals to authority.
+C*: A survey of people leaving a steakhouse found that 85 percent prefer beef to chicken. So most people prefer beef to chicken. || Correct. Both survey a group likely to favor one answer and then generalize to everyone.
+D: Sales of e-readers fell 10 percent last year. So fewer people are reading. || different-form || This assumes one way of reading stands for all reading.
+E: The magazine has more print subscribers than online subscribers. So its print edition is more profitable. || different-form || This assumes more subscribers means more profit.
+T: A sample drawn from people likely to give one answer can't speak for everyone.
+
+=== g18-pfl-12 | pflaw-gen | vhard | structure
+S: The critic contends that the novel's protagonist is wholly unsympathetic. But the author plainly sympathizes with the protagonist, depicting her travails with evident tenderness. So the critic's contention is mistaken.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: The reviewer complains that the symphony is unremarkable. But the reviewer has never composed a symphony. So the complaint is unfounded. || different-form || This attacks the reviewer instead of the claim.
+B: The reviewer complains that the symphony is unremarkable. But audiences have applauded it for decades. So the complaint is unfounded. || different-form || This appeals to popularity.
+C*: The reviewer complains that the symphony is unremarkable. But the symphony has been remarked upon in dozens of journals. So the reviewer's complaint is unfounded. || Correct. Both shift a key word's meaning. "Unremarkable" means ordinary, not "never commented on," just as an "unsympathetic" character is one readers can't warm to, not one the author dislikes.
+D: The reviewer complains that the symphony is unremarkable, and since the reviewer is a respected authority, the symphony must be unremarkable. || different-form || This appeals to authority.
+E: The reviewer says the symphony is unremarkable because it is ordinary, and that it is ordinary because it is unremarkable. || different-form || This is circular.
+T: Watch for a key term that changes meaning between premise and conclusion. Words: "protagonist" = main character; "travails" = hardships; "evident" = obvious; "contention" = claim.

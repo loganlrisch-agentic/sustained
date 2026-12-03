@@ -1,0 +1,281 @@
+# Growth batch 13: Role (argument part) and Evaluate.
+
+=== g13-role-01 | role | easy | structure
+S: The town should build a skate park. Teenagers currently skate in parking lots, where they risk being hit by cars. A skate park would give them a safe place to skate.
+Q: The claim that teenagers currently skate in parking lots plays which one of the following roles in the argument?
+A: It is the argument's main conclusion. || wrong-part || The conclusion is that the town should build a skate park.
+B*: It is a premise offered in support of the argument's conclusion. || Correct. It's part of the reason for building the park.
+C: It is a claim the argument tries to refute. || opposite || The argument accepts it.
+D: It is a concession to opponents of the skate park. || wrong-part || It supports the park.
+E: It is an example used to illustrate a general rule. || wrong-part || No general rule is stated.
+T: Ask whether the claim gives a reason for something else or is the thing being argued for.
+
+=== g13-role-02 | role | easy | structure
+S: Many people think spinach is the best source of iron. But spinach contains compounds that block the body from absorbing most of its iron. Lean red meat and lentils are actually better sources.
+Q: The claim that many people think spinach is the best source of iron functions in the argument as
+A: the main conclusion || wrong-part || The conclusion is that meat and lentils are better sources.
+B: a premise that supports the conclusion || opposite || The argument rejects this view.
+C*: a view that the argument challenges || Correct. "But" introduces the argument against it.
+D: evidence for the claim about absorption || wrong-part || It's a belief, not evidence.
+E: a concession the argument accepts || opposite || The argument disputes it.
+T: "Many people think" usually introduces a view to be challenged.
+
+=== g13-role-03 | role | easy | structure
+S: Although the new phone costs more than the old model, it is the better buy. Its battery lasts twice as long, and it comes with a three-year warranty instead of one.
+Q: The claim that the new phone costs more than the old model plays which one of the following roles?
+A: It is the conclusion of the argument. || wrong-part || The conclusion is that the new phone is the better buy.
+B: It is evidence that the new phone is the better buy. || opposite || A higher price counts against it.
+C*: It is a consideration that counts against the conclusion, which the argument acknowledges. || Correct. "Although" concedes it before giving the reasons that outweigh it.
+D: It is a claim the argument shows to be false. || opposite || The argument accepts it.
+E: It is an intermediate conclusion. || wrong-part || Nothing supports it, and it doesn't support anything.
+T: "Although X" marks X as a concession.
+
+=== g13-role-04 | role | easy | structure
+S: Exercise improves mood. People who exercise regularly report feeling happier, and studies show that exercise releases chemicals in the brain linked to well-being. So doctors should recommend regular exercise to patients who feel down.
+Q: The claim that exercise improves mood plays which one of the following roles?
+A: It is the main conclusion of the argument. || wrong-part || The main conclusion is the recommendation.
+B*: It is an intermediate conclusion that is supported by evidence and in turn supports the main conclusion. || Correct. The reports and studies support it, and it supports the recommendation.
+C: It is a premise for which no support is given. || wrong-part || The reports and studies support it.
+D: It is a view the argument rejects. || opposite || The argument accepts it.
+E: It is an example of a general principle. || wrong-part || No principle is illustrated.
+T: A claim that's both supported and supporting is an intermediate conclusion.
+
+=== g13-role-05 | role | easy | structure
+S: Critics say the city's new bike lanes have made traffic worse. But traffic counts show car travel times on those streets are unchanged. The bike lanes, then, have not made traffic worse.
+Q: The claim that critics say the bike lanes have made traffic worse functions as
+A: the conclusion of the argument || wrong-part || The conclusion denies this.
+B*: a claim the argument goes on to dispute || Correct. The argument presents it and then argues against it.
+C: evidence supporting the conclusion || opposite || It's the view being rejected.
+D: a concession that the argument accepts || opposite || The argument rejects it.
+E: an intermediate conclusion || wrong-part || It doesn't support the conclusion.
+T: The critics' claim is the target, not the argument's own point.
+
+=== g13-role-06 | role | medium | structure
+S: Historian: The medieval town of Brandt must have been a major trading center. Its excavated warehouses are far larger than the town's own population could have filled, and coins from a dozen distant regions have been found there. Goods must have passed through Brandt on their way elsewhere.
+Q: The claim that coins from a dozen distant regions have been found in Brandt plays which one of the following roles in the historian's argument?
+A: It is the argument's main conclusion. || wrong-part || The conclusion is that Brandt was a trading center.
+B*: It is one of the pieces of evidence offered for the argument's conclusion. || Correct. Along with the large warehouses, it supports the trading-center claim.
+C: It is a claim the historian argues against. || opposite || The historian relies on it.
+D: It is an intermediate conclusion supported by the size of the warehouses. || wrong-part || The two facts are separate pieces of evidence.
+E: It is a concession to those who doubt Brandt's importance. || wrong-part || It supports Brandt's importance.
+T: Two facts that independently support a conclusion are both premises.
+
+=== g13-role-07 | role | medium | structure
+S: Economist: A higher gasoline tax would reduce air pollution. Higher prices lead people to drive less, and less driving means fewer emissions. Admittedly, the tax would hit rural residents, who must drive long distances, harder than city dwellers. But the revenue could fund rebates for rural residents.
+Q: The claim that the tax would hit rural residents harder than city dwellers plays which one of the following roles?
+A: It is the main conclusion. || wrong-part || The conclusion is that the tax would reduce pollution.
+B: It is evidence that the tax would reduce pollution. || wrong-part || It concerns fairness, not pollution.
+C*: It is an objection the economist concedes and then responds to. || Correct. "Admittedly" concedes it, and the rebate idea answers it.
+D: It is a claim the economist shows to be false. || opposite || The economist accepts it.
+E: It is an intermediate conclusion. || wrong-part || It doesn't support the conclusion.
+T: "Admittedly... But" marks a conceded objection followed by a response.
+
+=== g13-role-08 | role | medium | structure
+S: Biologist: Some claim the mountain frog population is declining because of a fungal disease. But frogs in nearby valleys, where the fungus is just as common, are thriving. The decline must have some other cause, most likely the pesticide spraying that began upwind of the mountains five years ago.
+Q: The claim that frogs in nearby valleys are thriving plays which one of the following roles?
+A: It is the biologist's main conclusion. || wrong-part || The conclusion concerns the cause of the decline.
+B*: It is offered as evidence against an explanation the biologist rejects. || Correct. Thriving frogs where the fungus is common undercut the fungus explanation.
+C: It is an explanation the biologist argues against. || wrong-part || The fungus explanation is the one rejected.
+D: It is a concession to those who blame the fungus. || opposite || It works against them.
+E: It is evidence that pesticides harm frogs. || wrong-part || It doesn't mention pesticides.
+T: Evidence can work by knocking down a rival explanation.
+
+=== g13-role-09 | role | medium | structure
+S: Some say social media has made people lonelier. However, surveys show that people who use social media to keep in touch with existing friends report feeling more connected, not less. So social media's effect on loneliness depends on how it is used.
+Q: The claim that social media has made people lonelier functions in the argument as
+A: the main conclusion || wrong-part || The conclusion is that the effect depends on use.
+B: a premise supporting the main conclusion || opposite || The argument qualifies it rather than relying on it.
+C*: a general claim that the argument goes on to qualify || Correct. The argument shows the effect isn't uniform but depends on use.
+D: an intermediate conclusion || wrong-part || It doesn't support the conclusion.
+E: evidence from a survey || wrong-part || The survey is separate evidence.
+T: Some arguments don't reject a view outright. They narrow it.
+
+=== g13-role-10 | role | medium | structure
+S: Philosopher: An action is right only if it treats people with respect. Lying to someone to manipulate them never treats them with respect. So manipulative lying is never right.
+Q: The claim that an action is right only if it treats people with respect plays which one of the following roles?
+A: It is the conclusion of the argument. || wrong-part || The conclusion is about manipulative lying.
+B*: It is a general principle that, together with another premise, supports the conclusion. || Correct. It combines with the claim about lying to yield the conclusion.
+C: It is an example of manipulative lying. || wrong-part || It's a principle, not an example.
+D: It is a claim the philosopher rejects. || opposite || The philosopher relies on it.
+E: It is supported by the claim that lying never treats people with respect. || reversal || The two premises work side by side.
+T: A principle plus a fact about a case yields a conclusion about the case.
+
+=== g13-role-11 | role | medium | structure
+S: The museum should extend its evening hours. Attendance on the one night a week it stays open late is higher than on any other day, which shows there is demand for evening visits. More evening hours would bring in more visitors and more revenue.
+Q: The claim that there is demand for evening visits plays which one of the following roles?
+A: It is the main conclusion. || wrong-part || The conclusion is that the museum should extend its hours.
+B: It is a premise for which no support is offered. || wrong-part || The attendance figure supports it.
+C*: It is a conclusion drawn from evidence and used to support the main conclusion. || Correct. It's inferred from the high late-night attendance and supports extending hours.
+D: It is a claim the argument rejects. || opposite || The argument accepts it.
+E: It is a concession to opponents of longer hours. || opposite || It supports longer hours.
+T: "Which shows that" marks an intermediate conclusion.
+
+=== g13-role-12 | role | medium | structure
+S: Nutritionist: Eggs have been unfairly blamed for raising cholesterol. For most people, the cholesterol in food has little effect on cholesterol in the blood. Saturated fat matters far more, and eggs are relatively low in saturated fat.
+Q: The claim that the cholesterol in food has little effect on blood cholesterol for most people functions as
+A: the main conclusion || wrong-part || The conclusion is that eggs have been unfairly blamed.
+B*: a premise supporting the conclusion that eggs have been unfairly blamed || Correct. It's a key reason eggs shouldn't be blamed.
+C: a claim the nutritionist argues against || opposite || The nutritionist accepts it.
+D: an example illustrating the conclusion || wrong-part || It's a general fact, not an example.
+E: a concession || wrong-part || It supports the conclusion.
+T: Find the conclusion first. Everything that supports it is a premise.
+
+=== g13-role-13 | role | hard | structure
+S: Linguist: It is often said that a language dies when its last speaker dies. But a language can survive in recordings, dictionaries, and grammars, and dead languages have been revived from such materials. So a language need not be lost forever when its last speaker dies, though reviving it is far harder than keeping it alive.
+Q: The claim that reviving a language is far harder than keeping it alive plays which one of the following roles in the linguist's argument?
+A: It is the main conclusion of the argument. || wrong-part || The main conclusion is that a language need not be lost forever.
+B: It is evidence that dead languages can be revived. || wrong-part || It notes a difficulty, not evidence of revival.
+C*: It is a qualification attached to the conclusion, acknowledging a limitation. || Correct. "Though" adds a caveat without changing the main point.
+D: It is the view the linguist argues against. || wrong-part || The view argued against is that a language dies with its last speaker.
+E: It is a premise that supports the conclusion. || opposite || It doesn't support the conclusion. It limits it.
+T: A "though" clause at the end usually qualifies the conclusion.
+
+=== g13-role-14 | role | hard | structure
+S: Economist: The claim that raising the minimum wage always reduces employment is too strong. When a single employer dominates a local job market, it can pay wages below what workers would earn elsewhere. In such markets, a higher minimum wage can actually draw more people into jobs. Of course, in competitive markets a large increase may cost some jobs.
+Q: The claim that in competitive markets a large increase may cost some jobs plays which one of the following roles?
+A: It is the main conclusion of the argument. || wrong-part || The conclusion is that the "always" claim is too strong.
+B: It is evidence that a higher minimum wage can increase employment. || opposite || It points the other way.
+C*: It is a concession that limits the scope of the argument's point without undermining it. || Correct. The argument's conclusion attacks "always," so admitting some job losses in some markets is consistent with it.
+D: It is the claim the economist sets out to refute. || wrong-part || The claim refuted is that higher wages always reduce employment.
+E: It is an intermediate conclusion. || wrong-part || It doesn't support anything.
+T: Against an "always" claim, a concession that it's sometimes true still fits the conclusion.
+
+=== g13-role-15 | role | hard | structure
+S: Critic: The new novel has been praised for its realism, but its realism is precisely its weakness. By reproducing ordinary speech with such fidelity, the author fills page after page with the dull repetitions of everyday talk. Realism in fiction is valuable only when it serves the story, and here it does not.
+Q: The claim that the novel has been praised for its realism functions in the argument as
+A: the main conclusion || wrong-part || The conclusion is that the novel's realism is its weakness.
+B: evidence that the novel is realistic || wrong-part || The praise is mentioned, not used as evidence.
+C*: a claim that the critic acknowledges and then turns against the novel || Correct. The critic grants the realism but argues it's the novel's weakness.
+D: a principle the critic relies on || wrong-part || The principle is that realism must serve the story.
+E: a premise supporting the claim that realism must serve the story || wrong-part || It doesn't support that principle.
+T: Some arguments accept a fact and reverse its usual meaning.
+
+=== g13-role-16 | role | hard | structure
+S: Ecologist: Removing the dam would restore the river's salmon run. Salmon need to swim upstream to spawn, and the dam blocks their route. Opponents argue that the reservoir supplies drinking water for the town. But the town could draw water from the aquifer beneath it, as it did before the dam was built.
+Q: The claim that the town could draw water from the aquifer plays which one of the following roles?
+A: It is the main conclusion. || wrong-part || The conclusion is that removing the dam would restore the salmon run.
+B: It is evidence that the dam blocks the salmon. || wrong-part || It concerns water supply, not salmon.
+C*: It is offered to answer an objection to removing the dam. || Correct. It responds to the opponents' point about drinking water.
+D: It is the opponents' main argument. || wrong-part || The opponents' point is about the reservoir.
+E: It is a concession to the opponents. || opposite || It rebuts them.
+T: A claim introduced by "But" right after an objection is usually a response to it.
+
+=== g13-role-17 | role | hard | structure
+S: Physician: Prescribing antibiotics for colds does patients no good, since colds are caused by viruses and antibiotics work only against bacteria. Worse, overuse of antibiotics breeds resistant bacteria, which threaten everyone. Doctors should therefore refuse to prescribe antibiotics for colds, even when patients demand them.
+Q: The claim that antibiotics work only against bacteria functions in the argument as
+A: the main conclusion || wrong-part || The conclusion is that doctors should refuse.
+B*: a premise supporting the claim that antibiotics do patients with colds no good || Correct. It explains why antibiotics can't help with a viral illness.
+C: an intermediate conclusion supported by the claim that colds are caused by viruses || wrong-part || The two facts work together. Neither supports the other.
+D: a consideration that counts against the conclusion || opposite || It supports the conclusion.
+E: the claim that overuse breeds resistance || wrong-part || That's a separate premise.
+T: Some premises support an intermediate claim rather than the main conclusion directly.
+
+=== g13-role-18 | role | vhard | structure
+S: Epistemologist: Skeptics contend that because our senses occasionally deceive us, we can never be justified in trusting them. This contention proves too much. We detect sensory illusions only by consulting further sensory evidence, as when touch corrects the apparent bend in a submerged oar. Were the senses wholly untrustworthy, the very illusions the skeptic adduces could never have been identified as illusions.
+Q: The claim that we detect sensory illusions only by consulting further sensory evidence plays which one of the following roles in the epistemologist's argument?
+A: It is the conclusion of the epistemologist's argument. || wrong-part || The conclusion is that the skeptic's contention proves too much.
+B: It is the skeptics' principal premise. || wrong-part || The skeptics' premise is that the senses sometimes deceive.
+C*: It is a premise used to show that the skeptics' reasoning undermines itself. || Correct. If illusions are spotted only by the senses, the skeptic's own examples depend on trusting them.
+D: It is an example offered to illustrate a sensory illusion. || wrong-part || The oar is the example. This is the general claim it illustrates.
+E: It is a concession the epistemologist makes to the skeptics. || opposite || It's used against them.
+T: In self-undermining arguments, the key premise shows the opponent relies on what they deny. Words: "adduces" = cites as evidence; "proves too much" = would lead to an absurd result.
+
+=== g13-role-19 | role | vhard | structure
+S: Constitutional scholar: Advocates of judicial restraint urge that courts defer to legislatures on contested questions, since legislators answer to voters and judges do not. Yet deference presupposes that the legislative process is itself functioning fairly. Where electoral districts have been drawn to entrench incumbents, legislators no longer answer to voters in the relevant sense. In precisely such cases, then, the rationale for restraint lapses.
+Q: The claim that deference presupposes that the legislative process is itself functioning fairly figures in the argument in which one of the following ways?
+A: It is the conclusion the advocates of restraint draw. || wrong-part || Their conclusion is that courts should defer.
+B: It is the main conclusion of the scholar's argument. || wrong-part || The main conclusion is that the rationale lapses in such cases.
+C*: It is a premise identifying a condition on which the advocates' rationale depends, which the scholar then argues is unmet in certain cases. || Correct. The scholar names the condition, then shows that drawn districts violate it.
+D: It is evidence that districts have been drawn to entrench incumbents. || wrong-part || It's a condition, not evidence of gerrymandering.
+E: It is a concession that weakens the scholar's own position. || opposite || It strengthens the scholar's case.
+T: Find the hidden condition an opposing argument relies on, then check whether the author shows it failing. Words: "presupposes" = takes for granted; "entrench" = secure in power; "lapses" = no longer holds.
+
+=== g13-role-20 | role | vhard | structure
+S: Historian of science: It is commonly held that the heliocentric model prevailed because it predicted planetary positions more accurately than its geocentric rival. This is mistaken, at least for the model's first half-century: early heliocentric tables were no more accurate than geocentric ones. What recommended the new model was rather its economy, since it explained retrograde motion without ad hoc devices. Accuracy came later, with refinements that the model's simplicity invited.
+Q: The claim that early heliocentric tables were no more accurate than geocentric ones plays which one of the following roles?
+A: It is the main conclusion of the argument. || wrong-part || The conclusion is that economy, not accuracy, recommended the model.
+B*: It is evidence offered against the commonly held explanation. || Correct. If the early tables weren't more accurate, accuracy can't explain why the model first prevailed.
+C: It is the commonly held explanation. || wrong-part || The common explanation is that heliocentrism was more accurate.
+D: It is a qualification limiting the scope of the main conclusion. || wrong-part || The limit is "at least for the first half-century."
+E: It is an explanation of how heliocentrism later became accurate. || wrong-part || That's the final sentence's role.
+T: Evidence against a rival explanation sets up the author's alternative. Words: "ad hoc" = added only to fix a specific problem; "retrograde" = apparently moving backward.
+
+=== g13-eval-01 | eval-causal | medium | causal
+S: Principal: Since we began playing classical music in the hallways, students have been late to class less often. The music must make students calmer and more punctual.
+Q: Which one of the following would be most useful to know in evaluating the principal's argument?
+A: whether students enjoy classical music || out-of-scope || Enjoyment doesn't show the effect.
+B*: whether the school changed its tardiness penalties around the same time || Correct. A stricter penalty could explain fewer late arrivals.
+C: how loud the music is || too-weak || Volume doesn't settle whether the music caused the change.
+D: which composers are played || out-of-scope || That doesn't affect the causal question.
+E: how many students attend the school || out-of-scope || Size is irrelevant.
+T: For "since we began X," ask what else began.
+
+=== g13-eval-02 | eval-causal | hard | causal
+S: Researcher: Children who eat dinner with their families at least five times a week are less likely to use drugs as teenagers. Family dinners, then, help prevent teen drug use.
+Q: The answer to which one of the following questions would be most useful in evaluating the researcher's argument?
+A: What foods are typically served at family dinners? || out-of-scope || The menu doesn't matter.
+B: How long do family dinners usually last? || too-weak || Length doesn't settle the causal question.
+C*: Do families that eat dinner together often differ from other families in ways, such as parental involvement, that might themselves reduce drug use? || Correct. If so, those differences, not the dinners, may explain the result.
+D: Do teenagers enjoy family dinners? || out-of-scope || Enjoyment isn't the point.
+E: Are family dinners becoming less common? || out-of-scope || Trends don't settle cause.
+T: For correlations, ask what else distinguishes the groups.
+
+=== g13-eval-03 | eval-sample | medium | sampling
+S: Website editor: In our online poll, 85 percent of respondents said they want the city to build a new stadium. So most city residents support a new stadium.
+Q: Which one of the following would be most useful to know in evaluating the editor's argument?
+A: how much the stadium would cost || out-of-scope || Cost doesn't test the poll.
+B*: whether the poll's respondents were mostly sports fans who follow the website for sports news || Correct. Sports fans would favor a stadium more than residents generally.
+C: whether the city has a professional team || too-weak || That doesn't test the sample.
+D: how long the poll was open || no-effect || Duration doesn't fix a skewed sample.
+E: whether other cities have built stadiums || out-of-scope || Other cities don't matter.
+T: Ask who took the poll and whether they resemble the group the conclusion is about.
+
+=== g13-eval-04 | eval-sample | hard | sampling
+S: Company spokesperson: Of the customers who returned our satisfaction survey, 92 percent rated our service as good or excellent. Clearly, nearly all of our customers are satisfied.
+Q: Which one of the following would it be most useful to know in evaluating the spokesperson's argument?
+A: how many questions the survey included || no-effect || Length doesn't affect representativeness.
+B: whether the survey was sent by mail or e-mail || too-weak || The method matters less than who responded.
+C*: what proportion of customers who received the survey returned it, and whether dissatisfied customers were less likely to respond || Correct. If few responded and unhappy customers stayed silent, 92 percent overstates satisfaction.
+D: whether the company's competitors run similar surveys || out-of-scope || Competitors don't matter.
+E: how long the company has been in business || out-of-scope || Its age doesn't matter.
+T: Response rates and who responds can make a survey misleading.
+
+=== g13-eval-05 | eval-plan | medium | causal
+S: Coffee shop owner: To attract more customers in the afternoon, we'll offer half-price pastries from 2 to 4 p.m. People love a deal, so afternoon traffic will rise.
+Q: The answer to which one of the following questions would be most helpful in evaluating the owner's plan?
+A: Which pastries are most popular? || too-weak || Popularity of items doesn't test the plan.
+B*: Is afternoon traffic low mainly because few people are near the shop then, rather than because of prices? || Correct. If no one is nearby in the afternoon, a discount won't bring them in.
+C: How much do the pastries cost to make? || out-of-scope || Cost bears on profit, not traffic.
+D: Do other shops offer discounts? || out-of-scope || Others' practices don't settle this.
+E: How long has the shop been open? || out-of-scope || Its history doesn't matter.
+T: A plan works only if it addresses the real cause of the problem.
+
+=== g13-eval-06 | eval-plan | hard | numbers
+S: Transit official: Raising bus fares from $2 to $2.50 will increase our fare revenue, since most riders depend on the bus and will keep riding.
+Q: Which one of the following would be most useful to know in evaluating the official's argument?
+A: whether the buses are clean || out-of-scope || Cleanliness doesn't settle revenue.
+B: how many buses the system runs || too-weak || Fleet size doesn't decide the revenue question.
+C*: whether ridership would fall by more than 20 percent after the increase || Correct. A 25 percent fare rise raises revenue only if ridership falls by less than one-fifth.
+D: whether fares were last raised many years ago || out-of-scope || History doesn't settle the math.
+E: whether drivers support the increase || out-of-scope || Their view doesn't affect revenue.
+T: Price increases raise revenue only if the drop in sales stays under the break-even point.
+
+=== g13-eval-07 | eval-numbers | medium | numbers
+S: Last year, accidents at the Fifth Street intersection fell from 20 to 12 after the city installed a traffic light. So the light has made the intersection much safer.
+Q: Which one of the following would be most useful to know in evaluating the argument?
+A: how much the light cost || out-of-scope || Cost doesn't bear on safety.
+B*: whether traffic through the intersection also fell sharply last year || Correct. Fewer cars could explain fewer accidents without the intersection being safer.
+C: what color the light is || out-of-scope || Irrelevant.
+D: whether drivers like the light || out-of-scope || Liking it doesn't show safety.
+E: how many intersections the city has || out-of-scope || Irrelevant.
+T: A drop in a raw count needs a check on the amount of activity.
+
+=== g13-eval-08 | eval-numbers | vhard | numbers
+S: Criminologist: The proportion of convicted offenders in the province who are rearrested within three years of release has fallen from 45 percent to 30 percent since the rehabilitation program was introduced. The program, evidently, has substantially curtailed recidivism.
+Q: The answer to which one of the following questions would be most useful in evaluating the criminologist's argument?
+A: How much does the program cost per participant? || out-of-scope || Cost doesn't bear on effectiveness.
+B: Do participants report finding the program worthwhile? || out-of-scope || Their opinions don't measure reoffending.
+C*: Over the same period, did the province change its policing or arrest practices in ways that would reduce rearrests regardless of reoffending? || Correct. If arrests fell for other reasons, rearrest rates can fall without any drop in reoffending.
+D: How many offenders were released in each year? || no-effect || The figures are already proportions.
+E: Is the program modeled on one used in another province? || out-of-scope || Its origin doesn't matter.
+T: Rearrest is a stand-in for reoffending. Ask whether the stand-in changed for other reasons. Words: "recidivism" = reoffending; "curtailed" = reduced.

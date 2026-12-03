@@ -1,0 +1,251 @@
+# Growth batch 01: Necessary Assumption (defend, bridge) and Sufficient Assumption.
+
+=== g01-na-01 | na-defend | easy | causal
+S: Since the Fifth Street Bakery began selling coffee in March, its morning pastry sales have doubled. The owner concludes that offering coffee is what brought in the extra pastry customers.
+Q: The owner's conclusion depends on which one of the following assumptions?
+A: Most of the bakery's customers drink coffee every morning. || too-strong || Coffee could draw extra customers without most customers drinking it daily.
+B*: No other change around March, such as a nearby bakery closing, accounts for the rise in pastry sales. || Correct. If something else explains the rise, the coffee did not bring in the extra customers.
+C: The bakery's coffee is better than the coffee sold at nearby cafes. || not-assumed || The coffee only has to attract people, not beat the competition.
+D: Pastry sales will keep rising for the rest of the year. || out-of-scope || The conclusion is about what already happened.
+E: The bakery now earns more from coffee than from pastries. || not-assumed || Coffee revenue doesn't matter to the conclusion.
+T: "X caused Y" needs the assumption that nothing else explains Y.
+
+=== g01-na-02 | na-bridge | easy | assumption
+S: Councilor: The proposed dog park would be built on land that floods every spring. A park that is underwater for weeks each year would not serve the town's dog owners well. So the town should choose a different site for the dog park.
+Q: Which one of the following is an assumption required by the councilor's argument?
+A: The town's dog owners strongly support building a dog park. || not-assumed || The argument is about where to build, not whether people want it.
+B: Every other available site is free of flooding. || too-strong || The argument needs only that some other site would serve owners better.
+C*: At least one other available site would serve the town's dog owners better than the land that floods. || Correct. If no other site were any better, there'd be no reason to move the park.
+D: Flooding damages the grass in dog parks permanently. || not-assumed || Weeks underwater is already the stated problem.
+E: The town has enough money to build two dog parks. || out-of-scope || Only one park is under discussion.
+T: "Choose a different option" assumes a better option exists.
+
+=== g01-na-03 | na-defend | medium | sampling
+S: Pollster: We surveyed 800 people leaving the downtown farmers market last Saturday, and 70 percent said they would support a tax to fund more city parks. So most of the city's voters would support such a tax.
+Q: The pollster's argument relies on the assumption that
+A: most people who shop at farmers markets are registered voters || not-assumed || Even if they are, the issue is whether they resemble the city's voters.
+B: the tax would be large enough to fund several new parks || out-of-scope || The size of the tax doesn't bear on support for it.
+C*: the people surveyed at the farmers market are not much more favorable to new parks than the city's voters in general || Correct. If market shoppers are unusually pro-park, their answers overstate support citywide.
+D: no one who was surveyed had ever visited a city park || opposite || Nothing requires the respondents to be strangers to parks.
+E: the survey was conducted on the market's busiest day of the year || not-assumed || The day doesn't matter unless it makes the sample unrepresentative.
+T: Surveys assume the sample resembles the group the conclusion is about.
+
+=== g01-na-04 | na-bridge | medium | assumption
+S: Historian: The letters attributed to the merchant Ilse Varga are written in a polished, formal Latin. But Varga, according to her own account books, had no schooling beyond the age of ten. So the letters were probably written by someone else.
+Q: The historian's argument depends on assuming which one of the following?
+A: No merchant of Varga's time could read Latin. || too-strong || The argument concerns Varga, not every merchant.
+B*: Someone with no schooling beyond the age of ten would be unlikely to write polished, formal Latin. || Correct. Without this link, her limited schooling says nothing about who wrote the letters.
+C: Varga's account books were written in her own hand. || not-assumed || The argument uses the books only as a record of her schooling.
+D: The letters were written after Varga's death. || unsupported || Nothing about timing is assumed.
+E: Most letters from that period were written in Latin. || out-of-scope || What was common doesn't matter here.
+T: When the conclusion relies on a fact about a person, the assumption links that fact to the evidence.
+
+=== g01-na-05 | na-defend | medium | causal
+S: Medical researcher: In our study, patients who took the new sleep medication fell asleep an average of 20 minutes faster than they had before starting it. Clearly, the medication is effective at helping people fall asleep.
+Q: Which one of the following is an assumption on which the researcher's argument depends?
+A: The medication has no side effects. || out-of-scope || Effectiveness and safety are separate questions.
+B: Every patient in the study fell asleep faster after taking the medication. || too-strong || The result is an average.
+C: The medication works better than any other sleep aid. || too-strong || The claim is only that it works.
+D*: The patients' improvement was not entirely due to their expecting the medication to help. || Correct. If expectation alone explains the faster sleep, the drug itself may do nothing.
+E: The patients had trouble falling asleep for many years before the study. || not-assumed || How long they had trouble doesn't matter.
+T: A before-and-after study with no comparison group assumes the expectation effect doesn't explain everything.
+
+=== g01-na-06 | na-bridge | medium | conditional
+S: To qualify for the city's housing grant, an applicant must have lived in the city for at least two years. Tamsin moved to the city fourteen months ago, so she cannot receive the grant this year.
+Q: The argument assumes which one of the following?
+A: Tamsin has applied for the housing grant. || not-assumed || Whether she applied doesn't affect whether she can receive it.
+B: The housing grant is awarded only once a year. || not-assumed || The argument doesn't depend on how often it is awarded.
+C*: Tamsin will not reach two years of residence before this year's grants are awarded. || Correct. Fourteen months now could become two years before the award date, and then she might qualify.
+D: Most applicants have lived in the city for more than two years. || out-of-scope || Other applicants are irrelevant.
+E: Tamsin intends to stay in the city for at least two more years. || not-assumed || Her future plans don't affect whether she qualifies now.
+T: Requirements are checked at a particular time. Ask whether that time could change the answer.
+
+=== g01-na-07 | na-defend | hard | numbers
+S: Transportation analyst: Last year, 8 percent of the city's commuters rode bicycles to work, up from 5 percent five years ago. So more commuters in the city now ride bicycles to work than did five years ago.
+Q: The analyst's argument requires assuming which one of the following?
+A: The number of the city's commuters has grown over the past five years. || too-strong || The total could fall somewhat and the number of cyclists would still rise.
+B*: The number of the city's commuters has not fallen to five-eighths or less of what it was five years ago. || Correct. Eight percent of five-eighths of the old total equals five percent of the old total. Any bigger drop would leave fewer cyclists.
+C: Most of the city's new bicycle commuters used to drive to work. || out-of-scope || Where the cyclists came from doesn't matter to the count.
+D: The city has built new bicycle lanes in the past five years. || not-assumed || The argument doesn't say why cycling rose.
+E: The proportion of commuters who ride bicycles will keep rising. || out-of-scope || The conclusion is about now.
+T: For share-to-number claims, the needed assumption is the exact break-even point.
+
+=== g01-na-08 | na-bridge | hard | quantifiers
+S: Critic: Every novel on this year's prize shortlist was written by an author who has won the prize before. But several of this year's most original novels are debut novels. So the shortlist leaves out at least some of this year's most original novels.
+Q: The critic's argument depends on the assumption that
+A: the prize committee does not value originality || not-assumed || The committee's values don't matter. The conclusion only says some original novels were left out.
+B: debut novels are generally more original than other novels || out-of-scope || No such comparison is needed.
+C*: at least one of this year's most original debut novels was not written by an author who had already won the prize || Correct. An author could win for other work before publishing a first novel under the prize's rules. If every original debut came from a past winner, the shortlist could include them all.
+D: no debut novel has ever been shortlisted for the prize || too-strong || The argument concerns this year only.
+E: the shortlist contains fewer than ten novels || out-of-scope || Its length doesn't matter.
+T: When the needed assumption seems too obvious, negate it and see whether the argument breaks.
+
+=== g01-na-09 | na-defend | hard | causal
+S: Economist: Towns that host large music festivals see a surge in restaurant revenue during festival weekends. If Millbrook hosts a festival next summer, its restaurants will therefore earn substantially more that weekend than they otherwise would.
+Q: Which one of the following is an assumption the economist's argument requires?
+A: Millbrook's restaurants will raise their prices during the festival. || not-assumed || Revenue could rise from more customers alone.
+B: Every restaurant in Millbrook will be open on the festival weekend. || too-strong || Most of them being open would do.
+C: Millbrook has more restaurants than most towns that host festivals. || not-assumed || The number of restaurants doesn't need to exceed others'.
+D*: The festival will not keep away so many of Millbrook's usual restaurant customers that the gain from visitors is canceled out. || Correct. If regulars avoid town during the festival, visitors might only replace them, not add to them.
+E: Festival visitors prefer eating at restaurants to bringing their own food. || too-strong || Some visitors eating out would be enough.
+T: Plans that add something new assume they don't drive away what was already there.
+
+=== g01-na-10 | na-bridge | hard | assumption
+S: Ethicist: A promise binds only if the person who made it could have refused to make it. Ruiz promised to testify against his former employer, but he did so only because the prosecutor threatened to charge him with a crime if he refused. So Ruiz's promise does not bind him.
+Q: The ethicist's argument depends on which one of the following assumptions?
+A: The prosecutor had no evidence that Ruiz had committed a crime. || not-assumed || The argument turns on the threat, not on its basis.
+B*: Being threatened with criminal charges for refusing made Ruiz unable, in the relevant sense, to refuse. || Correct. If he could still have refused despite the threat, the promise would bind under the ethicist's own principle.
+C: All promises made to prosecutors are nonbinding. || too-strong || The argument concerns this promise only.
+D: Ruiz would have testified even without making the promise. || out-of-scope || What he would have done doesn't bear on whether the promise binds.
+E: Ruiz's former employer committed a crime. || out-of-scope || The employer's guilt doesn't affect the promise.
+T: Principles have a condition. The assumption says the case meets it.
+
+=== g01-na-11 | na-defend | medium | sampling
+S: A study of 500 marathon runners found that those who ate a high-carbohydrate meal the night before a race finished, on average, eight minutes faster than those who did not. So eating such a meal before a race improves marathon performance.
+Q: The argument relies on which one of the following assumptions?
+A: All marathon runners would benefit equally from a high-carbohydrate meal. || too-strong || An average benefit is enough.
+B*: The runners who ate the meal were not, as a group, faster runners to begin with. || Correct. If the faster runners were the ones who carb-load, the meal didn't cause the difference.
+C: Eight minutes is a significant difference in a marathon. || not-assumed || The claim is that the meal helps, not by how much.
+D: The study included runners from many different countries. || not-assumed || Nationality isn't the issue.
+E: High-carbohydrate meals have no effect on sprinters. || out-of-scope || Sprinters aren't discussed.
+T: Self-chosen groups may differ before the "treatment." The assumption says they didn't.
+
+=== g01-na-12 | na-bridge | easy | assumption
+S: The Riverside Theater will stop staging plays if it loses its grant from the arts council. The council announced yesterday that it will not renew the theater's grant. So the Riverside Theater will stop staging plays.
+Q: Which one of the following is an assumption on which the argument depends?
+A: The arts council is the theater's only source of money. || too-strong || The theater could have other income and still depend on this grant.
+B: The theater has staged plays for many years. || not-assumed || Its history doesn't matter.
+C*: Not having its grant renewed means the theater will lose the grant. || Correct. If the current grant continued for years without renewal, the theater wouldn't lose it yet.
+D: Other theaters will also lose their grants. || out-of-scope || Other theaters aren't relevant.
+E: The council's decision was unfair. || out-of-scope || Fairness doesn't affect the outcome.
+T: Watch for small wording gaps between premise and condition, like "not renewed" versus "lose."
+
+=== g01-na-13 | na-defend | medium | causal
+S: Wildlife biologist: Since hunting of foxes was banned in the Kessel Valley ten years ago, the valley's rabbit population has fallen by half. Foxes prey on rabbits, so the growing fox population must be responsible for the rabbits' decline.
+Q: The biologist's argument assumes which one of the following?
+A: Foxes eat nothing but rabbits. || too-strong || Foxes can eat other things and still reduce rabbit numbers.
+B*: The fox population in the valley has in fact grown since the ban. || Correct. The argument says the "growing fox population" is responsible, but it never shows the foxes increased.
+C: Rabbit populations in other valleys have remained stable. || not-assumed || Helpful, perhaps, but not required.
+D: Hunting of rabbits was also banned ten years ago. || not-assumed || Nothing depends on rabbit hunting.
+E: The rabbits will disappear from the valley entirely. || out-of-scope || The conclusion concerns the past decline.
+T: An argument can quietly treat its own unproven step as fact. That step is an assumption.
+
+=== g01-na-14 | na-bridge | medium | conditional
+S: Only employees who have completed safety training may operate the new press. Lena operated the new press yesterday. So Lena must have completed safety training.
+Q: The argument depends on assuming which one of the following?
+A: Lena has worked at the plant for more than a year. || not-assumed || Tenure is irrelevant.
+B: Everyone who completes safety training operates the new press. || reversal || That runs the rule backward and isn't needed.
+C*: Lena did not operate the press in violation of the rule. || Correct. The rule says who may operate it. It proves Lena trained only if she followed the rule.
+D: The press is dangerous to operate without training. || not-assumed || Why the rule exists doesn't matter.
+E: Safety training takes several weeks to complete. || out-of-scope || Its length is irrelevant.
+T: A rule about who "may" do something proves facts only if the rule was followed.
+
+=== g01-na-15 | na-defend | hard | causal
+S: City planner: Neighborhoods where the city planted street trees ten years ago now have lower summer temperatures than neighborhoods without such trees. The trees, then, have cooled these neighborhoods.
+Q: The planner's reasoning depends on which one of the following assumptions?
+A: Street trees cool neighborhoods more than any other kind of planting does. || too-strong || The claim is only that the trees cooled them.
+B: The city plans to plant trees in every neighborhood. || out-of-scope || Future plans don't matter.
+C*: The neighborhoods chosen for trees were not already cooler than the others before the trees were planted. || Correct. If the city planted trees where it was already cooler, the difference could predate the trees.
+D: Summer temperatures in the city have risen over the past ten years. || not-assumed || Overall trends don't affect the comparison.
+E: Residents of the tree-lined neighborhoods use less air conditioning. || not-assumed || That might follow from cooler streets, but it isn't required.
+T: A comparison assumes the groups started out alike in the respect being measured.
+
+=== g01-na-16 | na-bridge | hard | assumption
+S: Art critic: A work of art succeeds only if it leaves its audience changed in some lasting way. Most visitors to the exhibition said they enjoyed it, but none could describe it a week later. So the exhibition did not succeed as a work of art.
+Q: Which one of the following is an assumption on which the critic's argument depends?
+A: Visitors who enjoy an exhibition are usually changed by it. || opposite || That would cut against the conclusion.
+B: The exhibition was intended to change its audience. || not-assumed || The artist's intent isn't part of the principle.
+C*: A person who cannot describe an exhibition a week after seeing it has not been changed by it in a lasting way. || Correct. The critic's evidence is about describing the work, but the principle is about being changed. This connects them.
+D: Most exhibitions fail to leave their audiences changed. || out-of-scope || Other exhibitions aren't the issue.
+E: Visitors who said they enjoyed the exhibition were being dishonest. || not-assumed || Their enjoyment doesn't matter to the argument.
+T: When the evidence and the principle use different terms, the assumption links them.
+
+=== g01-na-17 | na-defend | medium | numbers
+S: Store manager: Our new self-checkout lanes will let us cut four cashier positions. Because the machines cost less per year than the wages of four cashiers, the change will save the store money.
+Q: The manager's argument assumes that
+A: customers prefer self-checkout to staffed lanes || not-assumed || Preferences don't enter the cost comparison.
+B*: the change will not create new costs, such as losses from theft at the machines, that outweigh the savings in wages || Correct. If new costs exceed the savings, the store won't save money.
+C: the cashiers whose positions are cut will find other jobs || out-of-scope || Their prospects don't affect the store's costs.
+D: the self-checkout machines will never need repairs || too-strong || Some repair costs are fine as long as total costs stay lower.
+E: the machines will last for many years || too-strong || Their cost is already stated per year.
+T: Cost-savings arguments assume no hidden new costs eat the savings.
+
+=== g01-na-18 | na-bridge | easy | assumption
+S: Many experts say that a balanced diet is the best way to stay healthy. Cora eats a balanced diet. So Cora is following the best way to stay healthy.
+Q: The argument assumes which one of the following?
+A: Cora exercises every day. || not-assumed || Exercise isn't part of the argument.
+B: Most people do not eat a balanced diet. || out-of-scope || Others' habits don't matter.
+C*: What many experts say about staying healthy is correct. || Correct. The premise is only that experts say it. The conclusion treats it as true.
+D: Cora has never been seriously ill. || not-assumed || Her health history isn't relevant.
+E: A balanced diet is easy to maintain. || not-assumed || Difficulty doesn't affect the conclusion.
+T: "Experts say X" supports "X" only if what the experts say is right.
+
+=== g01-na-19 | na-defend | hard | causal
+S: Researcher: Children who learn a second musical instrument after mastering a first one pick up the second far faster than children learning their first instrument. Clearly, the skills gained from mastering one instrument carry over to learning another.
+Q: The researcher's conclusion depends on which one of the following assumptions?
+A: Every child who masters one instrument goes on to learn a second. || too-strong || The argument concerns those who do.
+B*: The faster learning is not explained entirely by the children who reach a second instrument being older and more practiced at learning in general. || Correct. If general maturity explains it all, nothing specific carries over from the first instrument.
+C: Learning a first instrument is harder than learning a second. || not-assumed || That's close to the finding, not an assumption behind it.
+D: The second instrument the children learn is similar to the first. || too-strong || Skills could carry over between different instruments.
+E: Most children never master any instrument. || out-of-scope || How many master one is irrelevant.
+T: When groups differ in age or experience, the assumption rules out that difference as the full explanation.
+
+=== g01-na-20 | na-bridge | vhard | assumption
+S: Jurisprudential scholar: A statute may properly be deemed obsolete if the exigency that occasioned its enactment has wholly abated. The Coastal Defense Act was promulgated in response to the threat of naval bombardment, and no such threat has materialized in over a century. Hence the Act may properly be deemed obsolete.
+Q: The scholar's argument depends on the assumption that
+A: statutes enacted in response to military threats are seldom repealed || out-of-scope || How often such statutes are repealed doesn't matter.
+B: the Act's provisions impose substantial costs on coastal municipalities || out-of-scope || Costs aren't part of the principle.
+C*: the exigency that occasioned the Act consisted solely in the threat of naval bombardment || Correct. If the Act also answered some other danger that persists, the occasioning exigency hasn't fully abated.
+D: no statute can remain in force after the exigency that occasioned it has abated || too-strong || The conclusion is only that the Act may be deemed obsolete.
+E: the threat of naval bombardment will never recur || too-strong || A century without the threat may be enough for it to have "abated."
+T: The principle's condition must be fully met, so check for other parts of the original reason. Words: "exigency" = pressing need; "abated" = lessened; "promulgated" = officially enacted.
+
+=== g01-na-21 | na-defend | vhard | causal
+S: Paleoclimatologist: Sediment cores from Lake Orvath reveal that the region's pine forests receded abruptly some 4,000 years ago, coincident with a precipitous decline in the lake's water level. It is therefore manifest that a protracted drought precipitated the forests' recession.
+Q: The paleoclimatologist's argument presupposes which one of the following?
+A: Pine forests are more susceptible to drought than any other forest type. || too-strong || Pines need only be susceptible, not uniquely so.
+B: The drought persisted for several centuries. || too-strong || "Protracted" doesn't require centuries.
+C*: The decline in the lake's water level was not itself caused by the forests' recession, through some mechanism independent of reduced rainfall. || Correct. Losing forest can change how water drains into a lake. If the forests' loss lowered the lake, the falling level is no evidence of drought.
+D: No other lake in the region exhibits a comparable decline. || opposite || Comparable declines elsewhere would, if anything, support a regional drought.
+E: The forests that replaced the pines were dominated by grasses. || out-of-scope || What replaced the pines doesn't matter.
+T: When two changes coincide, check whether the "effect" could have caused the "cause." Words: "manifest" = obvious; "precipitated" = caused suddenly; "protracted" = long-lasting.
+
+=== g01-sa-01 | sa-cond | easy | conditional
+S: Anyone who joins the hiking club must sign the safety waiver. Dev has not signed the safety waiver. So Dev is not allowed to go on the club's summit hike.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Dev has never been on a summit hike. || out-of-scope || His experience doesn't matter.
+B*: Only members of the hiking club are allowed to go on the club's summit hike. || Correct. Dev hasn't signed, so he can't be a member, so he isn't allowed on the hike.
+C: Everyone who signs the safety waiver may go on the summit hike. || reversal || This says who may go, not who may not.
+D: The summit hike is the club's most dangerous trip. || out-of-scope || Danger doesn't establish the rule.
+E: Most club members have signed the safety waiver. || out-of-scope || What most members did says nothing about Dev.
+T: A sufficient assumption links the premise's term (club member) to the conclusion's term (allowed on the hike).
+
+=== g01-sa-02 | sa-bridge | medium | assumption
+S: Food critic: The Larkspur Grill uses only ingredients grown within fifty miles. Therefore, its menu changes with the seasons.
+Q: Which one of the following, if assumed, allows the critic's conclusion to be properly drawn?
+A: Most restaurants that change their menus seasonally use local ingredients. || reversal || This is about restaurants with seasonal menus, not restaurants with local ingredients.
+B*: Any restaurant that uses only ingredients grown within fifty miles must change its menu with the seasons. || Correct. Larkspur fits the condition, so the conclusion follows.
+C: Ingredients grown within fifty miles are fresher than others. || out-of-scope || Freshness doesn't establish a seasonal menu.
+D: The Larkspur Grill's chef prefers cooking with seasonal produce. || too-weak || A preference doesn't guarantee the menu changes.
+E: Few ingredients can be grown within fifty miles in winter. || too-weak || This suggests a seasonal menu but doesn't guarantee one.
+T: The strongest connection between the two ideas is usually the right answer in Sufficient Assumption questions.
+
+=== g01-sa-03 | sa-cond | hard | conditional
+S: No one can be elected to the board unless nominated by the membership committee, and the committee nominates only members who have served on at least one subcommittee. Priya has never served on a subcommittee. So Priya will not be elected to the board this year.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Priya has not yet been nominated by the membership committee. || too-weak || She could still serve on a subcommittee and be nominated before the election.
+B: The membership committee will follow its usual rules this year. || too-weak || Following the rules doesn't stop Priya from qualifying first.
+C: Most board members have served on several subcommittees. || out-of-scope || Others' records don't matter.
+D*: Priya will not serve on any subcommittee before this year's nominations are made. || Correct. Then she can't be nominated, so she can't be elected this year.
+E: Every member who has served on a subcommittee will be nominated. || reversal || This says who will be nominated, not who won't.
+T: "Has never" describes the past. A conclusion about this year needs the condition to stay unmet until it matters.
+
+=== g01-sa-04 | sa-bridge | vhard | assumption
+S: Epistemologist: Any belief formed through a process that systematically conduces to truth constitutes knowledge, provided the believer has no defeating evidence. Mariko's belief that the bridge is closed was formed by reading an official notice posted that morning. Therefore, Mariko knows that the bridge is closed.
+Q: Which one of the following, if assumed, enables the epistemologist's conclusion to be properly inferred?
+A: Official notices are usually posted promptly. || too-weak || "Usually" doesn't establish a process that systematically conduces to truth, and it ignores defeating evidence.
+B: Mariko believes that official notices are reliable. || too-weak || Her believing it doesn't make the process reliable.
+C*: Reading official notices systematically conduces to true beliefs, and Mariko possesses no evidence that defeats her belief. || Correct. This supplies both conditions of the principle, so her belief counts as knowledge.
+D: The bridge is in fact closed. || too-weak || Truth alone doesn't meet the principle's conditions.
+E: Most people who read the notice formed the same belief. || out-of-scope || Others' beliefs don't matter.
+T: When a principle has two conditions, the sufficient assumption must supply both. Words: "conduces" = leads; "defeating evidence" = evidence that undercuts a belief.

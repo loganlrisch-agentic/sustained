@@ -1,0 +1,261 @@
+# Growth batch 04: Strengthen and Sufficient Assumption.
+
+=== g04-str-01 | str-plan | easy | causal
+S: To get more residents to recycle, the town will give every household a free recycling bin that sits next to its trash can. Residents who now throw recyclables in the trash will start recycling them.
+Q: Which one of the following, if true, most strengthens the argument?
+A: The town's recycling center is open on weekends. || out-of-scope || Its hours don't bear on household recycling.
+B*: In a survey, most residents who don't recycle said the main reason is that they have nowhere convenient to put recyclables. || Correct. The free bin removes exactly the obstacle residents named.
+C: Recycling bins cost the town very little. || out-of-scope || Cost doesn't show the plan will work.
+D: Some residents already recycle everything they can. || no-effect || They aren't the target of the plan.
+E: Neighboring towns have higher recycling rates. || out-of-scope || Other towns don't matter.
+T: Show that the plan removes the main obstacle.
+
+=== g04-str-02 | str-except | easy | causal
+S: Since Harlan Middle School started serving breakfast to all students, the number of students visiting the nurse with stomachaches in the morning has dropped. The nurse believes the breakfasts are the reason.
+Q: Each of the following, if true, strengthens the nurse's belief EXCEPT:
+A: Most of the students who used to visit with stomachaches had skipped breakfast at home. || does-task || These students now get breakfast.
+B: Stomachache visits in the afternoon did not change. || does-task || The drop is limited to the morning, when breakfast would matter.
+C*: The school also hired a second nurse who sees students in their classrooms. || Correct. Fewer visits to the nurse's office could come from the second nurse, which weakens the belief.
+D: Students who eat the school breakfast report feeling better in the morning. || does-task || This supports the link.
+E: Schools that don't serve breakfast saw no change in nurse visits. || does-task || The drop happened only where breakfast was served.
+T: Find the choice that offers a different reason for the result.
+
+=== g04-str-03 | str-causal | medium | causal
+S: Ornithologist: Since wind turbines were installed along the Marlow ridge, the number of hawks migrating over the ridge has fallen by 30 percent. The turbines are discouraging hawks from using the route.
+Q: Which one of the following, if true, most strengthens the ornithologist's argument?
+A: Wind turbines produce no pollution. || out-of-scope || Pollution isn't the issue.
+B: Hawks migrate along many different ridges. || no-effect || Alternatives don't show the turbines drove them away.
+C*: The number of hawks migrating over nearby ridges without turbines rose by about the same number over the same period. || Correct. The hawks didn't vanish. They shifted to routes without turbines.
+D: The number of hawks counted nationwide also fell. || opposite || A national drop suggests a broader cause.
+E: The turbines were built by a company with a strong safety record. || out-of-scope || The company's record doesn't matter.
+T: Where did the missing ones go? A matching rise elsewhere supports "they were pushed away."
+
+=== g04-str-04 | str-sample | medium | sampling
+S: Television producer: When we showed the pilot episode to an audience of 100 people, 85 said they would watch the series. So the series will be a hit.
+Q: Which one of the following, if true, most strengthens the producer's argument?
+A: The audience members were paid to attend the screening. || opposite || Paid viewers may be more agreeable.
+B*: The audience was selected to match the age, income, and viewing habits of the network's typical viewers. || Correct. The sample resembles the people the show needs to reach.
+C: The pilot cost more than most pilots to produce. || out-of-scope || Cost doesn't predict success.
+D: Several audience members said they liked the lead actor. || too-weak || Liking an actor isn't a commitment to watch.
+E: The series will air at the same time as a popular competing show. || opposite || That works against a hit.
+T: A test audience is good evidence only if it resembles the real audience.
+
+=== g04-str-05 | str-plan | medium | numbers
+S: Bookstore owner: Our sales drop every January. If we hold a half-price sale on all books in January, we'll sell enough extra books to earn more that month than we usually do.
+Q: Which one of the following, if true, most strengthens the owner's argument?
+A: Most customers prefer hardcover books. || out-of-scope || Format doesn't bear on the sale.
+B: The store's rent rises every January. || out-of-scope || Costs aren't the issue. The claim is about earnings from sales.
+C*: In a past half-price sale, the store sold more than three times as many books as usual. || Correct. At half price, the store needs to more than double the number of books sold. Tripling would do it.
+D: Other bookstores also see January slowdowns. || no-effect || Others' slowdowns don't show the sale will work.
+E: Many customers receive gift cards in December. || too-weak || This might help, but it doesn't show sales will more than double.
+T: For price-cut plans, check that volume will rise enough to offset the lower price.
+
+=== g04-str-06 | str-except | medium | causal
+S: Health official: The drop in flu cases in Corwin County this winter resulted from the county's free flu shot program, which began in the fall.
+Q: Each of the following, if true, strengthens the official's claim EXCEPT:
+A: Far more county residents got flu shots this fall than in previous years. || does-task || The program actually increased vaccination.
+B: Flu cases did not drop in neighboring counties without free programs. || does-task || The drop occurred only where the program ran.
+C: Among county residents, those who got the free shot had far fewer flu cases than those who did not. || does-task || The shot itself is linked to fewer cases.
+D*: This winter's flu strain was much milder and less contagious than last winter's. || Correct. A milder strain is a rival explanation, so this weakens the claim.
+E: Doctors in the county reported no change in how they diagnose the flu. || does-task || This rules out a counting change.
+T: A rival cause is the usual non-strengthener.
+
+=== g04-str-07 | str-evidence | medium | assumption
+S: Detective: The thief must have entered through the kitchen window. It was the only window found unlocked, and the alarm on every door was still set when the police arrived.
+Q: Which one of the following, if true, most strengthens the detective's argument?
+A: The thief stole jewelry from the upstairs bedroom. || out-of-scope || What was stolen doesn't show how the thief got in.
+B*: Fresh footprints matching the thief's shoes were found under the kitchen window. || Correct. Physical evidence at that window confirms the route.
+C: The house has more windows than most houses. || no-effect || The count of windows doesn't matter.
+D: The kitchen window is the largest window in the house. || too-weak || Size makes entry possible but doesn't show it happened.
+E: The homeowner sometimes forgets to lock windows. || no-effect || This doesn't point to the kitchen window specifically.
+T: Direct physical evidence beats general plausibility.
+
+=== g04-str-08 | str-plan | hard | causal
+S: City council member: To reduce noise complaints from downtown residents, we should require bars to close at midnight instead of 2 a.m. Most complaints concern noise from crowds leaving bars late at night.
+Q: Which one of the following, if true, most strengthens the council member's argument?
+A: Bars in the downtown area have become more popular. || opposite || More patrons could make noise worse at any closing time.
+B: Most downtown residents go to bed before midnight. || opposite || Noise right at midnight would still wake them.
+C*: City records show that nearly all noise complaints are made between midnight and 2 a.m. || Correct. The complaints cluster in the hours the new rule would eliminate.
+D: Some bars have already started closing early on weeknights. || no-effect || That doesn't show the rule will cut complaints.
+E: Bar owners oppose the earlier closing time. || out-of-scope || Their opposition doesn't affect noise.
+T: A plan is strongest when the problem happens exactly where the plan acts.
+
+=== g04-str-09 | str-sample | hard | sampling
+S: Researcher: Among 400 hospital patients who listened to music before surgery, reported anxiety was 30 percent lower than among patients who did not. Listening to music before surgery reduces patients' anxiety.
+Q: Which one of the following, if true, most strengthens the researcher's argument?
+A: The patients who listened to music chose whether to do so. || opposite || Calmer patients might choose music.
+B*: Patients were randomly assigned to listen to music or not, and their anxiety levels were similar before the assignment. || Correct. Random assignment and equal starting points rule out the obvious alternatives.
+C: Many hospitals now offer music to patients. || out-of-scope || Popularity isn't evidence.
+D: Classical music was the most popular choice. || no-effect || The type of music doesn't matter here.
+E: Patients facing minor surgery reported less anxiety than those facing major surgery. || no-effect || This doesn't bear on the music comparison.
+T: Random assignment plus a baseline check is the gold standard.
+
+=== g04-str-10 | str-causal | hard | causal
+S: Economist: Workers who completed the state's job-training program earned 15 percent more two years later than similar workers who did not. Some say this is because ambitious workers choose to enroll. But the training itself raised their earnings.
+Q: Which one of the following, if true, most strengthens the economist's position over the alternative?
+A: The program's instructors have many years of experience. || too-weak || Good instructors don't separate training from ambition.
+B: Workers who enrolled said they hoped to earn more. || opposite || That suggests ambition drove enrollment.
+C*: When seats in the program were assigned by lottery, workers who won seats earned more two years later than those who lost the lottery. || Correct. A lottery removes self-selection, so the gain must come from the training.
+D: The program is free to all state residents. || out-of-scope || Cost doesn't separate the explanations.
+E: Earnings rose for most workers in the state over the two years. || no-effect || A general rise affects both groups.
+T: A lottery is a natural experiment. It rules out self-selection.
+
+=== g04-str-11 | str-except | hard | causal
+S: Biologist: The decline of honeybees in the Valden region is caused by a new pesticide that farmers there began using five years ago.
+Q: Each of the following, if true, strengthens the biologist's claim EXCEPT:
+A: Bee colonies near farms that use the pesticide have declined more than colonies far from such farms. || does-task || Decline tracks exposure.
+B: In laboratory tests, the pesticide impaired bees' ability to find their way back to the hive. || does-task || This gives a mechanism.
+C: The decline began within a year after farmers started using the pesticide. || does-task || The timing fits.
+D: Regions where the pesticide is banned have not seen similar declines. || does-task || No pesticide, no decline.
+E*: A parasitic mite that weakens bee colonies spread through the Valden region five years ago. || Correct. The mite is a rival cause arriving at the same time, so this weakens the claim.
+T: Same timing, different cause: a classic weakener hiding in a Strengthen EXCEPT question.
+
+=== g04-str-12 | str-evidence | vhard | assumption
+S: Numismatist: The coin hoard unearthed at Tessaly must have been interred during the reign of Emperor Aurelian. The most recent coins it contains bear Aurelian's effigy, and no coins bearing the effigy of his successor, which circulated abundantly in the region, are present.
+Q: Which one of the following, if true, most strengthens the numismatist's argument?
+A: Aurelian's coins were minted in unusually large quantities. || too-weak || Abundance of his coins doesn't fix when the hoard was buried.
+B*: Coins of Aurelian's successor reached the region within months of the succession. || Correct. If his successor's coins arrived quickly, a hoard buried after the succession would almost certainly contain some.
+C: The hoard was concealed beneath the floor of a dwelling. || out-of-scope || Where it was hidden doesn't date it.
+D: Some hoards from the period contain coins from several reigns. || no-effect || Other hoards don't bear on this one's date.
+E: Aurelian's effigy is depicted with unusual fidelity. || out-of-scope || Artistic quality doesn't matter.
+T: An argument from absence is strongest when the missing thing would surely have appeared. Words: "interred" = buried; "effigy" = portrait on a coin.
+
+=== g04-sa-01 | sa-cond | easy | conditional
+S: Only students with a B average or better can join the honor society. Jamal has an A average. So Jamal can join the honor society.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Most students with an A average join the honor society. || too-weak || What most do doesn't settle whether Jamal can.
+B: Jamal wants to join the honor society. || out-of-scope || Wanting to join doesn't establish eligibility.
+C*: Any student with a B average or better can join the honor society. || Correct. The premise gives only a requirement. This makes meeting it enough, and Jamal meets it.
+D: No student below a B average can join the honor society. || premise || That just restates the requirement.
+E: Jamal has never failed a class. || out-of-scope || This doesn't bear on the rule.
+T: "Only if" gives a requirement. To prove someone can, you need a sufficient condition.
+
+=== g04-sa-02 | sa-bridge | easy | assumption
+S: The new stadium will be built near the river. So it will increase traffic on River Road.
+Q: Which one of the following, if assumed, allows the conclusion to be properly drawn?
+A: The stadium will hold more than 40,000 people. || too-weak || Size alone doesn't link the stadium to River Road.
+B*: Any stadium built near the river will increase traffic on River Road. || Correct. The new stadium will be built near the river, so it will increase that traffic.
+C: Traffic on River Road is already heavy. || out-of-scope || Current traffic doesn't establish an increase.
+D: Most fans will arrive by car. || too-weak || They might not use River Road.
+E: The city plans to widen River Road. || out-of-scope || Widening doesn't establish more traffic.
+T: Choose the answer that links the premise's feature to the conclusion's outcome.
+
+=== g04-sa-03 | sa-cond | medium | conditional
+S: If the ferry is canceled, the tour group will not reach the island. If the tour group does not reach the island, it will not see the lighthouse. Since the ferry was canceled, the group will not see the lighthouse. And so the group will be disappointed.
+Q: The final conclusion follows logically if which one of the following is assumed?
+A: The tour group wanted to visit the island. || too-weak || Wanting to visit the island doesn't guarantee disappointment.
+B*: If the tour group does not see the lighthouse, it will be disappointed. || Correct. The premises establish that the group won't see the lighthouse. This makes disappointment follow.
+C: If the tour group sees the lighthouse, it will not be disappointed. || reversal || This is about seeing it, which won't happen.
+D: The ferry is often canceled in bad weather. || out-of-scope || The ferry was already canceled.
+E: The lighthouse is the island's main attraction. || too-weak || This makes disappointment likely, not certain.
+T: Find the last link in the chain and connect it to the final conclusion.
+
+=== g04-sa-04 | sa-bridge | medium | assumption
+S: Critic: The film's director cast only actors with no prior screen experience. So the film's performances lack polish.
+Q: The critic's conclusion follows logically if which one of the following is assumed?
+A: Most experienced actors would have refused the roles. || out-of-scope || What other actors would do doesn't matter.
+B: The film's budget was small. || out-of-scope || Budget doesn't connect experience to polish.
+C: Polished performances are what audiences value most. || out-of-scope || Audience values don't matter.
+D*: No actor without prior screen experience gives a polished screen performance. || Correct. All the film's actors lacked experience, so none of their performances is polished.
+E: Some inexperienced actors give unpolished performances. || too-weak || "Some" doesn't cover these actors.
+T: When the premise is about every member of a group, the bridge must cover every member too.
+
+=== g04-sa-05 | sa-cond | medium | quantifiers
+S: All of the senators who voted for the bill are members of the majority party. So none of the senators who voted for the bill represents a rural state.
+Q: Which one of the following, if assumed, enables the conclusion to be properly inferred?
+A: Most rural states elect senators from the minority party. || too-weak || "Most" leaves room for a majority-party senator from a rural state.
+B*: No member of the majority party represents a rural state. || Correct. Everyone who voted for the bill is in the majority party, so none of them represents a rural state.
+C: Some senators from rural states voted against the bill. || too-weak || That doesn't rule out others voting for it.
+D: Every member of the majority party voted for the bill. || reversal || This runs the premise backward and says nothing about rural states.
+E: The bill was opposed by farm groups. || out-of-scope || Interest groups don't settle senators' states.
+T: The bridge goes from the premise's group (majority party) to the conclusion's exclusion (rural states).
+
+=== g04-sa-06 | sa-bridge | medium | assumption
+S: Ethicist: Kara broke a promise to her friend. So Kara acted wrongly.
+Q: The ethicist's conclusion follows logically if which one of the following is assumed?
+A: Kara's friend was upset about the broken promise. || too-weak || Being upset doesn't make the act wrong.
+B: Most people believe breaking promises is wrong. || too-weak || Popular belief doesn't make it so.
+C*: Breaking a promise is always wrong. || Correct. Kara broke a promise, so she acted wrongly.
+D: Kara has broken promises before. || out-of-scope || Her history doesn't settle this act.
+E: Some broken promises cause serious harm. || too-weak || "Some" doesn't cover Kara's case.
+T: A one-premise argument needs a universal rule connecting the premise to the conclusion.
+
+=== g04-sa-07 | sa-cond | hard | conditional
+S: The festival will move indoors unless the forecast calls for clear skies. If the festival moves indoors, the fireworks show will be canceled. So the fireworks show will be canceled.
+Q: Which one of the following, if assumed, allows the conclusion to be properly drawn?
+A: The forecast is often wrong. || out-of-scope || Accuracy doesn't establish the conclusion.
+B: The fireworks show will be canceled if the forecast calls for rain. || too-weak || The forecast might call for clear skies, and then this rule never comes into play.
+C*: The forecast will not call for clear skies. || Correct. Then the festival moves indoors, so the fireworks are canceled.
+D: If the forecast calls for clear skies, the festival will stay outdoors. || reversal || That's about clear skies, the case that avoids cancellation.
+E: Fireworks shows are never held indoors. || too-weak || This explains why, but the premises already give that.
+T: "A unless B" means "if not B, then A." Supply "not B."
+
+=== g04-sa-08 | sa-bridge | hard | assumption
+S: Economist: Any policy that raises the cost of hiring will reduce employment among young workers. Therefore, the proposed payroll tax will reduce employment among young workers.
+Q: The economist's conclusion follows logically if which one of the following is assumed?
+A: Young workers make up a large share of the workforce. || out-of-scope || Their share doesn't link the tax to the principle.
+B: Most economists oppose the payroll tax. || out-of-scope || Opinion doesn't establish the conclusion.
+C*: The proposed payroll tax would raise the cost of hiring. || Correct. Then the principle applies, and the conclusion follows.
+D: Some policies that raise the cost of hiring increase employment among older workers. || out-of-scope || Older workers aren't at issue.
+E: Young workers are the first to lose their jobs in a downturn. || out-of-scope || This doesn't link the tax to hiring costs.
+T: When the premise is a rule, the sufficient assumption says the case meets the rule's condition.
+
+=== g04-sa-09 | sa-cond | hard | quantifiers
+S: Every member of the orchestra's string section studied at the conservatory. So some members of the city's chamber group studied at the conservatory.
+Q: Which one of the following, if assumed, allows the conclusion to be properly drawn?
+A: Most members of the chamber group play string instruments. || too-weak || String players in the chamber group needn't belong to the orchestra's string section.
+B: The conservatory trains mostly string players. || out-of-scope || This says nothing about the chamber group.
+C: Some of the conservatory's teachers play in the chamber group. || too-weak || Teaching there isn't the same as having studied there.
+D: Every member of the chamber group who studied at the conservatory plays strings. || reversal || This runs from studying to strings, which doesn't help.
+E*: At least one member of the chamber group belongs to the orchestra's string section. || Correct. That member studied at the conservatory, so some chamber group member did.
+T: To get "some A are C" from "all B are C," you need "some A are B."
+
+=== g04-sa-10 | sa-bridge | hard | assumption
+S: Biologist: The new species of frog discovered in the cloud forest secretes a toxin from its skin. So the frog is brightly colored.
+Q: The biologist's conclusion follows logically if which one of the following is assumed?
+A: Most toxic frogs live in tropical forests. || out-of-scope || Habitat doesn't establish color.
+B: Brightly colored frogs are usually toxic. || reversal || This runs from color to toxin, the wrong direction.
+C*: Every frog that secretes a toxin from its skin is brightly colored. || Correct. The new frog secretes a toxin, so it's brightly colored.
+D: The cloud forest is home to many brightly colored animals. || too-weak || Many colorful animals doesn't make this frog colorful.
+E: Predators avoid brightly colored frogs. || out-of-scope || This explains why color might help but doesn't establish it.
+T: Watch the direction: toxin to color, not color to toxin.
+
+=== g04-sa-11 | sa-cond | vhard | conditional
+S: Constitutional theorist: No enactment may be invalidated by the tribunal unless it contravenes an express provision of the charter or infringes a right that the charter's framers unmistakably presupposed. The ordinance at issue contravenes no express provision. Therefore, the tribunal may not invalidate it.
+Q: The theorist's conclusion follows logically if which one of the following is assumed?
+A: The ordinance was enacted with the support of a large majority. || out-of-scope || Popular support doesn't bear on the two grounds.
+B: The charter's framers presupposed a great many rights. || out-of-scope || That makes the second ground more likely, not less.
+C*: The ordinance infringes no right that the charter's framers unmistakably presupposed. || Correct. Then neither ground for invalidation is met.
+D: Any enactment that contravenes an express provision must be invalidated. || reversal || This concerns enactments that do contravene a provision, and this one doesn't.
+E: The tribunal has seldom invalidated ordinances. || too-weak || "Seldom" doesn't establish that it may not do so here.
+T: With two possible grounds, the sufficient assumption rules out the one the premises leave open. Words: "contravenes" = conflicts with; "presupposed" = took for granted.
+
+=== g04-sa-12 | sa-bridge | vhard | assumption
+S: Ethicist: Any practice that instrumentalizes persons, treating them merely as means to ends they have not embraced, is impermissible. Hence the clinical trial's covert deployment of placebos is impermissible.
+Q: The ethicist's conclusion follows logically if which one of the following is assumed?
+A: Most bioethicists condemn the covert use of placebos. || too-weak || Consensus doesn't settle permissibility.
+B: Placebos are sometimes therapeutically efficacious. || out-of-scope || Effectiveness doesn't bear on instrumentalization.
+C: Some clinical trials obtain fully informed consent. || out-of-scope || Other trials don't matter.
+D*: The covert deployment of placebos in the trial treats participants merely as means to ends they have not embraced. || Correct. Then the trial fits the principle's condition, and the conclusion follows.
+E: Any practice that treats persons as ends in themselves is permissible. || reversal || This concerns a different kind of practice.
+T: When a premise is a principle, assume the case fits its condition. Words: "instrumentalizes" = uses as a tool; "covert" = hidden; "embraced" = accepted as one's own.
+
+=== g04-sa-13 | sa-cond | medium | conditional
+S: Every plant in the greenhouse that gets direct sunlight blooms in spring. So the orchids in the greenhouse will bloom this spring.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Most plants in the greenhouse bloom in spring. || too-weak || The orchids could be among the exceptions.
+B: Orchids bloom only in spring. || too-weak || That says when they bloom, not that they will.
+C: Every plant that blooms in spring gets direct sunlight. || reversal || This runs the rule backward.
+D*: The orchids in the greenhouse get direct sunlight. || Correct. The rule then applies to them, so they'll bloom.
+E: The greenhouse gets more sunlight than most greenhouses. || too-weak || Lots of light overall doesn't mean the orchids get direct sunlight.
+T: When the premise is a rule, the sufficient assumption puts the case under it.
+
+=== g04-sa-14 | sa-bridge | medium | assumption
+S: Coach: Mina has run every practice this season at the front of the group. So she will win Saturday's race.
+Q: Which one of the following, if assumed, allows the coach's conclusion to be properly drawn?
+A: Mina has won races before. || too-weak || Past wins don't guarantee this one.
+B: Mina's teammates are slower than runners from other schools. || out-of-scope || That doesn't concern Mina winning.
+C*: Any runner who leads every practice of the season will win the next race she enters, and Mina will run on Saturday. || Correct. Mina led every practice and will run, so she'll win.
+D: Saturday's race is shorter than most. || out-of-scope || Distance doesn't establish a win.
+E: Mina trains harder than anyone on the team. || too-weak || Training hard doesn't guarantee winning.
+T: Sometimes the sufficient assumption needs two parts: the rule and that the case falls under it.

@@ -1,0 +1,251 @@
+# Growth batch 09: Paradox and Must Be True.
+
+=== g09-exp-01 | exp-std | medium | causal
+S: The number of reported cases of measles in Valley County rose last year, even though the percentage of county children vaccinated against measles also rose.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: The measles vaccine is given in two doses. || no-effect || The dosing schedule doesn't explain the rise.
+B*: An outbreak began among unvaccinated adults who traveled abroad, and most of last year's cases were adults. || Correct. The cases came from a group the children's vaccination rate doesn't cover.
+C: The county's health department is well funded. || no-effect || Funding doesn't explain the cases.
+D: Measles is highly contagious. || no-effect || That's true in every year.
+E: Most county children attend public schools. || no-effect || School type doesn't explain it.
+T: Check whether the cases come from the group the statistic describes.
+
+=== g09-exp-02 | exp-std | medium | numbers
+S: Lakeside College's graduation rate rose last year, but the number of students who graduated fell.
+Q: Which one of the following, if true, most helps to explain this?
+A: Lakeside raised its tuition. || no-effect || Tuition doesn't explain the mismatch.
+B*: The class that was scheduled to graduate last year was much smaller than earlier classes. || Correct. A higher rate applied to a smaller class can mean fewer graduates.
+C: Lakeside added several new majors. || no-effect || New majors don't explain it.
+D: Most Lakeside students graduate in four years. || no-effect || That doesn't explain the change.
+E: Graduation rates rose at other colleges. || no-effect || Other colleges don't matter.
+T: A rate and a count can move in opposite directions when the base changes.
+
+=== g09-exp-03 | exp-std | hard | causal
+S: Wildlife biologists found that deer in the Tamarack Forest have grown healthier over the past decade, even though the forest's population of wolves, which prey on deer, has tripled.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: Wolves sometimes prey on animals other than deer. || too-weak || That suggests deer face less pressure, but not why they're healthier.
+B*: Wolves catch mostly sick and weak deer, so the deer that remain are healthier and face less competition for food. || Correct. Predation removes the unhealthy deer, raising the average health of those left.
+C: The forest has grown larger. || too-weak || More land helps, but doesn't address the wolves.
+D: Deer populations are counted by aerial survey. || no-effect || Counting methods don't explain health.
+E: Wolves were reintroduced to the forest. || no-effect || How they arrived doesn't explain it.
+T: A predator can make the surviving population healthier.
+
+=== g09-exp-04 | exp-std | vhard | causal
+S: Paleontologists have observed that the fossil record of a particular lineage of marine invertebrates exhibits a conspicuous proliferation of species during an epoch in which the oceans' oxygen content, by every geochemical indicator, declined precipitously.
+Q: Which one of the following, if true, most helps to reconcile the observations described above?
+A: Marine invertebrates require oxygen for respiration. || opposite || That makes the proliferation more puzzling.
+B: The epoch in question lasted several million years. || no-effect || Duration alone doesn't explain the pattern.
+C*: Declining oxygen fragmented the lineage's habitat into isolated pockets, and isolated populations tend to diverge into distinct species. || Correct. The low oxygen split populations apart, which multiplies species even as conditions worsen.
+D: Geochemical indicators of oxygen content are occasionally unreliable. || too-weak || Saying they're occasionally unreliable doesn't show they were wrong here.
+E: Other lineages declined during the same epoch. || no-effect || That deepens the contrast without explaining it.
+T: Harsh conditions can create new species by isolating populations. Words: "proliferation" = rapid increase; "precipitously" = steeply.
+
+=== g09-exp-05 | exp-except | medium | causal
+S: Although the city of Ridgeport added two new fire stations last year, the average time it took fire trucks to reach emergencies increased.
+Q: Each of the following, if true, helps to explain the longer response times EXCEPT:
+A: Road construction closed several major streets for most of the year. || does-task || Detours slow the trucks.
+B: The city's population grew rapidly, and emergency calls doubled. || does-task || More calls stretch the trucks thin.
+C: Several older stations were closed when the new ones opened. || does-task || Net coverage may have shrunk.
+D*: The new stations were built with the latest equipment. || Correct. Better equipment doesn't explain slower response times.
+E: The new stations are in neighborhoods that rarely have fires. || does-task || They're not near where the calls come from.
+T: The EXCEPT choice often praises the change without explaining the bad result.
+
+=== g09-exp-06 | exp-except | hard | causal
+S: Since the Halvorsen Company began offering its employees free gym memberships, the number of sick days its employees take has risen.
+Q: Each of the following, if true, helps to explain the rise in sick days EXCEPT:
+A: The company also began allowing employees to take sick days without a doctor's note. || does-task || Easier rules lead to more sick days.
+B: A severe flu season hit the region this year. || does-task || More illness, more sick days.
+C: The company hired many new employees who had previously worked at companies with generous sick leave. || does-task || The new hires bring different habits.
+D: Exercise injuries from the gym have kept some employees home. || does-task || The gym itself caused some absences.
+E*: Employees who use the gym report feeling more energetic. || Correct. Feeling more energetic would, if anything, reduce sick days.
+T: The EXCEPT answer often points the opposite way.
+
+=== g09-exp-07 | exp-except | vhard | numbers
+S: Throughout the past decade, each of the provincial university's faculties reported a rising proportion of graduates securing employment within six months of graduation; the university as a whole, however, reported a declining proportion.
+Q: Each of the following, if true, contributes to a resolution of the apparent discrepancy EXCEPT:
+A: Enrollment grew far more rapidly in the faculties whose graduates have always found employment least readily. || does-task || A mix shift toward weaker faculties can drag the overall rate down.
+B: The university's overall figure counts graduates of interdisciplinary programs that no single faculty reports. || does-task || A group missing from the faculty reports can pull the total down.
+C: The university changed how it calculates its overall figure, counting graduates who did not respond to its survey as unemployed. || does-task || The overall figure is calculated differently.
+D*: Graduates in every faculty reported greater satisfaction with their education. || Correct. Satisfaction has no bearing on how the employment proportions could diverge.
+E: Faculties exclude graduates who enroll in further study, but the university counts them as not employed. || does-task || The two figures use different definitions.
+T: Divergent parts and whole: a mix shift, missing groups, or different definitions. Words: "faculties" = academic divisions of a university.
+
+=== g09-mbt-01 | mbt-cond | easy | conditional
+S: If the store has the new phone in stock, Ella will buy it today. If Ella buys the new phone today, she will give her old phone to her brother.
+Q: If the statements above are true, which one of the following must be true?
+A: Ella will buy the new phone today. || unsupported || That depends on whether it's in stock.
+B: If Ella gives her old phone to her brother, the store had the new phone in stock. || reversal || Ella might give the phone away for other reasons.
+C*: If the store has the new phone in stock, Ella will give her old phone to her brother. || Correct. In stock leads to buying, which leads to giving the old phone away.
+D: Ella's brother wants a phone. || unsupported || His wishes aren't stated.
+E: If the store does not have the new phone, Ella will keep her old phone. || negation || She might give it away anyway.
+T: Chain the conditionals from the first trigger to the last result.
+
+=== g09-mbt-02 | mbt-cond | easy | conditional
+S: No one may enter the laboratory without safety goggles. Kim entered the laboratory this morning and followed every lab rule.
+Q: If the statements above are true, which one of the following must be true?
+A: Kim works in the laboratory. || unsupported || She may have been visiting.
+B*: Kim was wearing safety goggles when she entered the laboratory. || Correct. She entered and followed every rule, including the goggles rule.
+C: Everyone with safety goggles may enter the laboratory. || reversal || Goggles are required but not enough.
+D: Kim entered the laboratory alone. || unsupported || Nothing says who else was there.
+E: The laboratory has many rules. || unsupported || We know of only one rule.
+T: "No one may X without Y" plus "followed the rules" gives Y.
+
+=== g09-mbt-03 | mbt-cond | medium | conditional
+S: Every member of the city council who supports the stadium also supports the new bus line. No council member who supports the new bus line voted for the budget cut. Alvarez, a council member, voted for the budget cut.
+Q: If the statements above are true, which one of the following must also be true?
+A: Alvarez opposes building a new bus line. || too-strong || She doesn't support it, but she might simply be undecided.
+B: Every council member who opposes the stadium voted for the budget cut. || unsupported || Nothing follows about opponents of the stadium.
+C*: Alvarez does not support the stadium. || Correct. Supporting the stadium means supporting the bus line, which rules out voting for the cut. She voted for it.
+D: Most council members voted for the budget cut. || unsupported || Numbers aren't given.
+E: Alvarez supports the budget but opposes the bus line. || too-strong || "Not supporting" isn't necessarily "opposing."
+T: Run the chain backward from the fact you're given.
+
+=== g09-mbt-04 | mbt-cond | medium | conditional
+S: The museum will extend its hours only if attendance rises this spring. Attendance will rise this spring only if the new exhibit opens on time. The new exhibit will not open on time.
+Q: Which one of the following must be true on the basis of the statements above?
+A: Attendance will fall this spring. || too-strong || Attendance won't rise, but it could stay the same.
+B*: The museum will not extend its hours. || Correct. Hours require higher attendance, which requires the exhibit to open on time. It won't.
+C: The new exhibit will open later this year. || unsupported || We don't know when it will open.
+D: If the exhibit had opened on time, the museum would have extended its hours. || reversal || Opening on time is required, not enough.
+E: The museum's attendance was high last spring. || unsupported || Last spring isn't mentioned.
+T: "Only if" chains let you push a failure all the way back up the chain.
+
+=== g09-mbt-05 | mbt-cond | hard | conditional
+S: If Theo takes the morning train, he will reach the conference before the keynote begins. If he reaches the conference before the keynote, he will meet Dr. Lin. Theo will not meet Dr. Lin.
+Q: If the statements above are true, which one of the following must also be true?
+A: Theo will miss the conference. || too-strong || He could arrive after the keynote.
+B: Dr. Lin will give the keynote. || unsupported || Her role isn't stated.
+C*: Theo will not take the morning train. || Correct. The morning train leads, through arriving early, to meeting Dr. Lin. Since he won't meet her, he won't take that train.
+D: Theo will take a later train. || unsupported || He might drive or not go at all.
+E: If Theo does not take the morning train, he will miss the keynote. || negation || Other routes might get him there on time.
+T: The contrapositive of a chain runs from the last result back to the first trigger.
+
+=== g09-mbt-06 | mbt-cond | vhard | conditional
+S: No legislation may be enacted unless it has been ratified by both chambers. Neither chamber will ratify any measure that the fiscal office has not costed. The fiscal office will cost no measure introduced after the session's midpoint.
+Q: If the statements above are true, which one of the following must be true?
+A: Every measure introduced before the session's midpoint will be enacted. || reversal || Early introduction is required, not enough.
+B: The fiscal office costs every measure introduced before the midpoint. || unsupported || We know only what it won't cost.
+C*: No measure introduced after the session's midpoint will be enacted. || Correct. Such a measure won't be costed, so neither chamber will ratify it, so it can't be enacted.
+D: Both chambers will ratify every measure the fiscal office costs. || reversal || Costing is required for ratification, not enough.
+E: Some measures will be enacted during the current session. || unsupported || Nothing guarantees any enactment.
+T: Chain the requirements and apply them to the case that fails the first one. Words: "ratified" = formally approved; "costed" = given an official cost estimate.
+
+=== g09-mbt-07 | mbt-quant | easy | quantifiers
+S: All of the dogs at the Pine Street shelter have been vaccinated. Some of the dogs at the shelter are puppies.
+Q: If the statements above are true, which one of the following must also be true?
+A: All of the puppies in town have been vaccinated. || too-strong || We know only about the shelter's puppies.
+B*: Some of the vaccinated dogs at the shelter are puppies. || Correct. The shelter's puppies are dogs there, and all its dogs are vaccinated.
+C: Most of the dogs at the shelter are puppies. || unsupported || We know only that some are.
+D: Some of the dogs at the shelter have not been vaccinated. || opposite || All of them have been.
+E: The shelter vaccinates only puppies. || unsupported || It vaccinates all its dogs.
+T: "All A are B" plus "some A are C" gives "some B are C."
+
+=== g09-mbt-08 | mbt-quant | medium | quantifiers
+S: Most of the employees at Ferris Tech work remotely. Every employee who works remotely attends the monthly video meeting.
+Q: If the statements above are true, which one of the following must also be true?
+A: Every employee attends the monthly video meeting. || too-strong || Office workers might not.
+B*: Most of the employees at Ferris Tech attend the monthly video meeting. || Correct. More than half work remotely, and all of them attend.
+C: Some employees who attend the meeting work in the office. || unsupported || Possibly, but not required.
+D: Most employees who attend the meeting work remotely. || could-be-true || Likely, but not guaranteed if many office workers also attend.
+E: No office employee attends the meeting. || unsupported || Nothing rules that out.
+T: "Most A are B" plus "all B are C" gives "most A are C."
+
+=== g09-mbt-09 | mbt-quant | hard | quantifiers
+S: Most of the novels on the bestseller list were written by first-time authors. Most of the novels on the list are mysteries.
+Q: If the statements above are true, which one of the following must also be true?
+A: Most mysteries on the list were written by first-time authors. || could-be-true || The overlap could be small.
+B*: At least one novel on the list is a mystery written by a first-time author. || Correct. Two groups that each make up more than half of the list must share at least one novel.
+C: Most first-time authors write mysteries. || too-strong || This concerns all first-time authors, not the list.
+D: No mystery on the list was written by an experienced author. || unsupported || Some could have been.
+E: Most of the mysteries on the list are by experienced authors. || could-be-true || This can happen, but nothing requires it.
+T: Two "most" claims about the same group guarantee overlap, but only a little.
+
+=== g09-mbt-10 | mbt-quant | vhard | quantifiers
+S: Every jurist on the appellate panel who dissented in the Corwin case had previously served as a trial judge. None of the panel's former trial judges has ever authored a majority opinion favoring the state. At least one jurist on the panel dissented in the Corwin case.
+Q: If the statements above are true, which one of the following must also be true?
+A: Most jurists on the panel have served as trial judges. || unsupported || Only the dissenters are known to have.
+B*: At least one jurist on the panel has never authored a majority opinion favoring the state. || Correct. Any dissenter was a former trial judge, and no former trial judge has written such an opinion.
+C: No jurist on the panel has ever authored a majority opinion favoring the state. || too-strong || Jurists who didn't dissent might have.
+D: Every jurist on the panel who has served as a trial judge dissented in the Corwin case. || reversal || That runs the first statement backward.
+E: The Corwin case was decided in favor of the state. || unsupported || The outcome isn't stated.
+T: Follow the existing person through the rules. Words: "jurist" = judge; "dissented" = disagreed with the majority.
+
+=== g09-mbt-11 | mbt-num | easy | numbers
+S: The Elm Street Diner served 300 customers on Saturday and 200 on Sunday. Its average bill was the same on both days.
+Q: If the statements above are true, which one of the following must also be true?
+A: The diner was busier on Saturday mornings. || unsupported || We don't know the hours.
+B*: The diner took in more money on Saturday than on Sunday. || Correct. Same average bill, more customers, so more money.
+C: Each customer spent the same amount. || too-strong || Only the average was the same.
+D: The diner will be busier next Saturday. || unsupported || The future isn't covered.
+E: Sunday customers ordered less food. || unsupported || The average bill was the same.
+T: Total = average × count. Same average, more count, bigger total.
+
+=== g09-mbt-12 | mbt-num | medium | numbers
+S: Last year, Maple County's population grew by 10 percent, and the number of people in the county with library cards grew by 5 percent.
+Q: If the statements above are true, which one of the following must also be true?
+A: Fewer people used the library last year. || unsupported || Card numbers rose.
+B*: The proportion of county residents with library cards fell last year. || Correct. Cardholders grew more slowly than the population.
+C: The library issued fewer new cards than the year before. || unsupported || We don't know last year's issuing numbers.
+D: Most new residents did not get library cards. || could-be-true || Likely, but the facts don't guarantee it.
+E: The library's budget did not grow. || out-of-scope || Budgets aren't mentioned.
+T: If part grows slower than the whole, its share falls.
+
+=== g09-mbt-13 | mbt-num | hard | numbers
+S: This year, Coastal Airlines carried more passengers than ever before, but its share of all passengers flying in the country fell.
+Q: If the statements above are true, which one of the following must also be true?
+A: Coastal Airlines lost money this year. || unsupported || Profits aren't covered.
+B*: More passengers flew in the country this year than last year. || Correct. Coastal carried more passengers but a smaller share, so the total must have grown faster.
+C: Every other airline carried more passengers this year. || too-strong || Some could have shrunk while the total grew.
+D: More passengers flew this year than in any previous year. || too-strong || The total grew from last year, but that needn't be a record.
+E: Coastal Airlines raised its fares. || unsupported || Fares aren't covered.
+T: Count up, share down: the total grew faster than you did.
+
+=== g09-mbt-14 | mbt-fact | easy | structure
+S: Carla is taller than Dev. Dev is taller than Eli. Eli is the tallest player on the soccer team.
+Q: If the statements above are true, which one of the following must also be true?
+A: Dev plays on the soccer team. || opposite || Dev is taller than the team's tallest player, so he can't be on it.
+B*: Carla is not on the soccer team. || Correct. Carla is taller than Eli, and no one on the team is taller than Eli.
+C: Dev is the second-tallest player on the soccer team. || opposite || Dev can't be on the team at all.
+D: Carla is the tallest person in school. || unsupported || We know only three people.
+E: The soccer team has few tall players. || unsupported || Nothing says that.
+T: Chain the comparisons, then apply the limit.
+
+=== g09-mbt-15 | mbt-fact | medium | structure
+S: The Greenleaf Cafe uses only organic milk. Every organic dairy in the region supplies only stores within fifty miles of it. The Greenleaf Cafe buys all of its milk from a regional organic dairy.
+Q: If the statements above are true, which one of the following must also be true?
+A: The Greenleaf Cafe's milk is more expensive than other milk. || unsupported || Price isn't covered.
+B*: The Greenleaf Cafe is within fifty miles of the dairy that supplies its milk. || Correct. That dairy supplies only places within fifty miles of it.
+C: Every cafe in the region uses organic milk. || too-strong || Only Greenleaf is described.
+D: The dairy supplies only the Greenleaf Cafe. || unsupported || It may supply many places.
+E: Organic milk tastes better than other milk. || unsupported || Taste isn't covered.
+T: Combine the facts about the specific case. Don't add assumptions.
+
+=== g09-mbt-16 | mbt-fact | hard | structure
+S: Each of the four speakers at the symposium spoke for a different length of time. Ruiz spoke longer than Shah, and Tanaka spoke longer than Ruiz. Ueda spoke for less time than anyone else.
+Q: If the statements above are true, which one of the following must also be true?
+A: Shah spoke longer than Ruiz. || opposite || Ruiz spoke longer than Shah.
+B: Tanaka spoke second longest. || unsupported || Tanaka spoke longer than both Ruiz and Shah, so Tanaka was first.
+C*: Shah spoke for the second-shortest time. || Correct. The order is Tanaka, Ruiz, Shah, then Ueda, who spoke least.
+D: Ruiz spoke for the shortest time. || opposite || Ueda did.
+E: Ueda spoke longer than Shah. || opposite || Ueda spoke least.
+T: Build the full order, then read off the answer.
+
+=== g09-mbt-17 | mbt-fact | vhard | structure
+S: The archive comprises exactly three collections: the Hale papers, the Morrow letters, and the Vance diaries. Every item in the archive predates 1900. The Hale papers contain the archive's only items concerning maritime trade, and none of the Morrow letters was written by a merchant.
+Q: If the statements above are true, which one of the following must also be true?
+A: The Vance diaries were written by merchants. || unsupported || Nothing is said about the diaries' authors.
+B: Every item concerning maritime trade was written by a merchant. || unsupported || The authors of the Hale papers aren't specified.
+C*: No item in the archive concerning maritime trade was written after 1900. || Correct. Every item in the archive predates 1900, so this holds for maritime items too.
+D: None of the Morrow letters concerns any form of trade. || too-strong || They contain nothing on maritime trade, but other trade could appear.
+E: The Hale papers contain more items than either of the other collections. || unsupported || Sizes aren't given.
+T: In hard Must Be True questions, the right answer can follow from a single premise. Don't overthink it. Words: "comprises" = consists of; "predates" = comes before.
+
+=== g09-mbt-18 | mbt-num | vhard | numbers
+S: In each of the past three years, the proportion of the cooperative's revenue derived from the sale of honey has risen, though the cooperative's total revenue has remained unchanged throughout.
+Q: If the statements above are true, which one of the following must also be true?
+A: The cooperative sold more jars of honey each year. || unsupported || Higher revenue could come from higher prices.
+B*: The cooperative's revenue from sources other than honey has fallen in each of the past three years. || Correct. With total revenue flat and honey's share rising, revenue from everything else must have fallen each year.
+C: The price of honey has risen in each of the past three years. || unsupported || More sales could explain the rise instead.
+D: Honey is now the cooperative's largest source of revenue. || unsupported || Its share rose, but it may still be small.
+E: The cooperative's profits have risen. || unsupported || Profits depend on costs.
+T: Fixed total, rising share: the rest must be shrinking.

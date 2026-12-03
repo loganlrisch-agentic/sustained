@@ -1,0 +1,269 @@
+# Growth batch 17: Point of agreement, plus Parallel reasoning (quantifiers, conditionals).
+
+=== g17-agr-01 | agr | easy | structure
+S: Lucy: We should have the party at the lake. It's beautiful there in June.
+Mark: The lake is beautiful in June, but it's an hour's drive. The park downtown is closer, so we should have it there.
+Q: Lucy's and Mark's statements provide the most support for the claim that they agree that
+A: the party should be held at the lake || disputed || Mark prefers the park.
+B*: the lake is beautiful in June || Correct. Lucy says so, and Mark grants it.
+C: the lake is an hour's drive away || one-speaker || Only Mark mentions the drive.
+D: the park downtown is closer || one-speaker || Only Mark says this.
+E: parties are more fun outdoors || out-of-scope || Neither says this.
+T: Look for the concession: "The lake is beautiful, but..."
+
+=== g17-agr-02 | agr | easy | causal
+S: Nora: My tomato plants are wilting because I haven't watered them enough.
+Paul: They are wilting, but the soil is still damp. I think they're getting too much sun.
+Q: Nora and Paul agree that
+A: Nora hasn't watered the plants enough || disputed || Paul's point about damp soil cuts against this.
+B: the plants are getting too much sun || one-speaker || Only Paul suggests this.
+C*: Nora's tomato plants are wilting || Correct. Nora says so, and Paul grants it.
+D: the soil is still damp || one-speaker || Only Paul says this.
+E: Nora should move the plants indoors || out-of-scope || Neither suggests this.
+T: Agreement often sits in the fact both speakers are trying to explain.
+
+=== g17-agr-03 | agr | easy | structure
+S: Rita: The library should stay open later on weekdays. Students need a quiet place to study in the evening.
+Sid: Students do need somewhere quiet in the evening. But the library can't afford more staff. The school should open its empty classrooms in the evening instead.
+Q: Rita and Sid agree that
+A: the library should stay open later on weekdays || disputed || Sid proposes classrooms instead.
+B: the library can't afford more staff || one-speaker || Only Sid says this.
+C*: students need a quiet place to study in the evening || Correct. Rita says so, and Sid grants it.
+D: the school should open its empty classrooms in the evening || one-speaker || Only Sid proposes this.
+E: students study better at home || out-of-scope || Neither says this.
+T: When the second speaker offers a different solution, the two often agree on the problem.
+
+=== g17-agr-04 | agr | easy | numbers
+S: Ted: Our team scored more points this season than last season, so our offense has improved.
+Uma: We scored more points this season, but we also played six more games. Our points per game actually went down.
+Q: Ted and Uma agree that
+A: the team's offense has improved || disputed || Uma's point implies it hasn't.
+B*: the team scored more total points this season than last season || Correct. Ted says so, and Uma grants it.
+C: the team played six more games this season || one-speaker || Only Uma mentions this.
+D: the team's points per game went down || one-speaker || Only Uma says this.
+E: the team should play fewer games || out-of-scope || Neither suggests this.
+T: Granting a total while disputing a rate is a common split.
+
+=== g17-agr-05 | agr | medium | causal
+S: Vera: The town's new recycling program has cut the amount of trash sent to the landfill by a third. That's because residents finally understand what can be recycled.
+Will: Landfill trash has fallen by a third, but residents' understanding has little to do with it. The program also started charging for each trash bag, and people are simply throwing away less.
+Q: Vera and Will agree that
+A: residents now understand what can be recycled || one-speaker || Only Vera says this. Will denies that it explains the drop, not that it's true.
+B: the bag fee is the main reason trash has fallen || one-speaker || Only Will says this.
+C*: the amount of trash sent to the landfill has fallen by about a third || Correct. Both say so.
+D: the recycling program should be expanded || out-of-scope || Neither says this.
+E: residents' better understanding caused the drop in landfill trash || disputed || Will says it has little to do with it.
+T: They agree on the result and split on the cause.
+
+=== g17-agr-06 | agr | medium | structure
+S: Xavier: The council shouldn't approve the new shopping center. It would bring heavy traffic to a quiet neighborhood.
+Yvonne: The traffic would be a problem, I agree. But the town needs the jobs the center would bring, and that matters more. The council should approve it and require the developer to widen the roads.
+Q: Xavier's and Yvonne's statements provide the most support for the claim that they agree that
+A: the council should approve the shopping center || disputed || Xavier says it shouldn't.
+B*: the shopping center would cause a traffic problem in the neighborhood || Correct. Xavier says it would bring heavy traffic, and Yvonne agrees the traffic would be a problem.
+C: the town needs the jobs the center would bring || one-speaker || Only Yvonne says this.
+D: the developer should widen the roads || one-speaker || Only Yvonne proposes this.
+E: the neighborhood is currently quiet || one-speaker || Only Xavier describes it that way.
+T: "I agree" is a gift. Note exactly what is being agreed to.
+
+=== g17-agr-07 | agr | medium | conditional
+S: Zara: A student who cheats on an exam should fail the course. Cheating undermines the fairness of grading for everyone.
+Aaron: Cheating does undermine fair grading. But failing the course is too harsh for a first offense. A first-time cheater should get a zero on the exam and a warning.
+Q: Zara and Aaron agree that
+A: a student who cheats should fail the course || disputed || Aaron says this is too harsh for a first offense.
+B: a first-time cheater should get a zero and a warning || one-speaker || Only Aaron proposes this.
+C*: cheating undermines the fairness of grading || Correct. Zara says so, and Aaron grants it.
+D: repeat cheaters should be expelled || out-of-scope || Neither discusses expulsion.
+E: most students who cheat are caught || out-of-scope || Neither says how often cheaters are caught.
+T: The second speaker's "does" signals a concession.
+
+=== g17-agr-08 | agr | medium | sampling
+S: Bea: According to the survey, most of our customers want longer store hours. We should stay open until ten.
+Cal: That survey went only to customers on our email list, and they're our most loyal shoppers, not typical ones. Still, I think staying open until ten is a good idea. The store across the street does a lot of business after eight.
+Q: Bea and Cal agree that
+A: most of the store's customers want longer hours || one-speaker || Cal never says whether most customers want this, only that the survey doesn't show it.
+B*: the store should stay open until ten || Correct. Bea says it should, and Cal says it's a good idea.
+C: the survey reflects the views of typical customers || disputed || Cal says it doesn't.
+D: the store across the street does a lot of business after eight || one-speaker || Only Cal says this.
+E: customers on the email list are the most loyal || one-speaker || Only Cal says this.
+T: The second speaker may reject your evidence and still accept your conclusion.
+
+=== g17-agr-09 | agr | medium | causal
+S: Dana: The rise in bike thefts downtown is due to the new bike racks. They're in dark corners where thieves can work unseen.
+Ellis: Bike thefts downtown have certainly risen. But the racks aren't the problem. Twice as many people bike downtown now as a year ago, so there are simply more bikes to steal.
+Q: Dana and Ellis agree that
+A: the new bike racks are in dark corners || one-speaker || Only Dana says this.
+B: the new bike racks caused the rise in thefts || disputed || Ellis says the racks aren't the problem.
+C: twice as many people bike downtown as a year ago || one-speaker || Only Ellis says this.
+D*: bike thefts downtown have increased || Correct. Dana mentions the rise, and Ellis says thefts have certainly risen.
+E: the city should remove the new bike racks || out-of-scope || Neither proposes this.
+T: The shared fact is often the thing both are trying to explain.
+
+=== g17-agr-10 | agr | medium | structure
+S: Fiona: The new film is too long. At three hours, it loses the audience in the middle.
+Gabe: It is long, but every scene earns its place. Cutting it would ruin the story. It's the best film of the year.
+Q: Fiona's and Gabe's statements provide the most support for the claim that they agree that
+A: the film loses the audience in the middle || one-speaker || Only Fiona says this.
+B*: the film is long || Correct. Fiona says it's too long, and Gabe says "it is long."
+C: the film should be cut || disputed || Gabe says cutting it would ruin the story.
+D: the film is the best of the year || one-speaker || Only Gabe says this.
+E: three-hour films are always too long || out-of-scope || Neither makes this general claim.
+T: "Too long" and "long" share a fact. They split on whether it's a flaw.
+
+=== g17-agr-11 | agr | medium | numbers
+S: Hana: Our company's profits rose 10 percent last year, which shows that the new marketing campaign worked.
+Ira: Profits did rise 10 percent. But every company in our industry saw profits rise by about that much, because demand jumped across the board. The campaign may not have done anything.
+Q: Hana and Ira agree that
+A: the marketing campaign worked || disputed || Ira doubts this.
+B*: the company's profits rose 10 percent last year || Correct. Hana says so, and Ira grants it.
+C: demand jumped across the industry || one-speaker || Only Ira says this.
+D: the company should end the campaign || out-of-scope || Neither says this.
+E: other companies ran similar campaigns || out-of-scope || Neither mentions other campaigns.
+T: When the second speaker says "did," a shared fact follows.
+
+=== g17-agr-12 | agr | medium | structure
+S: Jo: Parents should limit how much time young children spend on screens. Too much screen time hurts their sleep.
+Kai: I agree that limits make sense for young children. But sleep isn't the main reason. Screens crowd out the active play children need to develop.
+Q: Jo and Kai agree that
+A: screen time hurts children's sleep || one-speaker || Only Jo says this. Kai says it isn't the main reason, but he doesn't deny the effect.
+B*: young children's screen time should be limited || Correct. Jo says parents should limit it, and Kai agrees that limits make sense.
+C: screens crowd out active play || one-speaker || Only Kai says this.
+D: hurting sleep is the main reason to limit screen time || disputed || Kai says it isn't.
+E: older children need no screen limits || out-of-scope || Neither discusses older children.
+T: Agreement on the policy, disagreement on the reason.
+
+=== g17-agr-13 | agr | hard | conditional
+S: Lena: The proposed curfew for teenagers would reduce vandalism only if most vandalism is committed by teenagers at night. And it isn't: police records show that most vandalism happens on weekday afternoons.
+Mateo: You're right that the curfew would work only if most vandalism happened at night. But police records count vandalism only when it's reported, and nighttime vandalism often goes unnoticed until the next day, when it gets logged as daytime damage.
+Q: Lena's and Mateo's statements provide the most support for the claim that they agree that
+A: most vandalism happens on weekday afternoons || disputed || Mateo suggests the records overstate daytime vandalism.
+B*: the curfew would reduce vandalism only if most vandalism occurred at night || Correct. Lena's condition requires this, and Mateo says she's right about it.
+C: police records accurately show when vandalism occurs || disputed || Mateo questions this.
+D: most vandalism is committed by teenagers || out-of-scope || Neither speaker claims this. Lena names it only as part of a condition.
+E: nighttime vandalism often goes unnoticed until the next day || one-speaker || Only Mateo says this.
+T: Mateo grants the conditional and attacks the evidence. The conditional is the agreement.
+
+=== g17-agr-14 | agr | hard | causal
+S: Nico: The surge in applications to the state university this year was caused by the football team's championship. Schools often see a jump in applications after a big athletic win.
+Olive: Athletic wins can raise applications, but the surge here began before the season even started, right after the university announced free tuition for families earning under $80,000. That announcement is what drove the increase.
+Q: Nico and Olive agree that
+A: the football championship caused the surge in applications || disputed || Olive credits the tuition announcement.
+B*: a major athletic win can increase the number of applications a school receives || Correct. Nico says schools often see a jump after a big win, and Olive grants that wins can raise applications.
+C: the surge began before the football season || one-speaker || Only Olive says this.
+D: free tuition is the best way to increase applications || out-of-scope || Neither makes this general claim.
+E: the university should keep offering free tuition || out-of-scope || Neither addresses this.
+T: Agreement can be a general claim. Here both accept that wins can raise applications.
+
+=== g17-agr-15 | agr | hard | sampling
+S: Pedro: The medication clearly works. In the trial, 70 percent of patients who took it reported feeling better within a week.
+Quinn: Seventy percent did report feeling better, but in trials like this one, about 60 percent of patients given a sugar pill also report feeling better within a week. Since this trial had no comparison group, it can't show whether the drug itself does anything.
+Q: Pedro and Quinn agree that
+A: the medication works || disputed || Quinn says the trial can't show this.
+B: about 60 percent of patients given a sugar pill report feeling better || one-speaker || Only Quinn says this.
+C*: most of the patients who took the medication in the trial reported feeling better within a week || Correct. Pedro cites 70 percent, and Quinn grants the figure.
+D: the trial should have included a comparison group || one-speaker || Only Quinn's point suggests this.
+E: the medication has side effects || out-of-scope || Neither discusses side effects.
+T: Agreement can be restated in new words: 70 percent is "most."
+
+=== g17-agr-16 | agr | hard | numbers
+S: Rhea: The city's plan to replace the old stone bridge with a steel one is a mistake. The stone bridge is a beloved landmark, and it could be repaired for less than a new bridge would cost.
+Seth: Repairs would cost less up front, I'll grant. But the stone bridge would need repairs again within ten years, while a steel bridge would last fifty. Over time, the steel bridge is cheaper. And landmark or not, the city's first duty is to spend money wisely.
+Q: The statements of Rhea and Seth provide the most support for the claim that they agree that
+A: the city's plan to build a steel bridge is a mistake || disputed || Seth supports the plan.
+B: the stone bridge is a beloved landmark || one-speaker || Only Rhea says this. Seth's "landmark or not" sets it aside.
+C*: repairing the stone bridge would initially cost less than building a new one || Correct. Rhea says it could be repaired for less, and Seth grants that repairs would cost less up front.
+D: the steel bridge would be cheaper over time || one-speaker || Only Seth says this.
+E: the city's first duty is to spend money wisely || one-speaker || Only Seth says this.
+T: "Up front" narrows Seth's concession. Match the answer to exactly what he grants.
+
+=== g17-agr-17 | agr | vhard | structure
+S: Thorne: The court's ruling, though couched in the language of judicial restraint, is in substance an act of legislation: by reading into the statute an exemption its drafters never contemplated, the court arrogated to itself a power reserved to the legislature.
+Ulloa: That the drafters never contemplated the exemption is indisputable. But statutes routinely govern situations their drafters could not foresee, and a court that applies a statute's evident purpose to an unforeseen case is construing the law, not legislating. The ruling was a legitimate exercise of interpretation.
+Q: Thorne's and Ulloa's statements provide the most support for the claim that they agree that
+A: the court's ruling was an act of legislation || disputed || Ulloa says the court was interpreting, not legislating.
+B*: the drafters of the statute did not foresee the exemption the court recognized || Correct. Thorne says the drafters never contemplated it, and Ulloa calls that indisputable.
+C: courts should apply a statute's evident purpose to unforeseen cases || one-speaker || Only Ulloa says this.
+D: the ruling was written in the language of judicial restraint || one-speaker || Only Thorne says this.
+E: the statute's purpose supports the exemption || one-speaker || Only Ulloa suggests this. Thorne doesn't discuss the statute's purpose.
+T: "Indisputable" marks a concession. Words: "couched" = expressed; "contemplated" = considered; "arrogated" = claimed without right; "construing" = interpreting.
+
+=== g17-agr-18 | agr | vhard | causal
+S: Varga: The precipitous decline of the region's amphibians is attributable chiefly to a fungal pathogen. The fungus has been isolated from dead and moribund frogs at nearly every affected site.
+Whitlock: The fungus is indeed pervasive among the dying populations. But pervasiveness is not culpability: the fungus is endemic to the region and coexisted with thriving frog populations for decades. Something else, likely the warming that has stressed the frogs' immune systems, has rendered them newly susceptible.
+Q: Varga and Whitlock agree that
+A: the fungus is chiefly responsible for the amphibian decline || disputed || Whitlock says being widespread doesn't make it the cause.
+B: the fungus has long been present in the region || one-speaker || Only Whitlock says this.
+C*: the fungus is widespread among the declining amphibian populations || Correct. Varga says it has been found at nearly every affected site, and Whitlock calls it pervasive among the dying populations.
+D: warming has weakened the frogs' immune systems || one-speaker || Only Whitlock suggests this.
+E: the amphibians will recover once temperatures stabilize || out-of-scope || Neither predicts a recovery.
+T: Shared facts hide in different words: "nearly every affected site" and "pervasive." Words: "precipitous" = steep; "moribund" = dying; "pervasive" = widespread; "culpability" = blame; "endemic" = native to a region.
+
+=== g17-par-01 | par-quant | easy | quantifiers
+S: Every member of the chess club is a member of the math club. No member of the math club is on the soccer team. So no member of the chess club is on the soccer team.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Every painting in the east wing is by a local artist. No local artist has work in the traveling exhibit. So no painting in the east wing is in the traveling exhibit. || Correct. Same form: all A are B, no B are C, so no A are C.
+B: Every dog at the shelter has been vaccinated. Some vaccinated dogs are puppies. So some dogs at the shelter are puppies. || different-form || "Some B are C" can't connect A to C.
+C: No student in the band plays football. Some students who play football sing in the choir. So no student in the band sings in the choir. || different-form || This conclusion doesn't follow. Band members could still sing in the choir.
+D: Every cook at the diner went to culinary school. Ana went to culinary school. So Ana is a cook at the diner. || reversal || This reverses the "every" statement.
+E: Most runners in the race are from out of town. No one from out of town knows the course. So most runners don't know the course. || different-form || It starts from "most," so its conclusion is about most, not all.
+T: Map each statement: all A are B, no B are C, so no A are C.
+
+=== g17-par-02 | par-quant | medium | quantifiers
+S: Most of the apartments in the Harmon building have balconies. Every apartment in the Harmon building with a balcony rents for over $2,000 a month. So most apartments in the Harmon building rent for over $2,000 a month.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Most students in the seminar are seniors. Most seniors have jobs lined up. So most students in the seminar have jobs lined up. || different-form || Two "most" statements can't be chained this way.
+B*: Most of the trails in the park are shaded. Every shaded trail in the park stays cool in summer. So most trails in the park stay cool in summer. || Correct. Same form: most A are B, every A that is B is C, so most A are C.
+C: Every restaurant on Elm Street serves lunch. Most restaurants that serve lunch also serve dinner. So most restaurants on Elm Street serve dinner. || different-form || The "most" and "every" are in the wrong places, and the conclusion doesn't follow.
+D: Most cars on the lot are used. Every used car on the lot has been inspected. So every car on the lot has been inspected. || too-strong || "Most" can't support "every."
+E: Some of the singers in the choir are sopranos. Every soprano in the choir has had lessons. So most singers in the choir have had lessons. || different-form || "Some" can't support "most."
+T: Most A are B, all such B are C, so most A are C. Check that the quantifiers line up exactly.
+
+=== g17-par-03 | par-quant | hard | quantifiers
+S: At least a few of the novels on this year's prize shortlist are debut novels, and not one of the shortlisted debut novels came from anywhere but a small press. It follows that at least one shortlisted novel was published by a small press.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: A few of the food bank's volunteers are retired, and a few retired people in town are former teachers. It follows that at least one of the food bank's volunteers is a former teacher. || different-form || Two "some" statements can't be linked.
+B: There is no bridge in the county built since 1950, and a number of bridges built before 1950 need repairs. It follows that at least one bridge in the county needs repairs. || different-form || The bridges that need repairs may all be outside the county.
+C*: Several of the clinic's employees are nurses, and there is no nurse at the clinic who lacks first-aid certification. Thus the clinic has at least one employee who is certified in first aid. || Correct. Same form: some A are B, all of those are C, so some A are C.
+D: A few of the dealership's cars are electric, and every electric car is quiet. It follows that the dealership's cars are all quiet. || too-strong || "A few" can't support "all."
+E: Some of the gallery's paintings are portraits, and none of the gallery's portraits is for sale. It follows that at least one of the gallery's paintings is for sale. || different-form || Nothing shows that the other paintings are for sale.
+T: Translate first: "not one came from anywhere but a small press" means "every one came from a small press." Then match some plus all.
+
+=== g17-par-04 | par-quant | vhard | quantifiers
+S: A majority of the jurists surveyed regard the doctrine as incoherent, and a majority of them likewise regard it as indispensable. It follows that at least one of the jurists surveyed regards the doctrine as both incoherent and indispensable.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: A majority of the archive's manuscripts are illuminated, and a majority of illuminated manuscripts are on vellum. It follows that a majority of the archive's manuscripts are on vellum. || different-form || Two majorities can't be chained from one group to the next.
+B*: More than half of the expedition's members are botanists, and more than half are fluent in Quechua. It follows that at least one member of the expedition is a botanist fluent in Quechua. || Correct. Same form: two majorities of the same group must share at least one member.
+C: Some of the conference's panelists are economists, and some are former diplomats. It follows that at least one panelist is an economist who is a former diplomat. || different-form || Two "some" groups need not overlap.
+D: A majority of the committee's members favor the amendment, and a majority oppose the merger. It follows that a majority of the committee's members both favor the amendment and oppose the merger. || too-strong || Two majorities guarantee an overlap, but not a majority overlap.
+E: Every one of the guild's artisans is a journeyman or a master, and most are journeymen. It follows that few of the guild's artisans are masters. || different-form || This divides a group into two kinds instead of finding an overlap.
+T: Two majorities of one group must share at least one member. Words: "jurists" = legal experts; "incoherent" = not logically consistent; "indispensable" = essential; "illuminated" = hand-decorated; "vellum" = fine parchment.
+
+=== g17-par-05 | par-cond | medium | conditional
+S: If the museum gets the grant, it will hire a new curator. If it hires a new curator, it will expand its hours. The museum will not expand its hours. So it will not get the grant.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: If the store opens a second location, it will hire more staff. If it hires more staff, its payroll will rise. The store won't open a second location. So its payroll won't rise. || negation || Ruling out the first condition doesn't rule out the result.
+B*: If Kendra joins the band, it will book more shows. If it books more shows, it will need a van. The band won't need a van. So Kendra won't join the band. || Correct. Same form: if A then B, if B then C, not C, so not A.
+C: If the library renovates, it will close for a month. If it closes for a month, patrons will be upset. Patrons are upset. So the library renovated. || reversal || A result doesn't prove its condition.
+D: If the council passes the budget, taxes will rise. Taxes will not rise. So the council will not pass the budget. || different-form || It has one conditional, not a chain.
+E: If Leo practices daily, he'll make the team. If he makes the team, he'll travel. So if Leo travels, he practiced daily. || reversal || It runs the chain backward.
+T: Chain the conditionals, then run the chain backward with "not."
+
+=== g17-par-06 | par-cond | hard | conditional
+S: The festival can't be held downtown unless the city closes Main Street, and the city won't close Main Street without the merchants' agreement. Since the festival will be held downtown, the merchants must have agreed.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: The bakery can't expand unless it gets a loan, and it can't get a loan without a business plan. The bakery has a business plan, so it will expand. || reversal || Meeting a requirement doesn't guarantee the outcome.
+B: The trail won't reopen unless the bridge is repaired, and the bridge won't be repaired without state funds. The trail won't reopen, so the state won't provide funds. || negation || The trail could stay closed for other reasons.
+C*: Nadia can't enroll in the advanced course unless she passes the placement exam, and she can't take the placement exam without her adviser's approval. Since Nadia is enrolling in the advanced course, her adviser must have approved. || Correct. Same form: A requires B, B requires C, A happens, so C happened.
+D: The concert will be outdoors unless it rains, and if it rains, it will move to the gym. It won't rain, so the concert will be outdoors. || different-form || Here "unless" sets a default, and the reasoning follows a different pattern.
+E: The team can't win the title unless it beats the Hawks, and it can't beat the Hawks without its star player. So the team won't win the title. || different-form || This reaches a conclusion without any fact about what actually happened.
+T: "Can't X unless Y" means X requires Y. Chain the requirements forward from the fact that X happened.
+
+=== g17-par-07 | par-cond | vhard | conditional
+S: The tribunal must either uphold the arbitral award or vacate it. If it upholds the award, the claimant's creditors will appropriate the entire proceeds; if it vacates the award, the claimant will receive nothing at all. Either way, the claimant will be left with none of the disputed sum.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: The board must either merge the two divisions or sell one of them. If it merges them, some managers will lose their posts. So some managers will lose their posts. || different-form || This ignores the second option, so the conclusion doesn't follow.
+B*: The archdiocese must either sell the chapel or deconsecrate it. If it sells the chapel, the buyer will raze it; if it deconsecrates it, the building will be leased to a firm that will gut its interior. Either way, the chapel's original interior will not survive. || Correct. Same form: one of two options must happen, each leads to the same result, so that result will occur.
+C: If the regulator approves the merger, prices will rise, and if it blocks the merger, layoffs will follow. Prices have risen. So the regulator approved the merger. || reversal || A result doesn't prove which option produced it.
+D: The firm will either relocate its headquarters or reduce its workforce. If it relocates, many employees will resign. The firm will not relocate. So few employees will resign. || negation || Ruling out one route to a result doesn't rule out the result.
+E: The senator must either endorse the bill or abstain, but not both. She has endorsed the bill. So she has not abstained. || different-form || This rules out one option because the other occurred. It doesn't trace both options to one result.
+T: A dilemma covers every option. If each option leads to the same result, the result is certain. Words: "vacate" = cancel; "appropriate" = take; "deconsecrate" = remove religious status; "raze" = tear down.
