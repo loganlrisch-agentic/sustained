@@ -83,7 +83,7 @@ D: Both Professor Aldana and Professor Brandt speak. || could-be-true || In the 
 E*: Neither Professor Aldana nor Professor Brandt speaks. || Correct. In the amphitheater Aldana gives the keynote. Anywhere else means inclement weather was forecast, so Brandt speaks. One of them always speaks.
 T: Same case-split pattern. Words: "convene" = meet; "inclement" = bad (of weather).
 
-=== v-prj-01 | prj | vhard | conditional
+=== v-prj-01 | prc-nec | vhard | conditional
 S: Ethicist: A physician may disclose a patient's confidential information to a third party only if the disclosure is necessary to avert serious harm to an identifiable person and the physician has documented the grounds for the disclosure in the patient's record. Where the patient has expressly authorized the disclosure, however, only the documentation requirement applies.
 Q: Which one of the following judgments most closely conforms to the principle stated by the ethicist?
 A: Dr. Lund was justified in disclosing a patient's information, since the disclosure was necessary to avert serious harm to an identifiable person and she documented her grounds. || reversal || The principle states only requirements. Meeting them doesn't establish justification.
@@ -93,7 +93,7 @@ D: Dr. Chan ought not to have disclosed information whose disclosure was necessa
 E: Dr. Park was justified in disclosing information whose disclosure was not necessary to avert serious harm, since the patient had authorized it. || reversal || The principle never says when disclosure is justified.
 T: Same "only if" principle pattern: it can condemn but not approve. Words: "avert" = prevent.
 
-=== v-prc-01 | prc-nec | vhard | conditional
+=== v-prc-01 | prj | vhard | conditional
 S: Commissioner: The petition to reopen the decommissioned reservoir for public recreation should be denied. Although recreational access would doubtless prove popular, the agency has not yet ascertained whether the sediments in the reservoir bed are laden with heavy metals.
 Q: Which one of the following principles, if valid, most helps to justify the commissioner's position?
 A: A site ascertained to be free of hazardous contaminants should be opened to the public if doing so would be popular. || negation || This says when to open a site, and this one hasn't been tested.
@@ -184,7 +184,7 @@ D: questioning Dana's motives for proposing the change || unsupported || Motives
 E: arguing that algebra is more useful than a foreign language || unsupported || Eli compares the reasoning, not the subjects.
 T: "By that reasoning..." signals a consistency challenge.
 
-=== b1-prc-01 | prc-suff | medium | conditional
+=== b1-prc-01 | prj | medium | conditional
 S: Coach: Mira should be named team captain. Although she is not the team's best player, she has never missed a practice, and her teammates trust her judgment more than anyone else's.
 Q: Which one of the following principles, if valid, most helps to justify the coach's argument?
 A: The team's best player should be named captain. || opposite || That would point away from Mira.
@@ -194,7 +194,7 @@ D*: A team member who has never missed a practice and whose judgment her teammat
 E: A captain must have the trust of her teammates. || too-weak || A requirement Mira meets doesn't establish that she should be chosen.
 T: To justify "should," find a principle with a sufficient condition the case meets.
 
-=== b1-prc-02 | prc-nec | medium | conditional
+=== b1-prc-02 | prj | medium | conditional
 S: Editor: We cannot run this photograph on the front page. It is striking and newsworthy, but we have not been able to confirm that it was taken where the photographer says it was.
 Q: Which one of the following principles, if valid, most helps to justify the editor's position?
 A: Newsworthy photographs should always run on the front page. || opposite || This favors running it.

@@ -174,7 +174,7 @@ D: Vaccinated people tend to be younger than unvaccinated people. || opposite ||
 E: Many respiratory illnesses other than the flu circulate during flu season. || no-effect || That's true for both groups and doesn't explain why vaccinated people visit more.
 T: A treatment can look harmful in raw data when the people who choose it are the ones most at risk.
 
-=== h-prj-01 | prj | hard | conditional
+=== h-prj-01 | prc-nec | hard | conditional
 S: Ethicist: A journalist may publish information obtained from a confidential source only if the information serves the public interest and the journalist has made a reasonable effort to verify it. But if the source has explicitly consented to publication, only the verification requirement applies.
 Q: Which one of the following judgments most closely conforms to the principle stated by the ethicist?
 A: Lee was justified in publishing information from a confidential source, because it served the public interest and he had made a reasonable effort to verify it. || reversal || The principle gives only requirements for publishing. Meeting them doesn't establish that publishing was justified.
@@ -194,7 +194,7 @@ D: An organization is responsible for any misconduct committed by researchers it
 E: A scholar's past work should be judged by the same standards as her current work. || out-of-scope || The action is about trust, not standards of judgment.
 T: Match the principle to the reason actually given: doubt about integrity, wherever the misconduct happened.
 
-=== h-prj-03 | prj | hard | conditional
+=== h-prj-03 | prc-suff | hard | conditional
 S: Principle: A city should grant a permit for a public demonstration if the demonstration is not likely to block emergency vehicles, unless the organizers have previously violated the terms of a permit, in which case the permit should be granted only if the organizers post a bond.
 Q: Which one of the following judgments most closely conforms to the principle above?
 A: The city should grant a permit to the Green Harbor Coalition, whose organizers once violated a permit but have now posted a bond, since its march is unlikely to block emergency vehicles. || reversal || For past violators, the bond is required but not sufficient, and the principle's first rule no longer applies to them.
@@ -214,7 +214,7 @@ D: Journals should be responsible for checking the calculations in the studies t
 E: Researchers should avoid embarrassing their colleagues in public. || opposite || Imai's note publicly exposed the error.
 T: The illustrated principle must cover the costly part of the action, here the self-correction.
 
-=== h-prc-01 | prc-suff | hard | conditional
+=== h-prc-01 | prj | hard | conditional
 S: Editor: Although Dana's article contains no factual errors, we should not publish it. It relies heavily on a single unnamed source, and if that source's claims were false, they would seriously damage the reputations of the people the article names.
 Q: Which one of the following principles, if valid, most helps to justify the editor's reasoning?
 A: A newspaper should publish an article only if it contains no factual errors. || reversal || Dana's article meets this requirement, so the principle can't justify rejecting it.
@@ -224,7 +224,7 @@ D: A newspaper may publish an article that relies on a single unnamed source if 
 E: An article that names people should be published only if those people have had a chance to respond. || out-of-scope || Nothing is said about whether the people named were given a chance to respond.
 T: The justifying principle must apply to the facts and point to the conclusion, here "don't publish."
 
-=== h-prc-02 | prc-nec | hard | conditional
+=== h-prc-02 | prj | hard | conditional
 S: Council member: The proposal to convert the old rail yard into a park should be rejected. Although the park would be popular, the city has not yet determined whether the soil at the rail yard is contaminated.
 Q: Which one of the following principles, if valid, most helps to justify the council member's reasoning?
 A: A site that has been determined to be uncontaminated should be opened to the public if doing so would be popular. || negation || This says when to approve, and the rail yard hasn't been tested.
@@ -234,7 +234,7 @@ D: A site should not be opened to the public if its soil is contaminated. || uns
 E*: No proposal to open a site to the public should be approved unless it has been determined whether the site's soil is contaminated. || Correct. That determination hasn't been made, so the proposal fails a required condition and should be rejected.
 T: "We don't know yet" justifies rejection only under a principle that requires knowing first.
 
-=== h-prc-03 | prc-suff | hard | assumption
+=== h-prc-03 | prj | hard | assumption
 S: Jordan borrowed his neighbor's ladder without asking, intending to return it within the hour, and he returned it undamaged. Nevertheless, Jordan acted wrongly: his neighbor had told him that she did not want anyone using her tools without permission.
 Q: Which one of the following principles most helps to justify the judgment that Jordan acted wrongly?
 A: It is wrong to borrow something without asking unless one returns it undamaged. || opposite || Jordan returned the ladder undamaged, so this would excuse him.
@@ -244,7 +244,7 @@ D: One should ask before borrowing any item that one might damage. || too-weak |
 E: Whether borrowing something is wrong depends only on whether it is returned undamaged. || opposite || This would clear Jordan.
 T: The principle must cover the feature the conclusion rests on: the owner's stated refusal.
 
-=== h-prc-04 | prc-nec | hard | conditional
+=== h-prc-04 | prj | hard | conditional
 S: Grant reviewer: The Ostrom Institute's proposal should not receive funding. The institute's previous project, which our foundation funded, produced valuable results, but the institute never submitted the final report that the foundation requires of every grant recipient.
 Q: Which one of the following principles, if valid, most helps to justify the reviewer's reasoning?
 A: A foundation should fund any organization whose previous projects produced valuable results. || opposite || This would favor funding the institute.

@@ -1,0 +1,191 @@
+# Super easy (camp 1 of the Daily Climb; counts as easy everywhere else): Weaken, Must Be True, Most Strongly Supported, Must Be False, Explain a Discrepancy.
+
+=== se-wkn-05 | wkn-plan | seasy | causal
+S: To get drivers to stop speeding on Oak Street, the city plans to put up a sign that says "Please slow down."
+Q: Which one of the following, if true, most strongly suggests that the plan will fail?
+A: Oak Street is in a busy part of the city. || out-of-scope || That doesn't show whether the sign will work.
+B*: The city put the same sign on Maple Street last year, and drivers there didn't slow down at all. || Correct. If the same sign didn't work nearby, it probably won't work here.
+C: The sign will be bright yellow. || opposite || A sign that's easy to see might help.
+D: Speeding is against the law. || out-of-scope || That's true either way.
+E: Some drivers on Oak Street already drive slowly. || out-of-scope || The plan is aimed at the speeders.
+T: Evidence that the same plan failed elsewhere weakens a prediction.
+
+=== se-wkn-06 | wkn-analogy | seasy | structure
+S: My cousin loved summer camp when she was ten. So my little brother, who is ten, will love summer camp too.
+Q: Which one of the following, if true, most weakens the argument?
+A: Summer camp lasts four weeks. || out-of-scope || Length doesn't bear on the comparison.
+B: My cousin still talks about camp. || out-of-scope || That says nothing about my brother.
+C*: My cousin loves being outdoors, but my brother hates bugs and being outside. || Correct. The two kids differ in a way that matters for camp.
+D: Many kids go to summer camp. || out-of-scope || That says nothing about my brother.
+E: The camp has a swimming pool. || out-of-scope || That doesn't address how the two kids differ.
+T: A comparison fails when the two cases differ in a way that matters.
+
+=== se-mbt-01 | mbt-cond | seasy | conditional
+S: If it snows, school will be closed. It is snowing today.
+Q: If the statements above are true, which one of the following must also be true?
+A*: School is closed today. || Correct. Snow means school is closed, and it's snowing.
+B: It will snow tomorrow. || unsupported || Nothing says that.
+C: School is closed only when it snows. || reversal || The statement doesn't say snow is the only reason.
+D: The students are happy. || unsupported || This isn't stated.
+E: School was closed yesterday. || unsupported || We know nothing about yesterday.
+T: "If A, then B" plus A gives you B.
+
+=== se-mbt-02 | mbt-cond | seasy | conditional
+S: Everyone who works at the zoo has to wear a green shirt. Carlos works at the zoo.
+Q: Which one of the following must be true if the statements above are true?
+A: Carlos likes the color green. || unsupported || This isn't stated.
+B: Everyone who wears a green shirt works at the zoo. || reversal || This reverses the rule.
+C*: Carlos has to wear a green shirt. || Correct. The rule covers everyone at the zoo, including Carlos.
+D: Carlos takes care of the lions. || unsupported || His job isn't stated.
+E: The zoo is open every day. || unsupported || This isn't stated.
+T: Apply the rule to the case it covers.
+
+=== se-mbt-03 | mbt-quant | seasy | quantifiers
+S: All the cupcakes on the table have chocolate frosting. Some of the cupcakes on the table have sprinkles.
+Q: If the statements above are true, which one of the following must also be true?
+A: All of the cupcakes on the table have sprinkles. || too-strong || Only some do.
+B*: Some cupcakes with chocolate frosting have sprinkles. || Correct. The ones with sprinkles also have chocolate frosting.
+C: No cupcake anywhere has vanilla frosting. || too-strong || We only know about the cupcakes on the table.
+D: Most of the cupcakes on the table have sprinkles. || too-strong || "Some" doesn't mean most.
+E: The sprinkles are rainbow colored. || unsupported || This isn't stated.
+T: "All" and "some" about the same group give you a "some" overlap.
+
+=== se-mbt-04 | mbt-fact | seasy | structure
+S: The museum is closed every Monday. Maria visited the museum yesterday.
+Q: If the statements above are true, which one of the following must be true?
+A: Maria visits the museum every week. || unsupported || This isn't stated.
+B: Today is Monday. || could-be-true || It might be, but it doesn't have to be.
+C*: Yesterday was not a Monday. || Correct. The museum was open yesterday, so it wasn't Monday.
+D: Maria loves art. || unsupported || This isn't stated.
+E: The museum is open on Sundays. || could-be-true || We're told nothing about Sundays.
+T: Put the facts together: she visited, so it was open, so it wasn't Monday.
+
+=== se-mbt-05 | mbt-num | seasy | numbers
+S: Jake had 10 marbles. He gave 4 of them to his sister and kept the rest.
+Q: If the statements above are true, which one of the following must also be true?
+A: Jake's sister has exactly 4 marbles. || could-be-true || She might have had marbles already.
+B*: Jake kept 6 marbles. || Correct. 10 minus 4 is 6.
+C: Jake's sister now has fewer marbles than Jake. || could-be-true || We don't know how many she had before.
+D: Jake likes his sister. || unsupported || This isn't stated.
+E: Jake will get more marbles. || unsupported || This isn't stated.
+T: Careful with "has": she got 4, but she may have had others already.
+
+=== se-mss-01 | mss | seasy | causal
+S: The plants on the sunny windowsill grew tall and green. The same kind of plants in the dark closet stayed small and pale.
+Q: Which one of the following is most strongly supported by the information above?
+A*: Sunlight probably helps this kind of plant grow. || Correct. The plants that got sun did better than the ones that didn't.
+B: All plants need exactly the same amount of light. || too-strong || The information is about one kind of plant.
+C: The plants in the closet were never watered. || unsupported || Watering isn't mentioned.
+D: A windowsill is the best place for every plant. || too-strong || That goes far beyond the information.
+E: The plants in the closet will die tomorrow. || unsupported || No prediction is supported.
+T: "Most strongly supported" means likely, not certain. Avoid sweeping claims.
+
+=== se-mss-02 | mss | seasy | causal
+S: Every time Ava drinks coffee after 6 p.m., she has trouble falling asleep. On nights when she doesn't, she falls asleep easily.
+Q: The statements above most strongly support which one of the following?
+A: Coffee is bad for everyone. || too-strong || The information is only about Ava.
+B: Ava never drinks coffee in the morning. || unsupported || Morning coffee isn't mentioned.
+C*: Drinking coffee in the evening makes it harder for Ava to fall asleep. || Correct. Her trouble sleeping lines up with evening coffee.
+D: Ava should stop drinking coffee altogether. || too-strong || The pattern is only about evening coffee.
+E: Ava dreams more after drinking coffee. || unsupported || Dreams aren't mentioned.
+T: Stay close to what the facts show.
+
+=== se-mss-03 | mss | seasy | structure
+S: Most of the people at the concert were wearing the band's T-shirts. Many of them sang along to every song.
+Q: Which one of the following is most strongly supported by the information above?
+A: The band is the most popular band in the world. || too-strong || One concert can't show that.
+B*: Many of the people at the concert were fans of the band. || Correct. Wearing the band's shirts and singing along suggest they're fans.
+C: Everyone at the concert bought a T-shirt that night. || unsupported || Not everyone wore one, and the shirts may have been bought earlier.
+D: The concert was sold out. || unsupported || The size of the crowd isn't given.
+E: The band will play another concert soon. || unsupported || Nothing supports this.
+T: Pick the modest claim the facts back up.
+
+=== se-mss-04 | mss-blank | seasy | structure
+S: Our team has to win today's game to make the playoffs. Our best player is sick and can't play today. So __________.
+Q: Which one of the following most logically completes the argument?
+A: our team will definitely lose today || too-strong || Losing the best player doesn't guarantee a loss.
+B: our best player will play in the playoffs || unsupported || Nothing supports this.
+C*: our team's chances of making the playoffs are lower than they would otherwise be || Correct. Missing the best player in a must-win game hurts their chances.
+D: our team should forfeit the game || unsupported || Nothing suggests giving up.
+E: the other team is better than ours || unsupported || This isn't stated.
+T: The blank should follow from the premises without going further.
+
+=== se-mbf-01 | mbf-cond | seasy | conditional
+S: Everyone swimming in the pool right now is wearing a swim cap.
+Q: If the statement above is true, which one of the following CANNOT be true?
+A: Some people wearing swim caps are not in the pool. || could-be-true || The statement doesn't rule this out.
+B*: Lena is swimming in the pool right now without a swim cap. || Correct. Everyone swimming in the pool right now is wearing a cap.
+C: Everyone in the pool is having fun. || could-be-true || The statement says nothing about fun.
+D: Only two people are swimming in the pool right now. || could-be-true || The number of swimmers isn't given.
+E: Some of the swim caps are red. || could-be-true || Color doesn't matter.
+T: "Cannot be true" means it contradicts something you were told.
+
+=== se-mbf-02 | mbf-quant | seasy | quantifiers
+S: None of the apples in this basket are red.
+Q: If the statement above is true, which one of the following CANNOT be true?
+A: Some apples in this basket are green. || could-be-true || That fits.
+B: Some apples in other baskets are red. || could-be-true || Other baskets aren't covered.
+C: All the apples in this basket are yellow. || could-be-true || That's possible.
+D*: One of the apples in this basket is red. || Correct. Even one red apple contradicts "none are red."
+E: The basket is made of wood. || could-be-true || Irrelevant.
+T: Just one case is enough to break a "none" statement.
+
+=== se-mbf-03 | mbf-num | seasy | numbers
+S: There are 20 students in Mr. Lee's class. Exactly 12 of them walk to school.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some students in the class don't walk to school. || could-be-true || In fact, 8 of them don't.
+B*: Fifteen students in the class walk to school. || Correct. Exactly 12 walk, not 15.
+C: Some students in the class ride the bus. || could-be-true || The 8 who don't walk could ride the bus.
+D: More students in the class walk than don't. || could-be-true || 12 is more than 8, so this is true.
+E: Some students who walk to school live nearby. || could-be-true || The statements don't rule this out.
+T: An exact number rules out every other count.
+
+=== se-exp-01 | exp-std | seasy | causal
+S: The ice cream shop sold more ice cream last month than in any month before. Yet last month was the coldest month of the year.
+Q: Which one of the following, if true, most helps to explain the situation described above?
+A: Ice cream melts quickly in the heat. || no-effect || That doesn't explain sales in cold weather.
+B*: Last month the shop ran a half-price sale on all its ice cream. || Correct. A big sale can boost sales even in cold weather.
+C: Most people prefer ice cream in summer. || opposite || That makes the record sales more surprising.
+D: The shop also sells coffee. || no-effect || Coffee doesn't explain ice cream sales.
+E: The shop is painted pink. || no-effect || Irrelevant.
+T: Find the fact that lets both surprising facts be true together.
+
+=== se-exp-02 | exp-std | seasy | causal
+S: Dan studied hard for his math test and knew all the material. But he got a low score.
+Q: Which one of the following, if true, most helps to explain Dan's low score?
+A: Dan likes math. || no-effect || That doesn't explain the low score.
+B: The test had twenty questions. || no-effect || The number of questions alone doesn't explain it.
+C*: Dan had a high fever on the day of the test. || Correct. Being sick could hurt his score despite his preparation.
+D: Dan's friend also studied for the test. || no-effect || Irrelevant.
+E: Math tests are usually hard. || no-effect || Dan knew the material, so this doesn't explain his score.
+T: Look for something that affected the outcome without contradicting the facts.
+
+=== se-exp-03 | exp-std | seasy | causal
+S: The town built a big new parking garage downtown. But it's still very hard to find parking downtown.
+Q: Which one of the following, if true, most helps to resolve the apparent conflict described above?
+A: The garage is painted gray. || no-effect || Irrelevant.
+B*: Around the same time, a new stadium opened downtown and brought in thousands of extra drivers. || Correct. The demand for parking rose along with the supply.
+C: The garage cost a lot to build. || no-effect || Cost doesn't explain the parking problem.
+D: Some people walk downtown instead of driving. || opposite || That would make parking easier, not harder.
+E: The garage has an elevator. || no-effect || Irrelevant.
+T: When supply rises but the problem stays, look for rising demand.
+
+=== se-exp-04 | exp-std | seasy | causal
+S: Leah waters her tomato plants every day, but they're wilting.
+Q: Which one of the following, if true, most helps to explain why the plants are wilting?
+A: Leah has grown tomatoes before. || no-effect || That doesn't explain the wilting.
+B: Ripe tomatoes are red. || no-effect || Irrelevant.
+C: Leah's neighbor also grows tomatoes. || no-effect || Irrelevant.
+D*: Tomato plants wilt when they get too much water. || Correct. Daily watering may be the cause.
+E: Leah waters the plants in the morning. || no-effect || The time of day isn't the issue.
+T: The explanation can come from the very fact that seemed to rule out the problem.
+
+=== se-exp-05 | exp-std | seasy | numbers
+S: More people visited the city's main beach this summer than last summer. Yet the beach's snack bar sold fewer snacks this summer.
+Q: Which one of the following, if true, most helps to explain the facts above?
+A: The beach is the largest in the area. || no-effect || That doesn't explain the snack sales.
+B: Snacks are popular at beaches. || opposite || That makes the drop more surprising.
+C*: This summer, several food trucks began parking next to the beach. || Correct. Visitors could have bought food from the trucks instead.
+D: The snack bar sells ice cream. || no-effect || Irrelevant.
+E: Last summer was rainy. || no-effect || That explains why fewer people came last year, not why fewer snacks sold this year.
+T: Competition can explain fewer sales despite more customers.

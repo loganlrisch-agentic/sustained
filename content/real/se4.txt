@@ -1,0 +1,206 @@
+# Super easy (camp 1 of the Daily Climb; counts as easy everywhere else): Principles, Parallel, Parallel Flaw, Disagreement, Agreement, Evaluate.
+
+=== se-prj-01 | prj | seasy | assumption
+S: Nora should return the wallet she found. It belongs to someone else, and the owner's name and address are inside.
+Q: Which one of the following principles, if valid, most helps to justify the argument?
+A: People should keep the things they find. || opposite || This would mean Nora should keep it.
+B*: If you find something that belongs to someone else and you know who the owner is, you should return it. || Correct. Nora knows whose wallet it is, so she should return it.
+C: Wallets should always contain the owner's address. || out-of-scope || That doesn't tell Nora what to do.
+D: People should be careful with their wallets. || out-of-scope || That's about the owner, not Nora.
+E: Finding money is lucky. || out-of-scope || Luck doesn't justify returning it.
+T: Pick the principle whose conditions the case meets and whose result matches the conclusion.
+
+=== se-prj-02 | prj-illus | seasy | assumption
+S: When Raj accidentally broke his neighbor's window with a baseball, he went straight to the neighbor's door, admitted what had happened, and offered to pay for the repair.
+Q: Which one of the following principles is best illustrated by Raj's actions?
+A: Children shouldn't play baseball near houses. || out-of-scope || The point is how Raj responded.
+B: Windows should be made of stronger glass. || out-of-scope || Irrelevant.
+C*: When you damage someone else's property, you should admit it and make up for the damage. || Correct. Raj admitted it and offered to pay.
+D: Neighbors should always get along. || out-of-scope || That's too general, and it's not what his actions show.
+E: Accidents are no one's fault. || opposite || Raj took responsibility.
+T: The principle should match what the person did and why.
+
+=== se-prc-01 | prc-suff | seasy | conditional
+S: Rule: Any student who turns in every homework assignment gets a free homework pass.
+Q: Which one of the following judgments most closely conforms to the rule above?
+A: Ben missed two assignments, so he gets a free homework pass. || unsupported || The rule covers students who turn in every assignment.
+B*: Ana turned in every homework assignment, so she gets a free homework pass. || Correct. She meets the rule's condition.
+C: Cleo got a free pass, so she must have turned in every assignment. || reversal || The rule doesn't say that's the only way to get a pass.
+D: Dev didn't turn in every assignment, so he can never get a free pass. || negation || The rule doesn't say how else a pass might be earned.
+E: Every student gets a free homework pass. || too-strong || The rule covers only students who turn in every assignment.
+T: With an "if" rule, meeting the condition gives you the result.
+
+=== se-prc-02 | prc-nec | seasy | conditional
+S: Rule: You may enter the swimming pool only if you have taken a shower first.
+Q: Which one of the following judgments most closely conforms to the rule above?
+A: Lia took a shower, so she must go into the pool. || reversal || Showering allows her in. It doesn't require her to go in.
+B*: Omar hasn't taken a shower, so he may not enter the pool yet. || Correct. A shower first is required.
+C: Pat went into the pool, so he must be a good swimmer. || out-of-scope || The rule says nothing about swimming skill.
+D: Anyone who has taken a shower may enter the pool. || reversal || The rule makes a shower required, not enough.
+E: Nobody may enter the pool. || too-strong || People who have showered may be allowed in.
+T: "Only if" sets a requirement. Fail it, and the answer is no.
+
+=== se-prc-03 | prc-suff | seasy | conditional
+S: Principle: If a friend helps you move, you should buy that friend a meal to say thank you.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: No friend helped Kim move, so Kim should not buy anyone a meal. || negation || The principle doesn't forbid buying meals in other cases.
+B: Lee bought his friend dinner, so his friend must have helped him move. || reversal || People buy meals for many reasons.
+C*: Marco's friend Theo helped him move, so Marco should buy Theo a meal. || Correct. Theo helped Marco move, which triggers the principle.
+D: Everyone who moves should buy meals for all their friends. || too-strong || The principle covers only friends who helped.
+E: Friends should help each other move. || out-of-scope || The principle says what to do after a friend helps, not whether friends should help.
+T: Match the case to the "if" part, then check the "then" part.
+
+=== se-prc-04 | prc-nec | seasy | conditional
+S: Policy: A library book can be renewed only if no one else is waiting for it.
+Q: Which one of the following judgments most closely conforms to the policy above?
+A: No one is waiting for Ella's book, so it must be renewed. || reversal || The policy allows renewal then. It doesn't require it.
+B: Fay's book was renewed, so many people must be waiting for it. || opposite || If it was renewed, no one was waiting for it.
+C*: Three people are waiting for Gus's book, so he can't renew it. || Correct. Someone is waiting, so renewal isn't allowed.
+D: Hal can renew his book as many times as he wants. || too-strong || The policy allows renewal only when no one is waiting.
+E: Library books should never be renewed. || too-strong || The policy allows renewal when no one is waiting.
+T: An "only if" policy can rule a case out, but it can't guarantee one.
+
+=== se-par-01 | par-cond | seasy | conditional
+S: If the oven is hot, the cookies will bake. The oven is hot. So the cookies will bake.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: If it's sunny, we'll go to the beach. It's sunny. So we'll go to the beach. || Correct. Same form: if A then B, A, so B.
+B: If it's sunny, we'll go to the beach. We went to the beach. So it was sunny. || reversal || This reasons from the result back to the condition.
+C: If it's sunny, we'll go to the beach. It's not sunny. So we won't go. || negation || This denies the condition, a different pattern.
+D: We go to the beach every summer. So we'll go this summer. || different-form || This predicts from a habit, not an if-then rule.
+E: Most sunny days are warm. Today is sunny. So it's probably warm. || different-form || This uses "most," not an if-then rule.
+T: Match the shape: if A then B, A, so B.
+
+=== se-par-02 | par-quant | seasy | quantifiers
+S: All dogs are mammals. Rex is a dog. So Rex is a mammal.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: All dogs are mammals. Rex is a mammal. So Rex is a dog. || reversal || This runs the "all" statement backward.
+B: Some birds can't fly. Tweety is a bird. So Tweety can't fly. || different-form || "Some" can't support a conclusion about Tweety.
+C*: All roses are flowers. This plant is a rose. So this plant is a flower. || Correct. Same form: all A are B, this is an A, so it's a B.
+D: Rex is a dog, and Rex barks. So all dogs bark. || different-form || This jumps from one dog to all dogs.
+E: Most cats like milk. Tom is a cat. So Tom probably likes milk. || different-form || This uses "most," so its conclusion is only "probably."
+T: All A are B, this is an A, so it's a B.
+
+=== se-par-03 | par-gen | seasy | structure
+S: Our old car broke down three times this year, and the repairs keep getting more expensive. So we should buy a new car.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Our neighbors just bought a new car. So we should buy one too. || different-form || This copies the neighbors instead of reasoning from repair problems.
+B*: Our old washing machine has broken down twice this year, and the repairs keep getting more expensive. So we should buy a new washing machine. || Correct. Same pattern: repeated, costlier breakdowns, so replace it.
+C: Our car broke down three times this year. So our mechanic must be doing a bad job. || different-form || This blames someone instead of deciding to replace the car.
+D: New cars cost more than old cars. So we should keep our old car. || different-form || This argues from price, not from breakdowns.
+E: Our old car is red. So our next car should be red too. || different-form || This argues from a preference, not from a problem.
+T: Match the steps: repeated problems, rising costs, so replace it.
+
+=== se-pfl-01 | pflaw-cond | seasy | conditional
+S: If you're a doctor, you went to medical school. Ana went to medical school. So Ana is a doctor.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: If you're a doctor, you went to medical school. Ana is a doctor. So she went to medical school. || different-form || This is valid.
+B*: If you live in Paris, you live in France. Sam lives in France. So Sam lives in Paris. || Correct. Both treat the result as proof of the condition.
+C: If you live in Paris, you live in France. Sam doesn't live in France. So he doesn't live in Paris. || different-form || This is valid.
+D: Most people in Paris speak French. Sam lives in Paris. So he probably speaks French. || different-form || This is reasonable, not flawed.
+E: If you live in Paris, you live in France. Sam doesn't live in Paris. So he doesn't live in France. || negation || This is flawed too, but it denies the condition, a different error.
+T: "If A then B" plus B doesn't give you A.
+
+=== se-pfl-02 | pflaw-quant | seasy | quantifiers
+S: Some students in my class play the piano. Some students in my class play soccer. So some students in my class play both the piano and soccer.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: All the students in my class play the piano. So some students in my class play the piano. || different-form || This is valid.
+B*: Some of the dogs at the park are brown. Some of the dogs at the park are puppies. So some of the dogs at the park are brown puppies. || Correct. Both assume that two "some" groups must overlap.
+C: Some of the dogs at the park are brown. So some brown dogs are at the park. || different-form || This is valid.
+D: All the dogs at the park are friendly. Rex is at the park. So Rex is friendly. || different-form || This is valid.
+E: Most dogs like to play fetch. So my dog likes to play fetch. || different-form || This treats "most" as "all," a different error.
+T: Two "some" groups don't have to share any members.
+
+=== se-pfl-03 | pflaw-gen | seasy | causal
+S: My neighbor started drinking green tea, and a month later he got a promotion at work. So green tea helped him get promoted.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A*: Mia started wearing a new watch, and a week later she won a chess tournament. So the watch helped her win. || Correct. Both assume that because one thing came after another, the first caused it.
+B: Mia's coach says she'll win the tournament. So she will win. || different-form || This relies on someone's opinion.
+C: Everyone in Mia's chess club is good at math. So everyone who plays chess is good at math. || different-form || This generalizes from one group.
+D: Mia lost her first chess game. So she will lose every chess game. || different-form || This generalizes from one case.
+E: Mia won the tournament, so she must be the best player in the world. || too-strong || This overreaches, a different error.
+T: Coming after something isn't the same as being caused by it.
+
+=== se-dis-01 | dis | seasy | structure
+S: Kai: Our family should get a cat. Cats are easy to take care of.
+Lena: We should get a dog instead. Dogs are more fun to play with.
+Q: Kai and Lena disagree about
+A: whether dogs are fun to play with || one-speaker || Only Lena says this.
+B: whether cats are easy to take care of || one-speaker || Only Kai says this.
+C*: whether the family should get a cat or a dog || Correct. Kai wants a cat, and Lena wants a dog.
+D: whether the family should get a pet at all || agree || Both want a pet.
+E: whether pets are expensive || out-of-scope || Cost isn't mentioned.
+T: Find the question where one speaker says yes and the other says no.
+
+=== se-dis-02 | dis | seasy | structure
+S: Omar: The new superhero movie is great. The action scenes are amazing.
+Pia: The action scenes are amazing, but the story makes no sense. It's not a good movie.
+Q: Omar and Pia disagree over whether
+A: the movie's action scenes are amazing || agree || Pia agrees with Omar on this.
+B*: the movie is good || Correct. Omar says it's great, and Pia says it's not good.
+C: the movie's story makes no sense || one-speaker || Only Pia mentions the story.
+D: superhero movies are popular || out-of-scope || Neither says this.
+E: the movie is too long || out-of-scope || Length isn't mentioned.
+T: When one speaker grants a point, the disagreement is somewhere else.
+
+=== se-dis-03 | dis | seasy | causal
+S: Rosa: The plants died because we forgot to water them.
+Sam: We watered them every day. They died because the room was too cold.
+Q: Rosa and Sam disagree about
+A: whether the plants died || agree || Both say the plants died.
+B*: why the plants died || Correct. Rosa blames the missed watering, and Sam blames the cold.
+C: whether plants need sunlight || out-of-scope || Sunlight isn't mentioned.
+D: whether the room was too cold || one-speaker || Only Sam mentions the cold.
+E: whether they should buy new plants || out-of-scope || Neither mentions this.
+T: Agreeing on what happened but not on why is a common pattern.
+
+=== se-agr-01 | agr | seasy | structure
+S: Tess: The beach is the best place for our trip. The weather there is warm.
+Uri: The weather at the beach is warm, but it's too crowded. The mountains would be better.
+Q: Tess and Uri agree that
+A: the beach is the best place for the trip || disputed || Uri prefers the mountains.
+B*: the weather at the beach is warm || Correct. Tess says so, and Uri grants it.
+C: the beach is too crowded || one-speaker || Only Uri says this.
+D: the mountains would be better || one-speaker || Only Uri says this.
+E: they should cancel the trip || out-of-scope || Neither says this.
+T: Look for the point the second speaker grants: "The weather is warm, but..."
+
+=== se-agr-02 | agr | seasy | structure
+S: Vic: We need a bigger kitchen table. Ours seats only four, and there are six of us now.
+Wen: Our table is too small, I agree. But a bigger one won't fit in the kitchen. We should eat in the dining room instead.
+Q: Vic and Wen agree that
+A: they should buy a bigger kitchen table || disputed || Wen says a bigger one won't fit.
+B: a bigger table won't fit in the kitchen || one-speaker || Only Wen says this.
+C*: their current table is too small || Correct. Vic says it seats only four of the six, and Wen agrees it's too small.
+D: they should eat in the dining room || one-speaker || Only Wen suggests this.
+E: their family will keep growing || out-of-scope || Neither says this.
+T: "I agree" tells you exactly where the agreement is.
+
+=== se-eval-01 | eval-causal | seasy | causal
+S: After the school started serving breakfast, students' test scores went up. So the breakfast program improved test scores.
+Q: Which one of the following would be most useful to know in evaluating the argument?
+A: What foods are served for breakfast || out-of-scope || The menu doesn't tell us whether breakfast caused the change.
+B*: Whether anything else changed at the school around the same time, such as new teachers || Correct. If something else changed, it could explain the higher scores.
+C: How many students like breakfast || out-of-scope || Liking breakfast doesn't settle the cause.
+D: What time school starts || out-of-scope || Irrelevant to the cause.
+E: Whether other schools serve lunch || out-of-scope || Irrelevant.
+T: To evaluate a causal claim, ask what else could explain the result.
+
+=== se-eval-02 | eval-sample | seasy | sampling
+S: A poll at a dog show found that most people there prefer dogs to cats. So most people in the country prefer dogs to cats.
+Q: The answer to which one of the following questions would be most useful in evaluating the argument?
+A: How many dogs were at the show? || out-of-scope || The number of dogs doesn't affect the poll.
+B: Do dogs need more care than cats? || out-of-scope || That's not about who prefers what.
+C*: Do people at a dog show have the same pet preferences as people across the country? || Correct. People at a dog show probably like dogs more than most people do.
+D: When was the dog show held? || out-of-scope || The date doesn't matter.
+E: Were any cats at the show? || out-of-scope || Irrelevant.
+T: Ask whether the people polled are like the group in the conclusion.
+
+=== se-eval-03 | eval-plan | seasy | causal
+S: To get more people to visit its museum, the town plans to put up signs pointing the way to the museum from the highway.
+Q: Which one of the following would be most useful to know in evaluating whether the plan will work?
+A: How old the museum is || out-of-scope || Age doesn't tell us whether the signs will bring visitors.
+B*: Whether people who don't visit the museum stay away because they can't find it || Correct. If finding it isn't the problem, signs won't help much.
+C: What color the signs will be || out-of-scope || Color is a minor detail.
+D: How many paintings the museum owns || out-of-scope || Irrelevant to whether signs bring visitors.
+E: Whether the highway has speed limits || out-of-scope || Irrelevant.
+T: A plan works only if it fixes the real reason for the problem.

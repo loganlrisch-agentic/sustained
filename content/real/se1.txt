@@ -1,0 +1,212 @@
+# Super easy (camp 1 of the Daily Climb; counts as easy everywhere else): Main Conclusion, Role, Method, Flaw.
+
+=== se-mc-01 | mc | seasy | structure
+S: Our town should build a new library. The old one is too small for all the people who want to use it.
+Q: Which one of the following most accurately expresses the main conclusion of the argument?
+A*: The town should build a new library. || Correct. The rest of the argument gives the reason for this.
+B: The old library is too small. || premise || This is the reason given, not the conclusion.
+C: Many people want to use the library. || premise || This is part of the reason.
+D: Libraries are important to towns. || unsupported || The argument never says this.
+E: The old library should be torn down. || unsupported || The argument says nothing about tearing it down.
+T: The conclusion is the claim the other sentences support. Ask, "Why should I believe this?"
+
+=== se-mc-02 | mc | seasy | structure
+S: You should wear a helmet when you ride your bike. Helmets protect your head if you fall.
+Q: The main conclusion of the argument is that
+A: helmets protect your head || premise || This is the reason.
+B*: you should wear a helmet when you ride your bike || Correct. The fact about protection supports this.
+C: falling off a bike is common || unsupported || The argument doesn't say how common falls are.
+D: bikes are dangerous || unsupported || The argument doesn't say this.
+E: helmets are expensive || out-of-scope || Cost isn't mentioned.
+T: "Should" claims are often conclusions.
+
+=== se-mc-03 | mc | seasy | structure
+S: Sara will probably be tired tomorrow. She has to work a late shift tonight, and she has an early class in the morning.
+Q: Which one of the following most accurately expresses the conclusion drawn in the argument?
+A: Sara has to work a late shift tonight. || premise || This is one reason.
+B: Sara has an early class in the morning. || premise || This is the other reason.
+C*: Sara will probably be tired tomorrow. || Correct. Both facts support this prediction.
+D: Sara works too much. || unsupported || The argument doesn't say this.
+E: Sara should skip her class. || unsupported || No advice is given.
+T: The conclusion can come first. Look for the claim the other sentences back up.
+
+=== se-mc-04 | mc | seasy | structure
+S: The bakery on Elm Street must be popular. There's a long line outside it every morning, and it often sells out by noon.
+Q: The main conclusion of the argument is that
+A: the bakery often sells out by noon || premise || This is evidence.
+B: people like to buy bread in the morning || unsupported || The argument doesn't say this.
+C: the bakery should bake more bread || unsupported || No advice is given.
+D*: the bakery on Elm Street is popular || Correct. The line and the sellouts are the evidence for it.
+E: there is a long line outside the bakery every morning || premise || This is evidence.
+T: "Must be" often signals a conclusion drawn from evidence.
+
+=== se-mc-05 | mc | seasy | structure
+S: The school should keep its music program. Students in the program say it's their favorite part of the day, and it costs very little to run.
+Q: Which one of the following most accurately expresses the main conclusion of the argument?
+A: The music program costs very little to run. || premise || This is a reason.
+B: Students love music. || unsupported || The argument is about students in the program, and it's offered as a reason anyway.
+C: Other programs cost more to run. || unsupported || The argument doesn't say this.
+D: The music program is students' favorite part of the day. || premise || This is a reason.
+E*: The school should keep its music program. || Correct. Both facts support keeping it.
+T: Separate the claim from the reasons offered for it.
+
+=== se-mc-06 | mc | seasy | structure
+S: It will probably rain this afternoon. Dark clouds are moving in, and the weather service says rain is likely.
+Q: The main conclusion of the argument is that
+A*: it will probably rain this afternoon || Correct. The clouds and the forecast support this.
+B: dark clouds are moving in || premise || This is evidence.
+C: the weather service is always right || too-strong || The argument doesn't claim this.
+D: people should carry umbrellas || unsupported || No advice is given.
+E: the weather service says rain is likely || premise || This is evidence.
+T: "The forecast says" introduces support, not the conclusion.
+
+=== se-role-01 | role | seasy | structure
+S: The park should add more trash cans. Litter has been piling up near the playground, and there's only one trash can there.
+Q: The claim that litter has been piling up near the playground plays which one of the following roles in the argument?
+A: It is the argument's main conclusion. || wrong-part || The main conclusion is that the park should add trash cans.
+B*: It is a reason offered in support of the main conclusion. || Correct. It helps show why more trash cans are needed.
+C: It is an example that goes against the conclusion. || opposite || It supports the conclusion.
+D: It is a claim the argument rejects. || opposite || The argument accepts it.
+E: It is a definition of a key term. || unsupported || Nothing is being defined.
+T: Ask whether the sentence is the point or a reason for the point.
+
+=== se-role-02 | role | seasy | structure
+S: Max should study for the test. He failed the last one, and this test counts for half his grade.
+Q: The statement that this test counts for half of Max's grade plays which one of the following roles in the argument?
+A: It is the conclusion of the argument. || wrong-part || The conclusion is that Max should study.
+B: It explains why Max failed the last test. || unsupported || It doesn't explain the last test.
+C*: It is a premise that supports the conclusion. || Correct. It's one reason Max should study.
+D: It is a claim the argument tries to disprove. || opposite || The argument accepts it.
+E: It is a prediction about Max's grade. || unsupported || It describes the test. It doesn't predict anything.
+T: Premises answer the question "Why?"
+
+=== se-role-03 | role | seasy | structure
+S: Some people say that cats can't be trained. But my cat comes when I call her and sits when I ask. So cats can be trained.
+Q: The claim that cats can't be trained plays which one of the following roles in the argument?
+A: It is the argument's conclusion. || opposite || The conclusion is the opposite: cats can be trained.
+B: It is evidence for the argument's conclusion. || opposite || The argument rejects this claim.
+C*: It is a view the argument argues against. || Correct. The example of the speaker's cat is offered to show it's wrong.
+D: It is a fact the argument accepts. || opposite || The argument disputes it.
+E: It explains why the speaker's cat is well behaved. || unsupported || It doesn't explain anything about the cat.
+T: "Some people say..." often introduces the view the author is about to knock down.
+
+=== se-role-04 | role | seasy | structure
+S: The new phone is the best one for students. It has the longest battery life of any phone, so it will last through a full day of classes. It also costs less than most other phones.
+Q: The claim that the new phone will last through a full day of classes plays which one of the following roles in the argument?
+A: It is the main conclusion. || wrong-part || The main conclusion is that the phone is the best one for students.
+B*: It is drawn from one premise and in turn supports the main conclusion. || Correct. It follows from the battery fact and helps show the phone is best for students.
+C: It is a claim the argument rejects. || opposite || The argument accepts it.
+D: It is the only reason given for the main conclusion. || unsupported || The low price is another reason.
+E: It is a fact about the phone's price. || unsupported || It's about battery life, not price.
+T: A "so" in the middle of an argument often marks a step on the way to the main point.
+
+=== se-meth-01 | method | seasy | structure
+S: My neighbor says that all dogs are afraid of thunder. But my dog sleeps right through thunderstorms. So my neighbor is wrong.
+Q: The argument proceeds by
+A*: giving an example that goes against a general claim || Correct. One calm dog shows that not all dogs are afraid.
+B: attacking the neighbor's character || unsupported || The neighbor isn't attacked.
+C: citing an expert || unsupported || No expert is mentioned.
+D: comparing two kinds of weather || unsupported || No such comparison is made.
+E: predicting what will happen in the future || unsupported || No prediction is made.
+T: One counterexample is enough to defeat an "all" claim.
+
+=== se-meth-02 | method | seasy | structure
+S: Either Sam or Lily ate the cookies. Sam was at soccer practice all afternoon. So Lily must have eaten them.
+Q: The argument proceeds by
+A: appealing to an authority || unsupported || No authority is cited.
+B*: ruling out one of two possibilities || Correct. With Sam ruled out, only Lily is left.
+C: using an analogy || unsupported || Nothing is compared.
+D: questioning the evidence || unsupported || The evidence is accepted.
+E: drawing a general rule from one case || unsupported || No general rule is drawn.
+T: "Either A or B. Not A. So B." That's elimination.
+
+=== se-meth-03 | method-reply | seasy | structure
+S: Ana: We should eat at the new pizza place tonight.
+Ben: It's closed on Mondays, and today is Monday.
+Q: Ben responds to Ana by
+A: suggesting a better restaurant || unsupported || Ben names no other restaurant.
+B: saying the pizza is bad || unsupported || Ben says nothing about the food.
+C*: pointing out a reason her plan won't work || Correct. The place is closed today.
+D: agreeing with her plan || opposite || He raises a problem with it.
+E: asking her to pay || out-of-scope || Paying isn't mentioned.
+T: A reply can show that a plan can't happen without arguing about whether it's a good idea.
+
+=== se-flaw-01 | flaw-causal | seasy | causal
+S: Every time I wear my lucky socks, my team wins. So my socks make my team win.
+Q: The reasoning in the argument is flawed because the argument
+A*: assumes that because two things happen together, one causes the other || Correct. Winning while wearing the socks doesn't mean the socks cause the wins.
+B: relies on an expert's opinion || unsupported || No expert is mentioned.
+C: uses a word in two different ways || unsupported || No word changes meaning.
+D: attacks a person instead of an argument || unsupported || No one is attacked.
+E: relies on a survey of too few people || unsupported || No survey is involved.
+T: Happening together isn't proof of cause.
+
+=== se-flaw-02 | flaw-rev | seasy | conditional
+S: If it is raining, the street is wet. The street is wet. So it must be raining.
+Q: Which one of the following most accurately describes a flaw in the argument?
+A: It assumes that rain is common. || unsupported || How common rain is doesn't matter.
+B*: It overlooks that the street could be wet for another reason. || Correct. A sprinkler or a street cleaner could have wet it.
+C: It relies on a biased sample. || unsupported || There's no sample.
+D: It attacks a person instead of a claim. || unsupported || No one is attacked.
+E: It uses a word in two different ways. || unsupported || No word changes meaning.
+T: "If A, then B" plus B doesn't prove A.
+
+=== se-flaw-03 | flaw-sample | seasy | sampling
+S: I asked three people at the gym whether they like exercise, and all three said yes. So almost everyone likes exercise.
+Q: The reasoning in the argument is flawed because it
+A: assumes that exercise is healthy || unsupported || Health isn't discussed.
+B: attacks people who don't like exercise || unsupported || No one is attacked.
+C*: draws a broad conclusion from a small sample that may not be typical || Correct. Three people at a gym are likely to like exercise.
+D: confuses cause and effect || unsupported || No cause is claimed.
+E: assumes what it is trying to prove || unsupported || The conclusion isn't hidden in the premise.
+T: A few people at the gym can't speak for everyone.
+
+=== se-flaw-04 | flaw-source | seasy | structure
+S: Tom says we should recycle more. But Tom drives a huge truck, so his opinion about the environment doesn't count.
+Q: The argument is flawed because it
+A: relies on a small sample || unsupported || There's no sample.
+B: confuses cause and effect || unsupported || No cause is claimed.
+C: assumes recycling is expensive || unsupported || Cost isn't mentioned.
+D*: rejects a claim because of something about the person making it || Correct. Tom's truck says nothing about whether recycling more is a good idea.
+E: treats two options as the only ones || unsupported || No choice between options is presented.
+T: Judge the claim, not the person making it.
+
+=== se-flaw-05 | flaw-part | seasy | structure
+S: Each ingredient in this soup tastes great on its own. So the soup must taste great.
+Q: The argument is flawed because it
+A: relies on an expert's opinion || unsupported || No expert is mentioned.
+B*: assumes that what is true of each part must be true of the whole || Correct. Good ingredients can still make a bad soup together.
+C: confuses cause and effect || unsupported || No cause is claimed.
+D: relies on a small sample || unsupported || There's no sample.
+E: attacks a person || unsupported || No one is attacked.
+T: Great parts don't guarantee a great whole.
+
+=== se-flaw-06 | flaw-choice | seasy | structure
+S: Either we buy a new car or we walk everywhere. Walking everywhere would take too long. So we have to buy a new car.
+Q: The reasoning in the argument is flawed because the argument
+A*: ignores other options, such as taking the bus or fixing the old car || Correct. Those aren't the only two choices.
+B: relies on a biased sample || unsupported || There's no sample.
+C: confuses cause and effect || unsupported || No cause is claimed.
+D: attacks a person || unsupported || No one is attacked.
+E: uses a key word in two different ways || unsupported || No word changes meaning.
+T: Be suspicious of "either...or" when other options exist.
+
+=== se-flaw-07 | flaw-absence | seasy | structure
+S: No one has proven that ghosts don't exist. So ghosts must exist.
+Q: The argument is flawed because it
+A: relies on an expert's opinion || unsupported || No expert is mentioned.
+B: generalizes from a small sample || unsupported || There's no sample.
+C*: treats a lack of proof against a claim as proof that the claim is true || Correct. Failing to disprove something doesn't prove it.
+D: confuses cause and effect || unsupported || No cause is claimed.
+E: compares two things that are not alike || unsupported || Nothing is compared.
+T: "Not proven false" isn't the same as "proven true."
+
+=== se-flaw-08 | flaw-circular | seasy | structure
+S: This movie is the best movie of the year, because it is better than every other movie that came out this year.
+Q: The argument is flawed because it
+A: relies on a small sample || unsupported || There's no sample.
+B: attacks a critic || unsupported || No one is attacked.
+C: confuses cause and effect || unsupported || No cause is claimed.
+D*: gives as its reason a claim that just restates its conclusion || Correct. "Better than every other movie this year" means the same as "best movie of the year."
+E: relies on the opinions of most viewers || unsupported || No viewers are mentioned.
+T: A reason that just repeats the conclusion proves nothing.

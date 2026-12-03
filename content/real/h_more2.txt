@@ -10,7 +10,7 @@ D: The average age of the county's residents has risen, and older people visit e
 E*: Insured people are more likely than uninsured people to have a regular doctor they can see instead of going to an emergency room. || Correct. This predicts fewer emergency visits as coverage spreads, so it deepens the puzzle.
 T: The EXCEPT answer often states the very expectation that made the facts look surprising.
 
-=== h-prj-05 | prj | hard | conditional
+=== h-prj-05 | prc-nec | hard | conditional
 S: Principle: A landlord may enter a tenant's apartment without notice only in an emergency. In all other cases, the landlord must give at least 24 hours' notice, unless the tenant has requested the entry, in which case no notice is required.
 Q: Which one of the following judgments most closely conforms to the principle above?
 A: Ortiz gave his tenant 48 hours' notice before entering to inspect the smoke detectors, so his entry was permitted by the principle. || reversal || Notice is required, but the principle never says that giving it makes an entry permitted.
@@ -30,7 +30,7 @@ D: A donor's wishes should take precedence over an institution's mission. || uns
 E: Scholars should have access to all of a library's holdings. || too-strong || The action concerns one collection.
 T: The illustrated principle must cover both halves of the director's reason.
 
-=== h-prc-05 | prc-suff | hard | conditional
+=== h-prc-05 | prj | hard | conditional
 S: Columnist: The city should not have hired the Cardell consulting firm to evaluate its schools' use of educational software. Cardell's founder sits on the board of a company that sells such software to the schools, so the firm cannot be counted on to judge the software impartially.
 Q: Which one of the following principles, if valid, most helps to justify the columnist's reasoning?
 A: A city should hire only firms with experience evaluating school systems. || out-of-scope || Nothing is said about Cardell's experience.
@@ -40,7 +40,7 @@ D: A firm should not sell products to a school system that it has been hired to 
 E: Educational software should be reviewed by independent experts before schools buy it. || out-of-scope || This concerns purchases, not the hiring of Cardell.
 T: The justifying principle names the very feature the argument relies on: here, the founder's tie.
 
-=== h-prc-06 | prc-nec | hard | conditional
+=== h-prc-06 | prj | hard | conditional
 S: Museum curator: We should not acquire the bronze statue we have been offered, even though experts agree that it is authentic and the price is fair. The seller cannot document where the statue was between 1930 and 1990, and gaps like that often conceal looting.
 Q: Which one of the following principles, if valid, most helps to justify the curator's position?
 A: A museum should acquire any authentic antiquity offered at a fair price. || opposite || This favors buying the statue.

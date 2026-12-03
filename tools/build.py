@@ -131,7 +131,7 @@ def check_struct(q):
     if q["type"] not in TYPE_ORDER: err(f"{i}: type {q['type']} missing from typeOrder")
     if q.get("sub") not in SUBS: err(f"{i}: unknown sub-type {q.get('sub')}")
     elif SUBS[q["sub"]][0] != q["type"]: err(f"{i}: sub-type {q['sub']} does not belong to type {q['type']}")
-    if q["diff"] not in ("easy", "medium", "hard", "vhard"): err(f"{i}: difficulty must be easy/medium/hard/vhard")
+    if q["diff"] not in ("seasy", "easy", "medium", "hard", "vhard"): err(f"{i}: difficulty must be seasy/easy/medium/hard/vhard")
     for c in q["concepts"]:
         if c not in CONCEPTS: err(f"{i}: unknown concept {c}")
     if len(q["ch"]) != 5: err(f"{i}: needs 5 choices")

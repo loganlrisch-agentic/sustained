@@ -43,7 +43,7 @@ E: Children who consume less sugar are less susceptible to caries. || no-effect 
 T: Same measurement-change pattern. Words: "caries" = tooth decay; "salutary" = beneficial; "incipient" = just beginning.
 
 === v-mbt-01 | mbt-fact | vhard | quantifiers
-S: Last term, every candidate for the Ellesmere doctorate in jurisprudence was obliged to complete the seminar in comparative constitutionalism, and the preponderance of those who completed that seminar also enrolled in the colloquium on legal hermeneutics. No one enrolled in the colloquium was excused from the faculty's language examination; nonetheless, more than half of the doctoral candidates were excused from it.
+S: Last term, every candidate for the Ellesmere doctorate in jurisprudence completed the seminar in comparative constitutionalism, and the preponderance of those who completed that seminar also enrolled in the colloquium on legal hermeneutics. No one enrolled in the colloquium was excused from the faculty's language examination; nonetheless, more than half of the doctoral candidates were excused from it.
 Q: If the statements above are true, which one of the following must also be true?
 A: Most of those enrolled in the colloquium last term were not doctoral candidates. || could-be-true || With only a few non-candidates in the seminar, candidates could still make up most of the colloquium.
 B: Most of those who completed the seminar last term were doctoral candidates. || could-be-true || This is possible but not required.

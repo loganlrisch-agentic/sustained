@@ -1,0 +1,201 @@
+# Super easy (camp 1 of the Daily Climb; counts as easy everywhere else): Assumptions, Strengthen, Weaken.
+
+=== se-na-01 | na-bridge | seasy | assumption
+S: Jenna will do well in the spelling bee. She practices her spelling words every night.
+Q: The argument depends on which one of the following assumptions?
+A: Jenna has won spelling bees before. || not-assumed || The argument doesn't need a past win.
+B*: Practicing spelling words helps a person do well in a spelling bee. || Correct. If practice didn't help, her nightly practice wouldn't support the conclusion.
+C: Jenna practices more than anyone else. || too-strong || She doesn't need to practice the most.
+D: Spelling bees are hard. || out-of-scope || How hard they are doesn't matter here.
+E: Jenna enjoys spelling. || not-assumed || Enjoyment isn't needed.
+T: The assumption connects the evidence (practice) to the conclusion (doing well).
+
+=== se-na-02 | na-defend | seasy | assumption
+S: The picnic this Saturday will be fun. The park is beautiful this time of year, and all our friends are coming.
+Q: Which one of the following is an assumption required by the argument?
+A: The picnic will have lots of food. || not-assumed || Food isn't part of the argument.
+B: Everyone loves picnics. || too-strong || The argument doesn't need everyone.
+C: The park is the most beautiful one in town. || too-strong || It just needs to be nice.
+D*: The weather on Saturday won't be bad enough to ruin the picnic. || Correct. If a storm ruined it, the picnic wouldn't be fun.
+E: The friends have been to the park before. || not-assumed || That doesn't matter.
+T: A required assumption often rules out something that would wreck the conclusion.
+
+=== se-na-03 | na-bridge | seasy | assumption
+S: Leo should get the lead role in the school musical. He is the best singer in the drama club.
+Q: The argument assumes which one of the following?
+A: Leo has acted in musicals before. || not-assumed || Past experience isn't needed.
+B*: Singing ability matters in choosing who gets the lead role. || Correct. If singing didn't matter, being the best singer wouldn't support giving him the role.
+C: Leo is the best actor in the club. || not-assumed || The argument relies on singing, not acting.
+D: The musical has more songs than any other show. || too-strong || Singing only needs to matter, not this.
+E: Everyone in the club wants Leo to get the role. || not-assumed || Other members' wishes aren't needed.
+T: Link the reason (best singer) to the conclusion (lead role).
+
+=== se-na-04 | na-defend | seasy | assumption
+S: Kayla will get to the airport in time for her flight. She's leaving her house two hours early, and the drive usually takes thirty minutes.
+Q: The argument depends on which one of the following assumptions?
+A: Kayla's flight leaves in the morning. || not-assumed || The time of day doesn't matter.
+B: Kayla has flown many times before. || not-assumed || Experience isn't needed.
+C*: Kayla won't run into delays long enough to make her miss her flight. || Correct. A long enough delay would sink the conclusion.
+D: The airport is far from Kayla's house. || opposite || A thirty-minute drive suggests it isn't far.
+E: Kayla's flight will leave on time. || not-assumed || If the flight left late, she'd still make it.
+T: Rule out the problem that would sink the conclusion.
+
+=== se-na-05 | na-bridge | seasy | assumption
+S: This restaurant must be expensive. It's in the fanciest part of town.
+Q: Which one of the following is an assumption on which the argument depends?
+A: The restaurant serves French food. || not-assumed || The kind of food isn't relevant.
+B: Expensive restaurants are always good. || out-of-scope || Quality isn't discussed.
+C*: A restaurant's being in the fanciest part of town is a sign that it is expensive. || Correct. Without that link, the location says nothing about prices.
+D: The restaurant is the most expensive in town. || too-strong || It just needs to be expensive.
+E: Many people eat at the restaurant. || not-assumed || Popularity doesn't matter.
+T: The assumption explains why the evidence points to the conclusion.
+
+=== se-na-06 | na-defend | seasy | assumption
+S: Our class will finish the project by Friday. We have four days left, and the project takes about three days of work.
+Q: The argument assumes which one of the following?
+A: The project is easy. || not-assumed || How hard it is isn't the point.
+B*: The class will be able to work on the project on at least three of the four remaining days. || Correct. If they couldn't work on it, the four days wouldn't help.
+C: The teacher will give the class more time. || opposite || The argument says they'll finish on time without it.
+D: Every student will work alone. || not-assumed || How they divide the work doesn't matter.
+E: The class has finished every past project early. || not-assumed || Past projects aren't needed.
+T: A plan that fits the schedule still needs the time to actually be available.
+
+=== se-sa-01 | sa-bridge | seasy | assumption
+S: Mia has a library card. So Mia can borrow books from the library.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Mia likes to read. || not-assumed || Liking to read doesn't let her borrow books.
+B*: Anyone with a library card can borrow books from the library. || Correct. Mia has a card, so she can borrow books.
+C: The library has many books. || out-of-scope || That doesn't guarantee she can borrow them.
+D: Only people with library cards can borrow books. || reversal || This makes a card required, not enough.
+E: Mia visits the library often. || not-assumed || Visiting doesn't guarantee borrowing.
+T: For "follows logically," find the rule that takes you from the evidence straight to the conclusion.
+
+=== se-sa-02 | sa-cond | seasy | conditional
+S: If the store is open, its lights are on. The store is open today. So the store's sign is lit.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: The sign is new. || out-of-scope || Being new doesn't make it lit.
+B: The store is open every day. || not-assumed || We already know it's open today.
+C*: If the store's lights are on, its sign is lit. || Correct. Open, so lights on, so sign lit.
+D: If the store's sign is lit, the store is open. || reversal || This runs the wrong way.
+E: The store has a sign. || too-weak || Having a sign doesn't make it lit.
+T: Chain it: open, then lights on, then what? Supply the missing link.
+
+=== se-sa-03 | sa-bridge | seasy | quantifiers
+S: Ethan is a member of the swim team. So Ethan practices every morning.
+Q: Which one of the following, if assumed, allows the conclusion to be properly drawn?
+A: Ethan is a fast swimmer. || not-assumed || Speed doesn't settle when he practices.
+B: Some swim team members practice every morning. || too-weak || Ethan might not be one of them.
+C*: Every member of the swim team practices every morning. || Correct. Ethan is a member, so he practices every morning.
+D: Ethan likes to swim. || not-assumed || Liking it doesn't mean he practices every morning.
+E: Everyone who practices every morning is on the swim team. || reversal || This runs the wrong way.
+T: "Some" is too weak to guarantee anything about Ethan.
+
+=== se-sa-04 | sa-cond | seasy | conditional
+S: If Nia finishes her homework, she can watch a movie. Nia's mom says Nia's homework is finished. So Nia can watch a movie.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Nia likes movies. || not-assumed || Liking movies doesn't affect whether she's allowed to watch one.
+B: Nia's mom often checks her homework. || not-assumed || How often she checks isn't the issue.
+C: Nia finished her homework quickly. || not-assumed || Speed doesn't matter.
+D*: What Nia's mom says about the homework is true. || Correct. If the homework really is finished, the rule says Nia can watch a movie.
+E: If Nia watches a movie, she has finished her homework. || reversal || This runs the rule backward.
+T: When the evidence is someone's report, the argument may need the report to be accurate.
+
+=== se-str-01 | str-causal | seasy | causal
+S: After the school put water fountains in every hallway, students drank less soda. So the new fountains led students to drink less soda.
+Q: Which one of the following, if true, most strengthens the argument?
+A: Soda is bad for your teeth. || out-of-scope || That doesn't show the fountains caused the change.
+B*: Nothing else changed at the school at that time, such as soda prices or school rules. || Correct. Ruling out other causes makes the fountains the likely cause.
+C: Some students don't like water. || opposite || This makes the effect less likely.
+D: The fountains were expensive to install. || out-of-scope || Cost doesn't bear on the effect.
+E: Students drink more soda during the summer. || out-of-scope || Summer isn't the period in question.
+T: Ruling out other causes strengthens a causal claim.
+
+=== se-str-02 | str-evidence | seasy | causal
+S: This sunscreen works well. My whole family used it at the beach all day, and no one got sunburned.
+Q: Which one of the following, if true, most strengthens the argument?
+A: The sunscreen smells nice. || out-of-scope || Smell doesn't show it works.
+B: The family went to the beach on a cloudy winter day. || opposite || Weak sun would explain the lack of sunburns without the sunscreen.
+C*: It was a very sunny day, and many other people at the beach got sunburned. || Correct. That shows the family would likely have burned without it.
+D: The sunscreen was on sale. || out-of-scope || Price doesn't matter.
+E: The family has used other sunscreens before. || out-of-scope || That doesn't show this one works.
+T: Show that the result wouldn't have happened anyway.
+
+=== se-str-03 | str-sample | seasy | sampling
+S: Most students at Lincoln High want a longer lunch break. In a survey of Lincoln students, 80 percent said they wanted one.
+Q: Which one of the following, if true, most strengthens the argument?
+A: Lunch is the students' favorite time of day. || out-of-scope || That doesn't support the survey.
+B*: The students surveyed were chosen at random from every grade at Lincoln. || Correct. A random sample from every grade likely represents the whole school.
+C: Some teachers also want a longer lunch break. || out-of-scope || Teachers aren't the group in question.
+D: The survey was given only to students waiting in the lunch line. || opposite || Hungry students in line might not represent everyone.
+E: The survey had only five questions. || out-of-scope || Its length doesn't matter.
+T: A random sample from the whole group makes a survey more trustworthy.
+
+=== se-str-04 | str-plan | seasy | causal
+S: The town wants more people to ride the bus, so it plans to make bus rides free.
+Q: Which one of the following, if true, most strongly supports the prediction that the plan will succeed?
+A: The buses are painted blue. || out-of-scope || Color doesn't matter.
+B: Many people already ride the bus. || out-of-scope || That doesn't show free rides will add riders.
+C: The town has many parks. || out-of-scope || Irrelevant.
+D*: Many residents say the fare is the main reason they don't ride the bus. || Correct. Removing the fare removes their main obstacle.
+E: Bus drivers want higher pay. || out-of-scope || That doesn't affect ridership.
+T: A plan works when it removes the real obstacle.
+
+=== se-str-05 | str-causal | seasy | causal
+S: People who walk their dogs every day tend to be healthier than people who don't. So walking a dog every day improves health.
+Q: Which one of the following, if true, most strengthens the argument?
+A: Some people walk their dogs only on weekends. || out-of-scope || That doesn't support the cause.
+B: Healthy people are more likely to get dogs in the first place. || opposite || This suggests health leads to dog walking, not the reverse.
+C*: In a study, people who started walking a dog every day became healthier over the following year. || Correct. Health improving after the walking began supports the cause.
+D: Dogs need exercise too. || out-of-scope || That's about dogs, not their owners.
+E: Many people own cats instead of dogs. || out-of-scope || Irrelevant.
+T: Evidence that the change came after the proposed cause strengthens a causal claim.
+
+=== se-str-06 | str-evidence | seasy | causal
+S: Ms. Park is a great tennis coach. Her students win most of their matches.
+Q: Which one of the following, if true, most strengthens the argument?
+A: Ms. Park has coached for ten years. || out-of-scope || Experience alone doesn't show she's great.
+B: Ms. Park accepts only students who are already among the best players in the state. || opposite || Then their wins might not come from her coaching.
+C*: Most of Ms. Park's students start out as beginners and improve quickly after joining her. || Correct. That ties their success to her coaching.
+D: Tennis is a popular sport. || out-of-scope || Irrelevant.
+E: Ms. Park also plays tennis. || out-of-scope || Her own playing doesn't show coaching skill.
+T: Strengthen by showing the result comes from the cause the argument names.
+
+=== se-wkn-01 | wkn-alt | seasy | causal
+S: Ice cream sales and sunburns both go up in July. So eating ice cream must cause sunburns.
+Q: Which one of the following, if true, most weakens the argument?
+A: Ice cream comes in many flavors. || out-of-scope || Flavors don't matter.
+B*: Hot, sunny weather leads people both to buy ice cream and to spend more time in the sun. || Correct. One cause explains both, so ice cream needn't cause sunburns.
+C: Some people eat ice cream in winter. || out-of-scope || This doesn't address the link.
+D: Sunburns can be painful. || out-of-scope || Irrelevant.
+E: Ice cream sales are higher in cities. || out-of-scope || Location doesn't matter.
+T: A shared cause can explain two things that rise together.
+
+=== se-wkn-02 | wkn-alt | seasy | causal
+S: A new coach started this season, and the team has won every game so far. So the new coach is the reason the team is winning.
+Q: Which one of the following, if true, most weakens the argument?
+A: The new coach used to be a player. || out-of-scope || That doesn't affect why the team wins.
+B: The team's fans are excited. || out-of-scope || Fans' mood doesn't explain the wins.
+C: The team plays in a big stadium. || out-of-scope || Irrelevant.
+D*: This season the team added three star players who were the league's best last year. || Correct. The new stars could be the reason for the wins.
+E: The new coach is well liked. || out-of-scope || Being liked doesn't explain the wins.
+T: Another cause weakens "X caused it."
+
+=== se-wkn-03 | wkn-rev | seasy | causal
+S: Students who sit in the front row get better grades. So sitting in the front row helps students get better grades.
+Q: Which one of the following, if true, most weakens the argument?
+A: The front row is closest to the board. || opposite || That suggests one way the front row could help.
+B*: Students who already care a lot about grades are the ones who choose to sit in the front row. || Correct. Caring about grades may lead to the seat choice, not the other way around.
+C: Some classrooms have no front row. || out-of-scope || Irrelevant.
+D: Grades are given at the end of each term. || out-of-scope || The timing of grades doesn't matter.
+E: Some front-row seats are uncomfortable. || out-of-scope || Comfort doesn't bear on grades.
+T: Maybe the "effect" is really the cause.
+
+=== se-wkn-04 | wkn-sample | seasy | sampling
+S: Everyone in my book club loves mystery novels. So mystery novels are the most popular kind of book in the country.
+Q: Which one of the following, if true, most weakens the argument?
+A: The book club meets every Tuesday. || out-of-scope || The meeting day doesn't matter.
+B: Mystery novels are often long. || out-of-scope || Length is irrelevant.
+C*: The book club was started specifically for fans of mystery novels. || Correct. Its members aren't typical readers.
+D: The club members read one book a month. || out-of-scope || Reading pace doesn't matter.
+E: Some mystery novels are made into movies. || out-of-scope || Irrelevant.
+T: A group picked for one taste can't stand in for everyone.

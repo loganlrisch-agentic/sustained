@@ -1,6 +1,6 @@
 # Growth batch 14: Principle (justify) and Principle (apply).
 
-=== g14-prc-01 | prc-suff | easy | conditional
+=== g14-prc-01 | prj | easy | conditional
 S: Maya should get the scholarship. She has the highest grades in her class, and she volunteers every weekend at the animal shelter.
 Q: Which one of the following principles, if valid, most helps to justify the argument?
 A: Scholarships should go only to students who volunteer. || too-weak || This is a requirement, so it can't show Maya should get it.
@@ -10,7 +10,7 @@ D: Volunteering at animal shelters is admirable. || out-of-scope || Admirable is
 E: Scholarships should be awarded by a committee. || out-of-scope || This concerns process.
 T: To justify "she should get it," find a principle whose conditions she meets.
 
-=== g14-prc-02 | prc-nec | easy | conditional
+=== g14-prc-02 | prj | easy | conditional
 S: The restaurant should not serve the fish tonight. It hasn't been inspected by the health department yet.
 Q: Which one of the following principles, if valid, most helps to justify this reasoning?
 A: Fish that has been inspected should always be served. || negation || This says when to serve, not when not to.
@@ -20,7 +20,7 @@ D: Restaurants should serve a variety of dishes. || out-of-scope || Variety does
 E: Health inspectors should visit restaurants weekly. || out-of-scope || This concerns inspectors' schedules.
 T: To justify "don't do it," find a requirement the case fails.
 
-=== g14-prc-03 | prc-suff | easy | assumption
+=== g14-prc-03 | prj | easy | assumption
 S: Leo was right to tell his teacher that a classmate had copied answers on the test. Copying answers is cheating, and it harmed students who studied honestly.
 Q: Which one of the following principles most helps to justify the judgment that Leo was right?
 A: Students should never talk to teachers about classmates. || opposite || This would condemn Leo.
@@ -30,7 +30,7 @@ D: Teachers should give harder tests. || out-of-scope || This doesn't address Le
 E: Students who study honestly earn higher grades. || out-of-scope || Grades aren't the issue.
 T: The principle must cover the features the judgment rests on.
 
-=== g14-prc-04 | prc-nec | easy | conditional
+=== g14-prc-04 | prj | easy | conditional
 S: You shouldn't buy that used car yet. You haven't had a mechanic look at it.
 Q: Which one of the following principles, if valid, most helps to justify this advice?
 A: Used cars are cheaper than new cars. || out-of-scope || Price doesn't justify waiting.
@@ -40,7 +40,7 @@ D: Mechanics are trustworthy. || out-of-scope || Trust doesn't create the requir
 E: New cars break down less often. || out-of-scope || Irrelevant.
 T: "Not yet, because X hasn't happened" needs "only after X."
 
-=== g14-prc-05 | prc-suff | medium | conditional
+=== g14-prc-05 | prj | medium | conditional
 S: The city should repave Maple Avenue before Elm Street. Maple carries three times as much traffic as Elm, and its potholes have caused several accidents this year.
 Q: Which one of the following principles, if valid, most helps to justify the argument?
 A: Roads should be repaved only after residents complain. || out-of-scope || Complaints aren't mentioned.
@@ -50,7 +50,7 @@ D: Elm Street is in better condition than Maple Avenue. || out-of-scope || This 
 E: Accidents are always caused by road conditions. || too-strong || And it doesn't establish priority.
 T: For "do A before B," the principle must rank the cases by features A has.
 
-=== g14-prc-06 | prc-nec | medium | conditional
+=== g14-prc-06 | prj | medium | conditional
 S: Editor: We cannot publish Dr. Lin's study yet. Its findings are striking, but no other lab has reproduced them.
 Q: Which one of the following principles, if valid, most helps to justify the editor's position?
 A: Striking findings should always be published quickly. || opposite || This favors publishing.
@@ -60,7 +60,7 @@ D: Dr. Lin is a respected scientist. || out-of-scope || Reputation doesn't settl
 E: Journals should publish more studies. || opposite || This favors publishing.
 T: A missing requirement justifies holding back.
 
-=== g14-prc-07 | prc-suff | medium | assumption
+=== g14-prc-07 | prj | medium | assumption
 S: The company was justified in firing Carl. He repeatedly shared customers' private information with outsiders, despite written warnings that doing so violated company policy.
 Q: Which one of the following principles most helps to justify the company's action?
 A: Employees should be fired only for illegal acts. || too-weak || Sharing data might not be illegal, and the principle doesn't establish firing.
@@ -70,7 +70,7 @@ D: Customer information is valuable. || out-of-scope || Value doesn't justify fi
 E: Warnings should be given in writing. || out-of-scope || This concerns how to warn.
 T: Match the principle to every key fact: repeated, warned, privacy policy.
 
-=== g14-prc-08 | prc-nec | medium | conditional
+=== g14-prc-08 | prj | medium | conditional
 S: Coach: Jada can't start in Saturday's game. She missed both practices this week without an excuse.
 Q: Which one of the following principles, if valid, most helps to justify the coach's decision?
 A: The best player should always start. || out-of-scope || Jada's skill isn't mentioned.
@@ -80,7 +80,7 @@ D: Practices are important for team success. || too-weak || Importance doesn't c
 E: Excuses must be written. || out-of-scope || Jada had no excuse at all.
 T: Find the requirement she fails.
 
-=== g14-prc-09 | prc-suff | medium | conditional
+=== g14-prc-09 | prj | medium | conditional
 S: The historical society should accept the Holmes family's donation of letters. The letters are authentic, they shed light on the town's founding, and the family asks nothing in return.
 Q: Which one of the following principles most helps to justify the argument?
 A: A historical society should accept only donations that come with funding. || opposite || The family offers no funding.
@@ -90,7 +90,7 @@ D: The town's founding is well documented. || opposite || That would make the le
 E: Families often donate letters. || out-of-scope || Frequency doesn't justify acceptance.
 T: Find the principle whose every condition the case meets.
 
-=== g14-prc-10 | prc-nec | medium | conditional
+=== g14-prc-10 | prj | medium | conditional
 S: Planner: The council should reject the proposal to build homes on the old factory site. No environmental study of the site's soil has been done.
 Q: Which one of the following principles, if valid, most helps to justify the planner's position?
 A: The council should approve any proposal that adds housing. || opposite || This favors the proposal.
@@ -100,7 +100,7 @@ D: Environmental studies are expensive. || out-of-scope || Cost doesn't justify 
 E: The town needs more housing. || opposite || That favors the proposal.
 T: The best principle uses the planner's actual reason.
 
-=== g14-prc-11 | prc-suff | hard | assumption
+=== g14-prc-11 | prj | hard | assumption
 S: Ethicist: Dr. Ruiz acted rightly in breaking her patient's confidence. The patient had told her he planned to seriously harm a specific coworker, and warning the coworker was the only way to prevent it.
 Q: Which one of the following principles most helps to justify the ethicist's judgment?
 A: Doctors should never break a patient's confidence. || opposite || This condemns Dr. Ruiz.
@@ -110,7 +110,7 @@ D: Doctors should report all threats to the police. || too-strong || And it conc
 E: Coworkers have a right to know about each other's health. || out-of-scope || Health information isn't at issue.
 T: Exceptions to a duty must match the case exactly.
 
-=== g14-prc-12 | prc-nec | hard | conditional
+=== g14-prc-12 | prj | hard | conditional
 S: Judge: The evidence from the search must be excluded. Although the police found the stolen goods, they searched the car without a warrant, and none of the recognized exceptions to the warrant requirement applied.
 Q: Which one of the following principles, if valid, most helps to justify the judge's ruling?
 A: Evidence of a crime should always be admitted. || opposite || This favors admission.
@@ -120,7 +120,7 @@ D: Stolen goods must be returned to their owners. || out-of-scope || Irrelevant.
 E: A warrant is always required to search a car. || too-strong || This ignores the exceptions the judge mentioned.
 T: When the case fails every route a requirement allows, it fails the requirement.
 
-=== g14-prc-13 | prc-suff | hard | conditional
+=== g14-prc-13 | prj | hard | conditional
 S: Critic: The museum was right to remove the painting from its exhibit. New evidence shows it was stolen from its rightful owner during the war, and the owner's heirs have asked for its return.
 Q: Which one of the following principles most helps to justify the critic's judgment?
 A: Museums should display only paintings they have paid for. || out-of-scope || Payment isn't the issue.
@@ -130,7 +130,7 @@ D: Heirs have no claim to property lost before they were born. || opposite || Th
 E: Museums should consult art historians. || out-of-scope || This concerns process.
 T: The principle must cover both key facts: the theft and the request.
 
-=== g14-prc-14 | prc-nec | hard | assumption
+=== g14-prc-14 | prj | hard | assumption
 S: Reviewer: The grant committee should not fund Dr. Amari's proposal, despite its ambitious goals. Her last two grants produced no published results, and she has not explained why.
 Q: Which one of the following principles, if valid, most helps to justify the reviewer's position?
 A: Ambitious proposals should always be funded. || opposite || This favors funding.
@@ -140,7 +140,7 @@ D: Published results are the only measure of success. || out-of-scope || This do
 E: Researchers should publish quickly. || out-of-scope || Speed isn't the issue.
 T: The best principle matches the reviewer's exact reasons, including the "hasn't explained" part.
 
-=== g14-prc-15 | prc-suff | medium | assumption
+=== g14-prc-15 | prj | medium | assumption
 S: It was wrong of Sam to read his sister's diary. She had told him it was private, and he read it anyway, even though nothing in it concerned him.
 Q: Which one of the following principles most helps to justify the judgment that Sam acted wrongly?
 A: Diaries should never be kept. || out-of-scope || This doesn't address Sam's act.
@@ -150,7 +150,7 @@ D: Diaries often contain secrets. || out-of-scope || That's not a principle abou
 E: Parents should supervise their children's reading. || out-of-scope || Irrelevant.
 T: Match the principle's conditions to every fact the judgment cites.
 
-=== g14-prc-16 | prc-nec | medium | conditional
+=== g14-prc-16 | prj | medium | conditional
 S: Building inspector: The new apartment building cannot be occupied yet. Its fire alarm system has not been tested.
 Q: Which one of the following principles, if valid, most helps to justify the inspector's position?
 A: Buildings with tested fire alarms may always be occupied. || negation || This says when occupancy is allowed, which doesn't apply.
@@ -160,7 +160,7 @@ D*: A building may be occupied only after its fire alarm system has been tested.
 E: Inspectors should visit buildings often. || out-of-scope || This concerns inspectors.
 T: "Not yet" needs a requirement that hasn't been met.
 
-=== g14-prc-17 | prc-suff | vhard | assumption
+=== g14-prc-17 | prj | vhard | assumption
 S: Jurist: The tribunal was warranted in setting aside the contract. One party procured the other's assent by deliberately misrepresenting a material fact, and the misled party, upon discovering the deception, promptly sought rescission.
 Q: Which one of the following principles, if valid, most helps to justify the jurist's judgment?
 A: Contracts should be set aside whenever either party later regrets them. || too-strong || And it ignores the deception the jurist relies on.
@@ -170,7 +170,7 @@ D: Tribunals should defer to the express terms of written contracts. || opposite
 E: Misrepresentation is common in commercial dealings. || out-of-scope || Frequency doesn't justify the ruling.
 T: The principle must match deliberate, material, and prompt, all three. Words: "procured" = obtained; "assent" = agreement; "rescission" = cancellation.
 
-=== g14-prc-18 | prc-nec | vhard | conditional
+=== g14-prc-18 | prj | vhard | conditional
 S: Curator: The museum ought not to accession the manuscript. Though philologists concur that it is genuine and the vendor's price is equitable, its provenance between 1938 and 1951 is wholly undocumented, and lacunae of that kind frequently conceal expropriation.
 Q: Which one of the following principles, if valid, most helps to justify the curator's position?
 A: A museum should acquire any genuine manuscript offered at a fair price. || opposite || This favors acquiring it.
@@ -180,7 +180,7 @@ D*: A museum should acquire a manuscript only if its ownership history is docume
 E: A museum should acquire a manuscript only if it is genuine. || too-weak || The manuscript meets this requirement, so it can't justify refusal.
 T: Suspicion justifies refusal only under a principle that requires proof of clean history. Words: "accession" = add to a collection; "provenance" = ownership history; "lacunae" = gaps; "expropriation" = taking property from its owner.
 
-=== g14-prc-19 | prc-suff | hard | assumption
+=== g14-prc-19 | prj | hard | assumption
 S: Manager: Priya deserves the promotion over Tom. Both have met every sales target this year, but Priya also trained three new employees, who are now among our top performers.
 Q: Which one of the following principles most helps to justify the manager's judgment?
 A: Promotions should go to the employee with the most seniority. || out-of-scope || Seniority isn't mentioned.
@@ -190,7 +190,7 @@ D: Employees who miss sales targets should not be promoted. || out-of-scope || N
 E: Tom should be given more training responsibilities. || out-of-scope || This doesn't address the promotion.
 T: Tie-breaking principles fit cases where the candidates are equal on one measure.
 
-=== g14-prc-20 | prc-nec | easy | conditional
+=== g14-prc-20 | prj | easy | conditional
 S: You shouldn't swim at the beach today. No lifeguard is on duty.
 Q: Which one of the following principles, if valid, most helps to justify this advice?
 A: Lifeguards should be on duty every day. || out-of-scope || This concerns staffing, not swimming.
@@ -200,7 +200,7 @@ D: People who swim with lifeguards present are always safe. || negation || This 
 E: Beaches should post warning signs. || out-of-scope || Irrelevant.
 T: "Don't, because X is missing" needs "only when X."
 
-=== g14-prc-21 | prc-suff | vhard | conditional
+=== g14-prc-21 | prj | vhard | conditional
 S: Ethicist: The journalist acted permissibly in publishing the official's private correspondence. The letters revealed that the official had concealed a conflict of interest bearing directly on legislation she sponsored, and no less intrusive means of exposing the conflict was available.
 Q: Which one of the following principles most helps to justify the ethicist's conclusion?
 A: Journalists may publish private material only with its author's consent. || opposite || The official didn't consent, so this would condemn the journalist.
@@ -210,7 +210,7 @@ D: Conflicts of interest should be disclosed to ethics committees. || out-of-sco
 E: Private correspondence is protected by law. || opposite || This would cut against publication.
 T: Prefer the principle that matches the case's specific conditions over sweeping ones. Words: "permissibly" = in an allowed way; "intrusive" = invading privacy.
 
-=== g14-prj-01 | prj | easy | conditional
+=== g14-prj-01 | prc-nec | easy | conditional
 S: Policy: A student may retake a final exam only if she was ill on the exam day and provides a doctor's note.
 Q: Which one of the following judgments conforms most closely to the policy?
 A: Ana should be allowed to retake the exam because she was ill and has a doctor's note. || reversal || The policy gives requirements, not a guarantee.
@@ -220,7 +220,7 @@ D: Dev may not retake the exam because he was healthy but has a doctor's note. |
 E: Every student who was ill may retake the exam. || too-strong || A doctor's note is also required.
 T: An "only if" policy can only rule people out.
 
-=== g14-prj-02 | prj | medium | conditional
+=== g14-prj-02 | prc-suff | medium | conditional
 S: Principle: A company should recall a product if it poses a serious safety risk, unless the risk can be fully removed by a simple fix that customers can make at home.
 Q: Which one of the following judgments most closely conforms to the principle?
 A: A company should recall a toaster that sometimes burns toast. || unsupported || Burnt toast isn't a serious safety risk.
@@ -230,7 +230,7 @@ D: A company should never recall a product that customers can fix. || too-strong
 E: A company should recall any product that customers complain about. || unsupported || Complaints aren't serious safety risks.
 T: Check the exception before applying the rule.
 
-=== g14-prj-03 | prj | hard | conditional
+=== g14-prj-03 | prc-nec | hard | conditional
 S: Principle: A city may close a public park for an event only if the event is open to all residents and the organizers pay for any cleanup.
 Q: Which one of the following judgments most closely conforms to the principle?
 A: The city was right to close the park for a free concert, since the concert was open to everyone. || reversal || Meeting one requirement doesn't make the closure right, and the cleanup requirement isn't addressed.
@@ -240,7 +240,7 @@ D: The city should close the park whenever organizers pay for cleanup. || revers
 E: The city may close the park for any event it sponsors. || unsupported || City sponsorship isn't part of the principle.
 T: "Only if" requirements condemn cases that fail them, but don't approve those that pass.
 
-=== g14-prj-04 | prj | vhard | conditional
+=== g14-prj-04 | prc-nec | vhard | conditional
 S: Principle: A scholar may cite an unpublished manuscript only if its author has consented, unless the author is deceased and the manuscript is held in a publicly accessible archive, in which case consent is not required.
 Q: Which one of the following judgments most closely conforms to the principle?
 A: Dr. Hale was entitled to cite a living colleague's unpublished manuscript, since it is held in a public archive. || unsupported || The exception applies only when the author is deceased.
