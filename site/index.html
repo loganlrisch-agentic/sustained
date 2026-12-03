@@ -326,6 +326,11 @@ body[data-view=session] .stop.fbstop{margin-bottom:10px}
 .fbsetup .shead{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px}
 .fbvs{font:700 28px/1.1 var(--cond);text-align:center;margin:14px 0 4px;letter-spacing:.01em}.fbvs small{font-size:16px;opacity:.6;margin:0 6px}
 .fbsetup h3{margin:16px 0 0}.fbnote{margin:8px 0 0;font-size:15px}
+.fbmode{display:block;width:100%;margin-top:10px;padding:13px 16px 14px;border:2px solid var(--ink);border-radius:16px;background:var(--paper);color:var(--ink);text-align:left;font:inherit;box-shadow:0 5px 0 var(--ink);cursor:pointer;transition:transform .07s,box-shadow .07s}
+.fbmode:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}.fbmode.on{background:var(--blue);color:var(--on-blue);border-color:var(--blue-d);box-shadow:0 5px 0 var(--blue-d)}
+.fbmode-t{display:flex;align-items:center;gap:10px;font:700 24px/1.1 var(--cond);letter-spacing:.01em}.fbmode-t i{font:700 13px/1 var(--sans);font-style:normal;padding:6px 9px;border-radius:999px;background:var(--ink);color:var(--pad)}
+.fbmode.on .fbmode-t i{background:var(--on-blue);color:var(--blue-d)}.fbmode small{display:block;margin-top:6px;font-size:15px;line-height:1.4}
+.fbfixed{align-items:center;margin-top:14px}.fbfixed>span{font-size:15px;margin-right:2px}
 .fbrules{padding-left:20px;margin:16px 0 0;font-size:15px;line-height:1.45}.fbrules li{margin:4px 0}
 .fbsetup .btn.big{margin-top:18px}
 .fbfinal .fbboard.final{border-radius:14px;padding:8px 12px}
@@ -1054,7 +1059,7 @@ const FW=256,FH=144,PPY=5,PPYY=2.45,FT=8,FY=26.65,FB_O=['qb','rb','c','lg','rg',
 const FB_SKIN=['#8D5A3B','#B9825A','#E0B48A','#6B4429','#C99366'],FB_CROWD=['#C9CED6','#F2C14E','#1D3A8A','#C1272D','#F4F4F4','#3A3F55','#E86A1A'];
 let fbCv=null,fbG=null,fbRAF=0,fbAnim=null,fbIdle=null,fbIdleT0=0,fbLast=null,fbCam=30,fbSpeed=1,fbPend=null,fbForce=null,fbForceBlitz=false,fbArtURL='';
 const fbN=a=>(Math.random()-.5)*2*a,fbR=(a,b)=>a+rnd(b-a+1),fbPk=a=>a[rnd(a.length)],fbOrd=n=>['1ST','2ND','3RD','4TH'][n-1]||n+'TH';
-const fbSX=x=>Math.round((x-fbCam)*PPY+FW/2),fbSY=y=>Math.round(FT+y*PPYY),fbFGp=d=>d<=30?.96:d<=40?.88:d<=45?.78:d<=50?.66:d<=55?.5:.3;
+const fbSX=x=>Math.round((x-fbCam)*PPY+FW/2),fbSY=y=>Math.round(FT+y*PPYY),fbFGp=d=>d<=30?.97:d<=40?.9:d<=45?.82:d<=50?.7:d<=55?.55:.3;
 const FBSFX={whistle(){tone(2350,.09,'square',.025);tone(2050,.14,'square',.025,.09);},thud(){tone(90,.12,'sine',.12);tone(60,.16,'triangle',.08,.02);},kick(){tone(150,.07,'square',.06);},
  throw(){tone(660,.06,'sine',.03);tone(880,.05,'sine',.02,.05);},td(){[523,659,784,1047,784,1047].forEach((f,i)=>tone(f,.16,'square',.035,i*.11));},boo(){tone(196,.25,'sawtooth',.03);tone(147,.35,'sawtooth',.03,.12);},blitz(){[0,.18].forEach(w=>{tone(988,.07,'square',.035,w);tone(740,.07,'square',.035,w+.08);});}};
 function ptxt(g,str,X,Y,s,col,al,sh){str=String(str).toUpperCase();const w=str.length*4*s-s,x0=al==='c'?Math.round(X-w/2):al==='r'?X-w:X;
@@ -1086,12 +1091,13 @@ function fbCover(S,db,wr,t0,t1,lag=.22,cush=1.4){for(let t=t0;t<=t1+1e-6;t+=.15)
 function fbDrop(S,ids,t1,dx){ids.forEach(k=>{const p=fbAt(S,k,0);mv(S,k,.35,p[0],p[1]);mv(S,k,t1,p[0]+S.dir*dx,p[1]+fbN(2));});}
 function fbNear(S,ids,t,x,y,n){return ids.map(k=>{const p=fbAt(S,k,t);return[k,Math.hypot(p[0]-x,p[1]-y)];}).sort((a,b)=>a[1]-b[1]).slice(0,n).map(a=>a[0]);}
 function fbSwarm(S,ids,t0,t1,x,y,dive){ids.forEach((k,i)=>{hold(S,k,t0);mv(S,k,t1,x+S.dir*(i?.9:.3)+fbN(.4),y+(i?fbN(1.4):fbN(.4)));if(dive&&!i)S.A[k].downAt=t1+.06;});}
+function fbChase(S,ids,t0,t1,x,y){ids.forEach((k,i)=>{hold(S,k,t0);const p=fbAt(S,k,t0);mv(S,k,t1,Math.min(x-3-i*2.5,p[0]+10.5*(t1-t0)),p[1]+(y-p[1])*.8+fbN(2));});}
 function fbPursue(S,ids,t0,t1,x,y){ids.forEach(k=>{hold(S,k,t0);const p=fbAt(S,k,t0);mv(S,k,t1,p[0]+(x-p[0])*.55,p[1]+(y-p[1])*.55);});}
 function fbNextDD(F,o){if(o.td)return'';const los=F.los+o.gain,togo=F.togo-o.gain;if(togo<=0)return'FIRST DOWN';const d=F.down+1;if(d>3)return 117-los<=55?'FIELD GOAL UNIT':'PUNT TEAM';return `${fbOrd(d)} & ${togo>=100-los?'GOAL':togo}`;}
 function fbGainBan(S,F,o,t,pre){const fd=o.gain>=F.togo;S.ev.push({t,k:'ban',txt:fd?'FIRST DOWN!':`+${o.gain} YARDS`,sub:fd?`+${o.gain} YARDS`:fbNextDD(F,o),col:'#FFE14A'},{t:t-.05,k:'sfx',f:'whistle'});
  if(pre)S.ev.push({t:t-.7,k:'ban',txt:pre,s:2,y:16,col:'#7CFFB2',d:.6});}
-function fbTD(S,c,t){S.A[c].jumps=[t+.15,t+.5,t+.85];const p=fbAt(S,c,t);['x','z','te','s'].filter(k=>k!==c).slice(0,2).forEach((k,i)=>{hold(S,k,t-.3);mv(S,k,t+.9,p[0]-1.6-i,p[1]+(i?2:-2));});
- S.ev.push({t,k:'flash'},{t,k:'confetti',c:[S.me.c,S.me.h,'#FFFFFF']},{t:t+.05,k:'ban',txt:'TOUCHDOWN!',sub:`${S.me.n} +6`,col:'#FFE14A',flash:1},{t,k:'sfx',f:'td'});S.T=t+2.4;}
+function fbTD(S,c,t,yd){S.A[c].jumps=[t+.15,t+.5,t+.85];const p=fbAt(S,c,t);['x','z','te','s'].filter(k=>k!==c).slice(0,2).forEach((k,i)=>{hold(S,k,t-.3);mv(S,k,t+.9,p[0]-1.6-i,p[1]+(i?2:-2));});
+ S.ev.push({t,k:'flash'},{t,k:'confetti',c:[S.me.c,S.me.h,'#FFFFFF']},{t:t+.05,k:'ban',txt:'TOUCHDOWN!',sub:yd>=30?`${yd} YARDS · ${S.me.n} +6`:`${S.me.n} +6`,col:'#FFE14A',flash:1},{t,k:'sfx',f:'td'});S.T=t+2.4;}
 /* ---- the plays ---- */
 function fbScPass(F,o,res){const S=fbScene(F,1),L=S.L,y=FY,toGo=100-L,gain=o.gain;fbTrench(S,2.6);
  const tg=gain>=20?fbPk(['x','z','x','z','s']):gain>=11?fbPk(['x','z','s','te']):fbPk(['s','te','rb','x','z']);
@@ -1104,9 +1110,9 @@ function fbScPass(F,o,res){const S=fbScene(F,1),L=S.L,y=FY,toGo=100-L,gain=o.gai
  fbCover(S,'cb1','x',.3,tc+.2);fbCover(S,'cb2','z',.3,tc+.2);fbDrop(S,['lb1','lb3'],1.4,4);fbCover(S,'lb2',['s','te','rb'].includes(tg)?tg:'te',.4,tc+.1,.3,1.2);fbDrop(S,['s1','s2'],1.6,5);
  const h=Math.min(26,6+D*.75);S.ball.push({t0:.3,t1:tt,who:'qb'});if(D>=16)S.ev.push({t:tt,k:'sfx',f:'throw'});
  if(res==='catch'){S.ball.push({t0:tt,t1:tc,air:[qp[0]+.6,qp[1],cp[0],cp[1],h]},{t0:tc,t1:99,who:tg});
-  const fx=o.td?103:L+gain,fy=Math.max(3,Math.min(50,cp[1]+fbN(6))),mid=[cp[0]+(fx-cp[0])*.5,cp[1]+(fy-cp[1])*.5+fbN(3)],t2=tc+.05+Math.hypot(mid[0]-cp[0],mid[1]-cp[1])/10,t3=t2+Math.hypot(fx-mid[0],fy-mid[1])/11;
-  mv(S,tg,tc+.05,cp[0]+.3,cp[1]);mv(S,tg,t2,mid[0],mid[1]);mv(S,tg,t3,fx,fy);
-  if(o.td)fbTD(S,tg,t3);else{const near=fbNear(S,FB_D,tc,fx,fy,2);fbSwarm(S,near,tc,t3,fx+.6,fy,true);S.A[tg].downAt=t3+.08;fbPursue(S,FB_D.filter(k=>!near.includes(k)),tc,t3+.4,fx,fy);fbGainBan(S,F,o,t3+.1);S.T=t3+1.5;}}
+  const fx=o.td?103:L+gain,fy=Math.max(3,Math.min(50,cp[1]+fbN(6))),mid=[cp[0]+(fx-cp[0])*.5,cp[1]+(fy-cp[1])*.5+fbN(3)],vf=fx-cp[0]>45?1.3:fx-cp[0]>30?1.15:1,t2=tc+.05+Math.hypot(mid[0]-cp[0],mid[1]-cp[1])/(10*vf),t3=t2+Math.hypot(fx-mid[0],fy-mid[1])/(11*vf);
+  mv(S,tg,tc+.05,cp[0]+.3,cp[1]);mv(S,tg,t2,mid[0],mid[1]);mv(S,tg,t3,fx,fy);if(o.big)S.ev.push({t:tc+.1,k:'ban',txt:'BIG PLAY!',s:2,y:16,col:'#7CFFB2',d:.9},{t:tc+.1,k:'sfx',f:'throw'});
+  if(o.td){if(fx-cp[0]>15)fbChase(S,fbNear(S,FB_D,tc,cp[0],cp[1],2),tc,t3,fx,fy);fbTD(S,tg,t3,gain);}else{const near=fbNear(S,FB_D,tc,fx,fy,2);fbSwarm(S,near,tc,t3,fx+.6,fy,true);S.A[tg].downAt=t3+.08;fbPursue(S,FB_D.filter(k=>!near.includes(k)),tc,t3+.4,fx,fy);fbGainBan(S,F,o,t3+.1);S.T=t3+1.5;}}
  else if(res==='inc'){const ex=cp[0]+fbR(2,5),ey=cp[1]+fbN(3);S.ball.push({t0:tt,t1:tc+.12,air:[qp[0]+.6,qp[1],ex,ey,h+4]},{t0:tc+.12,t1:99,rest:[ex,ey]});
   mv(S,tg,tc+.05,cp[0]+1.2,cp[1]+(ey-cp[1])*.5);S.A[tg].downAt=tc+.1;S.ev.push({t:tc+.3,k:'ban',txt:'INCOMPLETE',sub:fbNextDD(F,o),col:'#F4F4F4'},{t:tc+.15,k:'sfx',f:'thud'});S.T=tc+1.6;}
  else if(res==='pbu'){const db=tg==='x'?'cb1':tg==='z'?'cb2':'lb2';hold(S,db,Math.max(.4,tc-.45));mv(S,db,tc,cp[0]+.7,cp[1]+fbN(.4));const ex=cp[0]+fbN(3),ey=cp[1]+fbN(4);
@@ -1133,9 +1139,9 @@ function fbScRun(F,o){const S=fbScene(F,1),L=S.L,y=FY,res=o.kind==='fumble'?'fum
   const bx=fx+fbN(2.5),by=fy+fbN(2.5),tr=th+.5;S.ball=[{t0:0,t1:.3,who:'c'},{t0:.3,t1:.62,who:'qb'},{t0:.62,t1:th,who:'rb'},{t0:th,t1:tr,air:[fx,fy,bx,by,9]},{t0:tr,t1:tr+.25,rest:[bx,by]}];
   const rec=fbNear(S,['de1','de2','lb3','dt2','cb1','lb1'].filter(k=>k!==hit),th,bx,by,1)[0];hold(S,rec,th);mv(S,rec,tr+.2,bx,by);S.A[rec].downAt=tr+.25;S.ball.push({t0:tr+.25,t1:99,who:rec});S.A.rb.downAt=th+.08;
   S.ev.push({t:th+.05,k:'ban',txt:'FUMBLE!',col:'#FF5A5A',d:.6},{t:tr+.3,k:'ban',txt:'FUMBLE!',sub:`RECOVERED BY ${F.opp.n}`,col:'#FF5A5A'},{t:th,k:'sfx',f:'boo'});o.fumX=Math.round(bx);S.T=tr+1.8;return S;}
- const fx=o.td?103:L+o.gain,fy=Math.max(3,Math.min(50,hole[1]+fbN(o.gain>10?9:3))),mid=[hole[0]+(fx-hole[0])*.5,hole[1]+(fy-hole[1])*.4+fbN(3)],t2=t+Math.hypot(mid[0]-hole[0],mid[1]-hole[1])/9.5,t3=t2+Math.hypot(fx-mid[0],fy-mid[1])/10.5;
- mv(S,'rb',t2,mid[0],mid[1]);mv(S,'rb',t3,fx,fy);
- if(o.td)fbTD(S,'rb',t3);else{const near=fbNear(S,FB_D,t,fx,fy,2);fbSwarm(S,near,t,t3,fx+.6,fy,true);S.A.rb.downAt=t3+.08;fbPursue(S,FB_D.filter(k=>!near.includes(k)),t,t3+.4,fx,fy);fbGainBan(S,F,o,t3+.1);S.T=t3+1.5;}
+ const fx=o.td?103:L+o.gain,fy=Math.max(3,Math.min(50,hole[1]+fbN(o.gain>10?9:3))),mid=[hole[0]+(fx-hole[0])*.5,hole[1]+(fy-hole[1])*.4+fbN(3)],vf=fx-hole[0]>45?1.3:fx-hole[0]>30?1.15:1,t2=t+Math.hypot(mid[0]-hole[0],mid[1]-hole[1])/(9.5*vf),t3=t2+Math.hypot(fx-mid[0],fy-mid[1])/(10.5*vf);
+ mv(S,'rb',t2,mid[0],mid[1]);mv(S,'rb',t3,fx,fy);if(o.big)S.ev.push({t:t+.15,k:'ban',txt:'BREAKAWAY!',s:2,y:16,col:'#7CFFB2',d:.9},{t:t+.15,k:'sfx',f:'throw'});
+ if(o.td){if(fx-hole[0]>15)fbChase(S,fbNear(S,FB_D,t,hole[0],hole[1],2),t,t3,fx,fy);fbTD(S,'rb',t3,o.gain);}else{const near=fbNear(S,FB_D,t,fx,fy,2);fbSwarm(S,near,t,t3,fx+.6,fy,true);S.A.rb.downAt=t3+.08;fbPursue(S,FB_D.filter(k=>!near.includes(k)),t,t3+.4,fx,fy);fbGainBan(S,F,o,t3+.1);S.T=t3+1.5;}
  return S;}
 function fbScScreen(F,o){const S=fbScene(F,1),L=S.L,y=FY,side=Math.random()<.5?-1:1;
  ['lb1','lb2','lb3','s1'].forEach(k=>{const p=fbAt(S,k,0);mv(S,k,.3,p[0]-1,p[1]);mv(S,k,1.25,L-5.5+fbN(1),y+fbN(3));});
@@ -1144,17 +1150,17 @@ function fbScScreen(F,o){const S=fbScene(F,1),L=S.L,y=FY,side=Math.random()<.5?-
  mv(S,'qb',.3,L-2.2,y);mv(S,'qb',.85,L-6.5,y);mv(S,'qb',1.3,L-8,y-side);S.A.qb.downAt=1.32;mv(S,'rb',.3,L-6.5,y);const cp=[L-3,y+side*9];mv(S,'rb',1.05,cp[0],cp[1]);
  S.ball.push({t0:.3,t1:.85,who:'qb'},{t0:.85,t1:1.15,air:[L-6,y,cp[0],cp[1],8]},{t0:1.15,t1:99,who:'rb'});
  ['x','z','s','te'].forEach(r=>{const p=fbAt(S,r,0);mv(S,r,.3,p[0],p[1]);mv(S,r,1.6,p[0]+fbR(5,10),p[1]+fbN(2));});fbCover(S,'cb1','x',.3,1.6);fbCover(S,'cb2','z',.3,1.6);
- const fx=o.td?103:L+o.gain,fy=Math.max(3,Math.min(50,cp[1]+side*fbR(0,5))),mid=[L+3,cp[1]+side*2],t2=1.2+Math.hypot(mid[0]-cp[0],mid[1]-cp[1])/10,t3=t2+Math.hypot(fx-mid[0],fy-mid[1])/11;
+ const fx=o.td?103:L+o.gain,fy=Math.max(3,Math.min(50,cp[1]+side*fbR(0,5))),mid=[L+3,cp[1]+side*2],vf=fx-cp[0]>45?1.3:fx-cp[0]>30?1.15:1,t2=1.2+Math.hypot(mid[0]-cp[0],mid[1]-cp[1])/(10*vf),t3=t2+Math.hypot(fx-mid[0],fy-mid[1])/(11*vf);
  mv(S,'rb',1.2,cp[0]+.4,cp[1]);mv(S,'rb',t2,mid[0],mid[1]);mv(S,'rb',t3,fx,fy);S.ev.push({t:1.15,k:'ban',txt:'SCREEN!',s:2,y:16,col:'#FFE14A',d:1});
- if(o.td)fbTD(S,'rb',t3);else{const near=fbNear(S,['cb1','cb2','s2'],1.2,fx,fy,2);fbSwarm(S,near,1.2,t3,fx+.6,fy,true);S.A.rb.downAt=t3+.08;fbGainBan(S,F,o,t3+.1,'BEAT THE BLITZ!');S.T=t3+1.5;}
+ if(o.td){if(fx-cp[0]>15)fbChase(S,fbNear(S,['cb1','cb2','s2'],1.2,cp[0],cp[1],2),1.2,t3,fx,fy);fbTD(S,'rb',t3,o.gain);}else{const near=fbNear(S,['cb1','cb2','s2'],1.2,fx,fy,2);fbSwarm(S,near,1.2,t3,fx+.6,fy,true);S.A.rb.downAt=t3+.08;fbGainBan(S,F,o,t3+.1,'BEAT THE BLITZ!');S.T=t3+1.5;}
  return S;}
 function fbScScramble(F,o){const S=fbScene(F,1),L=S.L,y=FY,side=Math.random()<.5?-1:1;fbTrench(S,1.2,.6);
  ['x','z','s','te'].forEach(r=>fbRoute(S,r,fbPk(['go','curl','post','out']),fbR(10,20)));fbCover(S,'cb1','x',.3,2);fbCover(S,'cb2','z',.3,2);fbDrop(S,['lb1','lb2','lb3','s1','s2'],1.2,4);
  mv(S,'qb',.3,L-2.2,y);mv(S,'qb',.95,L-6.5,y);mv(S,'qb',1.35,L-6.2,y-side*.8);const e=[L-4,y+side*9];mv(S,'qb',1.85,e[0],e[1]);
- const fx=o.td?103:L+o.gain,fy=Math.max(3,Math.min(50,e[1]+side*fbR(1,6))),t3=1.85+Math.hypot(fx-e[0],fy-e[1])/9.5;mv(S,'qb',t3,fx,fy);mv(S,'rb',.3,L-6.5,y);mv(S,'rb',1,L-4,y+side*2);
+ const fx=o.td?103:L+o.gain,fy=Math.max(3,Math.min(50,e[1]+side*fbR(1,6))),t3=1.85+Math.hypot(fx-e[0],fy-e[1])/(fx-e[0]>45?12.5:fx-e[0]>30?11:9.5);mv(S,'qb',t3,fx,fy);mv(S,'rb',.3,L-6.5,y);mv(S,'rb',1,L-4,y+side*2);
  const ch=side>0?'de2':'de1';hold(S,ch,1.2);mv(S,ch,1.5,L-6,y-side*.2);mv(S,ch,1.9,L-5.5,y+side*3);S.A[ch].downAt=1.95;
- S.ball.push({t0:.3,t1:99,who:'qb'});S.ev.push({t:1.55,k:'ban',txt:'SCRAMBLE!',s:2,y:16,col:'#FFE14A',d:1});
- if(o.td)fbTD(S,'qb',t3);else{const near=fbNear(S,['lb1','lb2','lb3','s1','s2','cb1','cb2'],1.8,fx,fy,1);fbSwarm(S,near,1.8,t3,fx+.7,fy,false);S.A.qb.downAt=t3+.06;fbGainBan(S,F,o,t3+.1);S.T=t3+1.5;}
+ S.ball.push({t0:.3,t1:99,who:'qb'});S.ev.push({t:1.55,k:'ban',txt:o.big?'BIG PLAY!':'SCRAMBLE!',s:2,y:16,col:o.big?'#7CFFB2':'#FFE14A',d:1});
+ if(o.td){if(fx-e[0]>15)fbChase(S,fbNear(S,['lb1','lb2','lb3','s1','s2','cb1','cb2'],1.85,e[0],e[1],2),1.85,t3,fx,fy);fbTD(S,'qb',t3,o.gain);}else{const near=fbNear(S,['lb1','lb2','lb3','s1','s2','cb1','cb2'],1.8,fx,fy,1);fbSwarm(S,near,1.8,t3,fx+.7,fy,false);S.A.qb.downAt=t3+.06;fbGainBan(S,F,o,t3+.1);S.T=t3+1.5;}
  return S;}
 function fbScSack(F,o){const S=fbScene(F,1),L=S.L,y=FY;fbTrench(S,2.2);
  ['x','z','s','te'].forEach(r=>fbRoute(S,r,fbPk(['go','curl','post','out','in']),fbR(9,20)));fbCover(S,'cb1','x',.3,2.4);fbCover(S,'cb2','z',.3,2.4);fbDrop(S,['lb1','lb3','s1','s2'],1.4,4);
@@ -1248,18 +1254,22 @@ function fbSkip(){if(fbAnim){fbAnim.s._skip=true;fbAnim.t0=-1e12;}}
 const fbDD=F=>`${fbOrd(F.down)} & ${F.togo>=100-F.los?'GOAL':Math.max(1,Math.round(F.togo))}`;
 const fbSpot=F=>{const x=Math.round(F.los);return x===50?'50':x<50?'OWN '+x:F.opp.a+' '+(100-x);};
 function fbClock(F){if(F.ot)return'OVERTIME';if(F.plays>=F.len)return'FINAL';const per=F.len/4,q=Math.min(4,Math.floor(F.plays/per)+1),into=F.plays-(q-1)*per,sec=Math.max(0,Math.round(900*(1-into/per)));return `Q${q} ${Math.floor(sec/60)}:${String(sec%60).padStart(2,'0')}`;}
-function fbSetup(){if(!isPro()){openPaywall('football');return;}fbPend={opp:fbPk(FB_TEAMS),me:FB_ME};go('fbsetup');}
+function fbSetup(){if(!isPro()){openPaywall('football');return;}fbPend={opp:fbPk(FB_TEAMS),me:FB_ME};state.settings.fbDiff='dynamic';go('fbsetup');}
 function fbGo(){if(!isPro()){openPaywall('football');return;}if(!bankReady){toast('Loading questions. One second.');return;}
  const st=state.settings,diff=FB_DIFF[st.fbDiff]?st.fbDiff:'dynamic',len=[8,15,25].includes(+st.fbLen)?+st.fbLen:15,opp=(fbPend&&fbPend.opp)||fbPk(FB_TEAMS);fbPend=null;
- sess={kind:'lr',fb:{diff,len,opp,me:FB_ME,plays:0,you:0,them:0,los:25,down:1,togo:10,lvl:FB_LVL[diff],win:[],phase:'pre',blitz:false,lastBlitz:true,pending:[],log:[],xp:0,msg:'',ot:false,over:false,
+ sess={kind:'lr',fb:{diff,len,opp,me:FB_ME,plays:0,you:0,them:0,los:25,down:1,togo:10,lvl:FB_LVL[diff],form:.7,win:[],phase:'pre',blitz:false,lastBlitz:true,pending:[],log:[],xp:0,msg:'',ot:false,over:false,
   stats:{att:0,cmp:0,run:0,yds:0,td:0,int:0,fum:0,sack:0,fg:0,fga:0,delay:0,blitz:0,beat:0}},items:[],i:-1,res:[],combo:0,maxCombo:0,label:'Football'};
  fbCam=22;fbLast=null;fbNewPlay();go('session');}
-function fbNewPlay(replay=false){const F=sess.fb;let L=F.lvl;F.blitz=false;
- if(replay)L=Math.min(4,L+1);else if(!F.ot&&(fbForceBlitz||(!F.lastBlitz&&Math.random()<.18))){F.blitz=true;L=Math.max(0,L-1);F.stats.blitz++;}fbForceBlitz=false;
+/* Dynamic mode keeps a hidden form rating from 0 to 4. Each play draws its level from a curve centered on your form,
+ with a floor so every level stays possible; playing well pushes the curve, and the odds, toward harder questions. */
+function fbDynLevel(r){const w=[0,1,2,3,4].map(L=>.06+Math.exp(-((L-r)**2)/1.6));let x=Math.random()*w.reduce((a,b)=>a+b,0);for(let L=0;L<5;L++){x-=w[L];if(x<=0)return L;}return 4;}
+function fbFormStep(r,ok,L,combo){r=ok?r+.3+.12*Math.max(0,L-r)+(combo>=3?.08:0):r-.44-.12*Math.max(0,r-L);return Math.max(0,Math.min(4,r));}
+function fbNewPlay(replay=false){const F=sess.fb,base=F.diff==='dynamic'?(F.plays?fbDynLevel(F.form):0):F.lvl;let L=base;F.blitz=false;
+ if(replay)L=Math.min(4,(F.cur?F.cur.lvl:base)+1);else if(!F.ot&&(fbForceBlitz||(!F.lastBlitz&&Math.random()<.18))){F.blitz=true;L=Math.max(0,L-1);F.stats.blitz++;}fbForceBlitz=false;
  F.lastBlitz=F.blitz;sess.items.push(gymPick(L));sess.i=sess.items.length-1;beginItem();F.phase='pre';F.clockMax=F.blitz?30:60;F.t0=Date.now();F.msg='';F._tick=null;
  F.cur={dd:fbDD(F),q:fbClock(F),blitz:F.blitz,replay,lvl:L};fbAnim=null;fbIdleT0=performance.now();
  const S=fbScene(F,1);S.idle=true;S.T=1e9;if(F.blitz)['lb1','lb2','lb3','s1','s2'].forEach((k,i)=>{S.A[k].creep=t=>-(1.2+1.1*Math.sin(t*3.2+i));});
- S.hud=(g,t)=>{ptxt(g,fbDD(F),4,FH-11,1,'#F4F4F4','l','#0A0C1C');ptxt(g,fbSpot(F),FW-4,FH-11,1,'#F4F4F4','r','#0A0C1C');
+ S.hud=(g,t)=>{ptxt(g,fbDD(F),4,FH-11,1,'#F4F4F4','l','#0A0C1C');ptxt(g,fbSpot(F),FW-4,FH-11,1,'#F4F4F4','r','#0A0C1C');if(F.diff==='dynamic'){ptxt(g,'FORM',4,11,1,'#F4F4F4','l','#0A0C1C');for(let i=0;i<5;i++){g.fillStyle='#0A0C1C';g.fillRect(22+i*7,10,6,7);g.fillStyle=i<Math.round(F.form)+1?['#7CFFB2','#B6F06A','#FFE14A','#FF9F45','#FF5A5A'][i]:'#3A4060';g.fillRect(23+i*7,11,4,5);}}
   if(F.blitz){if(Math.floor(t*3)%2===0)ptxt(g,'BLITZ!',FW/2,13,3,'#FF5A5A','c','#0A0C1C');}else if(replay)ptxt(g,'REPLAY THE DOWN · HARDER QUESTION',FW/2,13,1,'#FFE14A','c','#0A0C1C');else if(F.ot)ptxt(g,'OVERTIME · NEXT SCORE WINS',FW/2,13,1,'#FFE14A','c','#0A0C1C');};
  fbIdle=S;if(F.blitz)setTimeout(()=>FBSFX.blitz(),300);}
 function fbTick(){const F=sess.fb;if(F.phase!=='pre')return;const left=F.clockMax-(Date.now()-F.t0)/1000,el=$('#fbclock'),n=Math.max(0,Math.ceil(left));if(el){el.textContent=n;el.classList.toggle('low',left<=10);}
@@ -1269,20 +1279,22 @@ function fbDelay(){const F=sess.fb;if(F.phase!=='pre')return;F.phase='anim';stop
  fbPlay(fbScDelay(F,back),()=>{F.los-=back;F.togo+=back;fbNewPlay(true);renderSession();window.scrollTo(0,0);});}
 function fbLock(){$$('.chw .ch, .chw .x, .flag').forEach(b=>b.disabled=true);}
 function fbOutcome(ok,L){const F=sess.fb,toGo=100-F.los;if(fbForce){const f=fbForce;fbForce=null;return Object.assign({ok},f);}
- if(ok){const R=[[5,10],[8,15],[12,22],[17,32],[24,45]][L];let g=fbR(R[0],R[1]);if(F.blitz)g+=fbR(8,16);if(F.ot||(L>=3&&Math.random()<(L===4?.22:.1))||(F.blitz&&Math.random()<.15))g=toGo;
-  const td=g>=toGo;if(td)g=toGo;const kind=F.blitz?(Math.random()<.65?'screen':'pass'):g>=20?(Math.random()<.85?'pass':'run'):g<=7?fbPk(['run','run','pass']):fbPk(['pass','pass','run','scramble']);return{ok,kind,gain:g,td};}
- const r=Math.random(),kind=F.blitz?(r<.48?'sack':r<.72?'inc':r<.9?'int':'fumble'):(r<.36?'inc':r<.5?'breakup':r<.66?'sack':r<.78?'stuff':r<.93?'int':'fumble');
+ if(ok){const R=[[10,28],[11,30],[12,32],[13,34],[14,36]][L];let g=fbR(R[0],R[1]),big=false;if(F.blitz)g+=fbR(8,16);
+  /* The big-play chance is the same at every level: about one right answer in three breaks loose for 40+ yards, and half of those go the distance. */
+  if(F.ot)g=toGo;else if(Math.random()<.32){big=true;g=Math.random()<.5?toGo:Math.max(g,fbR(40,60));}
+  const td=g>=toGo;if(td)g=toGo;const x=Math.random(),kind=F.blitz?(x<.65?'screen':'pass'):big?(x<.6?'pass':x<.9?'run':'scramble'):(x<.45?'pass':x<.85?'run':'scramble');return{ok,kind,gain:g,td,big:big&&g>=30};}
+ const r=Math.random(),kind=F.blitz?(r<.5?'sack':r<.76?'inc':r<.92?'int':'fumble'):(r<.38?'inc':r<.53?'breakup':r<.69?'sack':r<.82?'stuff':r<.94?'int':'fumble');
  if(kind==='sack'){const loss=fbR(4,9);return F.los-loss<=0?{ok,kind:'safety',gain:-F.los}:{ok,kind,gain:-loss};}
  if(kind==='stuff'){const loss=fbR(0,3);return F.los-loss<=0?{ok,kind:'safety',gain:-F.los,run:1}:{ok,kind,gain:-loss};}
- if(kind==='int'){const six=Math.random()<(F.blitz?.16:.07);return{ok,kind:six?'pick6':'int',gain:0,to:1,ret:six?0:fbR(0,22)};}
+ if(kind==='int'){const six=Math.random()<(F.blitz?.14:.06);return{ok,kind:six?'pick6':'int',gain:0,to:1,ret:six?0:fbR(0,22)};}
  if(kind==='fumble')return{ok,kind,gain:fbR(-2,3),to:1};return{ok,kind,gain:0};}
 function fbSnap(){const F=sess.fb;if(!F||F.phase!=='pre'||sess.pick==null)return;stopTick();F.phase='anim';const it=cur(),q=Q[it.id],ms=Date.now()-F.t0;sess.ms=ms;const ok=recordLR(q,sess.pick,ms,sess.flag);
  let g=0;if(ok){sess.combo++;sess.maxCombo=Math.max(sess.maxCombo,sess.combo);g=Math.round((q.diff==='hard'||q.diff==='vhard'?18:q.diff==='medium'?14:10)*mult(sess.combo));}else sess.combo=0;
  if(sess.combo>state.best.combo)state.best.combo=sess.combo;sess.lastXP=g;sess.res.push({id:q.id,ok,ms,flag:sess.flag,pick:sess.pick,xp:g});
- if(F.diff==='dynamic'){const T={lvl:F.lvl,win:F.win,peak:0,trail:[]};gymStep(T,ok);F.lvl=T.lvl;F.win=T.win;}
+ if(F.diff==='dynamic')F.form=fbFormStep(F.form,ok,it.gl,sess.combo);
  F.plays++;const o=fbOutcome(ok,it.gl);F.last=o;const S=fbBuild(F,o);paintAction();fbLock();window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});fbPlay(S,()=>fbAfter(o,g));}
 function fbPlayText(F,o){const n=Math.abs(o.gain),y=n===1?'yard':'yards',fd=o.gain>=F.togo?'. First down':'';
- return{pass:o.td?`Touchdown pass, ${n} ${y}`:`Pass complete for ${n} ${y}${fd}`,screen:o.td?`Screen pass beats the blitz, ${n}-yard touchdown`:`Screen pass beats the blitz for ${n} ${y}${fd}`,
+ return(o.big?'Big play! ':'')+{pass:o.td?`Touchdown pass, ${n} ${y}`:`Pass complete for ${n} ${y}${fd}`,screen:o.td?`Screen pass beats the blitz, ${n}-yard touchdown`:`Screen pass beats the blitz for ${n} ${y}${fd}`,
   run:o.td?`Touchdown run, ${n} ${y}`:`Run for ${n} ${y}${fd}`,scramble:o.td?`Quarterback scramble, ${n}-yard touchdown`:`Quarterback scramble for ${n} ${y}${fd}`,inc:'Incomplete pass',breakup:'Pass broken up',
   int:`Intercepted by the ${F.opp.nm}`,pick6:`Intercepted and returned for a touchdown`,sack:`Sacked for a loss of ${n}`,stuff:o.gain<0?`Run stuffed for a loss of ${n}`:'Run stuffed for no gain',
   fumble:`Fumble, recovered by the ${F.opp.nm}`,safety:'Tackled in the end zone for a safety'}[o.kind]||'';}
@@ -1303,7 +1315,7 @@ function fbAfter(o,g){const F=sess.fb,st=F.stats,yd=o.gain||0;F.phase='post';
  if(o.ok){SFX.right(sess.combo);if([3,6,10].includes(sess.combo))setTimeout(()=>toast(`${ICON.flame} ${sess.combo} in a row · ×${mult(sess.combo)} XP`),250);}else SFX.wrong();
  const add=g+(o.td?5:0),r=addXP(add);F.xp+=add;save();reward(r);}
 function fbNext(){const F=sess.fb;if(!F||F.phase!=='post')return;F.phase='seq';paintAction();fbSeq();}
-function fbOppRes(F,s){const r={easy:.78,medium:1,hard:1.22,dynamic:.9+F.lvl*.06}[F.diff]||1,pTD=Math.min(.72,(.14+.5*Math.pow(s/100,1.3))*r),pFG=.2*r,pTO=.12/r,x=Math.random();return x<pTD?'td':x<pTD+pFG?'fg':x<pTD+pFG+pTO?'to':'punt';}
+function fbOppRes(F,s){const r={easy:.85,medium:.95,hard:1.1,dynamic:.9+F.form*.06}[F.diff]||1,pTD=Math.min(.72,(.4+.5*Math.pow(s/100,1.3))*r),pFG=.2*r,pTO=.12/r,x=Math.random();return x<pTD?'td':x<pTD+pFG?'fg':x<pTD+pFG+pTO?'to':'punt';}
 function fbSeq(){if(!sess||!sess.fb)return;const F=sess.fb,k=F.pending.shift();if(k==null)return fbAfterSeq();const[kind,arg]=k.split(':');
  if(kind==='pat')fbPlay(fbScKick(F,'pat',true),()=>{F.you+=1;fbBoardPaint();fbSeq();});
  else if(kind==='fg'){const d=117-F.los,good=Math.random()<fbFGp(d);F.stats.fga++;fbPlay(fbScKick(F,'fg',good),()=>{if(good){F.you+=3;F.stats.fg++;F.oppStart=25;}else F.oppStart=Math.max(20,Math.round(100-(F.los-7)));F.log.push({k:'kick',txt:`${d}-yard field goal is ${good?'good':'no good'}`});fbBoardPaint();fbSeq();});}
@@ -1341,10 +1353,11 @@ function fbDemo(){if(view!=='fbsetup'||!fbPend)return;const F={los:fbR(20,55),to
 function renderFbSetup(){if(!fbPend)fbPend={opp:fbPk(FB_TEAMS),me:FB_ME};const st=state.settings,d=FB_DIFF[st.fbDiff]?st.fbDiff:'dynamic',n=[8,15,25].includes(+st.fbLen)?+st.fbLen:15,R=state.fb,op=fbPend.opp;
  app.innerHTML=`<div class="fbsetup"><div class="shead"><button class="icon" data-act="tab" data-go="home" aria-label="Back">${ICON.back}</button><span class="kicker">Football</span><span></span></div>
  <div class="fbfield solo" id="fbfield"></div><h2 class="fbvs"><span>Sustained</span> <small>vs</small> <span>${esc(op.nm)}</span></h2>
- <h3>Difficulty</h3><div class="tchips">${Object.entries(FB_DIFF).map(([k,v])=>`<button class="btn ${k===d?'':'alt'}" data-act="fb-diff" data-d="${k}" aria-pressed="${k===d}">${v}</button>`).join('')}</div>
- <p class="muted fbnote">${{dynamic:'Starts easy, moves up as you win, and backs off when you miss.',easy:'Easy questions and shorter gains.',medium:'Medium questions and solid gains.',hard:'Hard questions, with big plays when you get them right.'}[d]}</p>
+ <h3>Mode</h3><button class="fbmode ${d==='dynamic'?'on':''}" data-act="fb-diff" data-d="dynamic" aria-pressed="${d==='dynamic'}"><span class="fbmode-t"><b>Dynamic</b><i>Main mode</i></span><small>Opens with one super easy question. After that any level can come up, and harder questions get much more likely as you play well.</small></button>
+ <div class="tchips fbfixed"><span class="muted">Or a fixed level:</span>${['easy','medium','hard'].map(k=>`<button class="btn ${k===d?'':'alt'}" data-act="fb-diff" data-d="${k}" aria-pressed="${k===d}">${FB_DIFF[k]}</button>`).join('')}</div>
+ ${d==='dynamic'?'':`<p class="muted fbnote">${{easy:'Every question is easy, and their offense is a little weaker.',medium:'Every question is medium.',hard:'Every question is hard, and their offense is tougher.'}[d]}</p>`}
  <h3>Game length</h3><div class="tchips">${[8,15,25].map(k=>`<button class="btn ${k===n?'':'alt'}" data-act="fb-len" data-n="${k}" aria-pressed="${k===n}">${k} plays</button>`).join('')}</div>
- <ul class="fbrules"><li><b>Call the play</b> by choosing an answer within 60 seconds. The play shows you how you did.</li><li>If the clock runs out, it's <b>delay of game</b>: back 5 yards, and the next question is one level harder.</li><li>On a <b>BLITZ!</b> you get 30 seconds, but the question is one level easier.</li></ul>
+ <ul class="fbrules"><li><b>Call the play</b> by choosing an answer within 60 seconds. The play shows you how you did.</li><li>If the clock runs out, it's <b>delay of game</b>: back 5 yards, and the next question is one level harder.</li><li>On a <b>BLITZ!</b> you get 30 seconds, but the question is one level easier.</li><li>Any right answer can break into a <b>big play</b>, whatever the level. Plenty go all the way.</li></ul>
  ${R&&R.g?`<p class="muted fbnote">Your record: ${R.w}–${R.l}${R.t?'–'+R.t:''} · most points: ${R.best}</p>`:''}<button class="btn big" data-act="fb-go">${ICON.bolt}<span>Kick off</span></button></div>`;
  fbMount();if(!fbAnim)fbDemo();}
 function renderFbResults(){const F=sess.fb,st=F.stats,r=sess.res,ok=r.filter(x=>x.ok).length,w=F.result,tm=t=>`<i style="background:${t.c};box-shadow:inset 0 -4px 0 ${t.h}"></i>`;
@@ -1733,7 +1746,7 @@ async function boot(hot){loadLocal();
  try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>JSON.parse(JSON.stringify({view,lessonId,openType,sess},(k,v)=>k==='autoT'?undefined:v)));}catch(e){}}
 if(StatusBar){try{StatusBar.setStyle({style:matchMedia('(prefers-color-scheme: dark)').matches?'DARK':'LIGHT'});}catch(e){}}
 const hot=window.claude&&window.claude.hot;
-if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return S.T;}};
+if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},fbDyn:r=>fbDynLevel(r),fbOut:(ok,L)=>fbOutcome(ok,L),fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);const T0=S.T,ban=S.ev.filter(e=>e.k==='ban').map(e=>[+e.t.toFixed(2),e.txt]);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return{T:+T0.toFixed(2),ban};}};
 if(hot&&typeof hot.ready==='function')hot.ready(d=>boot(d||{}));else boot((hot&&hot.data)||{});
 }
 </script>
