@@ -292,6 +292,10 @@ for i, m in enumerate(load("frames_mss.json")):
     ch = [(c["t"], c["trap"], ("Correct. " if c["trap"] is None else "") + c["w"]) for c in m["ch"]]
     emit(f"f-{m['id']}", "mss", "mss", "medium", m["concepts"], m["stim"], MSS_STEMS[i % 3], ch, m["take"])
 
+# Keep at most one question per stimulus within a type, and use a stimulus in at most three
+# types, so the bank reads like the real test (content/frames_keep.json lists the survivors).
+KEEP = set(json.loads((C / "frames_keep.json").read_text()))
+OUT = [q for q in OUT if q["id"] in KEEP]
 out = ROOT / "site" / "q-frames.json"
 out.write_text(json.dumps(OUT, ensure_ascii=False, separators=(",", ":")))
 from collections import Counter

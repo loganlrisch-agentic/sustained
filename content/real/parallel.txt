@@ -1,0 +1,293 @@
+# Parallel Reasoning. Modeled on real LSAT parallel questions: a short valid argument, five
+# arguments on unrelated topics, and one that matches its form and the strength and type of
+# its conclusion. Wrong answers reverse, negate, or change the structure.
+
+=== r-pll-01 | par-cond | easy | conditional
+S: Every apartment in the Lindell Building that faces the river rents for more than $2,000 a month. Apartment 5C in the Lindell Building faces the river. So apartment 5C rents for more than $2,000 a month.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Every bicycle sold at Rolling Spoke comes with a free tune-up. Aiden's bicycle came with a free tune-up. So Aiden's bicycle was sold at Rolling Spoke. || reversal || This goes from the result back to the condition. The original applies the condition to get the result.
+B*: Every dish on Café Lune's lunch menu is vegetarian. The lentil soup is on the lunch menu. So the lentil soup is vegetarian. || Correct. Same form: every A is B, this item is A, so it is B.
+C: Most players on the Riverside soccer team are seniors. Kai plays on the team. So Kai is a senior. || different-form || "Most" can't support a certain conclusion about one player. The original's premise is "every."
+D: Any student who scores above 90 on the final earns an A. Priya did not score above 90. So Priya did not earn an A. || negation || This denies the condition and concludes the result fails, which doesn't follow.
+E: Every house on Birch Lane has a garage. So any house without a garage is not on Birch Lane. || different-form || This turns a rule into its contrapositive. It never applies the rule to one case.
+T: Diagram the stimulus in letters, then diagram each choice. Match the form and the kind of conclusion, not the topic.
+
+=== r-pll-02 | par-cond | easy | conditional
+S: If the museum's new wing had opened on schedule, the museum would have hosted the Lauder exhibit this spring. The museum did not host the Lauder exhibit this spring. So the new wing did not open on schedule.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: If the bakery uses fresh yeast, its bread rises well. The bakery's bread rose well today. So the bakery used fresh yeast today. || reversal || This affirms the result and concludes the condition. The original denies the result.
+B: If it rains on Saturday, the parade will be postponed. It will not rain on Saturday. So the parade will not be postponed. || negation || This denies the condition, which proves nothing about the result.
+C*: If Marta had been offered the promotion, she would have moved to Denver. Marta has not moved to Denver. So she was not offered the promotion. || Correct. Same form: if A, then B; not B; so not A.
+D: If the train is late, Jun will miss his meeting. The train is late. So Jun will miss his meeting. || different-form || Valid, but it affirms the condition. The original denies the result.
+E: If the city raises bus fares, ridership will fall. If ridership falls, the city will cut service. So if the city raises fares, it will cut service. || different-form || This chains two conditionals. The original applies one conditional to a fact.
+T: "If A then B, not B, so not A" is the contrapositive at work. Find the choice that denies the result, not the condition.
+
+=== r-pll-03 | par-cond | easy | conditional
+S: If the council approves the new zoning plan, developers will build apartments along Fulton Avenue. If developers build apartments along Fulton Avenue, the neighborhood will need a new school. Therefore, if the council approves the new zoning plan, the neighborhood will need a new school.
+Q: The pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: If Eva practices daily, she will make the orchestra. Eva made the orchestra. So Eva practiced daily. || reversal || This affirms the result and concludes the condition. The original links two conditionals.
+B*: If the factory switches to solar power, its energy costs will fall. If its energy costs fall, it can afford to hire more workers. So if the factory switches to solar power, it can afford to hire more workers. || Correct. Same form: if A then B, if B then C, so if A then C.
+C: If the bridge closes, traffic on Elm Street will increase, and if traffic increases, shops there will get more customers. The bridge will close. So shops on Elm Street will get more customers. || different-form || This adds a fact and concludes a fact. The original's conclusion is itself an if-then.
+D: If the drought continues, crop prices will rise, and if crop prices rise, grocery bills will rise. So if grocery bills rise, the drought must have continued. || reversal || The conclusion runs the chain backward.
+E: If the team wins on Friday, it will make the playoffs, and if it makes the playoffs, ticket sales will rise. So if the team loses on Friday, ticket sales will not rise. || negation || The conclusion negates both ends of the chain, which doesn't follow.
+T: When the conclusion is an if-then, the correct choice must also conclude an if-then built from the same chain.
+
+=== r-pll-04 | par-cond | easy | conditional
+S: The basement flooded either because the sump pump failed or because a pipe burst. The plumber found every pipe in the house intact. So the sump pump failed.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: The cake collapsed either because it was underbaked or because the oven door was opened too early. A thermometer showed that the cake was fully baked. So the oven door was opened too early. || Correct. Same form: one of two causes; evidence rules out one; so it was the other.
+B: The car wouldn't start either because the battery was dead or because it was out of gas. The mechanic found that the battery was dead. So the car was not out of gas. || different-form || Confirming one possibility doesn't rule out the other. Both could be true.
+C: If the store had raised its prices, its sales would have fallen. Its sales fell. So the store raised its prices. || reversal || This affirms the result to conclude the condition.
+D: Whenever Tomas skips breakfast, he gets a headache. He did not skip breakfast today. So he will not get a headache today. || negation || Denying the condition proves nothing about the result.
+E: The plants died either from frost or from disease. Most plant deaths in this region are caused by frost. So these plants probably died from frost. || different-form || This relies on a statistic and concludes "probably." The original eliminates one option and concludes with certainty.
+T: Elimination arguments work only when one option is ruled out. Confirming one option is a different, and flawed, move.
+
+=== r-pll-05 | par-quant | medium | quantifiers
+S: All of the paintings in the east gallery were donated by the Morrow family. Some of the paintings in the east gallery are landscapes. So some landscapes were donated by the Morrow family.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: All of the students in the jazz band take music theory. Some students who take music theory are seniors. So some seniors are in the jazz band. || different-form || The seniors could be music theory students outside the band. This is invalid, while the original is valid.
+B*: Every tree in Orchard Row was planted by volunteers. Some of the trees in Orchard Row are apple trees. So some apple trees were planted by volunteers. || Correct. Same form: all A are B, some A are C, so some C are B.
+C: Every employee at the Dunmore office works remotely on Fridays. Some people who work remotely on Fridays are managers. So some managers work at the Dunmore office. || different-form || The managers could be remote workers from other offices. Invalid.
+D: Every member of the choir sings at the holiday concert. No one who sings at the holiday concert is under twelve. So no member of the choir is under twelve. || different-form || Valid, but it's an "all" plus a "none." The original uses an "all" plus a "some."
+E: Most of the books on the top shelf are first editions. Some of the books on the top shelf are signed. So some signed books are first editions. || different-form || "Most" plus "some" doesn't guarantee overlap. The signed books could be the few that aren't first editions.
+T: In quantifier parallel questions, match the exact quantifiers in each premise and in the conclusion.
+
+=== r-pll-06 | par-quant | medium | quantifiers
+S: Most of the restaurants that opened downtown last year serve vegetarian dishes. Every restaurant that serves vegetarian dishes was inspected by the health department this spring. So most of the restaurants that opened downtown last year were inspected by the health department this spring.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Most of the novels on the prize shortlist were written by first-time authors. Most first-time authors receive small advances. So most of the shortlisted novels' authors received small advances. || different-form || "Most" followed by "most" doesn't chain. The original's second premise is "every."
+B: Every runner who finished the marathon received a medal. Most runners who received a medal had trained for six months. So most runners who finished had trained for six months. || different-form || The quantifiers are in the opposite order, and this version is invalid: the finishers could be the medalists who didn't train.
+C*: Most of the volunteers at the food bank are college students. Every college student who volunteers there received a parking permit. So most of the food bank's volunteers received a parking permit. || Correct. Same form: most A are B, all those B are C, so most A are C.
+D: Most of the houses on Pine Street have solar panels. Most houses with solar panels have low electric bills. So some houses on Pine Street have low electric bills. || different-form || Two "most" statements about different groups don't guarantee any overlap.
+E: Most of the paintings in the auction are oil paintings. Every oil painting in the auction is insured. So every painting in the auction is insured. || different-form || The conclusion jumps to "every," which doesn't follow. The original concludes "most."
+T: "Most, then all" carries the "most" forward. "All, then most" and "most, then most" don't.
+
+=== r-pll-07 | par-quant | medium | quantifiers
+S: No food sold at the Greenway Market contains artificial preservatives. All of the bread served at Della's Café comes from the Greenway Market. So none of the bread served at Della's Café contains artificial preservatives.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: No tool in the Ruiz family's garage is electric. Every tool Marco borrowed came from that garage. So none of the tools Marco borrowed is electric. || Correct. Same form: no A is B, all C are A, so no C is B.
+B: No film shown at the Rialto runs longer than two hours. Nightfall runs less than two hours. So Nightfall was shown at the Rialto. || reversal || Meeting the condition doesn't place a film at the Rialto. Invalid.
+C: Every coat sold at Dumont's is wool. Some wool coats are waterproof. So some coats sold at Dumont's are waterproof. || different-form || Invalid, and built from "all" and "some" rather than "no" and "all."
+D: No student in Ms. Lee's class failed the exam, and most of the debate team is in Ms. Lee's class. So most of the debate team passed. || different-form || Valid, but its middle premise and conclusion use "most," not "all" and "none."
+E: No restaurant on Elm Street serves alcohol. So no restaurant that serves alcohol is on Elm Street. || different-form || This just restates one premise in reverse. There's no second group.
+T: Line up the quantifiers: no, all, so none. Then check that the conclusion speaks about the same group the original does.
+
+=== r-pll-08 | par-cond | medium | conditional
+S: A bill can reach the governor's desk only if it passes the state senate, and a bill can pass the senate only if the majority leader schedules a vote on it. So a bill can reach the governor's desk only if the majority leader schedules a vote on it.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: A runner qualifies for the final only if she wins her heat. Ana won her heat. So Ana qualifies for the final. || reversal || A requirement is treated as a guarantee, and the argument is about one runner rather than a chain.
+B*: A restaurant can earn a Gold Fork only if it is reviewed by the Arden Guide, and the guide reviews a restaurant only if it has been open for a full year. So a restaurant can earn a Gold Fork only if it has been open for a full year. || Correct. Same form: A only if B, B only if C, so A only if C.
+C: A student can join the honors society only if she has a 3.5 GPA, and she can have a 3.5 GPA only if she takes advanced courses. So any student who takes advanced courses can join the honors society. || reversal || The chain is right, but the conclusion runs it backward.
+D: A plant blooms only if it gets full sun. The fern does not get full sun. So the fern will not bloom. || different-form || Valid, but it applies one rule to one case instead of chaining two rules.
+E: A ship may leave port only if the harbor master approves, unless it is an emergency vessel. The Marlin is leaving port. So either the harbor master approved or the Marlin is an emergency vessel. || different-form || Valid, but built around an exception and one ship, not a chain of requirements.
+T: "Only if" introduces a requirement. Chain requirements in the same direction the stimulus does.
+
+=== r-pll-09 | par-cond | medium | conditional
+S: To qualify for the Ellison Scholarship, an applicant must have both a 3.8 grade point average and a record of community service. Malik has a 3.9 grade point average but no record of community service. So Malik does not qualify for the Ellison Scholarship.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: A dish can be labeled organic only if all of its ingredients are organically grown and none contains synthetic additives. The tomato salad's tomatoes are organically grown, but its dressing contains a synthetic additive. So the salad cannot be labeled organic. || Correct. Same form: two requirements; one is met, the other fails; so the result can't happen.
+B: Anyone who both exercises regularly and eats well will feel healthy. Dana exercises regularly but does not eat well. So Dana will not feel healthy. || negation || Here the two conditions guarantee the result. Failing one doesn't rule the result out.
+C: To win the contest, a recipe must be both original and easy to make. Liang's recipe is original and easy to make. So Liang's recipe will win. || reversal || This treats the two requirements as enough to win.
+D: A car passes inspection only if its brakes and lights both work. The van's brakes work. So if its lights work, it will pass. || reversal || Again, requirements are treated as a guarantee.
+E: A house sells quickly if it is both well priced and well located. The Grant house sold quickly. So it must be well priced. || reversal || This reasons from the result back to a condition that guarantees it, which doesn't follow.
+T: When a result requires two things, failing either one blocks it. Make sure the choice's conditions are requirements, not guarantees.
+
+=== r-pll-10 | par-cond | medium | conditional
+S: Whenever the Kell River is high and the wind is from the east, the harbor at Port Annis floods. The river is high today, but the harbor has not flooded. So the wind is not from the east today.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Whenever a patient both takes Velorin and drinks alcohol, she becomes dizzy. Ms. Ortiz is taking Velorin and is not dizzy. So she has not been drinking alcohol. || Correct. Same form: A and B together guarantee C; A holds; C fails; so B fails.
+B: Whenever Lyle both stays up late and has an early class, he is tired the next day. Lyle stayed up late, and he is tired today. So he had an early class today. || reversal || This affirms the result, which proves nothing about the conditions.
+C: Whenever the store is both short-staffed and busy, customers wait in long lines. The store is not short-staffed today. So customers will not wait in long lines. || negation || Failing one condition doesn't rule out the result. The original denies the result.
+D: Whenever the oven is hot and the dough has risen, the bread bakes well. The dough has risen, but the oven isn't hot. So the bread will not bake well. || negation || Same error: one guaranteeing condition fails, and the argument wrongly concludes the result fails.
+E: Whenever the bus is late, Ana takes a taxi, and whenever she takes a taxi, she arrives on time. So whenever the bus is late, Ana arrives on time. || different-form || A chain of two conditionals, with no fact applied.
+T: With a two-part condition, a missing result plus one part present means the other part is missing. Check that the choice denies the result, not a condition.
+
+=== r-pll-11 | par-cond | medium | conditional
+S: If the city raises its sales tax, it will use the new revenue to repair the Fulton Bridge. If it does not raise the sales tax, it will qualify for a state grant, which it will use to repair the bridge. So the Fulton Bridge will be repaired.
+Q: The pattern of reasoning in which one of the following is most similar to that in the argument above?
+A*: If Rosa takes the morning flight, she will reach the conference before the keynote. If she doesn't take the morning flight, she will drive overnight and still arrive before the keynote. So Rosa will reach the conference before the keynote. || Correct. Same form: if A, then C; if not A, then C; so C either way.
+B: If Rosa takes the morning flight, she will arrive before the keynote. She will not take the morning flight. So she will not arrive before the keynote. || negation || Denying the condition doesn't rule out the result. The original covers both possibilities.
+C: If it rains, the picnic will move indoors, and if the picnic moves indoors, fewer people will come. So if it rains, fewer people will come. || different-form || A chain of conditionals, not two cases that lead to the same result.
+D: If the shop lowers its prices, it will gain customers, and if it advertises, it will also gain customers. The shop gained customers. So it either lowered its prices or advertised. || reversal || This reasons from the result back to the conditions, which doesn't follow.
+E: If the team hires a new coach, attendance will rise. If it doesn't, the old coach will stay. So either attendance will rise or the old coach will stay. || different-form || Valid, but the two cases lead to different results, so the conclusion is an either-or, not one sure result.
+T: "Either way" arguments cover both possibilities and reach the same result in each. The match must do the same.
+
+=== r-pll-12 | par-gen | easy | structure
+S: The missing file was deleted by one of the three people who had access to it: Ahmed, Bea, or Carl. Ahmed was on vacation all week, and Bea's account shows no activity on the day the file disappeared. So Carl deleted the file.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: The bakery's best seller is the rye loaf, the brioche, or the sourdough. The owner says the rye loaf sells the least, and receipts show the brioche sells fewer loaves than the sourdough. So the sourdough is the best seller. || Correct. Same form: three possibilities, two ruled out, so the third.
+B: One of three candidates, Ortiz, Park, or Quinn, will be hired. Quinn has the most experience. So Quinn will be hired. || different-form || This picks an option for a positive reason instead of eliminating the others.
+C: The window was broken either by the wind or by a baseball. A baseball was found near the window. So a baseball broke the window. || different-form || This leans on evidence for one option without ruling out the other.
+D: Everyone who saw the play liked it. Mara liked the play. So Mara saw it. || reversal || A conditional run backward, not an elimination.
+E: The award will go to Tess, Uri, or Vic. Tess did not apply this year. So the award will go to Uri. || different-form || Only one option is eliminated, so Vic is still possible.
+T: In elimination arguments, count the options and count what's ruled out. The match leaves exactly one standing.
+
+=== r-pll-13 | par-gen | medium | structure
+S: Critics claim that no film adapted from a video game has ever won a major film award. But the 2019 film Tidebreaker, adapted from the game of the same name, won the Golden Reel for best screenplay. So the critics' claim is false.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: My uncle insists that every bird that eats insects flies south for the winter. But the chickadees at our feeder eat insects and stay here all winter. So my uncle is wrong. || Correct. Same form: a sweeping claim about all cases is refuted by one counterexample.
+B: Ellen claims that some restaurants on Main Street are open past midnight. But Casa Verde, on Main Street, closes at ten. So Ellen's claim is false. || different-form || One counterexample can't refute a "some" claim. Other restaurants could still be open late.
+C: Trainers say every dog that is walked daily stays calm indoors. Rufus isn't walked daily. So Rufus won't stay calm indoors. || negation || This misapplies a rule rather than refuting a claim.
+D: Most cyclists who ride in the rain wear bright jackets. Pia rides in the rain. So Pia probably wears a bright jacket. || different-form || This applies a statistic. It doesn't refute anything.
+E: Everyone in the club agrees that the new trail will be popular. So the new trail will be popular. || different-form || This leans on agreement rather than offering a counterexample.
+T: One counterexample defeats an "every" or "no" claim. It can't defeat a "some" claim.
+
+=== r-pll-14 | par-gen | medium | quantifiers
+S: Most of the tomatoes grown in the Delfino greenhouse are sold to local restaurants. This crate of tomatoes was grown in the Delfino greenhouse. So these tomatoes will probably be sold to a local restaurant.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Every apple from the Kerr orchard is organic. This bag of apples is from the Kerr orchard. So these apples are organic. || different-form || "Every" supports a certain conclusion. The original works from "most" to "probably."
+B*: Most students who take Professor Hahn's seminar go on to graduate school. Teo is taking Professor Hahn's seminar. So Teo will probably go on to graduate school. || Correct. Same form: most A are B, this is an A, so it is probably B.
+C: Most people who own sailboats live near the coast. Ruth lives near the coast. So Ruth probably owns a sailboat. || reversal || This runs the "most" statement backward.
+D: Most of the cars on Gil's lot are used. So most used cars are sold on Gil's lot. || reversal || This flips a "most" statement, which doesn't follow.
+E: Some members of the hiking club are teachers. Omar is in the hiking club. So Omar is a teacher. || different-form || "Some" can't support even a "probably," and this conclusion is stated as certain.
+T: Match the strength of the conclusion. "Most" supports "probably," and "every" supports "must."
+
+=== r-pll-15 | par-gen | medium | structure
+S: The Saltmarsh Inn and the Harbor House are small hotels on the same street, with similar prices and similar rooms. Last summer the Saltmarsh Inn was fully booked every weekend. So the Harbor House was probably fully booked every weekend last summer too.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Maple and Birch are elementary schools in the same district, with similar class sizes and similar students. Maple's students did well on this year's state reading test. So Birch's students probably did well on it too. || Correct. Same form: two things are alike in relevant ways, one has a feature, so the other probably does too.
+B: The Rios family's garden and the Chen family's garden both won prizes this year. So both families must use the same fertilizer. || different-form || This infers a shared cause from a shared result. It isn't an analogy from one case to another.
+C: The two bakeries on Elm Street are similar, but only Rosalind's uses imported flour. So Rosalind's bread probably tastes better. || different-form || This argues from a difference, not a similarity.
+D: Most hotels in Bayview were full last weekend. The Gull Hotel is in Bayview. So it was probably full. || different-form || This applies a statistic about a group, not a comparison between two similar things.
+E: Pine Lake's fish population grew after the town banned motorboats. So if Elm Lake bans motorboats, its fish population will grow. || different-form || This is a causal prediction, and it never shows the two lakes are alike.
+T: An argument by analogy lists relevant similarities, then carries a feature from one case to the other. Look for both parts.
+
+=== r-pll-16 | par-cond | medium | conditional
+S: The Dunmore Concert will be held outdoors unless it rains. The concert is not being held outdoors. So it must be raining.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Mr. Diaz will take the train unless his car is repaired in time. Mr. Diaz did not take the train. So his car was repaired in time. || Correct. "A unless B" means if not B, then A. Both arguments deny A and conclude B.
+B: The museum will stay open late unless attendance is low. Attendance was low. So the museum did not stay open late. || negation || "Unless" doesn't work in reverse. Low attendance leaves the outcome open.
+C: The store will close early unless a shipment arrives. A shipment arrived. So the store did not close early. || negation || Same error: the "unless" condition happening tells you nothing.
+D: The game will be canceled if it snows. It snowed. So the game was canceled. || different-form || Valid, but it applies a plain conditional forward. The original denies the outcome.
+E: Lena walks to work unless it rains, and when she walks, she stops for coffee. So if it doesn't rain, Lena stops for coffee. || different-form || A chain, not an application to a fact.
+T: Translate "A unless B" as "if not B, then A." When A fails, B must hold. When B holds, you know nothing.
+
+=== r-pll-17 | par-quant | medium | quantifiers
+S: No member of the city's planning board owns property downtown. Some of the people who spoke against the parking proposal are members of the planning board. So some of the people who spoke against the proposal do not own property downtown.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: No vegetable sold at the Thursday market is imported. Some of the vegetables in Ana's soup were bought at the Thursday market. So some of the vegetables in Ana's soup are not imported. || Correct. Same form: no A is B, some C are A, so some C are not B.
+B: No book in the rare collection may be checked out. Some books on Ian's list may not be checked out. So some books on Ian's list are in the rare collection. || reversal || The books that can't be checked out might be in other collections. Invalid.
+C: All of the employees at the Lyle plant belong to the union. Some people at the rally belong to the union. So some people at the rally work at the Lyle plant. || different-form || Invalid, and built from "all" and "some."
+D: No player on the varsity team is a freshman, and every player in the photo is on the varsity team. So no player in the photo is a freshman. || different-form || Valid, but "every" and "no" give a universal conclusion. The original uses "some."
+E: Some paintings in the auction are forgeries, and some forgeries are worth a great deal. So some paintings in the auction are worth a great deal. || different-form || Two "some" statements don't guarantee overlap.
+T: A "some" premise gives a "some" conclusion. Check that the choice's conclusion has the same quantifier and the same negation.
+
+=== r-pll-18 | par-cond | easy | conditional
+S: Every plant that thrives in the Bellamy shade garden needs very little water. So any plant that needs a lot of water will not thrive in the Bellamy shade garden.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Every applicant the agency hires speaks two languages. So any applicant who speaks only one language will not be hired by the agency. || Correct. Same form: all A are B, so anything that isn't B isn't A.
+B: Every car that passes the emissions test is less than ten years old. So any car less than ten years old will pass the test. || reversal || This reverses the rule.
+C: Every student who makes the honor roll studies every night. So any student who doesn't make the honor roll doesn't study every night. || negation || This negates both sides without reversing them, which doesn't follow.
+D: Every dog adopted from the shelter is vaccinated, and every vaccinated dog gets a free checkup. So every dog adopted from the shelter gets a free checkup. || different-form || A chain of two rules, not a contrapositive.
+E: Most houseplants that grow quickly need bright light. So most houseplants that get little light grow slowly. || different-form || "Most" statements don't have contrapositives. This doesn't follow.
+T: A valid contrapositive reverses and negates. Reversing alone or negating alone is a flaw.
+
+=== r-pll-19 | par-cond | medium | conditional
+S: If the flour shipment had arrived on Monday, the store would have restocked its shelves by Tuesday. And if the shelves had been restocked by Tuesday, the store would not have run out of flour on Wednesday. But the store did run out of flour on Wednesday. So the shipment did not arrive on Monday.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: If Hal had mailed the check on Friday, it would have reached the bank by Monday. If it had reached the bank by Monday, his payment would not have been late. But his payment was late. So Hal did not mail the check on Friday. || Correct. Same form: if A then B, if B then C, not C, so not A.
+B: If the city plants trees on Oak Street this spring, the street will be shaded by summer, and if it is shaded, shops there will see more customers. The city will plant the trees. So the shops will see more customers. || different-form || Valid, but it runs the chain forward from a fact. The original runs it backward from a failed result.
+C: If the battery had been charged overnight, the phone would have lasted all day. The phone lasted all day. So the battery was charged overnight. || reversal || This affirms the result to conclude the condition.
+D: If the team had practiced more, it would have played better, and if it had played better, it would have won. The team did not practice more. So the team lost. || negation || Denying the first condition proves nothing about the last result.
+E: If the bridge was closed, traffic was heavy. So if traffic was not heavy, the bridge was not closed. || different-form || This only restates one conditional as its contrapositive. There's no chain and no fact.
+T: In a chain, a failed last link knocks out the first. Look for the choice that denies the end and concludes the beginning failed.
+
+=== r-pll-20 | par-cond | medium | conditional
+S: Only residents of Coldwater County are allowed to fish in Lake Arden without a permit. Ines is allowed to fish in Lake Arden without a permit. So Ines is a resident of Coldwater County.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Only members of the Ellery Club may use the club's tennis courts. Felix may use the club's tennis courts. So Felix is a member of the Ellery Club. || Correct. "Only A may do B" means doing B requires A. Both arguments have someone doing B and conclude A.
+B: Only registered voters may sign the petition. Gail is a registered voter. So Gail may sign the petition. || reversal || Being a registered voter is required, not a guarantee.
+C: Only licensed electricians may install wiring in the building. Hugo is not a licensed electrician. So Hugo may not install wiring there. || different-form || Valid, but it denies the requirement. The original affirms the permission.
+D: Every student in the band may use the practice rooms. Ivy may use the practice rooms. So Ivy is in the band. || reversal || "Every" isn't "only." This argument reverses a guarantee.
+E: Only ticket holders may enter the stadium, and only people over twelve may buy tickets. So only people over twelve may enter the stadium. || different-form || A chain of two requirements, not an application to one person.
+T: "Only A are B" means B requires A. Translate before you compare.
+
+=== r-pll-21 | par-cond | medium | conditional
+S: Every exhibit at the regional science fair that uses live animals must be approved by the safety committee. But the safety committee will not approve any exhibit that is entered after the deadline. So no exhibit that uses live animals can be entered after the deadline.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Every dish served at the Harbor Club banquet must be prepared by the head chef. But the head chef will not prepare any dish that contains shellfish. So no dish served at the banquet can contain shellfish. || Correct. Same form: A requires B, C rules out B, so A rules out C.
+B: Every painting in the exhibit must be insured, and the insurer covers every painting worth over $1 million. So every painting in the exhibit is worth over $1 million. || reversal || Being insured doesn't mean being worth over $1 million. The second premise is used backward.
+C: Dr. Ruiz will not operate on any patient who smokes. Mr. Fell was not operated on by Dr. Ruiz. So Mr. Fell smokes. || reversal || Not getting surgery doesn't show that someone smokes.
+D: Every runner in the race must register online, and the website won't register anyone under sixteen. So anyone sixteen or older may run in the race. || reversal || The premises set requirements. The conclusion treats age as a guarantee of running.
+E: Some players on the team were recruited by Coach Ames, and Coach Ames never recruits players under six feet tall. So some players on the team are at least six feet tall. || different-form || Valid, but it uses "some" and reaches a "some" conclusion. The original is universal throughout.
+T: When one rule requires B and another forbids B, anything that needs B can't be paired with what forbids it. That's the pattern to match.
+
+=== r-pll-22 | par-gen | easy | structure
+S: The sailboat Kestrel is faster than the Merlin, and the Merlin is faster than the Osprey. So the Kestrel is faster than the Osprey.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: The Rio Hotel is more expensive than the Bay Hotel, and the Crest Hotel is more expensive than the Bay Hotel. So the Rio is more expensive than the Crest. || different-form || Both hotels are compared only to the Bay, so nothing follows about the Rio versus the Crest.
+B*: Dana earns more than Eli, who earns more than Farah. So Farah earns less than Dana. || Correct. Same form: X exceeds Y, Y exceeds Z, so X exceeds Z, here stated from Farah's side.
+C: Pine Lake is deeper than Silver Lake, and Silver Lake is wider than Echo Lake. So Pine Lake is wider than Echo Lake. || different-form || It mixes two different comparisons, depth and width, so nothing carries over.
+D: The green model sold more units than the blue model. So the blue model must have sold fewer units than every other model. || different-form || One comparison can't rank the blue model against every model.
+E: Most dogs that are larger than Rex are larger than Fido. Bruno is larger than Rex. So Bruno is probably larger than Fido. || different-form || A statistical argument, not a chain of comparisons.
+T: Chained comparisons must use the same relation in the same direction. A conclusion can be worded from the other end and still match.
+
+=== r-pll-23 | par-gen | medium | sampling
+S: In a random sample of 400 households in Fairburn, 70 percent said they recycle every week. So roughly 70 percent of all Fairburn households recycle every week.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Inspectors tested 200 randomly selected bottles from the Kline bottling plant and found that 3 percent were underfilled. So about 3 percent of all the bottles from the plant are underfilled. || Correct. Same form: a random sample shows a rate, so the whole group has about that rate.
+B: A magazine invited readers to mail in their opinions of the new mayor, and 80 percent of the letters criticized her. So about 80 percent of the city's residents disapprove of her. || different-form || This sample chose itself, so it isn't random. The original's sample is random.
+C: Last season the Hawks won 60 percent of their games. So they will win about 60 percent of their games this season. || different-form || This predicts the future from the past rather than generalizing from a sample.
+D: Most hospitals in the state have long emergency-room waits. Saint Jude's is a hospital in the state. So it probably has long waits. || different-form || This applies a group statistic to one member. It doesn't generalize from a sample.
+E: A random survey of 300 voters found that none had heard of the candidate. So no voter in the state has heard of her. || different-form || This turns a sample result into an absolute "no one," which a sample can't support. The original concludes "roughly."
+T: A sound sample generalization uses a random sample and a hedged conclusion. Match both features.
+
+=== r-pll-24 | par-quant | easy | quantifiers
+S: None of the employees in the accounting department works on weekends. Mei works every Saturday. So Mei is not an employee in the accounting department.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: No medication on the clinic's approved list contains aspirin. Fenadol contains aspirin. So Fenadol is not on the clinic's approved list. || Correct. Same form: no A is B, this is B, so it isn't A.
+B: No player on the team is over six feet tall. Raj is not on the team. So Raj is over six feet tall. || negation || Not being on the team tells you nothing about Raj's height.
+C: Every house on Cedar Street is painted white. The Lowe house is painted white. So it is on Cedar Street. || reversal || This affirms the result to conclude the condition.
+D: None of the stores in the mall is open on Sunday. The bookstore is closed on Sunday. So the bookstore is in the mall. || reversal || Closed on Sunday doesn't place a store in the mall.
+E: Most of the dogs at the shelter are puppies. Max is at the shelter. So Max is probably a puppy. || different-form || A statistical argument with a "probably" conclusion.
+T: "No A is B" works in both directions: anything that is B isn't A. Look for that move.
+
+=== r-pll-25 | par-cond | medium | conditional
+S: Whenever Lucia visits her grandmother, she either takes the train or borrows her brother's car. Lucia visited her grandmother last weekend, and her brother's car was in the shop all weekend. So Lucia took the train last weekend.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Whenever the orchestra performs outdoors, it either rents a tent or hires extra stagehands. The orchestra performed outdoors on Friday, and it hired no extra stagehands. So it rented a tent on Friday. || Correct. Same form: A guarantees B or C; A happened; C didn't; so B did.
+B: Whenever Theo cooks dinner, he makes either pasta or soup. Theo made soup tonight. So he cooked dinner tonight. || reversal || This reasons from an outcome back to the condition.
+C: Whenever the Hollings host a party, they serve either wine or cider. At Saturday's party they served wine. So they did not serve cider. || different-form || Serving one option doesn't rule out the other.
+D: Whenever the bakery runs out of rye, it bakes more overnight, and whenever it bakes overnight, it pays overtime. So whenever it runs out of rye, it pays overtime. || different-form || A chain of conditionals with no either-or.
+E: The ferry runs only if the sea is calm. The sea was calm on Tuesday. So the ferry ran on Tuesday. || reversal || A requirement is treated as a guarantee.
+T: Break the stimulus into parts: a trigger, an either-or result, and one option ruled out. The match needs all three.
+
+=== r-pll-26 | par-gen | medium | causal
+S: Two groups of tomato plants were grown in identical soil, light, and temperature. The only difference was that one group was watered with rainwater and the other with tap water. The rainwater group grew much larger. So watering with rainwater rather than tap water caused the larger growth.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Two classes at Ridgeway School used the same textbook, had the same teacher, and met at the same time of day. The only difference was that one class took a short quiz at the start of every lesson. That class scored much higher on the final exam. So the quizzes were responsible for the higher scores. || Correct. Same form: two groups alike in every way but one, a different outcome, so the one difference caused it.
+B: People who drink green tea live longer, on average, than people who don't. So drinking green tea lengthens people's lives. || different-form || A correlation with no controlled comparison.
+C: The town's traffic accidents fell the year it installed speed cameras. So the cameras caused the drop. || different-form || A before-and-after comparison, not two matched groups.
+D: One field was treated with a new fertilizer and produced more corn than another field that had different soil and got more rain. So the fertilizer increased the yield. || different-form || The groups differ in several ways, so the original's key feature, a single difference, is missing.
+E: Everyone who attended the workshop was promoted, and everyone who was promoted attended the workshop. So attending the workshop and being promoted always go together. || different-form || This just restates a perfect match between two groups. It makes no causal comparison.
+T: A controlled comparison holds everything constant except one factor. The match must say so, not just show a correlation.
+
+=== r-pll-27 | par-cond | medium | conditional
+S: The city will repave Delancey Street this year if either the state provides a road grant or the city's own budget shows a surplus. The city's budget shows a surplus this year. So the city will repave Delancey Street this year.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Mira will get a bonus this year if she either lands a major client or finishes the Kepler project early. She finished the Kepler project early. So Mira will get a bonus this year. || Correct. Same form: if A or B, then C; B; so C.
+B: The picnic will be held at the lake if the weather is warm and the park is open. The weather is warm. So the picnic will be held at the lake. || different-form || Here both conditions are needed together, so one alone doesn't guarantee the result.
+C: The store gives a discount if a customer has a coupon or is a member. Sal got a discount. So Sal is a member. || reversal || This reasons from the result back to one condition.
+D: Ezra will be promoted only if he passes the exam or gets a recommendation. He passed the exam. So he will be promoted. || reversal || Here the either-or is a requirement, and the argument treats meeting it as a guarantee.
+E: The tour runs if at least ten people sign up. Fewer than ten signed up. So the tour won't run. || negation || Denying the condition proves nothing.
+T: "If A or B, then C" means either one is enough. Check that the choice's condition really is an "or" that guarantees the result.
+
+=== r-pll-28 | par-gen | easy | structure
+S: Anyone who borrows a tool from the community workshop should return it cleaned. Ravi borrowed a sander from the community workshop. So Ravi should return the sander cleaned.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Any pet owner whose dog damages a neighbor's garden ought to pay for the repairs. Mrs. Hale's dog damaged her neighbor's garden. So Mrs. Hale ought to pay for the repairs. || Correct. Same form: a rule about what someone should do, a case that fits it, and a "should" conclusion about that case.
+B: Diners who receive poor service usually leave small tips. The Grants received poor service last night. So they probably left a small tip. || different-form || This predicts behavior from a pattern. It makes no claim about what anyone should do.
+C: Anyone who returns a library book late must pay a fine. Ezra paid a fine. So Ezra returned a book late. || reversal || This reasons from the result back to the condition.
+D: Drivers ought to slow down in school zones. Leah slows down in school zones. So Leah is a careful driver. || different-form || It moves from following a rule to a judgment about character, not from a rule to what someone should do.
+E: Anyone who breaks a store's display ought to pay for it. Ines did not break the display. So Ines ought not to pay for anything at the store. || negation || Not meeting the condition doesn't show what Ines ought to do.
+T: Parallel questions care about the type of conclusion. A "should" conclusion needs a "should" match, not a prediction.
+
+=== r-pll-29 | par-quant | medium | quantifiers
+S: Every film nominated for the Grand Prize premiered at the Lisbon festival, and every film that premiered at the Lisbon festival was reviewed in Cine Monthly. Some documentaries were nominated for the Grand Prize. So some documentaries were reviewed in Cine Monthly.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A*: Every student in the robotics club took physics, and every student who took physics passed algebra. Some sophomores are in the robotics club. So some sophomores passed algebra. || Correct. Same form: all A are B, all B are C, some D are A, so some D are C.
+B: Every wine in the cellar is French, and every French wine in the cellar is aged in oak. Some red wines are aged in oak. So some red wines are in the cellar. || reversal || The oak-aged reds could be outside the cellar. This runs the chain backward.
+C: All the houses on Ridge Road have solar panels, and some houses with solar panels have batteries. Some new houses are on Ridge Road. So some new houses have batteries. || different-form || The second link is only "some," so the chain breaks.
+D: Every runner on the team trains daily, and everyone who trains daily stretches. So every runner on the team stretches. || different-form || Valid, but it has no "some" group and reaches a universal conclusion.
+E: Most dogs at the kennel are retrievers, and most retrievers are friendly. Some puppies are at the kennel. So some puppies are friendly. || different-form || "Most" links don't chain, so the puppies could miss every friendly dog.
+T: Every link in a quantifier chain has to be an "all" for a "some" to pass all the way through.

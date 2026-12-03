@@ -1,0 +1,509 @@
+# Dialogue questions: Point of Disagreement, Point of Agreement, and how a reply works.
+# Modeled on real LSAT dialogue questions. Several dialogues carry a disagree and an agree
+# question, the way older LSATs paired two questions on one stimulus.
+
+=== r-dis-01 | dis | easy | structure
+S: Ana: The city should replace the old Elm Street bridge now. Repairs cost us more every year, and engineers say it will need a full rebuild within a decade anyway.
+Ben: The bridge does need major work soon. But replacing it now would use up our entire road budget for three years. We should keep repairing it until we've saved enough for a replacement.
+Q: Ana and Ben disagree over whether
+A*: the city should replace the Elm Street bridge now || Correct. Ana says replace it now. Ben says keep repairing it until the money is saved.
+B: the bridge will need major work in the coming years || agree || Both accept this: Ana cites the engineers, and Ben says it needs major work soon.
+C: replacing the bridge would use up the road budget for three years || one-speaker || Only Ben makes this claim. Ana never addresses the budget.
+D: engineers are qualified to judge the bridge's condition || out-of-scope || Neither questions the engineers.
+E: repair costs for the bridge have risen every year || one-speaker || Only Ana says this.
+T: A disagreement answer needs both speakers to take a stand, on opposite sides.
+
+=== r-agr-01 | agr | easy | structure
+S: Ana: The city should replace the old Elm Street bridge now. Repairs cost us more every year, and engineers say it will need a full rebuild within a decade anyway.
+Ben: The bridge does need major work soon. But replacing it now would use up our entire road budget for three years. We should keep repairing it until we've saved enough for a replacement.
+Q: Ana's and Ben's statements provide the most support for the claim that they agree that
+A: the city should replace the bridge now || disputed || This is exactly what they disagree about.
+B*: the bridge will need major work within the next several years || Correct. Ana says it will need a rebuild within a decade, and Ben says it needs major work soon.
+C: the bridge's repair costs have risen every year || one-speaker || Only Ana mentions rising costs.
+D: the city's road budget is too small || out-of-scope || Neither says the budget is too small.
+E: the city should save money for a replacement || one-speaker || That's Ben's plan. Ana doesn't address saving.
+T: Agreement answers often hide in a concession: "The bridge does need major work" is Ben granting Ana's point.
+
+=== r-dis-02 | dis | medium | causal
+S: Priya: Our study found that people who drink three cups of coffee a day have lower rates of liver disease. This suggests that coffee protects the liver.
+Marcus: Your data are solid. But people who drink that much coffee also tend to drink less alcohol, and alcohol is a major cause of liver disease. The difference may have nothing to do with coffee.
+Q: The dialogue provides the most support for the claim that Priya and Marcus disagree over whether
+A: people who drink three cups of coffee a day have lower rates of liver disease || agree || Marcus accepts the data, so both hold this.
+B*: the study's results suggest that coffee protects the liver || Correct. Priya says they do. Marcus says the difference may have nothing to do with coffee.
+C: alcohol is a major cause of liver disease || one-speaker || Only Marcus says this.
+D: people should drink more coffee || out-of-scope || Neither gives this advice.
+E: heavy coffee drinkers drink less alcohol than other people || one-speaker || Only Marcus says this.
+T: When the second speaker accepts the data but offers another explanation, the dispute is about what the data show.
+
+=== r-agr-02 | agr | easy | causal
+S: Priya: Our study found that people who drink three cups of coffee a day have lower rates of liver disease. This suggests that coffee protects the liver.
+Marcus: Your data are solid. But people who drink that much coffee also tend to drink less alcohol, and alcohol is a major cause of liver disease. The difference may have nothing to do with coffee.
+Q: Priya and Marcus are committed to agreeing with each other about which one of the following?
+A*: People who drink three cups of coffee a day have lower rates of liver disease than other people. || Correct. Priya reports it, and Marcus calls the data solid.
+B: Coffee protects the liver. || disputed || Priya suggests it. Marcus doubts it.
+C: Heavy coffee drinkers drink less alcohol than others. || one-speaker || Only Marcus says this.
+D: Alcohol causes more liver disease than any other factor. || too-strong || Marcus calls alcohol "a major cause," not the biggest, and Priya says nothing about it.
+E: The study should be repeated with more participants. || out-of-scope || Neither suggests this.
+T: "Your data are solid" signals agreement about the facts, even when the speakers disagree about the cause.
+
+=== r-dis-03 | dis | medium | structure
+S: Lena: The school's phone ban has been good for our students. They're less distracted in class, and that matters more than anything else the ban affects.
+Omar: They are less distracted. But they've also lost an easy way to look things up during discussions, and that loss outweighs the gain. The ban has done more harm than good.
+Q: On the basis of their statements, Lena and Omar are committed to disagreeing about which one of the following?
+A: Students have been less distracted in class since the ban. || agree || Omar grants this, so they agree.
+B*: The phone ban has done more good than harm. || Correct. Lena says the ban has been good for students overall. Omar says it has done more harm than good.
+C: Students used phones to look things up during discussions. || one-speaker || Only Omar mentions this.
+D: The ban should apply only to younger students. || out-of-scope || Neither suggests this.
+E: Teachers should be allowed to set their own phone rules. || out-of-scope || Neither discusses who sets the rules.
+T: Overall verdicts ("more good than harm") are classic disagreement points when the speakers weigh the same facts differently.
+
+=== r-agr-03 | agr | medium | structure
+S: Lena: The school's phone ban has been good for our students. They're less distracted in class, and that matters more than anything else the ban affects.
+Omar: They are less distracted. But they've also lost an easy way to look things up during discussions, and that loss outweighs the gain. The ban has done more harm than good.
+Q: Lena and Omar are committed to agreeing with each other about which one of the following?
+A: The ban has done more harm than good. || disputed || This is Omar's view, and Lena rejects it.
+B: Looking things up during discussions matters more than focus. || disputed || Omar weighs it that way. Lena says focus matters most.
+C*: Students have been less distracted in class since the ban. || Correct. Lena says so, and Omar opens by agreeing.
+D: The phone ban should be lifted. || disputed || Omar's view implies this, but Lena's points the other way.
+E: Phones are useful for research. || one-speaker || Only Omar suggests this.
+T: Short concessions like "They are less distracted" are where agreement answers live.
+
+=== r-dis-04 | dis | medium | structure
+S: Jae: The painting Harbor at Dusk must be by Vermeer's student, not by Vermeer. Its brushwork is looser than in any painting we know Vermeer made.
+Rosa: Looser brushwork alone doesn't rule out Vermeer. Artists' styles change, and Harbor at Dusk may come from a late period from which no other paintings survive. The brushwork doesn't settle who painted it.
+Q: Jae and Rosa disagree over whether
+A*: the looser brushwork shows that Vermeer did not paint Harbor at Dusk || Correct. Jae says it does. Rosa says it doesn't settle the question.
+B: Harbor at Dusk has looser brushwork than any painting known to be Vermeer's || agree || Rosa accepts the looser brushwork, so this is common ground.
+C: Vermeer's style changed late in his life || one-speaker || Rosa raises this only as a possibility, and Jae says nothing about it.
+D: Vermeer painted Harbor at Dusk || one-speaker || Jae says Vermeer didn't, but Rosa never says he did. She says only that the question is open.
+E: Vermeer's student painted many harbor scenes || out-of-scope || Neither speaker mentions other harbor scenes.
+T: A speaker who says "that doesn't prove it" isn't claiming the opposite. Choice D is the trap.
+
+=== r-agr-04 | agr | medium | structure
+S: Jae: The painting Harbor at Dusk must be by Vermeer's student, not by Vermeer. Its brushwork is looser than in any painting we know Vermeer made.
+Rosa: Looser brushwork alone doesn't rule out Vermeer. Artists' styles change, and Harbor at Dusk may come from a late period from which no other paintings survive. The brushwork doesn't settle who painted it.
+Q: Jae's and Rosa's statements provide the most support for holding that they agree that
+A*: the brushwork of Harbor at Dusk is looser than that of any painting known to be Vermeer's || Correct. Jae states it, and Rosa accepts it when she argues that looser brushwork alone doesn't rule out Vermeer.
+B: Harbor at Dusk was painted by Vermeer's student || one-speaker || Only Jae says this.
+C: brushwork is the best evidence of who painted a work || out-of-scope || Neither says this, and Rosa doubts the brushwork settles anything.
+D: Vermeer painted works that have since been lost || one-speaker || Rosa raises this as a possibility. Jae doesn't address it.
+E: Harbor at Dusk is a forgery || out-of-scope || No one suggests forgery.
+T: When a speaker argues "that alone doesn't prove it," she accepts the fact and denies only what it proves.
+
+=== r-dis-05 | dis | easy | structure
+S: Tess: The high school should start at 9 a.m. instead of 7:45. Teenagers need more sleep, and later start times help them get it.
+Hugo: Teens do need more sleep. But a later start would push sports practices past dark and force many parents to change their work schedules. The school should keep its current start time.
+Q: Tess and Hugo disagree over whether
+A: teenagers need more sleep || agree || Hugo grants this.
+B*: the high school should start at 9 a.m. || Correct. Tess says it should. Hugo says keep the current time.
+C: a later start would push sports practices past dark || one-speaker || Only Hugo says this.
+D: later start times help teenagers get more sleep || one-speaker || Tess says this. Hugo never denies it.
+E: parents should be consulted about school schedules || out-of-scope || Neither raises consultation.
+T: Find each speaker's conclusion. When they point in opposite directions, that's usually the answer.
+
+=== r-agr-05 | agr | easy | structure
+S: Tess: The high school should start at 9 a.m. instead of 7:45. Teenagers need more sleep, and later start times help them get it.
+Hugo: Teens do need more sleep. But a later start would push sports practices past dark and force many parents to change their work schedules. The school should keep its current start time.
+Q: Tess and Hugo are committed to agreeing with each other about which one of the following?
+A*: Teenagers need more sleep. || Correct. Tess says it, and Hugo agrees.
+B: The school should keep its current start time. || disputed || This is what they disagree about.
+C: Later start times help teenagers sleep more. || one-speaker || Only Tess claims this.
+D: Sports practices should end before dark. || one-speaker || Hugo implies a concern about practices past dark. Tess says nothing.
+E: Many parents would have to change their work schedules. || one-speaker || Only Hugo says this.
+T: "Teens do need more sleep" is a textbook concession, and concessions mark agreement.
+
+=== r-dis-06 | dis | medium | causal
+S: Kofi: Raising Dorran's minimum wage to $15 will cost jobs. When businesses must pay more per worker, they hire fewer workers.
+Ines: Businesses do try to cut costs when wages rise. But higher wages also mean workers spend more, which raises demand for businesses' products. In Dorran, that extra demand will more than make up for the higher costs, so employment won't fall.
+Q: Kofi and Ines disagree over whether
+A*: raising the minimum wage to $15 will reduce employment in Dorran || Correct. Kofi says it will cost jobs. Ines says employment won't fall.
+B: businesses try to cut costs when wages rise || agree || Ines grants this.
+C: higher wages lead workers to spend more || one-speaker || Only Ines says this.
+D: Dorran should raise its minimum wage || out-of-scope || Neither says what Dorran should do. They predict effects.
+E: demand for products in Dorran is falling || out-of-scope || Neither says this.
+T: Predictions can be disagreement points. Check that the choice says what each speaker predicts, not what they recommend.
+
+=== r-agr-06 | agr | medium | causal
+S: Kofi: Raising Dorran's minimum wage to $15 will cost jobs. When businesses must pay more per worker, they hire fewer workers.
+Ines: Businesses do try to cut costs when wages rise. But higher wages also mean workers spend more, which raises demand for businesses' products. In Dorran, that extra demand will more than make up for the higher costs, so employment won't fall.
+Q: Kofi and Ines are committed to agreeing with each other about which one of the following?
+A: Higher wages raise demand for businesses' products. || one-speaker || Only Ines says this.
+B*: Businesses respond to higher wage costs by trying to cut costs. || Correct. Kofi says businesses hire fewer workers to save money, and Ines concedes that businesses try to cut costs.
+C: Employment in Dorran will fall if the wage rises. || disputed || This is their disagreement.
+D: Dorran's minimum wage is too low. || out-of-scope || Neither speaker says this.
+E: The extra demand will make up for the higher costs. || one-speaker || Only Ines claims this.
+T: When one speaker's mechanism is conceded in general terms ("try to cut costs"), that general claim is the agreement.
+
+=== r-dis-07 | dis | medium | structure
+S: Nadia: We shouldn't run the photo of the accident victim. Even with her face blurred, people who know her will recognize her car, and her family hasn't been told yet.
+Felipe: If her family hasn't been told, I agree we can't run anything that identifies her. But that car is a common model in a common color, and the plates are hidden. No one could identify her from this photo.
+Q: The dialogue provides the most support for the claim that Nadia and Felipe disagree over whether
+A: the paper should not publish anything that identifies the victim before her family is told || agree || Felipe accepts this.
+B*: people who know the victim could identify her from the photo || Correct. Nadia says they'd recognize the car. Felipe says no one could identify her.
+C: the victim's family has been told || agree || Felipe doesn't dispute Nadia's claim. He reasons from it.
+D: blurring a face is enough to hide a person's identity || one-speaker || Nadia implies it isn't enough here, but Felipe never discusses faces.
+E: the photo is newsworthy || out-of-scope || Neither discusses newsworthiness.
+T: "If X, I agree..." usually means the speaker accepts X for the sake of argument. Look for the factual claim he actually denies.
+
+=== r-agr-07 | agr | medium | structure
+S: Nadia: We shouldn't run the photo of the accident victim. Even with her face blurred, people who know her will recognize her car, and her family hasn't been told yet.
+Felipe: If her family hasn't been told, I agree we can't run anything that identifies her. But that car is a common model in a common color, and the plates are hidden. No one could identify her from this photo.
+Q: Nadia and Felipe are committed to agreeing with each other about which one of the following?
+A*: The paper should not publish anything that identifies the victim before her family has been told. || Correct. Nadia's objection rests on this, and Felipe says he agrees with it.
+B: The photo would let people identify the victim. || disputed || This is their disagreement.
+C: The car in the photo is a common model. || one-speaker || Only Felipe says this.
+D: The victim's family has not yet been told. || one-speaker || Nadia asserts it. Felipe only reasons from it with "if."
+E: Photos of accident victims should never be published. || too-strong || Neither goes that far, and Felipe wants to run this one.
+T: A conditional concession ("If so, I agree...") commits the speaker to the rule, not necessarily to the fact.
+
+=== r-dis-08 | dis | medium | structure
+S: Gwen: The Ashby Marsh restoration has succeeded. Fifty bird species now nest in the marsh, up from twelve before the project began.
+Theo: Fifty species is impressive. But most of them are common generalists. The rare marsh birds the project was meant to bring back still haven't returned, so the restoration hasn't succeeded.
+Q: Gwen and Theo disagree over whether
+A*: the Ashby Marsh restoration has succeeded || Correct. Gwen says it has. Theo says it hasn't.
+B: more bird species nest in the marsh now than before the project || agree || Theo calls the increase impressive, so they agree.
+C: most of the species now nesting there are common generalists || one-speaker || Only Theo says this.
+D: the project was meant to bring back rare marsh birds || one-speaker || Only Theo states the project's goal.
+E: marsh restorations usually take decades || out-of-scope || Neither mentions timelines.
+T: When speakers judge success by different standards, the verdict itself is usually the point of disagreement.
+
+=== r-agr-08 | agr | easy | structure
+S: Gwen: The Ashby Marsh restoration has succeeded. Fifty bird species now nest in the marsh, up from twelve before the project began.
+Theo: Fifty species is impressive. But most of them are common generalists. The rare marsh birds the project was meant to bring back still haven't returned, so the restoration hasn't succeeded.
+Q: Gwen and Theo are committed to agreeing with each other about which one of the following?
+A*: More bird species nest in Ashby Marsh now than before the restoration began. || Correct. Gwen gives the numbers, and Theo accepts them.
+B: The restoration has failed. || disputed || Gwen says it succeeded.
+C: The rare marsh birds have not returned. || one-speaker || Only Theo says this.
+D: Generalist birds crowd out rare marsh birds. || out-of-scope || Neither says this.
+E: The project should be expanded. || out-of-scope || Neither discusses expansion.
+T: Agreement usually sits in the facts both speakers accept before they interpret them.
+
+=== r-dis-09 | dis | easy | structure
+S: Mira: The new dog park is good for the neighborhood's dogs, but it has made our street louder. I hear barking all afternoon.
+Sol: The park has been great for the dogs. But I live right across from it and barely notice the barking. It hasn't made the street louder.
+Q: Mira and Sol disagree over whether
+A: the dog park has been good for the neighborhood's dogs || agree || Both say so.
+B*: the dog park has made the street louder || Correct. Mira says it has. Sol says it hasn't.
+C: Sol lives closer to the park than Mira does || one-speaker || Sol says he lives across from it, but neither compares distances.
+D: the park should close earlier in the day || out-of-scope || Neither suggests changing hours.
+E: barking can be heard from Mira's house || one-speaker || Mira says this, and Sol doesn't dispute what she hears.
+T: Each speaker's conclusion often names the disagreement directly. Here it's "louder" versus "hasn't made it louder."
+
+=== r-agr-09 | agr | easy | structure
+S: Mira: The new dog park is good for the neighborhood's dogs, but it has made our street louder. I hear barking all afternoon.
+Sol: The park has been great for the dogs. But I live right across from it and barely notice the barking. It hasn't made the street louder.
+Q: Mira and Sol are committed to agreeing with each other about which one of the following?
+A*: The dog park has been good for the neighborhood's dogs. || Correct. Mira says it's good for the dogs, and Sol says it's been great for them.
+B: The park has made the street louder. || disputed || This is the disagreement.
+C: Mira hears barking all afternoon. || one-speaker || Only Mira says this.
+D: The park should be moved. || out-of-scope || Neither suggests moving it.
+E: Sol barely notices the barking. || one-speaker || Only Sol says this.
+T: Look for a claim both speakers make in their own words.
+
+=== r-dis-10 | dis | medium | structure
+S: Arjun: Lying is always wrong, because a lie treats the person deceived merely as a tool for someone else's ends.
+Bea: Treating someone merely as a tool is wrong, I grant. But not every lie does that. If I lie to a murderer about where his intended victim is hiding, I'm protecting someone, not using the murderer as a tool for my own ends.
+Q: Arjun and Bea disagree over whether
+A: treating a person merely as a tool is wrong || agree || Bea grants this.
+B*: every lie treats the person deceived merely as a tool || Correct. Arjun's argument says every lie does. Bea denies it with her murderer example.
+C: lies told to protect others are more common than lies told for personal gain || out-of-scope || Neither compares how common lies are.
+D: lying to a murderer protects the murderer's intended victim || one-speaker || Only Bea says this.
+E: people should always tell the truth to their friends || out-of-scope || Neither addresses friends.
+T: In philosophy dialogues, the second speaker often attacks a premise. The disputed premise can be the answer.
+
+=== r-agr-10 | agr | medium | structure
+S: Arjun: Lying is always wrong, because a lie treats the person deceived merely as a tool for someone else's ends.
+Bea: Treating someone merely as a tool is wrong, I grant. But not every lie does that. If I lie to a murderer about where his intended victim is hiding, I'm protecting someone, not using the murderer as a tool for my own ends.
+Q: Arjun and Bea are committed to agreeing with each other about which one of the following?
+A*: It is wrong to treat a person merely as a tool for someone else's ends. || Correct. Arjun's argument depends on it, and Bea grants it.
+B: Lying is always wrong. || disputed || Bea's example challenges this.
+C: Lying to a murderer can protect his intended victim. || one-speaker || Only Bea says this.
+D: Every lie treats the deceived person merely as a tool. || disputed || Bea denies it.
+E: Protecting someone justifies any action. || too-strong || Neither says anything this broad.
+T: "I grant" flags the agreement. What follows the "but" is the disagreement.
+
+=== r-dis-11 | dis | easy | structure
+S: Carla: We should let employees work from home two days a week. A survey shows most of them want to, and remote days save them commuting time.
+Dev: I don't doubt that most of them want to. But our projects depend on quick in-person problem solving, and remote days would slow that down. We should keep everyone in the office.
+Q: Carla and Dev disagree over whether
+A*: the company should let employees work from home two days a week || Correct. Carla says yes. Dev says keep everyone in the office.
+B: most employees want to work from home || agree || Dev doesn't doubt it.
+C: remote days save employees commuting time || one-speaker || Only Carla says this.
+D: the company's projects depend on in-person problem solving || one-speaker || Only Dev says this.
+E: the employee survey is unreliable || opposite || Dev explicitly accepts the survey result.
+T: "I don't doubt..." is a concession, not a disagreement.
+
+=== r-agr-11 | agr | easy | structure
+S: Carla: We should let employees work from home two days a week. A survey shows most of them want to, and remote days save them commuting time.
+Dev: I don't doubt that most of them want to. But our projects depend on quick in-person problem solving, and remote days would slow that down. We should keep everyone in the office.
+Q: Carla and Dev are committed to agreeing with each other about which one of the following?
+A*: Most of the company's employees want to work from home some days. || Correct. Carla cites the survey, and Dev doesn't doubt it.
+B: Remote work would slow down the company's projects. || one-speaker || Only Dev claims this.
+C: Everyone should stay in the office. || disputed || That's Dev's position, not Carla's.
+D: Remote days save employees commuting time. || one-speaker || Only Carla says this.
+E: The company should run another survey. || out-of-scope || Neither suggests this.
+T: Agreement answers rarely touch the speakers' conclusions. Look at what the second speaker accepts first.
+
+=== r-dis-12 | dis | medium | structure
+S: Hana: Lindqvist's new novel is her best yet. Its plot is tighter than anything she has written, and its characters are more vivid.
+Raul: The plot is tighter, I'll give you that. But a tight plot isn't what makes a novel great, and the characters are the same types she always writes. It's competent, not her best.
+Q: Hana and Raul disagree over whether
+A*: the new novel is Lindqvist's best || Correct. Hana says it's her best. Raul says it isn't.
+B: the new novel's plot is tighter than those of her earlier novels || agree || Raul concedes it.
+C: the new novel's characters are more vivid than her earlier characters || one-speaker || Raul says the characters are familiar types. That doesn't deny they're more vivid, so he takes no clear stand.
+D: Lindqvist will write better novels in the future || out-of-scope || Neither predicts her future work.
+E: the new novel is at least competent || agree || Hana thinks it's her best, so she'd accept that it's competent. Raul says it is competent.
+T: Check whether the second speaker really contradicts a claim or just says something different about the same subject. Choice C is that trap.
+
+=== r-agr-12 | agr | medium | structure
+S: Hana: Lindqvist's new novel is her best yet. Its plot is tighter than anything she has written, and its characters are more vivid.
+Raul: The plot is tighter, I'll give you that. But a tight plot isn't what makes a novel great, and the characters are the same types she always writes. It's competent, not her best.
+Q: Hana's and Raul's statements provide the most support for holding that they agree that
+A*: the new novel's plot is tighter than the plots of Lindqvist's earlier novels || Correct. Hana says so, and Raul grants it.
+B: the new novel is merely competent || disputed || Hana calls it her best.
+C: the characters are the same types Lindqvist always writes || one-speaker || Only Raul says this.
+D: a tight plot is what makes a novel great || disputed || Raul denies this.
+E: Lindqvist's earlier novels were badly plotted || too-strong || "Tighter" doesn't mean the earlier plots were bad.
+T: "I'll give you that" is the concession to look for.
+
+=== r-dis-13 | dis | medium | structure
+S: Jules: The city's plan to add parking meters downtown will drive customers away. People will shop at the mall instead, where parking is free.
+Kira: Meters will actually help downtown shops. Right now employees park in the best spots all day. Meters will free up those spots for customers.
+Q: Jules and Kira disagree over whether
+A*: adding parking meters will hurt downtown shops || Correct. Jules says the meters will drive customers away. Kira says they'll help.
+B: employees park in the best downtown spots all day || one-speaker || Only Kira says this.
+C: parking at the mall is free || one-speaker || Only Jules mentions the mall.
+D: parking conditions affect where people choose to shop || agree || Both arguments rest on this.
+E: the city should build a parking garage || out-of-scope || Neither raises a garage.
+T: Opposite predictions about the same plan are a clean point of disagreement.
+
+=== r-agr-13 | agr | medium | structure
+S: Jules: The city's plan to add parking meters downtown will drive customers away. People will shop at the mall instead, where parking is free.
+Kira: Meters will actually help downtown shops. Right now employees park in the best spots all day. Meters will free up those spots for customers.
+Q: The dialogue provides the most support for the claim that Jules and Kira agree that
+A: meters will drive customers to the mall || disputed || That's Jules's prediction, and Kira rejects it.
+B*: parking conditions affect where people choose to shop || Correct. Jules thinks free mall parking will pull shoppers away, and Kira thinks open spots will draw them downtown. Both arguments assume parking affects shopping.
+C: employees take the best parking spots downtown || one-speaker || Only Kira says this.
+D: downtown shops are already losing customers || out-of-scope || Neither says this.
+E: the city should not add meters || disputed || Jules opposes the meters, but Kira supports them.
+T: Sometimes the agreement is an assumption both arguments need, not a sentence either speaker says.
+
+=== r-dis-14 | dis | medium | structure
+S: Yusuf: Kids shouldn't specialize in one sport before high school. Playing several sports builds a wider range of skills and lowers the risk of overuse injuries.
+Mae: Specializing early does raise injury risk, I agree. But kids who want to compete at the top level need years of focused training, and they can't get that if they're splitting time among three sports. For those kids, early specialization makes sense.
+Q: Yusuf and Mae disagree over whether
+A: specializing early raises the risk of overuse injuries || agree || Mae agrees.
+B*: kids who hope to compete at the top level should specialize in one sport before high school || Correct. Yusuf says no kid should. Mae says those kids should.
+C: playing several sports builds a wider range of skills || one-speaker || Only Yusuf says this.
+D: top-level competition requires years of focused training || one-speaker || Only Mae says this.
+E: most kids want to compete at the top level || out-of-scope || Neither says how many kids want this.
+T: A general rule ("kids shouldn't") and an exception ("for those kids, it makes sense") clash on the exception's group.
+
+=== r-agr-14 | agr | medium | structure
+S: Yusuf: Kids shouldn't specialize in one sport before high school. Playing several sports builds a wider range of skills and lowers the risk of overuse injuries.
+Mae: Specializing early does raise injury risk, I agree. But kids who want to compete at the top level need years of focused training, and they can't get that if they're splitting time among three sports. For those kids, early specialization makes sense.
+Q: Yusuf and Mae are committed to agreeing with each other about which one of the following?
+A*: Specializing in one sport early raises a child's risk of injury. || Correct. Yusuf says playing several sports lowers the risk, and Mae agrees that specializing raises it.
+B: Kids should play several sports before high school. || disputed || Mae makes an exception for top-level hopefuls.
+C: Top-level athletes need years of focused training. || one-speaker || Only Mae says this.
+D: Most young athletes specialize too early. || out-of-scope || Neither says this.
+E: Coaches should decide when kids specialize. || out-of-scope || Neither addresses who decides.
+T: "I agree" is the giveaway. Put the agreed point in your own words before checking the choices.
+
+=== r-dis-15 | dis | medium | causal
+S: Pilar: The 1912 strike at the Corran mills succeeded. Within a year, the owners had raised wages by 10 percent.
+Ezra: Wages did rise 10 percent within a year. But wages rose that much at every mill in the region, including mills where there was no strike. So the raise tells us nothing about whether the strike succeeded.
+Q: Pilar and Ezra disagree over whether
+A: wages at the Corran mills rose by 10 percent within a year of the strike || agree || Ezra confirms this.
+B: the 1912 strike at the Corran mills succeeded || one-speaker || Pilar says it did, but Ezra never says it failed. He says the raise doesn't tell us.
+C*: the raise at the Corran mills is evidence that the strike succeeded || Correct. Pilar treats it as proof of success. Ezra says it tells us nothing.
+D: wages rose at mills where there was no strike || one-speaker || Only Ezra says this.
+E: strikes in the region usually failed || out-of-scope || Neither discusses other strikes.
+T: A speaker who attacks your evidence isn't necessarily denying your conclusion. Choice B is the trap.
+
+=== r-agr-15 | agr | medium | causal
+S: Pilar: The 1912 strike at the Corran mills succeeded. Within a year, the owners had raised wages by 10 percent.
+Ezra: Wages did rise 10 percent within a year. But wages rose that much at every mill in the region, including mills where there was no strike. So the raise tells us nothing about whether the strike succeeded.
+Q: Pilar and Ezra are committed to agreeing with each other about which one of the following?
+A*: Wages at the Corran mills rose about 10 percent within a year of the strike. || Correct. Pilar reports it, and Ezra confirms it.
+B: The strike failed. || out-of-scope || Neither says it failed.
+C: The wage increase shows that the strike succeeded. || disputed || This is their disagreement.
+D: Wages rose at every mill in the region. || one-speaker || Only Ezra says this.
+E: The mill owners opposed the strike. || out-of-scope || The owners' views aren't mentioned.
+T: Confirmed facts ("Wages did rise...") are reliable agreement answers.
+
+=== r-dis-16 | dis | easy | structure
+S: Owen: We should ban gas-powered leaf blowers. They're noisy, and their engines release more pollution per hour than a car does.
+Fatima: They are noisy, and that pollution figure is right. But electric blowers can't run long enough to finish large properties, so a ban would make landscaping far more expensive. We should limit the hours they can be used instead.
+Q: Owen and Fatima disagree over whether
+A*: the city should ban gas-powered leaf blowers || Correct. Owen wants a ban. Fatima wants hour limits instead.
+B: gas-powered leaf blowers release more pollution per hour than a car || agree || Fatima says the figure is right.
+C: electric blowers can't run long enough to finish large properties || one-speaker || Only Fatima says this.
+D: landscaping is already too expensive || out-of-scope || Neither says this.
+E: the city should limit the hours leaf blowers can be used || one-speaker || Fatima proposes this, and Owen never addresses it.
+T: "Instead" signals a competing proposal, but Owen never rejects hour limits. The clash is over the ban.
+
+=== r-agr-16 | agr | easy | structure
+S: Owen: We should ban gas-powered leaf blowers. They're noisy, and their engines release more pollution per hour than a car does.
+Fatima: They are noisy, and that pollution figure is right. But electric blowers can't run long enough to finish large properties, so a ban would make landscaping far more expensive. We should limit the hours they can be used instead.
+Q: Owen and Fatima are committed to agreeing with each other about which one of the following?
+A*: Gas-powered leaf blowers are noisy. || Correct. Owen says so, and Fatima agrees.
+B: A ban would make landscaping more expensive. || one-speaker || Only Fatima says this.
+C: The city should ban gas-powered leaf blowers. || disputed || Fatima opposes a ban.
+D: Electric blowers are quieter than gas blowers. || out-of-scope || Neither compares noise levels.
+E: Limiting hours would reduce the noise enough. || one-speaker || Only Fatima proposes hour limits.
+T: Agreement is often stated outright: "They are noisy."
+
+=== r-dis-17 | dis | easy | structure
+S: Lucy: The library should stay open until midnight during exams. Students need a quiet place to study late.
+Ross: Students do need quiet places to study late. But the student center is already open until 2 a.m. and has quiet rooms, so the library doesn't need to stay open later.
+Q: Lucy and Ross disagree over whether
+A: students need a quiet place to study late || agree || Ross concedes this.
+B: the student center is open until 2 a.m. || one-speaker || Only Ross says this.
+C*: the library should stay open until midnight during exams || Correct. Lucy says it should. Ross says it doesn't need to.
+D: the student center's quiet rooms are too small || out-of-scope || Neither says this.
+E: the library is the quietest place on campus || out-of-scope || Neither compares quiet places.
+T: Shared premise, different conclusions: the conclusion is the disagreement.
+
+=== r-agr-17 | agr | easy | structure
+S: Lucy: The library should stay open until midnight during exams. Students need a quiet place to study late.
+Ross: Students do need quiet places to study late. But the student center is already open until 2 a.m. and has quiet rooms, so the library doesn't need to stay open later.
+Q: Lucy and Ross are committed to agreeing with each other about which one of the following?
+A: The library should stay open until midnight during exams. || disputed || This is their disagreement.
+B*: Students need a quiet place to study late at night. || Correct. Lucy says it, and Ross agrees.
+C: The student center has quiet rooms. || one-speaker || Only Ross says this.
+D: Exams are stressful for students. || out-of-scope || Neither mentions stress.
+E: The library should close earlier than it does now. || out-of-scope || Neither suggests this.
+T: The premise both speakers accept is the agreement. The conclusions are where they split.
+
+=== r-dis-18 | dis | medium | structure
+S: Ivy: Marcus Hale is the greatest shooter in league history. No player has made more three-pointers.
+Quentin: No one has made more, true. But Hale has also taken far more shots than anyone else. Greatness as a shooter is about accuracy, and several players have made a higher percentage of their threes.
+Q: Ivy and Quentin disagree over whether
+A: no player has made more three-pointers than Hale || agree || Quentin grants this.
+B*: Hale is the greatest shooter in league history || Correct. Ivy says he is. Quentin's accuracy standard implies he isn't, since others shoot a higher percentage.
+C: Hale has taken more shots than any other player || one-speaker || Only Quentin says this.
+D: several players have made a higher percentage of their threes than Hale || one-speaker || Only Quentin says this.
+E: three-pointers are the most important shots || out-of-scope || Neither ranks types of shots.
+T: Speakers can agree on a statistic and disagree on what it means. Their verdicts are the disagreement.
+
+=== r-agr-18 | agr | medium | structure
+S: Ivy: Marcus Hale is the greatest shooter in league history. No player has made more three-pointers.
+Quentin: No one has made more, true. But Hale has also taken far more shots than anyone else. Greatness as a shooter is about accuracy, and several players have made a higher percentage of their threes.
+Q: Ivy and Quentin are committed to agreeing with each other about which one of the following?
+A*: No player in league history has made more three-pointers than Hale. || Correct. Ivy says so, and Quentin says "true."
+B: Accuracy is what makes a great shooter. || one-speaker || Only Quentin holds this.
+C: Hale is the greatest shooter in league history. || disputed || Quentin rejects it.
+D: Hale has a low shooting percentage. || too-strong || Quentin says only that several players have higher percentages, not that Hale's is low.
+E: The league should track shooting percentages more closely. || out-of-scope || Neither says this.
+T: A one-word concession ("true") still counts as agreement.
+
+=== r-dis-19 | dis | medium | causal
+S: Dr. Lowe: The new drug Cardiva should replace the older drug Ventrol for patients with high blood pressure. In trials, Cardiva lowered blood pressure more than Ventrol did.
+Dr. Sato: Cardiva does lower blood pressure more. But lower blood pressure matters only because it prevents strokes and heart attacks, and the trials never measured those. Until they do, we shouldn't switch patients.
+Q: Dr. Lowe and Dr. Sato disagree over whether
+A: Cardiva lowers blood pressure more than Ventrol does || agree || Sato concedes this.
+B: lower blood pressure helps prevent strokes and heart attacks || one-speaker || Sato says this. Lowe doesn't address it.
+C*: doctors should switch their high-blood-pressure patients from Ventrol to Cardiva now || Correct. Lowe says Cardiva should replace Ventrol. Sato says not until the trials measure strokes and heart attacks.
+D: the trials should have measured strokes and heart attacks || one-speaker || Only Sato says this.
+E: Ventrol has more side effects than Cardiva || out-of-scope || Neither discusses side effects.
+T: When one speaker says "not yet," the disagreement is about acting now, not about the facts both accept.
+
+=== r-agr-19 | agr | medium | causal
+S: Dr. Lowe: The new drug Cardiva should replace the older drug Ventrol for patients with high blood pressure. In trials, Cardiva lowered blood pressure more than Ventrol did.
+Dr. Sato: Cardiva does lower blood pressure more. But lower blood pressure matters only because it prevents strokes and heart attacks, and the trials never measured those. Until they do, we shouldn't switch patients.
+Q: Dr. Lowe and Dr. Sato are committed to agreeing with each other about which one of the following?
+A*: In trials, Cardiva lowered blood pressure more than Ventrol did. || Correct. Lowe cites the trials, and Sato concedes the result.
+B: Cardiva prevents more strokes than Ventrol does. || out-of-scope || Neither says this, and Sato notes it was never measured.
+C: Patients should be switched to Cardiva. || disputed || This is the disagreement.
+D: The trials measured strokes and heart attacks. || opposite || Sato says they didn't.
+E: Ventrol no longer works for most patients. || out-of-scope || Neither says this.
+T: "Does lower blood pressure more" is a direct concession of Lowe's evidence.
+
+=== r-agr-20 | agr | easy | structure
+S: Zoe: Downtown needs more housing. The best way to add it is to let developers build taller buildings along the transit line.
+Ari: I agree that downtown needs more housing. But tall buildings would block light and change the character of the area. We should convert empty office buildings into apartments instead.
+Q: Zoe and Ari are committed to agreeing with each other about which one of the following?
+A: Taller buildings would block light downtown. || one-speaker || Only Ari says this.
+B*: Downtown needs more housing. || Correct. Zoe says so, and Ari agrees.
+C: Empty office buildings should be converted into apartments. || one-speaker || Only Ari proposes this.
+D: Developers should be allowed to build taller buildings along the transit line. || disputed || Ari opposes tall buildings.
+E: Housing near transit lines costs more. || out-of-scope || Neither mentions cost.
+T: "I agree that..." hands you the answer. The rest is about how to get there.
+
+=== r-agr-21 | agr | medium | causal
+S: Nia: We shouldn't release genetically modified mosquitoes in Varna yet. Field tests elsewhere were too short to show what happens to other insects over several years.
+Paul: Releasing them now is worth the risk. Malaria kills thousands in Varna every year, and the mosquitoes could cut that toll sharply. Long-term effects on other insects matter, but they don't outweigh saving those lives.
+Q: Nia's and Paul's statements provide the most support for holding that they agree that
+A: the mosquitoes could sharply reduce deaths from malaria || one-speaker || Only Paul says this.
+B: the field tests elsewhere were too short || one-speaker || Only Nia says this.
+C*: the mosquitoes' long-term effects on other insects are relevant to deciding whether to release them || Correct. Nia's objection rests on those effects, and Paul says they matter, though he thinks other factors outweigh them.
+D: the mosquitoes should be released now || disputed || Nia says not yet.
+E: malaria is the leading cause of death in Varna || too-strong || Paul says it kills thousands, not that it's the leading cause.
+T: Agreement can be about what matters, even when speakers weigh it differently.
+
+=== r-agr-22 | agr | medium | structure
+S: Gil: The museum should let visitors take photos in the galleries. Photos help people remember what they saw and share it with friends.
+Hal: Sharing is good for the museum, no doubt. But flash damages some of our older paintings. We can allow photos only if flash is banned.
+Q: Gil and Hal are committed to agreeing with each other about which one of the following?
+A: Flash photography damages some older paintings. || one-speaker || Only Hal says this.
+B*: Visitors sharing what they saw at the museum is a good thing. || Correct. Gil gives sharing as a reason to allow photos, and Hal says sharing is good for the museum.
+C: The museum should allow photos in the galleries. || one-speaker || Hal sets a requirement for photos but never commits to allowing them.
+D: Flash should be banned in the galleries. || one-speaker || Only Hal raises this.
+E: Photos help people remember what they saw. || one-speaker || Only Gil says this.
+T: "Only if" sets a condition, not a commitment. Hal hasn't agreed to allow photos.
+
+=== r-meth-01 | method-reply | medium | causal
+S: Ana: Every student who takes Professor Kline's seminar goes on to law school. So the seminar must be excellent preparation for law school.
+Ben: Students choose that seminar because they already plan to go to law school. Of course they go.
+Q: Ben responds to Ana's argument by
+A*: offering another explanation for the fact that Ana cites || Correct. Ana credits the seminar. Ben says students who already plan on law school choose it, which explains the pattern another way.
+B: denying the fact that Ana cites || does-task || Ben accepts that the seminar's students go to law school.
+C: arguing that the seminar is poor preparation for law school || too-strong || He shows only that the evidence doesn't prove it's good.
+D: questioning Ana's qualifications to judge the seminar || does-task || Ben never mentions Ana herself.
+E: pointing out that Ana's conclusion contradicts her evidence || does-task || There's no contradiction. Ben offers an alternative.
+T: Method questions want a description of the move, in general terms. Here: another explanation for the same fact.
+
+=== r-meth-02 | method-reply | medium | structure
+S: Carla: The town should not build the new bypass. Every bypass built in this state in the past decade has hurt businesses in the town it went around.
+Dev: Those bypasses went around towns whose businesses depended on through traffic. Most of our businesses serve local residents, who will still shop here.
+Q: Dev responds to Carla by
+A: questioning whether the bypasses Carla mentions actually hurt businesses || does-task || Dev accepts that they did.
+B*: arguing that the cases Carla cites differ from the town's case in a relevant way || Correct. Carla reasons from other towns. Dev points out those towns relied on through traffic, while his town's businesses don't.
+C: proposing a different route for the bypass || does-task || Dev never discusses routes.
+D: showing that Carla's conclusion would lead to absurd results || does-task || Dev doesn't draw out any absurd consequence.
+E: conceding Carla's conclusion while disputing one of her premises || does-task || Dev disputes her conclusion's application, not her facts.
+T: When one speaker argues from similar cases, a common reply is to point out a relevant difference.
+
+=== r-meth-03 | method-reply | medium | sampling
+S: Elena: Our survey found that most residents oppose the new library tax. So the council should vote against it.
+Frank: Your survey was done by phone on weekday afternoons, when most working residents aren't home. Its results don't tell us what most residents think.
+Q: Frank responds to Elena by
+A*: casting doubt on whether the survey's respondents represent residents in general || Correct. He argues the sample left out working residents, so it can't show what most residents think.
+B: arguing that the council should support the tax || too-strong || Frank takes no position on the tax.
+C: offering a counterexample to a general claim Elena makes || does-task || Elena makes no general claim for him to counter.
+D: showing that Elena's argument assumes what it is trying to prove || does-task || Her argument isn't circular, and he doesn't say it is.
+E: claiming that most residents actually support the tax || too-strong || He says only that the survey can't tell us.
+T: Attacks on a sample target who was asked, not what they said.
+
+=== r-meth-04 | method-reply | medium | structure
+S: Gina: If we let students retake tests, they'll stop studying for the first attempt. And students who stop studying for first attempts learn less overall. So we shouldn't allow retakes.
+Hal: By that reasoning, we should also stop giving feedback on homework drafts, since students who know they'll get feedback might put less effort into their first drafts. Yet feedback clearly helps students learn.
+Q: Hal's response to Gina proceeds by
+A: denying that students would stop studying for first attempts || does-task || He never directly denies her premise.
+B*: showing that reasoning like Gina's would support a conclusion she would likely reject || Correct. He applies her logic to homework feedback and gets a result that is plainly wrong, which suggests her reasoning is flawed.
+C: arguing that allowing retakes improves learning || too-strong || He doesn't argue for retakes directly.
+D: questioning Gina's motives for opposing retakes || does-task || Motives never come up.
+E: pointing out that Gina has confused a cause with its effect || does-task || There's no cause-effect reversal in her argument.
+T: Arguing by parallel case means copying the opponent's reasoning to reach a clearly false conclusion.
+
+=== r-meth-05 | method-reply | easy | structure
+S: Ian: Kell is the largest city in the province, so it must also have the most parks.
+Jo: Size doesn't determine that. Dorran is half Kell's size, and it has more parks than Kell does.
+Q: Jo responds to Ian by
+A*: giving a counterexample to the general assumption behind Ian's conclusion || Correct. Ian assumes bigger cities have more parks. Dorran is smaller and has more, which shows the assumption fails.
+B: arguing that Kell has fewer parks than any other city || too-strong || Jo compares Kell only with Dorran.
+C: questioning whether Kell is really the largest city || does-task || Jo accepts that it is.
+D: pointing out that Ian relies on an unreliable source || does-task || Ian cites no source.
+E: offering another explanation for why Kell is so large || does-task || Jo doesn't explain Kell's size.
+T: A single counterexample defeats a "must" that rests on a general rule.

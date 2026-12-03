@@ -1,0 +1,255 @@
+# Hard tier: inference and principle types (Must Be True, Most Strongly Supported,
+# Must Be False, Paradox, Principle). Patterns from the hardest real LSAT questions:
+# overlapping majorities, share vs. total, averages and mix shifts, case analysis on
+# conditionals, overdiagnosis and Simpson's paradox, and principles whose exceptions decide
+# the case. All text is original.
+
+=== h-mbt-01 | mbt-quant | hard | quantifiers
+S: Most of the paintings in the Halloran collection were acquired before 1950, and most of the paintings in the collection are landscapes. None of the landscapes in the collection was painted by a woman.
+Q: If the statements above are true, which one of the following must also be true?
+A: Most of the paintings acquired before 1950 are landscapes. || could-be-true || The two majorities must overlap, but the overlap could be small.
+B: Most of the paintings acquired before 1950 were not painted by women. || could-be-true || The pre-1950 paintings that aren't landscapes could all be by women, so this can fail.
+C*: At least one painting in the collection acquired before 1950 was not painted by a woman. || Correct. Two majorities of the same collection must share at least one painting. That painting is a landscape, so it wasn't painted by a woman.
+D: Some of the paintings in the collection that were painted by women were acquired after 1950. || unsupported || The collection might contain no paintings by women at all.
+E: None of the paintings acquired after 1950 is a landscape. || unsupported || Landscapes can come from either period.
+T: "Most" plus "most" of the same group guarantees overlap: at least one shared member, not a majority.
+
+=== h-mbt-02 | mbt-num | hard | numbers
+S: Last year, Brevin Motors sold more cars than in any previous year, yet its share of the national car market fell for the third consecutive year. Brevin sells cars only in this country.
+Q: If the statements above are true, which one of the following must also be true?
+A: Each of Brevin's competitors sold more cars last year than the year before. || too-strong || The market grew overall, but individual competitors could still have shrunk.
+B*: More cars were sold nationwide last year than in the year before. || Correct. Brevin sold more cars but held a smaller share, which is possible only if the whole market grew.
+C: More cars were sold nationwide last year than in any previous year. || too-strong || The market grew from the year before, but that needn't be a record.
+D: Brevin's revenue from car sales rose last year. || unsupported || Prices could have fallen.
+E: Brevin's market share will fall again this year. || unsupported || The facts say nothing about this year.
+T: If your sales rise but your share falls, the total must have grown faster than you did.
+
+=== h-mbt-03 | mbt-cond | hard | conditional
+S: The museum will mount the Varga retrospective next spring only if it secures the loan of Varga's three largest canvases. It cannot secure those loans unless it agrees to the lenders' insurance terms, and it will agree to those terms only if its board approves a supplemental budget. The board will approve a supplemental budget only if attendance this year exceeds last year's.
+Q: Which one of the following must be true on the basis of the statements above?
+A: If attendance this year exceeds last year's, the museum will mount the Varga retrospective next spring. || reversal || Higher attendance is required for the retrospective, but it doesn't guarantee it.
+B: If the board approves a supplemental budget, the museum will secure the loans of the three canvases. || reversal || Board approval is one requirement, not a guarantee.
+C*: The museum will not mount the Varga retrospective next spring unless attendance this year exceeds last year's. || Correct. Chain the requirements: retrospective requires the loans, which require the insurance terms, which require the budget, which requires higher attendance.
+D: Unless the museum mounts the Varga retrospective, attendance this year will not exceed last year's. || reversal || This runs the chain backward.
+E: The museum will agree to the lenders' insurance terms only if it mounts the retrospective. || reversal || Agreeing to the terms is a step toward the retrospective, not something that depends on it.
+T: Link the "only if" chain from start to finish. "Not A unless B" means A requires B.
+
+=== h-mbt-04 | mbt-fact | hard | quantifiers
+S: Last year, every Calder University student majoring in physics took the advanced calculus sequence, and most students who took that sequence also took linear algebra. No student who took linear algebra was exempt from the university's computing requirement, yet more than half of Calder's physics majors were exempt from it.
+Q: If the statements above are true, which one of the following must also be true?
+A: Most students who took linear algebra last year were not physics majors. || could-be-true || With only a few non-physics students in the calculus sequence, physics majors could still be most of the linear algebra students.
+B: Most students who took the advanced calculus sequence last year were physics majors. || could-be-true || This can happen, but nothing requires it.
+C: No physics major took linear algebra last year. || too-strong || Fewer than half of physics majors could have taken it.
+D*: At least one student who took the advanced calculus sequence last year was not a physics major. || Correct. If only physics majors took the sequence, most of them would have taken linear algebra and so could not have been exempt. That contradicts the claim that more than half were exempt.
+E: Some students who were exempt from the computing requirement did not take the advanced calculus sequence. || unsupported || Every exempt student we know of is a physics major, and all of them took the sequence.
+T: Try supposing the opposite. If it produces a contradiction, the original claim must be true.
+
+=== h-mbt-05 | mbt-num | hard | numbers
+S: Real estate analyst: The average price of the homes sold in Westbury this year was higher than the average price of those sold there last year. Yet every home sold in Westbury this year fetched less than it would have fetched had it been sold last year.
+Q: If the analyst's statements are true, which one of the following must also be true?
+A: More homes were sold in Westbury this year than last year. || unsupported || The number of sales isn't fixed by these facts.
+B: Some home sold this year fetched more than any home sold last year. || unsupported || A higher average doesn't require a new record price.
+C: Most of the homes sold this year were larger than those sold last year. || unsupported || The homes could differ in many ways other than size.
+D: Home prices in Westbury will fall again next year. || unsupported || Nothing is said about next year.
+E*: Had this year's homes been sold last year, their average price would have been higher than the average price of the homes actually sold last year. || Correct. Each of this year's homes would have fetched more last year, so their average would have topped this year's average, which already beats last year's.
+T: An average can rise while every individual price falls if the mix of items changes.
+
+=== h-mss-01 | mss | hard | causal
+S: When the city of Altamira restricted downtown parking last year, merchants predicted a sharp drop in their sales. Downtown sales did fall slightly in the months that followed. But sales at the city's suburban malls, which have abundant free parking, fell by a larger percentage over the same period, and a survey found that the number of people arriving downtown on foot or by bus rose substantially.
+Q: The statements above, if true, most strongly support which one of the following?
+A: The parking restrictions caused downtown sales to rise. || opposite || Downtown sales fell.
+B: The parking restrictions had no effect at all on downtown sales. || too-strong || They may have had some effect, just not the whole effect.
+C*: Something other than the parking restrictions probably contributed to the decline in downtown sales. || Correct. Sales fell even more at malls with plenty of parking, which points to a wider slump that would have hit downtown regardless.
+D: Most people who now shop downtown arrive on foot or by bus. || too-strong || The number rose substantially, but nothing says it became a majority.
+E: Downtown merchants' predictions were based on a misunderstanding of their customers. || unsupported || The passage doesn't explain why merchants predicted what they did.
+T: A comparison group that didn't get the change tells you how much of the result to blame on the change.
+
+=== h-mss-02 | mss-blank | hard | structure
+S: Philosopher: Some argue that because scientific theories are repeatedly overturned, we should regard every current theory as probably false. But the theories that have been overturned were typically replaced by theories that preserved their successful predictions while correcting their failures. If this pattern continues, then even if our current theories are eventually overturned, __________.
+Q: Which one of the following most logically completes the philosopher's argument?
+A: they are probably true || too-strong || The philosopher grants they may be overturned.
+B: no scientific theory will ever be overturned again || opposite || The sentence assumes current theories may be overturned.
+C*: much of what they correctly predict will be retained by the theories that replace them || Correct. The pattern is that replacements keep their predecessors' successes, so the current theories' successes should survive.
+D: the theories that replace them will make no false predictions || too-strong || Replacements correct some failures. Nothing says they'll be perfect.
+E: scientists should stop proposing new theories || unsupported || Nothing supports this recommendation.
+T: Complete the thought the "if" clause sets up, and claim no more than the pattern guarantees.
+
+=== h-mss-03 | mss | hard | causal
+S: Ornithologist: Over the past decade, the number of barn owls nesting in the Tarrow Valley has fallen by half. During the same period, Tarrow farmers replaced most of their old wooden barns, whose lofts barn owls use for nesting, with metal sheds that offer no place to nest. In the neighboring Corve Valley, where most farmers still use wooden barns, the barn owl population has remained stable, though the two valleys' climates and supplies of rodent prey are very similar.
+Q: Which one of the following is most strongly supported by the ornithologist's statements?
+A: Barn owls cannot nest anywhere other than in the lofts of wooden barns. || too-strong || The loss of barns may matter without being the owls' only option.
+B*: The loss of nesting sites in wooden barns has probably contributed to the decline of barn owls in the Tarrow Valley. || Correct. The decline matches the barn replacements, and a similar valley that kept its barns kept its owls.
+C: If Corve farmers replace their barns with metal sheds, the Corve barn owl population will fall by exactly half. || too-strong || An exact prediction goes far beyond the evidence.
+D: Many barn owls from the Tarrow Valley have moved to the Corve Valley. || unsupported || The Corve population stayed stable, which gives no sign of an influx.
+E: The supply of rodent prey in the Tarrow Valley has declined over the past decade. || unsupported || We're told only that the two valleys' supplies are similar.
+T: A matched comparison that differs in one factor supports "probably contributed," not "only cause."
+
+=== h-mss-04 | mss-blank | hard | causal
+S: Economist: A tax on a good shifts part of its burden onto consumers only to the extent that sellers can raise prices without losing too many sales. Sellers of goods that consumers can easily do without, or easily replace with untaxed alternatives, have little room to raise prices. So when a tax is imposed on such goods, __________.
+Q: Which one of the following most logically completes the economist's argument?
+A: consumers will bear nearly all of the tax's burden || opposite || The argument shows that consumers can avoid most of the burden.
+B: the government will collect more revenue than it expected || unsupported || Revenue isn't discussed.
+C: consumers will stop buying those goods entirely || too-strong || Sales may fall without ending.
+D*: most of the tax's burden is likely to fall on the sellers rather than on consumers || Correct. If sellers can't raise prices much, they can't pass much of the tax along, so they absorb it.
+E: sellers will switch to selling the untaxed alternatives instead || unsupported || The argument never says what sellers will do.
+T: Follow the mechanism: whoever can't escape the cost ends up paying it.
+
+=== h-mbf-01 | mbf-num | hard | numbers
+S: In the Kestrel County election, every precinct the incumbent won had a turnout above 60 percent, and every precinct with a turnout above 60 percent is in the county's northern half. The incumbent won a majority of the county's precincts.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The challenger won at least one precinct in which turnout was above 60 percent. || could-be-true || High turnout doesn't guarantee an incumbent win.
+B: Turnout was below 50 percent in some precincts in the northern half. || could-be-true || Northern precincts aren't required to have high turnout.
+C: The challenger won every precinct in the southern half of the county. || could-be-true || In fact the incumbent won no southern precinct, so this is likely.
+D*: Most of the county's precincts are in the southern half of the county. || Correct. The incumbent won more than half of all precincts, and every one of them is in the north. So the north must hold more than half of the precincts.
+E: The incumbent won every precinct in the northern half of the county. || could-be-true || Nothing rules out a clean sweep of the north.
+T: Chain the conditions, then count. A majority that all sits in one region makes that region a majority.
+
+=== h-mbf-02 | mbf-cond | hard | conditional
+S: The festival will be held outdoors unless rain is forecast. If the festival is held outdoors, the jazz ensemble will perform but the string quartet will not. If rain is forecast, the festival will be held in the civic center, and both the string quartet and the choir will perform.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Rain is forecast, and the jazz ensemble performs. || could-be-true || With rain the festival moves indoors, and nothing bars the jazz ensemble from performing there.
+B: The festival is held outdoors, and the choir performs. || could-be-true || Nothing rules out the choir outdoors.
+C: The choir does not perform. || could-be-true || That can happen if the festival is outdoors.
+D: Both the jazz ensemble and the string quartet perform. || could-be-true || If rain is forecast, the quartet performs, and the jazz ensemble may too.
+E*: Neither the jazz ensemble nor the string quartet performs. || Correct. Either the festival is outdoors, and the jazz ensemble plays, or it isn't, which means rain was forecast and the quartet plays. One of them always performs.
+T: When the conditions split into cases, check what holds in every case.
+
+=== h-mbf-03 | mbf-num | hard | numbers
+S: Of the 40 employees at Lindgren Design, 25 speak Spanish and 22 speak French. Every employee who speaks both languages works in the international division, which has 9 employees.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Every employee in the international division speaks both Spanish and French. || could-be-true || Nine bilingual employees fits all the numbers.
+B: Exactly 8 employees speak both languages. || could-be-true || Anything from 7 to 9 works.
+C: Some employees speak neither language. || could-be-true || With 8 or 9 bilingual employees, one or two speak neither.
+D*: Only 6 employees speak both Spanish and French. || Correct. Twenty-five plus 22 is 47, which is 7 more than the 40 employees, so at least 7 must speak both.
+E: Every employee speaks at least one of the two languages. || could-be-true || That works if exactly 7 speak both.
+T: Overlap is at least the sum of the groups minus the total.
+
+=== h-mbf-04 | mbf-quant | hard | quantifiers
+S: Most of the members of the Halden debate team are seniors. Every senior on the team has competed in a national tournament, and no one who has competed in a national tournament is eligible for the novice award.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some members of the team who are eligible for the novice award are not seniors. || could-be-true || Non-seniors who haven't competed nationally could be eligible.
+B: No member of the team is eligible for the novice award. || could-be-true || Every member might be ineligible.
+C: Some members of the team who have competed in a national tournament are not seniors. || could-be-true || Juniors could have competed too.
+D*: More than half of the team's members are eligible for the novice award. || Correct. More than half are seniors, and every senior is ineligible, so more than half are ineligible.
+E: Some seniors on the team are not eligible for the novice award. || could-be-true || In fact no senior is eligible, so this is guaranteed.
+T: When a majority is excluded from something, a majority can't have it.
+
+=== h-exp-01 | exp-std | hard | causal
+S: Since Alverton introduced a free annual screening program for thyroid cancer ten years ago, the number of thyroid cancer diagnoses in the city has tripled. Yet the number of deaths from thyroid cancer in Alverton has remained essentially unchanged.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy described above?
+A: Thyroid cancer is diagnosed more often in women than in men. || no-effect || That was true before and after screening.
+B: The screening program is used mainly by older residents. || no-effect || Who uses the program doesn't explain why deaths stayed flat.
+C*: Most of the additional cancers found by screening are small, slow-growing tumors that would never have caused symptoms or death. || Correct. Screening found many more cancers, but mostly harmless ones, so diagnoses tripled while deaths didn't move.
+D: Some residents who were screened turned out to have no thyroid abnormality at all. || no-effect || Negative results don't affect the number of diagnoses or deaths.
+E: Deaths from other kinds of cancer in Alverton have declined over the past decade. || out-of-scope || Other cancers don't explain the thyroid figures.
+T: More diagnoses with no change in deaths often means screening is finding cases that were never dangerous.
+
+=== h-exp-02 | exp-std | hard | numbers
+S: Over the past twenty years, the average test score of students in Bramwell's public schools has risen steadily. Yet within each of the income groups into which the city classifies its students' families, the average score has fallen over the same period.
+Q: Which one of the following, if true, most helps to explain how both of these trends could have occurred?
+A: Bramwell's schools adopted a new curriculum twenty years ago. || no-effect || A new curriculum doesn't explain why the overall average and the group averages move in opposite directions.
+B: The tests used have become more difficult over the past twenty years. || no-effect || Harder tests would push every average down, including the overall one.
+C*: Over the twenty years, the share of Bramwell's students from higher-income families, who score above average, has grown substantially. || Correct. Each group can slip while the overall average rises, if more students come from the higher-scoring group.
+D: Students from lower-income families have improved more than students from higher-income families. || opposite || Scores fell within every group.
+E: The number of students in Bramwell's public schools has fallen. || no-effect || A smaller total doesn't by itself change the mix.
+T: When every subgroup falls but the whole rises, the mix of subgroups changed.
+
+=== h-exp-03 | exp-except | hard | causal
+S: Since the town of Mirefield banned smoking in all restaurants and bars five years ago, the number of residents treated at the town's hospital for asthma attacks has risen.
+Q: Each of the following, if true, helps to explain the rise in asthma treatments EXCEPT:
+A: Five years ago, Mirefield's hospital opened a respiratory clinic that offers free treatment, drawing patients who had previously gone without care. || does-task || More people now seek treatment.
+B: Air pollution in Mirefield has risen sharply over the past five years because of a new highway. || does-task || Pollution can trigger attacks.
+C: Mirefield's population has grown by 25 percent over the past five years. || does-task || More residents means more treatments.
+D: Physicians in Mirefield have become much more likely to diagnose breathing difficulties as asthma. || does-task || A change in diagnosis raises the count.
+E*: The ban has greatly reduced the amount of secondhand smoke that nonsmokers breathe in restaurants and bars. || Correct. Less secondhand smoke should mean fewer attacks, so this deepens the puzzle instead of explaining it.
+T: In Paradox EXCEPT questions, the answer often restates the surprising expectation.
+
+=== h-exp-04 | exp-std | hard | causal
+S: Studies show that people who get a flu vaccine are, on average, more likely to visit a doctor for respiratory illness during flu season than people who do not get the vaccine. Yet controlled trials have shown that the vaccine substantially reduces a person's risk of contracting the flu.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy described above?
+A: The flu vaccine must be updated every year to match the circulating strains. || no-effect || Updates don't explain the difference in doctor visits.
+B: Some people who receive the vaccine still contract the flu. || no-effect || Partial protection doesn't explain why vaccinated people visit more.
+C*: People with chronic health conditions, who are especially prone to respiratory illness, are urged to get vaccinated and are far more likely than healthy people to do so. || Correct. The vaccinated group is loaded with people who get sick easily, so they visit doctors more even though the vaccine protects each of them.
+D: Vaccinated people tend to be younger than unvaccinated people. || opposite || Younger people generally get sick less, which deepens the puzzle.
+E: Many respiratory illnesses other than the flu circulate during flu season. || no-effect || That's true for both groups and doesn't explain why vaccinated people visit more.
+T: A treatment can look harmful in raw data when the people who choose it are the ones most at risk.
+
+=== h-prj-01 | prj | hard | conditional
+S: Ethicist: A journalist may publish information obtained from a confidential source only if the information serves the public interest and the journalist has made a reasonable effort to verify it. But if the source has explicitly consented to publication, only the verification requirement applies.
+Q: Which one of the following judgments most closely conforms to the principle stated by the ethicist?
+A: Lee was justified in publishing information from a confidential source, because it served the public interest and he had made a reasonable effort to verify it. || reversal || The principle gives only requirements for publishing. Meeting them doesn't establish that publishing was justified.
+B*: Ruiz should not have published information from a confidential source who had consented to its publication, because she made no effort to verify it. || Correct. With consent, verification is still required, and Ruiz didn't try to verify.
+C: Ortiz should not have published information that his consenting source supplied and that he had verified, because it did not serve the public interest. || half-right || With the source's consent, the public-interest requirement drops away.
+D: Chen should not have published information that served the public interest and that he had verified, because his source had not consented to publication. || unsupported || Consent isn't required when both of the other conditions are met.
+E: Park was justified in publishing information that did not serve the public interest, because her source had consented to its publication. || reversal || Consent removes one requirement, but the principle never says when publishing is justified.
+T: A principle stated with "only if" can condemn but can't approve. Look for the answer that applies a failed requirement.
+
+=== h-prj-02 | prj-illus | hard | assumption
+S: When the Halvorsen Foundation learned that a scholar it was funding had fabricated data in an earlier study, one the foundation had not funded, it withdrew its support for her current project, even though no problems had been found in that project. The foundation's director explained that the foundation cannot responsibly entrust its resources to researchers whose integrity is in doubt.
+Q: Which one of the following principles is best illustrated by the foundation's action?
+A: An organization should withdraw support from a project only when problems have been found in that project. || opposite || The foundation withdrew support although no problems were found.
+B*: An organization may withdraw support from a person because of misconduct unrelated to the work it supports, if that misconduct gives reason to doubt the person's trustworthiness. || Correct. The misconduct occurred elsewhere, but it cast doubt on her integrity, which was the director's stated reason.
+C: Researchers who have fabricated data should be barred from receiving any further funding from any source. || too-strong || The foundation acted only on its own support for one project.
+D: An organization is responsible for any misconduct committed by researchers it has funded. || out-of-scope || The foundation never funded the flawed study.
+E: A scholar's past work should be judged by the same standards as her current work. || out-of-scope || The action is about trust, not standards of judgment.
+T: Match the principle to the reason actually given: doubt about integrity, wherever the misconduct happened.
+
+=== h-prj-03 | prj | hard | conditional
+S: Principle: A city should grant a permit for a public demonstration if the demonstration is not likely to block emergency vehicles, unless the organizers have previously violated the terms of a permit, in which case the permit should be granted only if the organizers post a bond.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: The city should grant a permit to the Green Harbor Coalition, whose organizers once violated a permit but have now posted a bond, since its march is unlikely to block emergency vehicles. || reversal || For past violators, the bond is required but not sufficient, and the principle's first rule no longer applies to them.
+B: The city should deny a permit to the Cyclists' Alliance, whose rally is likely to block emergency vehicles. || negation || The principle says when to grant a permit. It never says that blocking traffic requires a denial.
+C*: The city should grant a permit to the Elm Street Tenants' Union, whose organizers have never held a permit before and whose march is unlikely to block emergency vehicles. || Correct. With no past violation, the first rule applies: the march is unlikely to block emergency vehicles, so the permit should be granted.
+D: The city should deny a permit to Parents for Parks, whose organizers have never violated a permit but refuse to post a bond, even though the march is unlikely to block emergency vehicles. || unsupported || The bond is required only of past violators.
+E: The city should grant a permit to the Harbor Arts Council, whose organizers have never violated a permit, even though its parade is likely to block emergency vehicles. || unsupported || The principle gives no reason to grant a permit to a parade that is likely to block emergency vehicles.
+T: Sort each case by the principle's exception first, then apply the rule that's left.
+
+=== h-prj-04 | prj-illus | hard | assumption
+S: Dr. Imai discovered that a colleague's published study, which Imai had cited approvingly in several of her own papers, contained a serious calculation error. Although correcting the record would embarrass her and weaken some of her own arguments, Imai promptly notified the journal and her colleague, and she published a note acknowledging that her earlier citations had relied on a flawed result.
+Q: Which one of the following principles is best illustrated by Dr. Imai's actions?
+A: Researchers should not cite any work they have not personally verified. || too-strong || Imai's actions concern correcting the record, not a rule against citing.
+B: A researcher who discovers another's error should first give the author a chance to correct it privately. || unsupported || Imai notified the journal and the colleague at once.
+C*: Researchers who learn that work they have relied on is flawed should make this known, even when doing so is against their own interests. || Correct. Imai disclosed the error and her own reliance on it despite the cost to her.
+D: Journals should be responsible for checking the calculations in the studies they publish. || out-of-scope || The journal's duties aren't illustrated.
+E: Researchers should avoid embarrassing their colleagues in public. || opposite || Imai's note publicly exposed the error.
+T: The illustrated principle must cover the costly part of the action, here the self-correction.
+
+=== h-prc-01 | prc-suff | hard | conditional
+S: Editor: Although Dana's article contains no factual errors, we should not publish it. It relies heavily on a single unnamed source, and if that source's claims were false, they would seriously damage the reputations of the people the article names.
+Q: Which one of the following principles, if valid, most helps to justify the editor's reasoning?
+A: A newspaper should publish an article only if it contains no factual errors. || reversal || Dana's article meets this requirement, so the principle can't justify rejecting it.
+B: A newspaper should not publish an article whose claims have been shown to be false. || unsupported || Nothing has shown that the source's claims are false.
+C*: A newspaper should not publish an article that relies heavily on a single unnamed source if that source's claims, were they false, would seriously harm the reputations of identifiable people. || Correct. Dana's article fits every condition, so the principle requires not publishing it.
+D: A newspaper may publish an article that relies on a single unnamed source if the article contains no factual errors. || opposite || This would permit publication.
+E: An article that names people should be published only if those people have had a chance to respond. || out-of-scope || Nothing is said about whether the people named were given a chance to respond.
+T: The justifying principle must apply to the facts and point to the conclusion, here "don't publish."
+
+=== h-prc-02 | prc-nec | hard | conditional
+S: Council member: The proposal to convert the old rail yard into a park should be rejected. Although the park would be popular, the city has not yet determined whether the soil at the rail yard is contaminated.
+Q: Which one of the following principles, if valid, most helps to justify the council member's reasoning?
+A: A site that has been determined to be uncontaminated should be opened to the public if doing so would be popular. || negation || This says when to approve, and the rail yard hasn't been tested.
+B: A city should give priority to converting contaminated industrial sites into parks. || opposite || This would favor the project, if anything.
+C: Popularity alone is not a sufficient reason to approve a proposal. || too-weak || Showing that popularity isn't enough doesn't show that the proposal should be rejected.
+D: A site should not be opened to the public if its soil is contaminated. || unsupported || No one knows whether the soil is contaminated.
+E*: No proposal to open a site to the public should be approved unless it has been determined whether the site's soil is contaminated. || Correct. That determination hasn't been made, so the proposal fails a required condition and should be rejected.
+T: "We don't know yet" justifies rejection only under a principle that requires knowing first.
+
+=== h-prc-03 | prc-suff | hard | assumption
+S: Jordan borrowed his neighbor's ladder without asking, intending to return it within the hour, and he returned it undamaged. Nevertheless, Jordan acted wrongly: his neighbor had told him that she did not want anyone using her tools without permission.
+Q: Which one of the following principles most helps to justify the judgment that Jordan acted wrongly?
+A: It is wrong to borrow something without asking unless one returns it undamaged. || opposite || Jordan returned the ladder undamaged, so this would excuse him.
+B: Borrowing another person's property is wrong if the borrower intends to keep it. || unsupported || Jordan meant to return the ladder.
+C*: It is wrong to use another person's property in a way the owner has said she does not permit, even if no harm results. || Correct. The neighbor said she didn't permit this kind of use, and the principle makes the lack of harm irrelevant.
+D: One should ask before borrowing any item that one might damage. || too-weak || Nothing suggests Jordan might damage the ladder, and he didn't.
+E: Whether borrowing something is wrong depends only on whether it is returned undamaged. || opposite || This would clear Jordan.
+T: The principle must cover the feature the conclusion rests on: the owner's stated refusal.
+
+=== h-prc-04 | prc-nec | hard | conditional
+S: Grant reviewer: The Ostrom Institute's proposal should not receive funding. The institute's previous project, which our foundation funded, produced valuable results, but the institute never submitted the final report that the foundation requires of every grant recipient.
+Q: Which one of the following principles, if valid, most helps to justify the reviewer's reasoning?
+A: A foundation should fund any organization whose previous projects produced valuable results. || opposite || This would favor funding the institute.
+B: An organization that fails to submit a required report should return its previous grant. || out-of-scope || This concerns the old grant, not the new proposal.
+C*: A foundation should fund an organization's proposal only if the organization has met every requirement attached to its previous grants from that foundation. || Correct. The institute missed a required report, so it fails a condition for new funding.
+D: A foundation should not fund an organization whose previous projects failed to produce valuable results. || unsupported || The previous project produced valuable results.
+E: Valuable results are the most important consideration in deciding whether to fund a proposal. || opposite || This points toward funding.
+T: To justify a "no," find a principle that names a requirement the case fails.

@@ -1,0 +1,263 @@
+# Must Be True / Inference. Modeled on real LSAT "must also be true" / "can be properly
+# inferred" questions: real-world facts, one choice that has to follow, and wrong answers
+# that are only possible, reversed, too strong, or about something the facts don't cover.
+
+=== r-mbt-01 | mbt-cond | easy | conditional
+S: Pharmacist: Our store may sell the cough syrup Tussilex without a prescription only to customers who show identification proving that they are at least eighteen years old. Yesterday the store sold Tussilex without a prescription to Mr. Reyes.
+Q: If the pharmacist's statements are true, which one of the following must also be true?
+A: Mr. Reyes has bought Tussilex at the store before. || unsupported || Nothing in the facts mentions earlier purchases.
+B: Every customer who shows identification proving that they are at least eighteen may buy Tussilex without a prescription. || reversal || The ID is required for a sale, but the rule never says it guarantees one.
+C*: Mr. Reyes showed identification proving that he is at least eighteen years old. || Correct. A sale without a prescription requires that ID, and the store made that sale to Mr. Reyes. So he showed it.
+D: Customers who have a prescription for Tussilex need not show identification. || unsupported || The rule covers sales without a prescription. It says nothing about what prescription holders must show.
+E: Mr. Reyes is older than eighteen. || too-strong || The ID proves he is at least eighteen. He could be exactly eighteen.
+T: A requirement plus the fact that something happened gives you a must-be-true. Watch the exact wording: "at least eighteen" isn't "older than eighteen."
+
+=== r-mbt-02 | mbt-cond | easy | conditional
+S: If the Norwood Dam is built, the farms in the Ashby Valley will lose access to the river for irrigation. Rice cannot be grown on the valley's farms without river irrigation. The regional council has voted to build the Norwood Dam, and it will be built.
+Q: Which one of the following can be properly inferred from the statements above?
+A: The valley's farmers will switch to crops that need little water. || unsupported || The facts say rice can't be grown. They don't say what farmers will grow instead.
+B*: Once the dam is built, rice will not be grown on the Ashby Valley's farms. || Correct. The dam will be built, so the farms will lose river irrigation, and rice can't be grown there without it.
+C: If the dam were not built, the valley's farms would keep growing rice. || negation || Without the dam the farms keep their irrigation, but irrigation is only required for rice, not a guarantee of it.
+D: The dam will provide electricity to the valley. || out-of-scope || Electricity is never mentioned.
+E: The council did not consider the needs of the valley's farmers. || unsupported || The council may have weighed the farmers' needs and decided against them. Nothing tells us.
+T: Link the conditionals into one chain, then run the fact through it: dam, no river irrigation, no rice.
+
+=== r-mbt-03 | mbt-quant | medium | quantifiers
+S: Ornithologist: Every species of hummingbird in the Andean cloud forest feeds on nectar from the region's red-flowered fuchsia vines. Some of these hummingbird species also feed on insects. None of the bird species that feed on fuchsia nectar migrates out of the cloud forest in winter.
+Q: If the ornithologist's statements are true, which one of the following must also be true?
+A*: Some bird species that feed on insects do not migrate out of the cloud forest in winter. || Correct. The insect-eating hummingbirds feed on fuchsia nectar, like every cloud forest hummingbird, and no fuchsia feeder migrates. So those insect eaters stay.
+B: Every bird species that feeds on fuchsia nectar is a hummingbird. || reversal || All the hummingbirds feed on fuchsia, but other birds might too.
+C: No bird species that feeds on insects migrates out of the cloud forest in winter. || too-strong || Only some insect eaters are known to stay. Insect eaters that aren't fuchsia feeders could migrate.
+D: Most hummingbird species in the cloud forest feed on insects. || unsupported || The ornithologist says only "some."
+E: Fuchsia vines in the cloud forest bloom in winter. || unsupported || Nothing is said about when the vines bloom.
+T: A "some" statement names a real group. Follow that group through the "all" and "none" statements to find what must be true of it.
+
+=== r-mbt-04 | mbt-num | medium | numbers
+S: Last year the Harbor Line ferry carried 20 percent more passengers than it did the year before. Over the same period, the ferry's total fare revenue stayed the same. In each year, the ferry charged every passenger the same fare.
+Q: If the statements above are true, which one of the following must also be true?
+A: More passengers rode the ferry on weekends last year than the year before. || unsupported || The facts say nothing about weekends.
+B: The ferry's operating costs rose last year. || unsupported || Costs are never mentioned.
+C*: The fare the Harbor Line charged last year was lower than the fare it charged the year before. || Correct. Revenue equals passengers times the single fare. With 20 percent more passengers and the same revenue, the fare must have fallen.
+D: The ferry cut its fare by exactly 20 percent. || too-strong || To offset 20 percent more riders, the fare only had to fall by about a sixth, not by 20 percent.
+E: The number of passengers who rode the ferry more than once rose last year. || unsupported || Repeat riders aren't discussed.
+T: Write the relationship out: revenue = riders × fare. If one factor rises and the product holds still, the other factor falls.
+
+=== r-mbt-05 | mbt-cond | medium | conditional
+S: Under the laws of Torvan, a will is valid only if it is signed by two witnesses, neither of whom inherits anything under the will. When a person dies without a valid will, all of the person's property passes to the surviving spouse, if there is one. Ana Kell's will was signed by two witnesses, one of whom was her nephew Paolo, who inherits her house under the will. Ana Kell was survived by her husband.
+Q: If the statements above are true, which one of the following must be true?
+A: Ana Kell's will would have been valid if someone else had signed it in place of Paolo. || unsupported || Two witnesses who inherit nothing are required for validity, not enough to guarantee it, and nothing says who the substitute would be.
+B*: Ana Kell's house passes to her husband. || Correct. Paolo inherits under the will, so the will isn't valid. Without a valid will, all of Kell's property, including the house, goes to her surviving husband.
+C: Paolo did not know that he would inherit the house. || out-of-scope || Paolo's knowledge has no bearing on the rules given.
+D: Any will that is signed by two witnesses who inherit nothing under it is valid. || reversal || The law states a requirement for validity, not a guarantee.
+E: Had Ana Kell not been married, her house would have passed to Paolo. || unsupported || The facts don't say who inherits when there's no spouse.
+T: Work in order: is the will valid? If not, the fallback rule takes over. Hard inference questions often hide a two-step chain like this.
+
+=== r-mbt-06 | mbt-quant | medium | quantifiers
+S: Every candidate who won a seat in the Westmark city council election had been endorsed by the Westmark Times. Most of the candidates the Times endorsed were incumbents. Some of the candidates who won seats were not incumbents.
+Q: If the statements above are true, which one of the following must also be true?
+A: Most of the candidates who won seats were incumbents. || unsupported || The winners are only part of the endorsed group, so the endorsed group's majority tells you nothing about them.
+B: Some incumbents whom the Times endorsed did not win seats. || unsupported || Every endorsed incumbent could have won. The facts allow it.
+C*: At least one candidate whom the Times endorsed was not an incumbent. || Correct. Some winners were not incumbents, and every winner was endorsed by the Times. So at least one endorsed candidate was not an incumbent.
+D: Most candidates who were not incumbents were not endorsed by the Times. || unsupported || The facts say nothing about how many non-incumbents ran.
+E: The Times endorsed more candidates than there were seats. || unsupported || The endorsements could have matched the seats exactly.
+T: A "most" statement about a big group says nothing about a subgroup. The sure inference comes from the "all" and the "some."
+
+=== r-mbt-07 | mbt-cond | medium | conditional
+S: Office manager: Our new security system locks the side door automatically at 7 p.m. unless the night guard is on duty. Whenever the side door is locked, the alarm sounds if anyone opens the door from outside. Last night at 8 p.m. a delivery driver opened the side door from outside, and the alarm did not sound.
+Q: If the office manager's statements are true, which one of the following must also be true?
+A: The night guard was on duty at 7 p.m. last night. || unsupported || Tempting, but the system only locks the door at 7. Someone could have unlocked it before 8, so the guard needn't have been on duty.
+B: The alarm sounds whenever the side door is opened while the night guard is off duty. || unsupported || The alarm depends on the door being locked, not directly on the guard.
+C: The delivery driver had a key to the side door. || unsupported || The door was unlocked, so no key was needed.
+D*: The side door was not locked when the delivery driver opened it. || Correct. If the door had been locked, opening it from outside would have set off the alarm. The alarm didn't sound, so the door wasn't locked.
+E: The alarm system malfunctioned last night. || unsupported || The facts are fully consistent with a working system and an unlocked door.
+T: The contrapositive gives the safe inference: no alarm, so not locked. Going further back, to the guard, needs an assumption the facts don't give you.
+
+=== r-mbt-08 | mbt-quant | easy | quantifiers
+S: All of the restaurants on Calder Street that have outdoor seating are open for lunch. None of the restaurants on Calder Street that are open for lunch serves breakfast.
+Q: If the statements above are true, which one of the following must also be true?
+A: Every restaurant on Calder Street that is open for lunch has outdoor seating. || reversal || Outdoor seating guarantees lunch, not the other way around.
+B: Some restaurants on Calder Street serve breakfast. || unsupported || The facts allow every Calder Street restaurant to skip breakfast.
+C*: None of the restaurants on Calder Street that have outdoor seating serves breakfast. || Correct. Outdoor seating means open for lunch, and open for lunch means no breakfast.
+D: No restaurant in the city that serves breakfast is open for lunch. || too-strong || The rule covers only Calder Street.
+E: Most restaurants on Calder Street have outdoor seating. || unsupported || No numbers are given.
+T: Chain "all" into "none": all A are B, no B is C, so no A is C.
+
+=== r-mbt-09 | mbt-num | medium | numbers
+S: Analyst: Kessler Motors sold the same number of cars this year as it did last year. This year, 40 percent of the cars Kessler sold were electric, compared with 25 percent last year. Each year, every electric car Kessler sold cost more than any gasoline car it sold.
+Q: If the analyst's statements are true, which one of the following must also be true?
+A: Kessler's total revenue from car sales rose this year. || unsupported || More of the sales were pricier electric cars, but prices themselves could have dropped this year.
+B: The average price of the cars Kessler sold was higher this year than last year. || unsupported || Same gap: the mix shifted toward electric cars, but every price could have fallen.
+C*: Kessler sold fewer gasoline cars this year than last year. || Correct. Gasoline cars fell from 75 to 60 percent of the same total, so fewer were sold.
+D: Kessler sold more electric cars this year than any other carmaker did. || out-of-scope || Other carmakers aren't discussed.
+E: Kessler's electric cars cost more this year than they did last year. || unsupported || The price comparison is within each year, not across years.
+T: Shares of an unchanged total turn straight into counts. Prices are a different variable: don't let a shift in the mix stand in for a change in price.
+
+=== r-mbt-10 | mbt-cond | easy | conditional
+S: Library rule: A book in the reference collection may leave the building only if a librarian approves it, and librarians may give that approval only to faculty members. The Keller Atlas is in the reference collection. Yesterday it left the building.
+Q: If the statements above are true, which one of the following must also be true?
+A: The Keller Atlas was returned to the library today. || unsupported || Nothing says when it comes back.
+B: Any faculty member who asks may take a reference book out of the building. || reversal || Faculty status is required for approval, not a guarantee of it.
+C*: A librarian approved taking the Keller Atlas out of the building for a faculty member. || Correct. The atlas could leave only with a librarian's approval, and that approval can be given only to faculty members.
+D: The Keller Atlas is the most valuable book in the reference collection. || out-of-scope || Value isn't discussed.
+E: No student has ever been allowed to take a library book out of the building. || too-strong || The rule covers only the reference collection.
+T: Stack the requirements: leaving needs approval, and approval needs a faculty member.
+
+=== r-mbt-11 | mbt-quant | medium | quantifiers
+S: Most of the members of the Fennwick Historical Society are retired. Most of the society's retired members volunteer at the society's museum.
+Q: If the statements above are true, which one of the following must also be true?
+A: Most of the society's members volunteer at the museum. || unsupported || Two "most" statements don't chain. If 60 percent are retired and just over half of them volunteer, fewer than a third of all members volunteer.
+B: Most of the people who volunteer at the society's museum are retired. || unsupported || The museum may have many volunteers who aren't members at all.
+C*: Some of the society's members who volunteer at the museum are retired. || Correct. Most retired members volunteer, so at least one member is both retired and a volunteer.
+D: Some retired members of the society do not volunteer at the museum. || unsupported || "Most" allows all of them to volunteer.
+E: Members who are not retired rarely volunteer at the museum. || unsupported || Non-retired members aren't described.
+T: "Most A are B" and "most B are C" don't give "most A are C." The safe inference is the "some" that a single "most" guarantees.
+
+=== r-mbt-12 | mbt-cond | medium | conditional
+S: Coach: No player will start in Saturday's game unless she attended at least three practices this week. Every player who attended three or more practices this week has been cleared by the team doctor. Rosa has not been cleared by the team doctor, and Jen will start on Saturday.
+Q: If the coach's statements are true, which one of the following must also be true?
+A: Rosa will not play in Saturday's game. || too-strong || Rosa can't start, but she could still come off the bench.
+B*: Jen attended more practices this week than Rosa did. || Correct. Jen will start, so she attended at least three practices. Rosa hasn't been cleared, so she attended fewer than three. Jen attended more.
+C: Every player who has been cleared by the team doctor will start on Saturday. || reversal || Clearance follows from attending three practices, and starting requires three practices. Neither makes clearance enough to start.
+D: Rosa attended no practices this week. || too-strong || She attended fewer than three, which could be one or two.
+E: Jen was cleared by the team doctor before Rosa was examined. || unsupported || The order of exams isn't discussed.
+T: When the facts name two people, push each through the rules separately, then compare where they land.
+
+=== r-mbt-13 | mbt-num | easy | numbers
+S: Every employee at Crane Logistics received the same percentage raise this year. Before the raises, Dana earned more than Luis.
+Q: If the statements above are true, which one of the following must also be true?
+A: Dana and Luis received raises of the same dollar amount. || opposite || The same percentage of a bigger salary is a bigger dollar amount.
+B: Luis will earn more than Dana next year. || unsupported || Nothing is said about next year.
+C*: Dana's raise was larger in dollars than Luis's raise. || Correct. Both got the same percentage, and Dana's salary was larger, so her raise in dollars was larger.
+D: Dana has worked at Crane Logistics longer than Luis has. || unsupported || Seniority isn't mentioned.
+E: Every employee at Crane Logistics now earns more than Luis. || too-strong || We know only how Dana compares with Luis.
+T: The same percentage applied to different bases gives different amounts. The bigger base gets the bigger amount.
+
+=== r-mbt-14 | mbt-cond | easy | conditional
+S: The Corso Theater shows only films that it owns. Every film the Corso showed this month was made before 1960. None of the films made before 1960 that the Corso owns is in color.
+Q: If the statements above are true, which one of the following must also be true?
+A*: None of the films shown at the Corso this month was in color. || Correct. Each film shown this month is owned by the Corso and made before 1960, and none of those is in color.
+B: The Corso owns no films made after 1960. || unsupported || This month's lineup tells us nothing about the rest of its collection.
+C: Every black-and-white film the Corso owns was shown this month. || reversal || Shown films are black-and-white, but not every black-and-white film had to be shown.
+D: Most films made before 1960 were not in color. || out-of-scope || The facts cover only films the Corso owns.
+E: The Corso will show color films next month. || unsupported || Next month isn't discussed.
+T: Make sure each link applies to the same group. "Only films it owns" is what lets the third statement reach this month's films.
+
+=== r-mbt-15 | mbt-quant | medium | quantifiers
+S: At the Kellam Institute, every researcher who studies coral reefs also studies ocean chemistry, and no researcher who studies ocean chemistry also studies deep-sea vents. Some researchers at the institute study both coral reefs and kelp forests.
+Q: If the statements above are true, which one of the following must also be true?
+A: No researcher at the institute who studies kelp forests also studies deep-sea vents. || too-strong || Only the kelp researchers who also study coral reefs are ruled out. Other kelp researchers could study vents.
+B*: Some researchers at the institute who study kelp forests do not study deep-sea vents. || Correct. The researchers who study coral reefs and kelp forests also study ocean chemistry, so they don't study deep-sea vents.
+C: Every researcher at the institute who studies ocean chemistry also studies coral reefs. || reversal || Coral reef work guarantees ocean chemistry, not the reverse.
+D: Some researchers at the institute who study deep-sea vents also study coral reefs. || opposite || This is impossible: coral reef researchers study ocean chemistry, and no one who does studies vents.
+E: Most researchers at the institute who study kelp forests also study ocean chemistry. || unsupported || "Some" kelp researchers are known to. Most is a stretch.
+T: Keep the "some" at "some." The trap upgrades it to "no" or "most."
+
+=== r-mbt-16 | mbt-cond | medium | conditional
+S: Under the Brixton Arts Council's rules, a grant application is considered at the spring meeting if, and only if, it is received by March 1. Every application considered at the spring meeting is decided by the end of April. The Delgado Dance Collective's application was not decided by the end of April.
+Q: If the statements above are true, which one of the following must also be true?
+A: The council rejected the Delgado Dance Collective's application. || unsupported || An undecided application hasn't been rejected.
+B: Every application received by March 1 was approved. || unsupported || Applications considered in spring are decided, not necessarily approved.
+C*: The Delgado Dance Collective's application was not received by March 1. || Correct. Had it been considered in spring, it would have been decided by the end of April. It wasn't, so it wasn't considered, so it wasn't received by March 1.
+D: The Delgado Dance Collective's application will be considered at the fall meeting. || unsupported || A fall meeting is never mentioned.
+E: No application received after March 1 is decided by the end of April. || unsupported || Such applications skip the spring meeting, but nothing says they can't be decided some other way.
+T: "If and only if" works in both directions. Here the contrapositives carry you from "not decided" all the way back to "not received in time."
+
+=== r-mbt-17 | mbt-num | medium | numbers
+S: Zoologist: The number of gray wolves in Bellmark National Park doubled between 2012 and 2022. Over the same period, the number of elk in the park fell by half. Elk are the wolves' main prey in the park.
+Q: If the zoologist's statements are true, which one of the following must also be true?
+A: Wolves caused the decline in the park's elk population. || unsupported || The numbers move together, but the facts never establish what caused the elk decline.
+B*: In 2022 the park had four times as many wolves per elk as it had in 2012. || Correct. Wolves doubled and elk halved, so wolves per elk went up by a factor of two times two.
+C: The park had more wolves than elk in 2022. || unsupported || No actual numbers are given.
+D: The park's wolves ate more elk in 2022 than in 2012. || unsupported || With half as many elk, they might have eaten fewer.
+E: The park's wolves and elk together numbered fewer in 2022 than in 2012. || unsupported || Without the actual numbers, the combined total could have gone either way.
+T: Ratios follow from changes in their parts even without raw numbers. Totals and causes don't.
+
+=== r-mbt-18 | mbt-cond | medium | conditional
+S: Every student in Professor Lane's seminar must complete either a research paper or a translation project. Any student who completes a translation project must be fluent in Latin or Greek. Mika, a student in the seminar, is fluent in neither Latin nor Greek.
+Q: If the statements above are true, which one of the following must also be true?
+A*: Mika will complete a research paper. || Correct. She can't do a translation project without Latin or Greek, and every student must do one of the two. So she'll write a research paper.
+B: Every student in the seminar who is fluent in Latin will complete a translation project. || reversal || Fluency is required for a translation project, not a guarantee that a student will choose one.
+C: Mika is fluent in some language other than Latin and Greek. || unsupported || Her other languages are never mentioned.
+D: Most students in the seminar will complete research papers. || unsupported || We know about Mika only.
+E: No student in the seminar is fluent in both Latin and Greek. || unsupported || Nothing rules out students fluent in both.
+T: An either-or requirement plus a closed door forces the other option.
+
+=== r-mbt-19 | mbt-quant | easy | quantifiers
+S: Every painting by Mirela Toth in the Harlan Gallery was painted in Lisbon. Some of the paintings in the Harlan Gallery that were painted in Lisbon are watercolors.
+Q: If the statements above are true, which one of the following must also be true?
+A: Some of Mirela Toth's paintings in the gallery are watercolors. || unsupported || The Lisbon watercolors could all be by other artists.
+B: Every painting in the gallery that was painted in Lisbon is by Mirela Toth. || reversal || Toth's paintings are from Lisbon, but other Lisbon paintings could be by other artists.
+C*: Some of the watercolors in the Harlan Gallery were painted in Lisbon. || Correct. "Some Lisbon paintings are watercolors" means at least one painting is both, and that is the same as saying some watercolors are Lisbon paintings.
+D: Most of the gallery's watercolors were painted by Mirela Toth. || unsupported || Nothing ties Toth to the watercolors.
+E: None of Mirela Toth's paintings in the gallery is a watercolor. || unsupported || This could be true or false. The facts don't settle it.
+T: "Some A are B" can be flipped to "some B are A." "All" statements can't be flipped.
+
+=== r-mbt-20 | mbt-cond | easy | conditional
+S: Whenever the Merritt River rises above flood stage, the county closes the Old Mill Road. The county has kept the Old Mill Road open all week.
+Q: Which one of the following can be properly inferred from the statements above?
+A*: The Merritt River has not risen above flood stage this week. || Correct. A rise above flood stage always closes the road. The road stayed open, so the river didn't rise that high.
+B: The Merritt River has risen this week, but not by much. || unsupported || The river may not have risen at all.
+C: The county closes the Old Mill Road only when the river is above flood stage. || reversal || The county might close the road for other reasons too.
+D: The county will close the Old Mill Road if heavy rain falls. || unsupported || Rain alone isn't tied to closing the road.
+E: The Old Mill Road has never been closed. || too-strong || We know only about this week.
+T: "Whenever A, B" means A guarantees B. No B means no A.
+
+=== r-mbt-21 | mbt-num | medium | numbers
+S: Statistician: Over the past decade, the percentage of adults in Dorran who have a college degree rose from 30 percent to 36 percent. Over the same period, the number of adults in Dorran without a college degree also rose.
+Q: If the statistician's statements are true, which one of the following must also be true?
+A: Most adults in Dorran now have a college degree. || opposite || Only 36 percent do.
+B*: The number of adults living in Dorran rose over the past decade. || Correct. Adults without a degree fell from 70 to 64 percent of the total, yet their number rose. A smaller share can be a bigger number only if the total grew.
+C: The number of adults without a degree grew by a larger percentage than the number with a degree. || opposite || The degree group's share rose, so it grew faster than the group without degrees.
+D: The share of Dorran's adults with a college degree will keep rising. || unsupported || The facts describe the past decade only.
+E: Most of the adults who earned degrees over the past decade were under thirty. || out-of-scope || Ages are never mentioned.
+T: When a group's share falls but its count rises, the total must have risen. Check shares and counts against each other.
+
+=== r-mbt-22 | mbt-cond | medium | conditional
+S: Gallery policy: No photograph may be displayed in the main hall unless its photographer has signed a release, except that photographs from the gallery's permanent collection may be displayed there without one. The photograph Winter Pier, which is not in the permanent collection, is on display in the main hall.
+Q: If the statements above are true, which one of the following must also be true?
+A: Every photograph in the permanent collection is displayed in the main hall. || unsupported || The exception allows such photographs in the hall. It doesn't put them all there.
+B: Photographers whose work is in the permanent collection never sign releases. || unsupported || Those photographs don't need releases, but some may have them.
+C*: The photographer of Winter Pier has signed a release. || Correct. Winter Pier isn't covered by the exception, so it may be displayed only if its photographer signed a release. It is on display, so a release was signed.
+D: Any photograph whose photographer has signed a release may be displayed in the main hall. || reversal || The release is required, not a guarantee of a spot in the hall.
+E: Winter Pier will be added to the permanent collection. || unsupported || The facts don't say this.
+T: When a rule has an exception, first check whether the case in question falls under it. If it doesn't, the main rule applies in full.
+
+=== r-mbt-23 | mbt-quant | easy | quantifiers
+S: Ecologist: None of the wetland plants in the Orrin Basin that tolerate salt water grows taller than one meter. All of the reed species in the basin grow taller than one meter.
+Q: If the ecologist's statements are true, which one of the following must also be true?
+A: Most plants in the basin that grow taller than one meter are reeds. || unsupported || Other tall plants could outnumber the reeds.
+B*: No reed species in the Orrin Basin tolerates salt water. || Correct. Every reed grows taller than one meter, and no salt-tolerant plant does. So no reed is salt tolerant.
+C: Every plant in the basin that does not tolerate salt water grows taller than one meter. || negation || Plants that don't tolerate salt water aren't limited at all. They can be any height.
+D: Some reed species in the basin tolerate salt water. || opposite || The facts rule this out.
+E: Salt water keeps plants from growing taller than one meter. || unsupported || The ecologist reports a pattern, not its cause.
+T: "No A is B" plus "all C are B" gives "no C is A." Then check for choices that sneak in a cause.
+
+=== r-mbt-24 | mbt-cond | medium | conditional
+S: Policy at Fulcrum Software: An update is released to all users only after it has passed both the automated tests and a manual review. Any update that fails the manual review is sent back to the developers. Version 4.2 has been released to all users.
+Q: If the statements above are true, which one of the following must also be true?
+A: Version 4.2 was never sent back to the developers. || unsupported || It must eventually have passed the manual review, but it could have failed once, been sent back and fixed, and then passed.
+B*: Version 4.2 passed the automated tests. || Correct. Release to all users requires passing both the automated tests and a manual review.
+C: Every update that passes both the automated tests and a manual review is released to all users. || reversal || Passing both is required for release, not a guarantee of it.
+D: Version 4.2 contains no errors. || too-strong || Passing tests and a review doesn't make software error-free.
+E: Version 4.1 failed its manual review. || unsupported || Version 4.1 isn't discussed.
+T: A requirement tells you something happened at some point, not that nothing else happened along the way. "Passed" doesn't mean "passed on the first try."
+
+=== r-mbt-25 | mbt-quant | medium | quantifiers
+S: In a survey of Ardmore residents, most respondents said they support building a new public library. Most respondents also said they oppose any increase in property taxes.
+Q: If the statements above are true, which one of the following must also be true?
+A: Most respondents who support the library oppose any increase in property taxes. || unsupported || The two majorities overlap, but the overlap could be much smaller than most of the library supporters.
+B: Most Ardmore residents support building a new library. || unsupported || The facts describe respondents, who may not represent all residents.
+C*: Some respondents both support building a new library and oppose any increase in property taxes. || Correct. Each group is more than half of the respondents, and two groups that are each more than half of the same people must overlap.
+D: Some respondents oppose building a new library. || unsupported || "Most" support it. All of them might.
+E: A new library could not be built without an increase in property taxes. || out-of-scope || Funding is never discussed.
+T: Two majorities of the same group must share at least one member. That's the classic "most plus most" inference.
+
+=== r-mbt-26 | mbt-cond | medium | conditional
+S: Zoning official: In the Harwick district, any new building taller than four stories must include ground-floor retail space, and any building with ground-floor retail space must provide customer parking. The Penn Tower, a new building in the Harwick district, provides no customer parking.
+Q: If the zoning official's statements are true, which one of the following must also be true?
+A*: The Penn Tower is no more than four stories tall. || Correct. With no customer parking, the tower can't have ground-floor retail. Without retail, it can't be taller than four stories.
+B: No building in the Harwick district that is four stories or shorter has ground-floor retail space. || unsupported || Short buildings may include retail even though they aren't required to.
+C: Every building in the Harwick district that provides customer parking has ground-floor retail space. || reversal || Retail requires parking, not the reverse.
+D: The Penn Tower was built before the zoning rules took effect. || unsupported || It's described as a new building, and nothing suggests the rules don't apply.
+E: The Penn Tower contains apartments. || out-of-scope || Its uses aren't described.
+T: Run the contrapositive twice: no parking, so no retail, so not taller than four stories.

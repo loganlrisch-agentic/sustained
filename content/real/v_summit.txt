@@ -1,0 +1,83 @@
+# Summit tier (vhard): camp 10 of every Daily Climb. Each question uses the logical
+# structure of a hard-tier pattern with denser vocabulary and syntax. In regular practice
+# these count as hard questions. Starter set; expand after feedback.
+
+=== v-flaw-01 | flaw-pct | vhard | numbers
+S: Ecclesiastical historian: In the century preceding the Reformation, sermons on penitential themes constituted nearly half of the homilies preserved in the diocesan archives of Lindau; in the century following it, they constituted scarcely a quarter, notwithstanding that the archives' holdings from the later century are far more voluminous than those from the earlier. Evidently, then, Lindau's clergy preached on penitence considerably less often after the Reformation than before it.
+Q: The reasoning in the historian's argument is most vulnerable to criticism on the grounds that it
+A: presupposes that the clergy's doctrinal commitments remained constant across the two centuries || wrong-flaw || Nothing in the reasoning depends on doctrine staying the same.
+B: generalizes from the archives of a single diocese to the practices of clergy throughout Christendom || wrong-flaw || The conclusion concerns only Lindau's clergy.
+C*: infers that a kind of sermon became less frequent from the fact that such sermons came to make up a smaller proportion of a body of sermons that grew substantially || Correct. A quarter of a far larger collection can exceed half of a small one, and the historian even notes that the later holdings are much larger.
+D: conflates the theological content of a sermon with the rhetorical form in which it was delivered || wrong-flaw || Rhetorical form is never mentioned.
+E: takes for granted that the Reformation caused the shift that the argument describes || wrong-flaw || The conclusion compares before and after without claiming a cause.
+T: Same trap as share vs. amount. Words: "homilies" = sermons; "voluminous" = large in quantity.
+
+=== v-na-01 | na-bridge | vhard | quantifiers
+S: Musicologist: Every composition that the Abend Conservatory's adjudicators have deemed worthy of its laureate prize in the past twenty years has adhered scrupulously to the conventions of tonal harmony. Yet a number of the period's most consequential works were written by composers who publicly repudiated tonality. It is incontrovertible, therefore, that the adjudicators have withheld the prize from at least some of the period's most consequential works.
+Q: The musicologist's argument depends on assuming which one of the following?
+A: The adjudicators regard adherence to tonal conventions as indispensable to a composition's merit. || not-assumed || Why the adjudicators chose as they did is irrelevant to whether they passed over some works.
+B: Compositions that adhere to tonal conventions are, on the whole, less consequential than those that do not. || out-of-scope || The argument compares no such groups.
+C*: At least one of the period's most consequential works by a composer who repudiated tonality did not itself adhere scrupulously to tonal conventions. || Correct. A composer can renounce tonality and still write a tonal piece. If every such work were tonal, all of them could have won, and the conclusion would fail.
+D: No composer who repudiated tonality has ever received the laureate prize. || too-strong || The argument concerns twenty years and needs only one ineligible work.
+E: The adjudicators awarded the laureate prize in every year of the period. || not-assumed || How often the prize was given doesn't matter.
+T: Same pattern as the hidden-overlap assumption. Words: "repudiated" = rejected; "incontrovertible" = beyond dispute.
+
+=== v-sa-01 | sa-cond | vhard | conditional
+S: Jurist: A tribunal may vacate an arbitral award only if the award was procured through fraud or the arbitrator manifestly exceeded the authority conferred by the parties' agreement. In Castellane v. Orrery, the arbitrator in no respect exceeded that authority, a point that even the petitioners concede in their submissions. It follows that the tribunal may not vacate the award in Castellane v. Orrery.
+Q: The jurist's conclusion follows logically if which one of the following is assumed?
+A: An award rendered by an arbitrator who remained within her authority may be vacated only if it was procured through fraud. || too-weak || This follows from the first premise but doesn't settle whether this award involved fraud.
+B: If an arbitrator manifestly exceeded her authority, the award she rendered was procured through fraud. || reversal || This concerns arbitrators who exceeded their authority, and this one didn't.
+C*: No award procured through fraud was rendered by an arbitrator who remained within the authority conferred by the parties' agreement. || Correct. By the contrapositive, staying within one's authority rules out fraud, so neither ground for vacating the award applies.
+D: Tribunals seldom vacate awards rendered by arbitrators who acted within their authority. || too-weak || "Seldom" leaves room for this case.
+E: The petitioners would not have conceded the point unless it were true. || no-effect || The arbitrator's compliance is already established. The gap concerns fraud.
+T: Same contrapositive bridge. Words: "vacate" = cancel; "procured" = obtained; "manifestly" = obviously.
+
+=== v-wkn-01 | wkn-measure | vhard | numbers
+S: Epidemiologist: In the three years since the municipality of Vessen mandated the fluoridation of its water supply, the incidence of dental caries recorded among schoolchildren at the municipality's annual dental examinations has diminished by nearly two-fifths. The salutary effect of fluoridation could scarcely be more conspicuous.
+Q: Which one of the following, if true, most seriously undermines the epidemiologist's reasoning?
+A: Fluoridation is opposed by a vocal minority of Vessen's residents. || out-of-scope || Opposition says nothing about the effect.
+B: Fluoride occurs naturally, in minute concentrations, in the water of many regions. || no-effect || Natural traces elsewhere don't explain Vessen's change.
+C*: Shortly before the mandate took effect, Vessen's annual examinations ceased to employ radiographs, which reveal incipient caries that visual inspection alone cannot detect. || Correct. A less sensitive examination would record fewer cavities even if the children had just as many.
+D: The mandate was enacted only after protracted deliberation by the municipal council. || out-of-scope || How the law was passed doesn't bear on its effect.
+E: Children who consume less sugar are less susceptible to caries. || no-effect || Without a change in sugar consumption, this explains nothing.
+T: Same measurement-change pattern. Words: "caries" = tooth decay; "salutary" = beneficial; "incipient" = just beginning.
+
+=== v-mbt-01 | mbt-fact | vhard | quantifiers
+S: Last term, every candidate for the Ellesmere doctorate in jurisprudence was obliged to complete the seminar in comparative constitutionalism, and the preponderance of those who completed that seminar also enrolled in the colloquium on legal hermeneutics. No one enrolled in the colloquium was excused from the faculty's language examination; nonetheless, more than half of the doctoral candidates were excused from it.
+Q: If the statements above are true, which one of the following must also be true?
+A: Most of those enrolled in the colloquium last term were not doctoral candidates. || could-be-true || With only a few non-candidates in the seminar, candidates could still make up most of the colloquium.
+B: Most of those who completed the seminar last term were doctoral candidates. || could-be-true || This is possible but not required.
+C: No doctoral candidate enrolled in the colloquium last term. || too-strong || Fewer than half of the candidates could have enrolled.
+D*: At least one person who completed the seminar last term was not a doctoral candidate. || Correct. If only candidates completed the seminar, most candidates would have enrolled in the colloquium and so could not have been excused, contradicting the last statement.
+E: Some of those excused from the language examination did not complete the seminar. || unsupported || Every excused person we know of is a candidate, and all candidates completed the seminar.
+T: Same proof by contradiction. Words: "preponderance" = the larger part; "hermeneutics" = the theory of interpretation.
+
+=== v-exp-01 | exp-std | vhard | numbers
+S: Over the past two decades, the mean salary of physicians practicing in the province of Merrow has risen appreciably. Yet within every one of the medical specialties the province recognizes, the mean salary of Merrow's practitioners has declined over the same interval.
+Q: Which one of the following, if true, most helps to reconcile the two trends described above?
+A: The cost of a medical education in Merrow has risen precipitously. || no-effect || Training costs don't explain how the averages diverge.
+B: Within every specialty, physicians' salaries have declined in neighboring provinces as well. || no-effect || That doesn't explain Merrow's overall rise.
+C*: Over the two decades, a markedly larger proportion of Merrow's physicians have entered the specialties that command the highest remuneration. || Correct. Each specialty's average can fall while the overall average rises if more physicians move into the best-paid specialties.
+D: The number of physicians practicing in Merrow has diminished. || no-effect || A smaller total doesn't by itself change the mix.
+E: Salaries in the most remunerative specialties have declined more steeply than salaries in the others. || opposite || That would drag the overall average down, deepening the puzzle.
+T: Same mix-shift (Simpson's) pattern. Words: "remuneration" = pay; "precipitously" = steeply.
+
+=== v-par-01 | par-quant | vhard | quantifiers
+S: No jurist who has scrutinized the commission's findings regards the statute as constitutionally infirm. Yet certain members of the appellate bench do regard it as constitutionally infirm. Hence certain members of the appellate bench have not scrutinized the commission's findings.
+Q: Which one of the following exhibits a pattern of reasoning most closely paralleling that exhibited above?
+A*: No lichen that subsists solely on bare rock requires soil. Yet certain specimens in the herbarium's newest collection require soil. Hence certain specimens in that collection are not lichens that subsist solely on bare rock. || Correct. No A has B. Some C have B. So some C are not A.
+B: No vintner who ages her wine in oak sells it young. Yet certain of the region's vintners do not sell their wine young. Hence certain of the region's vintners age their wine in oak. || different-form || This reverses the first premise and is invalid.
+C: Every cartographer in the guild consults the royal survey. Certain scholars at the academy consult the royal survey. Hence certain scholars at the academy belong to the guild. || different-form || Sharing a trait doesn't establish membership.
+D: No aviator who has flown the prototype deems it unsafe. Certain of the airline's aviators have flown the prototype. Hence certain of the airline's aviators do not deem it unsafe. || different-form || Valid, but the shared term sits in a different position.
+E: Most critics who attended the premiere disparaged the opera. Certain critics published reviews. Hence certain critics who published reviews disparaged the opera. || different-form || "Most" plus "some" guarantees no overlap.
+T: Same position-matching pattern. Words: "infirm" = defective; "subsists" = survives.
+
+=== v-mc-01 | mc | vhard | structure
+S: Art theorist: That a forger who passes off a counterfeit canvas as a master's work perpetrates a fraud, even when the purchaser derives undiminished delight from it, is scarcely disputed. Some nonetheless maintain that a dealer who declines to volunteer a painting's dubious provenance, when the purchaser has not inquired about it, is equally culpable. This contention is untenable. The forger induces a false belief; the dealer's reticence about a matter the purchaser has not broached leaves the purchaser's beliefs undisturbed and the purchaser at liberty to inquire.
+Q: Which one of the following most accurately expresses the main conclusion of the theorist's argument?
+A: A forger who passes off a counterfeit as a master's work perpetrates a fraud. || premise || The theorist treats this as common ground.
+B*: A dealer who declines to volunteer a painting's dubious provenance to a purchaser who has not asked is not as culpable as a forger who passes off a counterfeit. || Correct. "This contention is untenable" rejects the claim of equal blame, and the last sentence explains why.
+C: Dealers are under no obligation whatsoever to disclose a painting's provenance. || too-strong || The theorist addresses only purchasers who haven't asked, and only compares the dealer with the forger.
+D: The forger induces a false belief, whereas the dealer's reticence leaves the purchaser's beliefs undisturbed. || premise || This is the reason given.
+E: A dealer's reticence about a painting's provenance is morally unobjectionable. || too-strong || Less culpable than a forger isn't the same as blameless.
+T: Same rebuttal pattern. Words: "provenance" = ownership history; "culpable" = blameworthy; "untenable" = indefensible.

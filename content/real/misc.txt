@@ -1,0 +1,403 @@
+# Most Strongly Supported (including fill-in-the-blank), Must Be True from combined facts,
+# Paradox (standard and EXCEPT), and Principle questions that ask which principle a
+# situation illustrates. Modeled on real LSAT questions of each kind.
+
+=== r-mss-01 | mss | medium | causal
+S: Over the past decade, the number of honeybee colonies in Varnia has fallen by a third. During the same period, Varnia's farmers have planted far more almond trees, which depend almost entirely on honeybees for pollination. This year, many Varnian almond growers rented hives from beekeepers in neighboring countries.
+Q: The statements above, if true, most strongly support which one of the following?
+A: Varnia's almond harvest will be smaller this year than last year. || unsupported || The growers rented hives, so the harvest may be fine.
+B: Honeybee colonies in neighboring countries have grown in number. || unsupported || Nothing says how those colonies are doing.
+C: Planting more almond trees caused the decline in Varnia's honeybee colonies. || unsupported || The facts show the two trends together, not a cause.
+D*: Some Varnian almond growers could not get enough pollination from Varnian honeybee colonies this year. || Correct. Fewer local colonies, more trees needing them, and growers renting hives from abroad together point strongly to a local shortage.
+E: Most of Varnia's almond growers rented hives from abroad this year. || too-strong || The passage says "many," not most.
+T: Most Strongly Supported answers are modest claims the facts point to, with no big leaps.
+
+=== r-mss-02 | mss | easy | causal
+S: Of the forty restaurants that opened in the town of Halden last year, only six are still open. Every one of the six offers delivery, and none of the restaurants that closed did.
+Q: Which one of the following is most strongly supported by the information above?
+A: Any restaurant in Halden that offers delivery will stay open. || too-strong || The pattern suggests delivery helps. It can't guarantee survival.
+B: The restaurants that closed served poor food. || unsupported || Food quality isn't mentioned.
+C: Most restaurants in Halden offer delivery. || unsupported || We know only about last year's new restaurants.
+D: Delivery is the only reason the six restaurants survived. || too-strong || Other factors could also have played a part.
+E*: Offering delivery may have helped some of Halden's new restaurants stay open. || Correct. The perfect split between survivors and closures supports this cautious claim.
+T: Hedged answers ("may have helped") usually beat sweeping ones in Most Strongly Supported questions.
+
+=== r-mss-03 | mss | medium | causal
+S: Archaeologist: At the Tarsa site, pottery made in the coastal city of Velis appears only in layers dated after 400 BC. Every piece of pottery in the layers below them was made locally. Velis is known to have opened trade routes into the interior around 400 BC.
+Q: The archaeologist's statements, if true, most strongly support which one of the following?
+A: Tarsa's potters stopped making pottery after 400 BC. || unsupported || The later layers contain Velis pottery, but local pottery may continue too.
+B: Velis conquered Tarsa around 400 BC. || too-strong || Trade explains the pottery without conquest.
+C*: After about 400 BC, Tarsa was probably linked to Velis's trade routes. || Correct. Velis pottery shows up just when Velis opened routes inland, which strongly suggests Tarsa was on them.
+D: No one at Tarsa traded with anyone before 400 BC. || too-strong || Only Velis pottery is missing from the earlier layers.
+E: Velis's pottery was better made than Tarsa's. || unsupported || Quality isn't discussed.
+T: Match timing clues: two things that start at the same time often support a modest link between them.
+
+=== r-mss-04 | mss | medium | causal
+S: A survey of commuters in Port Hale found that those who bike to work report being late far less often than those who drive. Port Hale's downtown streets are often jammed at rush hour, but the city's network of protected bike lanes lets cyclists bypass the traffic.
+Q: The information above most strongly supports which one of the following?
+A: Cyclists in Port Hale leave home earlier than drivers do. || unsupported || Departure times aren't mentioned.
+B*: Traffic jams on downtown streets contribute to lateness among Port Hale commuters who drive. || Correct. Drivers are late more often, and the jams are what cyclists avoid, which points to the jams as part of the reason.
+C: Biking to work is faster than driving in every city. || too-strong || The facts concern Port Hale only.
+D: Port Hale should build more bike lanes. || unsupported || The passage makes no recommendation.
+E: Most Port Hale commuters bike to work. || unsupported || No proportions are given.
+T: A claim that something "contributes to" a result is easier to support than a claim that it's the only cause.
+
+=== r-mss-05 | mss | medium | causal
+S: Biologist: The cuckoo lays its eggs in other birds' nests. Reed warblers that raise a cuckoo chick lose most of their own chicks. And in areas where cuckoos are common, reed warblers are far more likely than elsewhere to abandon a nest that contains an unfamiliar egg.
+Q: The biologist's statements, if true, most strongly support which one of the following?
+A: Reed warblers can always tell a cuckoo egg from one of their own. || too-strong || Abandoning nests with unfamiliar eggs doesn't show they always spot cuckoo eggs.
+B: Cuckoos lay their eggs only in reed warblers' nests. || unsupported || The biologist says cuckoos use other birds' nests, not only reed warblers'.
+C*: Where cuckoos are common, reed warblers behave in ways that reduce their chance of raising a cuckoo chick. || Correct. Abandoning nests with unfamiliar eggs, more often where cuckoos are common, cuts the risk of raising a cuckoo.
+D: Reed warblers that abandon nests raise more chicks overall than those that don't. || unsupported || They also lose their own eggs when they abandon a nest, so the overall effect isn't given.
+E: Cuckoo populations are declining. || unsupported || Population trends aren't mentioned.
+T: Hard MSS questions reward the answer that stays closest to the facts, even if it sounds less exciting.
+
+=== r-mss-06 | mss | easy | numbers
+S: The Elm Street Bakery sells out of its sourdough loaves by 10 a.m. every Saturday, but on weekdays it usually has sourdough left at closing time. The bakery bakes the same number of sourdough loaves every day.
+Q: Which one of the following is most strongly supported by the information above?
+A: The bakery should bake more sourdough every day. || unsupported || The facts don't support a recommendation, and more weekday loaves would go unsold.
+B*: More sourdough loaves are bought at the bakery on Saturdays than on a typical weekday. || Correct. The same number of loaves sells out on Saturdays but not on weekdays.
+C: Sourdough is the bakery's most popular bread. || unsupported || Other breads aren't mentioned.
+D: The bakery loses money on weekdays. || unsupported || Finances aren't discussed.
+E: Weekday customers dislike sourdough. || too-strong || Fewer sales doesn't mean dislike.
+T: When the supply is fixed, a sellout means higher demand. That's the safe inference.
+
+=== r-mss-07 | mss | medium | causal
+S: Every winter for the past five years, the town of Brill has spread salt on its roads, and every spring, the trees along those roads have shown more damage than trees elsewhere in town. Salt is known to damage tree roots when it washes into the soil.
+Q: The statements above, if true, most strongly support which one of the following?
+A: Brill should stop salting its roads. || unsupported || The facts don't weigh the costs and benefits of salting.
+B: Salt is the only cause of tree damage in Brill. || too-strong || Salt may explain some damage, not all of it.
+C*: The salt spread on Brill's roads has probably contributed to the damage to the roadside trees. || Correct. The damage is concentrated where salt is used, and salt is known to harm roots.
+D: Trees elsewhere in Brill are healthier than they were five years ago. || unsupported || Trees elsewhere are only described as less damaged than roadside trees, not compared with the past.
+E: Brill's winters have become colder. || unsupported || Temperature isn't mentioned.
+T: A known mechanism plus a matching pattern supports "probably contributed."
+
+=== r-mss-08 | mss | medium | numbers
+S: Most of the novels shortlisted for the Ashby Prize over the past decade were published by large publishers. Yet only two of the ten winners in that period came from large publishers. The judges read the shortlisted books without being told who published them.
+Q: Which one of the following is most strongly supported by the information above?
+A: The judges deliberately favored small publishers. || unsupported || The judges didn't know who published the books.
+B: Large publishers produce lower-quality novels than small publishers. || too-strong || Ten prizes can't establish a general difference in quality.
+C*: Novels from smaller publishers won the Ashby Prize more often than their share of the shortlist would predict. || Correct. Smaller publishers had less than half of the shortlisted novels but won eight of ten prizes.
+D: Small publishers submit more novels to the prize than large publishers do. || unsupported || Submissions aren't mentioned.
+E: Next year's winner will come from a small publisher. || unsupported || A past pattern doesn't predict the next winner.
+T: Compare a group's share of the field with its share of the wins. That gap is what the facts support.
+
+=== r-mss-09 | mss-blank | easy | causal
+S: City planner: Residents of the Westside often complain that there is nowhere to park downtown. Yet the city's downtown garages are rarely more than half full, even at peak hours, and most Westside residents simply don't know where the garages are. So the most effective way to address Westside residents' complaints about downtown parking would be __________.
+Q: Which one of the following most logically completes the planner's argument?
+A*: to put up clear signs directing drivers to the downtown garages || Correct. Parking exists, but people can't find it, so better directions address the actual problem.
+B: to build another parking garage downtown || opposite || The garages are already half empty.
+C: to raise the price of street parking || unsupported || Nothing suggests price is the problem.
+D: to add bus routes from the Westside || unsupported || That might help, but it doesn't target the cause the planner identifies.
+E: to ban parking on downtown streets || unsupported || That would make finding parking harder, not easier.
+T: Fill-in-the-blank conclusions follow from the problem the premises diagnose. Find the diagnosis first.
+
+=== r-mss-10 | mss-blank | medium | causal
+S: Dietitian: Many people believe that eating late at night causes weight gain. But studies that track total daily calories find that people who eat late gain no more weight than people who eat the same number of calories earlier in the day. What matters for weight gain, then, is __________.
+Q: Which one of the following most logically completes the dietitian's argument?
+A*: how many calories a person eats, not when the person eats them || Correct. When calories are equal, timing makes no difference, so the total is what counts.
+B: whether a person exercises after eating || unsupported || Exercise isn't mentioned.
+C: eating breakfast every morning || unsupported || Breakfast isn't discussed.
+D: avoiding all food after 8 p.m. || opposite || The studies suggest timing doesn't matter.
+E: the kinds of food a person eats late at night || unsupported || The studies compare timing with calories held equal, not types of food.
+T: The completion should state the point the evidence was set up to show.
+
+=== r-mss-11 | mss-blank | medium | causal
+S: Over the past century, many songbird species have shifted their ranges northward, and average spring temperatures across their former southern ranges have risen by two degrees. Songbirds that could not tolerate the warmer springs moved north, while species that tolerate heat well have stayed in place. So if spring temperatures keep rising, we should expect __________.
+Q: Which one of the following most logically completes the argument?
+A*: more of the songbird species that tolerate heat poorly to shift their ranges farther north || Correct. The pattern so far is that heat-sensitive species move north as springs warm, so further warming should continue it.
+B: every songbird species to leave its southern range || too-strong || Heat-tolerant species have stayed put.
+C: heat-tolerant species to move south || unsupported || Nothing suggests a southward move.
+D: songbird populations to grow || unsupported || Population size isn't discussed.
+E: spring temperatures to stop rising || unsupported || The blank is about birds, not temperatures, and nothing predicts a stop.
+T: Extend the pattern the premises describe, no further.
+
+=== r-mss-12 | mss-blank | medium | causal
+S: Economist: When a city raises its tax on cigarettes, smoking falls more among teenagers than among adults. Teenagers have less money to spend than adults, so a price increase takes a bigger share of their budgets. This suggests that a tax on sugary drinks would __________.
+Q: Which one of the following most logically completes the economist's argument?
+A: reduce consumption of sugary drinks equally in every age group || opposite || The economist's reasoning predicts unequal effects.
+B*: probably reduce sugary-drink consumption more among people with less money to spend than among people with more || Correct. The economist's explanation is about budgets, so it predicts the biggest drop where budgets are tightest.
+C: end sugary-drink consumption among teenagers || too-strong || A price increase reduces consumption. It doesn't eliminate it.
+D: raise more revenue than a cigarette tax || unsupported || Revenue isn't discussed.
+E: have no effect on adults || too-strong || The effect on adults was smaller, not zero.
+T: Carry over the reason, not just the example. The mechanism here is budgets, which applies beyond cigarettes.
+
+=== r-mss-13 | mss-blank | medium | structure
+S: Historian: Most surviving letters from the colonial governor's office were written by clerks, not by the governor himself. The governor's own letters were mostly personal and were kept by his family, who burned many of them after his death. So a historian who relies only on the surviving office letters __________.
+Q: Which one of the following most logically completes the historian's argument?
+A*: may get an incomplete picture of the governor's personal views || Correct. The governor's own personal letters are largely missing, so office letters written by clerks may not capture his views.
+B: will learn nothing about how the colony was governed || too-strong || Office letters surely say something about government.
+C: must conclude that the governor was a poor writer || unsupported || Nothing about his writing ability follows.
+D: will find that the clerks disagreed with the governor || unsupported || Nothing suggests disagreement.
+E: should trust the clerks more than the governor || unsupported || No comparison of trustworthiness is made.
+T: When the evidence has a gap, the safe conclusion is that it may give an incomplete picture.
+
+=== r-mss-14 | mss-blank | medium | causal
+S: Plant biologist: Tomato plants grown in greenhouses under constant light grow faster at first but eventually develop yellow, damaged leaves. Plants grown with a daily cycle of light and darkness grow more slowly but stay healthy. Since the damage appears only under constant light, it seems that __________.
+Q: Which one of the following most logically completes the biologist's argument?
+A*: tomato plants need some period of darkness to stay healthy || Correct. Only the plants with no darkness are damaged, which points to darkness being needed.
+B: tomato plants grow best in complete darkness || too-strong || Plants with some light grew fine.
+C: greenhouses are bad for tomato plants || too-strong || Both groups were in greenhouses, and one stayed healthy.
+D: yellow leaves make tomato plants grow faster || unsupported || The faster growth came first, and nothing ties it to the yellow leaves.
+E: all plants need eight hours of darkness || too-strong || The biologist studied tomatoes, and no number of hours is given.
+T: The completion should explain the difference between the two groups and go no further.
+
+=== r-mbt-27 | mbt-fact | easy | conditional
+S: The Corran Museum displays only works it owns. Every work by the painter Elena Rusk that the museum owns was donated by the Hale family. The museum is currently displaying Rusk's painting Morning Tide.
+Q: If the statements above are true, which one of the following must also be true?
+A: The Hale family owns other works by Rusk. || unsupported || We know only what the family gave away.
+B*: The Hale family donated Morning Tide to the museum. || Correct. Morning Tide is on display, so the museum owns it, and every Rusk work it owns came from the Hales.
+C: Every work the Hale family donated is on display. || reversal || The museum displays only works it owns, but it needn't display every donation.
+D: Morning Tide is Rusk's most famous painting. || unsupported || Fame isn't mentioned.
+E: The museum has displayed Morning Tide for many years. || unsupported || We know only that it's on display now.
+T: Join the facts in order: on display, so owned, so donated by the Hales.
+
+=== r-mbt-28 | mbt-fact | medium | structure
+S: Geologist: The oldest rock layer in the Tarn Valley contains fossils of sea creatures. The layer directly above it contains fossils of land plants but none of sea creatures. In the valley, each rock layer formed after the layer beneath it.
+Q: If the geologist's statements are true, which one of the following must also be true?
+A: The Tarn Valley was once covered by the sea. || unsupported || That's likely, but the fossils could have been carried in. It doesn't have to be true.
+B: Land plants evolved from sea creatures. || unsupported || The layers say nothing about evolution.
+C*: The sea creature fossils in the valley's oldest layer are older than the land plant fossils in the layer above it. || Correct. The upper layer formed after the lower one, so its fossils are younger.
+D: No sea creatures lived in the valley after the oldest layer formed. || unsupported || No fossils doesn't mean no creatures.
+E: The oldest layer contains no plant fossils. || unsupported || The geologist doesn't say what else the oldest layer holds.
+T: In Must Be True questions, "very likely" isn't good enough. Choice A is the trap.
+
+=== r-mbt-29 | mbt-fact | medium | numbers
+S: Every student who lives on campus at Brindle College has a meal plan, and no student has more than one meal plan. This year, 1,800 students have meal plans.
+Q: If the statements above are true, which one of the following must also be true?
+A: Exactly 1,800 students live on campus this year. || too-strong || Students who live off campus may also have meal plans.
+B: Some students who live off campus have meal plans. || unsupported || Possible, but not required.
+C: Meal plans at Brindle are expensive. || unsupported || Cost isn't mentioned.
+D*: No more than 1,800 students live on campus this year. || Correct. Each on-campus student has exactly one plan, so there can't be more on-campus students than plans.
+E: Fewer students live on campus this year than last year. || unsupported || Last year isn't mentioned.
+T: When every member of a group must have one item, the number of items caps the size of the group.
+
+=== r-mbt-30 | mbt-fact | medium | conditional
+S: Ornithologist: Every bird species that nests on Kell Island arrives there in April. The gray shearwater nests only on islands that are free of rats. Rats were found on Kell Island last year, and they have not been removed.
+Q: If the ornithologist's statements are true, which one of the following must also be true?
+A: The gray shearwater does not arrive on Kell Island in April. || unsupported || It can't nest there, but it could still visit in April.
+B: No bird species nests on Kell Island. || too-strong || Rats rule out only species like the shearwater.
+C: Rats eat the eggs of gray shearwaters. || unsupported || The reason for the shearwater's preference isn't given.
+D*: The gray shearwater does not nest on Kell Island. || Correct. The island has rats, and the shearwater nests only on islands free of rats.
+E: Before rats arrived, the gray shearwater nested on Kell Island. || unsupported || The island's history isn't given.
+T: Answer only what the facts establish. Not nesting there doesn't mean never visiting.
+
+=== r-mbt-31 | mbt-fact | easy | structure
+S: Mara is older than Tobias, and Tobias is older than Wen. Wen is the oldest member of the town's chess club.
+Q: If the statements above are true, which one of the following must also be true?
+A: Tobias is a member of the chess club. || opposite || Tobias is older than Wen, the club's oldest member, so he can't be a member.
+B: Mara is the oldest person in town. || unsupported || We know only three people's ages relative to each other.
+C*: Mara is not a member of the chess club. || Correct. Mara is older than Wen, and no club member is older than Wen.
+D: Wen is younger than everyone she knows. || unsupported || Nothing supports this.
+E: The chess club has fewer than three members. || unsupported || Club size isn't given.
+T: Chain the comparisons, then apply the limit: no member is older than Wen.
+
+=== r-mbt-32 | mbt-fact | medium | conditional
+S: In the Rell Valley, every vineyard that grows Pinot Noir also grows Chardonnay, and no vineyard in the valley that grows Chardonnay is more than twenty years old. The Lark vineyard, in the Rell Valley, is thirty years old.
+Q: If the statements above are true, which one of the following must also be true?
+A: The Lark vineyard grows no grapes at all. || too-strong || It can't grow Chardonnay or Pinot Noir, but it can grow other grapes.
+B: Every vineyard in the valley younger than twenty years grows Chardonnay. || reversal || Chardonnay vineyards are young, but young vineyards needn't grow it.
+C*: The Lark vineyard does not grow Pinot Noir. || Correct. At thirty years old it can't grow Chardonnay, and every Pinot Noir vineyard grows Chardonnay.
+D: The Lark vineyard grows only Riesling. || unsupported || Its actual grapes aren't given.
+E: Most vineyards in the Rell Valley grow Pinot Noir. || unsupported || No numbers are given.
+T: Run the chain backward from the fact you're given: too old for Chardonnay, so no Pinot Noir.
+
+=== r-exp-01 | exp-std | easy | causal
+S: Since the town of Ashby opened a new public swimming pool, the number of drownings in the town's lakes has fallen sharply, even though more residents than ever say they swim regularly.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy described above?
+A: The pool is open only during the summer. || no-effect || Lake drownings mostly happen in summer too, so this doesn't explain the drop.
+B: Ashby's population has grown since the pool opened. || opposite || More people would make fewer drownings even more surprising.
+C*: Most residents who swim now do so at the pool, which has lifeguards, rather than in the lakes. || Correct. More swimming overall but less of it in the lakes explains fewer lake drownings.
+D: Some residents prefer swimming in lakes to swimming in pools. || no-effect || "Some" doesn't explain the overall drop.
+E: The pool charges an entrance fee. || no-effect || A fee doesn't explain fewer drownings.
+T: Resolve answers make both facts true at once. Here: more swimming, but in a safer place.
+
+=== r-exp-02 | exp-std | medium | numbers
+S: The Marlow Theater cut its ticket prices by 30 percent last season. Yet its total ticket revenue for the season rose.
+Q: Which one of the following, if true, most helps to explain how the theater's revenue could have risen?
+A: The theater's costs rose last season. || no-effect || Costs don't affect ticket revenue.
+B: The theater staged fewer shows last season than the year before. || opposite || Fewer shows makes higher revenue harder to explain.
+C: The theater's actors were paid more last season. || no-effect || Pay is a cost, not revenue.
+D*: Attendance at the Marlow rose by more than 50 percent last season. || Correct. Revenue is price times tickets sold. A rise in attendance this large more than makes up for a 30 percent price cut.
+E: Most of the theater's patrons are retired. || no-effect || Who attends doesn't explain the revenue.
+T: Revenue = price × quantity. If price falls and revenue rises, quantity must have risen enough.
+
+=== r-exp-03 | exp-std | medium | causal
+S: In the country of Dorran, people who own dogs are, on average, healthier than people who don't. Yet in a study that gave dogs to randomly chosen people who didn't own them, the new owners' health did not improve.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: The dogs given away in the study had been trained. || no-effect || Training doesn't explain why health didn't change.
+B: Dog ownership in Dorran has increased in recent years. || no-effect || The trend doesn't explain the study's result.
+C*: People in Dorran who are already healthy are more likely than others to choose to own dogs. || Correct. If healthy people choose dogs, owners are healthier without dogs causing it, which fits the study.
+D: Owning a dog requires daily walks. || opposite || That would predict the new owners' health would improve.
+E: The study lasted for two years. || no-effect || If anything, two years seems long enough to see an effect.
+T: When a correlation disappears in an experiment, look for selection: who chooses the trait in the first place.
+
+=== r-exp-04 | exp-std | medium | causal
+S: After the city of Harwell banned plastic grocery bags, sales of plastic trash bags in Harwell rose sharply.
+Q: Which one of the following, if true, most helps to explain the rise in sales of plastic trash bags?
+A: The ban was popular with most residents. || no-effect || Popularity doesn't explain trash bag sales.
+B: Plastic trash bags cost more than plastic grocery bags. || no-effect || Price doesn't explain why more were bought.
+C: Several other cities have also banned plastic grocery bags. || no-effect || Other cities don't explain Harwell.
+D: Sales of paper bags also rose after the ban. || no-effect || That's about paper bags, not trash bags.
+E*: Before the ban, many Harwell residents reused their plastic grocery bags as trash bags. || Correct. Once grocery bags disappeared, residents had to buy trash bags instead.
+T: Ask what the banned item was secretly used for.
+
+=== r-exp-05 | exp-std | medium | causal
+S: Hospital records show that patients treated by the hospital's most experienced surgeons had a higher rate of complications than patients treated by its less experienced surgeons.
+Q: Which one of the following, if true, most helps to explain the pattern in the hospital records?
+A: The hospital's most experienced surgeons are also its oldest. || no-effect || Age alone doesn't explain more complications.
+B*: The hospital assigns its most complicated and risky operations to its most experienced surgeons. || Correct. Harder cases have more complications, which explains the higher rate without implying worse surgery.
+C: Less experienced surgeons work more hours each week. || no-effect || If anything, this would raise their complication rate.
+D: Complication rates at the hospital have fallen over the past decade. || no-effect || The trend over time doesn't explain the comparison.
+E: Most patients prefer experienced surgeons. || no-effect || Preference doesn't explain outcomes.
+T: When the "better" group has worse results, check whether it handles harder cases.
+
+=== r-exp-06 | exp-std | medium | causal
+S: Elm Grove has more police officers per resident than any other town in the county, yet it also has the county's highest rate of reported crime.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy above?
+A: Elm Grove has the largest population in the county. || no-effect || Both figures are already per resident, so size doesn't explain it.
+B: Police officers in Elm Grove are paid more than officers elsewhere. || no-effect || Pay doesn't explain crime rates.
+C*: Elm Grove hired its extra officers because of its high crime rate. || Correct. The high crime rate caused the hiring, not the other way around, so the two facts fit together.
+D: Most crimes in the county go unreported. || no-effect || This applies to every town and doesn't explain Elm Grove.
+E: Elm Grove's police chief was hired last year. || no-effect || A new chief doesn't explain the pattern.
+T: Reverse causation resolves many paradoxes: the "solution" may be a response to the problem.
+
+=== r-exp-07 | exp-std | easy | causal
+S: The Corner Shop sold more umbrellas in July, the driest month of the year, than in April, the rainiest.
+Q: Which one of the following, if true, most helps to explain the shop's umbrella sales?
+A: April was the rainiest month of the year. || opposite || That restates the puzzle and makes it sharper.
+B: Most of the shop's customers are tourists. || no-effect || This doesn't explain the difference between months.
+C: The shop is closed on Sundays. || no-effect || It's closed on Sundays in both months.
+D*: In July, the shop began selling beach and patio umbrellas for protection from the sun. || Correct. Sun umbrellas would sell well in a dry July, which explains the higher sales.
+E: Umbrellas were on sale at the shop in April. || opposite || A sale should have raised April's numbers.
+T: Ask whether the thing being counted is really the same thing in both cases.
+
+=== r-exp-08 | exp-std | medium | numbers
+S: Over the past decade, the number of people in Corvale who read print newspapers has fallen by half. Yet the print circulation of the Corvale Daily has risen.
+Q: Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A: The Daily's website has more visitors than any other local news site. || no-effect || Web traffic doesn't explain print circulation.
+B: Most print newspaper readers in Corvale are over sixty. || no-effect || Readers' ages don't explain the Daily's growth.
+C: The Daily has raised its price twice in the past decade. || opposite || Higher prices make rising circulation harder to explain.
+D*: Corvale's other two print newspapers closed during the past decade, and many of their readers switched to the Daily. || Correct. A shrinking market split among fewer papers lets the Daily grow while total readership falls.
+E: Many Corvale residents read the news on their phones. || no-effect || This explains the overall decline, not the Daily's rise.
+T: A part can grow while the whole shrinks if it takes a bigger share. Look for competitors dropping out.
+
+=== r-exp-09 | exp-except | medium | causal
+S: Even though the Linden Public Library extended its hours last year, the number of visitors fell.
+Q: Each of the following, if true, helps to explain the decline in visitors EXCEPT:
+A: The library closed its main reading room for six months of repairs last year. || does-task || A closed reading room could keep visitors away.
+B: A large bookstore with a café opened across the street last year. || does-task || Competition could draw visitors away.
+C: The library began offering e-books that patrons can borrow from home. || does-task || People can now borrow without visiting.
+D*: The extended hours were mostly in the late evening, when the library had always been busiest. || Correct. More hours at the busiest time should increase visits, so this deepens the puzzle instead of explaining it.
+E: The library's parking lot was closed for most of last year. || does-task || Losing parking could deter visitors.
+T: In Paradox EXCEPT questions, four answers explain. The answer leaves the puzzle in place or makes it worse.
+
+=== r-exp-10 | exp-except | medium | numbers
+S: In Varnia, the average age at which women have their first child has risen steadily for twenty years. Yet over the same period, the number of teenage mothers in Varnia has also risen.
+Q: Each of the following, if true, contributes to an explanation of the facts above EXCEPT:
+A: Varnia's population of teenage girls has grown much faster than its population as a whole. || does-task || More teenagers can mean more teenage mothers even as the average age of first birth rises.
+B: Women who have their first child after age thirty make up a rapidly growing share of first-time mothers. || does-task || This pushes the average up while teenage births also rise.
+C*: Most teenage mothers in Varnia are eighteen or nineteen years old. || Correct. Their exact ages don't explain how the average could rise while teenage births rise.
+D: Immigration has brought many women to Varnia who typically have children later in life. || does-task || More late first births raise the average.
+E: Births to first-time mothers over thirty-five have doubled over the period. || does-task || Another source of a rising average.
+T: An average can rise while one end of the range grows, if the other end grows faster.
+
+=== r-exp-11 | exp-except | medium | numbers
+S: The Fernwood Hotel was fully booked every weekend last summer, yet its profits for the summer were lower than the year before.
+Q: Each of the following, if true, helps to explain the hotel's lower profits EXCEPT:
+A: The hotel cut its room rates sharply last summer to compete with a new hotel nearby. || does-task || Full rooms at lower rates can mean less income.
+B: The hotel's costs for staff and energy rose sharply last summer. || does-task || Higher costs cut profit.
+C: The hotel was nearly empty on weekdays last summer, unlike the summer before. || does-task || Weak weekdays can offset full weekends.
+D: The hotel spent heavily on renovations last summer. || does-task || Big expenses lower profit.
+E*: The hotel was also fully booked every weekend the summer before. || Correct. That only shows the weekends were the same both years. It doesn't explain the drop.
+T: Profit = revenue − costs. Explanations touch one of those. The odd one out touches neither.
+
+=== r-exp-12 | exp-except | medium | causal
+S: Doctors in Harbor City prescribed antibiotics far less often this year than last year. Yet the number of antibiotic-resistant infections treated at Harbor City hospitals rose.
+Q: Each of the following, if true, helps to resolve the apparent discrepancy EXCEPT:
+A: Resistant infections take several years to decline after prescribing falls. || does-task || A lag explains why the drop hasn't shown up yet.
+B: Many of this year's resistant infections were brought in by travelers from regions where antibiotics are heavily overused. || does-task || The resistance came from elsewhere.
+C: Harbor City's hospitals adopted a new test this year that detects resistant infections far more reliably. || does-task || Better detection can raise the count without more infections.
+D*: Most doctors in Harbor City support efforts to reduce antibiotic use. || Correct. Doctors' attitudes don't explain why resistant infections rose.
+E: Farms near Harbor City greatly increased their use of antibiotics in livestock this year. || does-task || Farm use can spread resistant bacteria.
+T: Typical explainers: a time lag, an outside source, a change in measurement, or another cause.
+
+=== r-exp-13 | exp-except | medium | structure
+S: The Ridgeline brand of hiking boots received poor reviews in outdoor magazines, yet it is the best-selling hiking boot in the country.
+Q: Each of the following, if true, helps to explain the boots' sales EXCEPT:
+A: Ridgeline boots cost far less than other leading brands. || does-task || Low prices can drive sales despite bad reviews.
+B: Ridgeline boots are sold in many large discount stores that don't carry other brands. || does-task || Wide availability boosts sales.
+C: Most people who buy hiking boots never read outdoor magazines. || does-task || The bad reviews may not reach most buyers.
+D*: The same magazines also gave poor reviews to several other boot brands. || Correct. Other brands' bad reviews don't explain why Ridgeline outsells everyone.
+E: The magazines tested Ridgeline boots only on extreme climbs that most hikers never attempt. || does-task || Ordinary hikers may find them fine.
+T: Explain the specific fact, Ridgeline's sales. Facts about other brands rarely do.
+
+=== r-exp-14 | exp-except | medium | causal
+S: Since the Calder Bridge was widened from two lanes to four, the average time it takes to cross the bridge at rush hour has increased.
+Q: Each of the following, if true, helps to explain the longer crossing times EXCEPT:
+A: The wider bridge attracted many drivers who used to take other routes. || does-task || More cars can cancel out the extra lanes.
+B: The roads at both ends of the bridge were not widened, and traffic now backs up onto the bridge. || does-task || Bottlenecks at the ends slow the crossing.
+C: A large office park opened on the far side of the bridge at about the time it was widened. || does-task || New commuters add traffic.
+D: The widened bridge has a lower speed limit than the old one. || does-task || Slower speeds lengthen the crossing.
+E*: Widening the bridge cost more than had been budgeted. || Correct. Cost has nothing to do with crossing time.
+T: When a capacity fix backfires, look for more demand, bottlenecks, or new limits.
+
+=== r-prj-29 | prj-illus | easy | assumption
+S: When Ms. Tran's neighbor asked to borrow her ladder, Ms. Tran lent it to him, even though she had planned to use it that afternoon. She reasoned that rain was overflowing her neighbor's gutter, while her own project could wait a day.
+Q: Which one of the following principles is best illustrated by Ms. Tran's reasoning?
+A*: When someone else's need is more urgent than one's own, one should be willing to put that person's need first. || Correct. She put the urgent gutter ahead of her own project, which could wait.
+B: People should never lend tools they might need themselves. || opposite || She did exactly that.
+C: Neighbors should repay favors promptly. || out-of-scope || Repayment isn't involved.
+D: One should keep to one's plans no matter what. || opposite || She changed her plans.
+E: People should do home repairs only in dry weather. || out-of-scope || Nothing in her reasoning is about the weather's effect on repairs.
+T: "Best illustrated" means the principle captures the reason behind the action, not just the action.
+
+=== r-prj-30 | prj-illus | medium | assumption
+S: The Alder Foundation turned down a large donation from a company that had been fined for polluting the river the foundation works to protect. The foundation's director explained that accepting the money would make the public doubt the foundation's commitment to its mission.
+Q: Which one of the following principles is best illustrated by the foundation's decision?
+A: An organization should accept any donation that helps it carry out its work. || opposite || The foundation refused one.
+B*: An organization should turn down support that would undermine public confidence in its commitment to its mission. || Correct. The director's reason was the threat to public trust in the mission.
+C: Companies that pollute should be fined more heavily. || out-of-scope || The size of fines isn't at issue.
+D: A foundation should accept donations only from individuals. || too-strong || The refusal was about this company, not all companies.
+E: Public opinion should never influence a charity's decisions. || opposite || Public opinion drove this decision.
+T: Match the stated reason. Here it's public confidence, not the company's guilt in general.
+
+=== r-prj-31 | prj-illus | medium | assumption
+S: After video showed that a referee's call was wrong, the league reversed the game's result. League officials said a result based on a clear mistake should not stand, even if the mistake was made in good faith.
+Q: The league's action most closely conforms to which one of the following principles?
+A: Referees who make mistakes should be fired. || out-of-scope || Nothing happens to the referee.
+B: Video replays should be used only for close calls. || out-of-scope || This is about when to use replays, not about correcting results.
+C*: An outcome that rests on a clear error should be corrected, whatever the intentions of the person who made the error. || Correct. The league corrected a result based on an honest but clear mistake.
+D: A game's result should never be changed after the game ends. || opposite || The league changed it.
+E: Mistakes made in good faith should be excused. || opposite || The league corrected the result anyway.
+T: Find the principle that covers both the action and the "even if" the decision-makers stressed.
+
+=== r-prj-32 | prj-illus | medium | assumption
+S: Dr. Perez had promised to keep a patient's diagnosis confidential. When the patient's employer called asking about the patient's health, Dr. Perez refused to answer. But when the diagnosis turned out to be a contagious disease that could spread to others at the patient's workplace, Dr. Perez notified the public health department.
+Q: Which one of the following principles is best illustrated by Dr. Perez's conduct?
+A: Doctors should never disclose information about their patients. || opposite || Perez did disclose to the health department.
+B: Employers have a right to know about their employees' health. || opposite || Perez refused the employer.
+C*: A promise of confidentiality should be kept unless breaking it is necessary to prevent serious harm to others. || Correct. Perez kept the secret from the employer and broke it only to prevent the disease from spreading.
+D: Doctors should tell patients' employers about contagious diseases. || half-right || Perez told public health officials, not the employer.
+E: Promises made to patients matter less than promises made to colleagues. || out-of-scope || No promise to colleagues is involved.
+T: A good principle explains both decisions: why Perez refused once and disclosed once.
+
+=== r-prj-33 | prj-illus | medium | assumption
+S: When the Ellery School learned that a teacher had given an A to a student who had plagiarized a paper, the school changed the grade, even though the teacher had not noticed the plagiarism. School officials said a grade should reflect the student's own work.
+Q: Which one of the following principles is best illustrated by the school's action?
+A: Teachers who fail to notice plagiarism should be disciplined. || out-of-scope || Nothing happens to the teacher.
+B*: A grade should be changed if it was not based on the student's own work, even when the person who gave it was unaware of the problem. || Correct. The grade didn't reflect the student's own work, and the teacher's unawareness didn't save it.
+C: Students who plagiarize should be expelled. || too-strong || The school changed a grade. It didn't expel anyone.
+D: Grades should never be changed once they are given. || opposite || The school changed one.
+E: A teacher's judgment about grades should always be final. || opposite || The school overrode it.
+T: Check that the principle matches the response actually taken, not a harsher or softer one.
+
+=== r-prj-34 | prj-illus | medium | assumption
+S: The Westfield town council voted against building a new parking garage downtown, even though most residents said they wanted one. Council members pointed out that the garage would cost more than the town's entire annual budget for road repairs.
+Q: The council's decision most closely conforms to which one of the following principles?
+A*: A government should reject a project its residents want if the project's cost would be too great for the government to bear. || Correct. The council rejected a popular project because of its cost relative to the town's means.
+B: A town council should always do what most residents want. || opposite || The council went against the majority.
+C: Parking garages are never worth building. || too-strong || The objection was this garage's cost, not garages in general.
+D: Road repairs should take priority over all other spending. || too-strong || The council used the road budget only as a yardstick for the cost.
+E: Residents should pay for projects they want through special fees. || out-of-scope || Fees weren't discussed.
+T: Principles that fit should be about as general as the reasons given, and no more.

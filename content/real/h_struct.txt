@@ -1,0 +1,334 @@
+# Hard tier: structure types (Main Conclusion, Role, Method, Disagreement, Agreement,
+# Parallel Reasoning, Parallel Flaw). Patterns from the hardest real LSAT questions:
+# intermediate conclusions that look final, rebuttal conclusions, concessions, claims that an
+# argument sets out to undermine, implicit points of agreement, and parallel arguments whose
+# wrong choices are valid but shaped differently. All text is original.
+
+=== h-mc-01 | mc | hard | structure
+S: Columnist: It is widely held that the decline in newspaper readership has been caused by the rise of free online news. But this view cannot be right. Readership began falling in the 1970s, decades before online news existed, and it has fallen just as steeply in regions where internet access remains rare. Whatever the internet's effects, then, they cannot be the whole story, and policies aimed at saving newspapers by restricting free online news are likely to fail.
+Q: Which one of the following most accurately expresses the main conclusion of the columnist's argument?
+A: Newspaper readership began declining before online news existed. || premise || This is evidence offered against the popular view.
+B: The widely held view about the cause of the decline in newspaper readership is mistaken. || intermediate || This is supported by the evidence and in turn supports the final claim about policy.
+C*: Policies meant to save newspapers by restricting free online news are likely to fail. || Correct. Everything else builds toward this: the popular view is wrong, so the internet isn't the whole story, so restricting it won't save newspapers.
+D: Free online news has had no effect on newspaper readership. || too-strong || The columnist allows that the internet may have some effect.
+E: Readership has fallen just as steeply where internet access is rare. || premise || This is evidence, not the point.
+T: The claim right after "But" is often an intermediate conclusion. Ask what it is used to support.
+
+=== h-mc-02 | mc | hard | structure
+S: Ethicist: Few would deny that a physician who lies to a patient about a diagnosis does wrong, even when the lie spares the patient distress. Yet some insist that withholding a grim prognosis from a patient who has not asked about it is no different. They are mistaken. A lie implants a false belief, whereas silence about a matter the patient has not raised leaves the patient's beliefs as they were, and the patient remains free to ask.
+Q: The main conclusion of the ethicist's argument is that
+A: a physician who lies to a patient about a diagnosis does wrong || premise || The ethicist treats this as common ground.
+B*: withholding a grim prognosis from a patient who has not asked about it is not morally equivalent to lying to the patient about a diagnosis || Correct. "They are mistaken" rejects the claim that the two are no different, and the last sentence explains why.
+C: physicians should always tell patients about grim prognoses || opposite || The ethicist defends silence in some cases.
+D: a lie implants a false belief, whereas silence leaves a patient's beliefs unchanged || premise || This is the reason given for the conclusion.
+E: withholding a grim prognosis from a patient is morally permissible || too-strong || The ethicist says only that it differs from lying, not that it is permissible.
+T: When the conclusion is "They are mistaken," restate exactly what they claimed, negated, and nothing more.
+
+=== h-mc-03 | mc | hard | structure
+S: Historian: Many attribute the collapse of the Varnese trading empire to the rise of rival ports. That explanation is incomplete at best. The rival ports did draw away some trade, but the empire had weathered such competition before. What it had never faced was the simultaneous silting of its own harbor, which made it impossible for larger ships to dock and so left the empire unable to answer its rivals' challenge.
+Q: Which one of the following most accurately expresses the conclusion drawn by the historian?
+A: The rise of rival ports played no role in the collapse of the Varnese trading empire. || too-strong || The historian grants that the rivals drew away trade.
+B*: The rise of rival ports does not by itself adequately explain the collapse of the Varnese trading empire. || Correct. "Incomplete at best" is the conclusion, and the rest shows what the explanation leaves out.
+C: The silting of its harbor was the sole cause of the Varnese empire's collapse. || too-strong || The historian treats silting as what made the rivals' challenge fatal, not as the only cause.
+D: The Varnese empire had survived competition from rival ports in the past. || premise || This supports the conclusion.
+E: The silting of the harbor made it impossible for larger ships to dock. || premise || This is part of the explanation offered.
+T: Hedged conclusions ("incomplete at best") need hedged answers. Watch for "no role" and "sole."
+
+=== h-mc-04 | mc | hard | structure
+S: Planner: Critics of the proposed tram line argue that the city should wait to see whether demand for public transit grows before building new lines. But demand for transit along a corridor depends heavily on whether good service already exists there, since people arrange where they live and work around the options available to them. To wait for demand to appear before providing service is to wait for something that the absence of service itself prevents.
+Q: Which one of the following most accurately expresses the overall conclusion of the planner's argument?
+A: Demand for transit along a corridor depends heavily on whether good service already exists there. || premise || This is the key support for the planner's point.
+B: People arrange where they live and work around the transportation options available to them. || premise || This supports the claim about demand.
+C*: The city should not make building the tram line depend on first seeing an increase in demand for public transit. || Correct. The planner rejects the critics' wait-and-see approach as self-defeating.
+D: The tram line will be heavily used as soon as it opens. || unsupported || The planner never predicts immediate heavy use.
+E: The critics of the tram line are motivated by a desire to avoid spending money. || unsupported || The critics' motives are never discussed.
+T: A closing sentence that sounds like a slogan often restates the conclusion. Translate it into a plain claim.
+
+=== h-mc-05 | mc | hard | structure
+S: Some economists argue that because automation has historically created more jobs than it destroyed, there is no reason to fear that artificial intelligence will cause lasting unemployment. This argument assumes that the future will resemble the past in the relevant respect. But earlier waves of automation replaced human muscle while leaving tasks that require judgment to people, and the new technologies are designed precisely to perform such tasks. So the historical record, however reassuring, gives us little basis for confidence.
+Q: Which one of the following most accurately expresses the main conclusion of the argument?
+A: Artificial intelligence will cause lasting unemployment. || too-strong || The author says only that history gives little reason for confidence either way.
+B: Automation has historically created more jobs than it destroyed. || opposing || This is the economists' premise, which the author does not dispute.
+C*: The history of automation provides little support for the view that artificial intelligence will not cause lasting unemployment. || Correct. The author argues that the past differs in a crucial way, so the record doesn't support the economists' confidence.
+D: Earlier waves of automation replaced human muscle rather than human judgment. || premise || This shows how the past differs.
+E: The economists' argument assumes that the future will resemble the past. || premise || This sets up the critique but isn't its conclusion.
+T: Arguments against arguments conclude that the other side's evidence fails, not that the opposite is true.
+
+=== h-role-01 | role | hard | structure
+S: Critic: Some contend that the new museum's stark concrete facade is a failure because it clashes with the ornate buildings around it. But clashing with one's surroundings is not in itself a failing; many of the city's most beloved buildings were denounced at first for exactly that reason. The facade should be judged on its own terms, and on those terms it succeeds.
+Q: The claim that the new museum's facade is a failure plays which one of the following roles in the critic's argument?
+A: It is the main conclusion of the critic's argument. || opposing || The critic argues the opposite.
+B*: It is the conclusion of an argument that the critic seeks to undermine. || Correct. Others draw it from the clash with nearby buildings, and the critic attacks that reasoning.
+C: It is a premise offered in support of the claim that the facade clashes with its surroundings. || wrong-part || The clash is the opponents' reason for the claim, not something the claim supports.
+D: It is a claim that the critic concedes but argues is irrelevant. || unsupported || The critic rejects the claim rather than conceding it.
+E: It is an intermediate conclusion of the critic's argument. || wrong-part || The critic draws no conclusion that the facade is a failure.
+T: Ask whose claim it is. A claim the author attacks can't be the author's conclusion.
+
+=== h-role-02 | role | hard | structure
+S: Environmental scientist: Wind farms kill far fewer birds each year than collisions with buildings, power lines, and vehicles do. Thus, the effect of wind farms on bird populations is relatively minor. Since opposition to the proposed offshore wind farm rests almost entirely on concern for birds, that opposition is not well founded.
+Q: The claim that the effect of wind farms on bird populations is relatively minor figures in the argument in which one of the following ways?
+A: It is the argument's main conclusion. || intermediate || It supports the claim about the opposition, which is the main point.
+B*: It is a conclusion drawn from one claim and used to support the argument's main conclusion. || Correct. It follows from the comparison with other causes and is then used to show that the opposition is poorly founded.
+C: It is a premise for which the argument offers no support. || wrong-part || The comparison with buildings and power lines supports it.
+D: It is a claim that opponents of the wind farm accept. || opposite || The opponents' concern for birds suggests they reject it.
+E: It illustrates a general principle on which the argument relies. || wrong-part || It is a specific claim, not an illustration.
+T: Supported and supporting means intermediate conclusion. Check both directions.
+
+=== h-role-03 | role | hard | structure
+S: Economist: Raising the minimum wage will undoubtedly lead some employers to hire fewer workers. Even so, the policy deserves support. The workers who keep their jobs will gain substantially, and the evidence suggests that the job losses will be small and temporary, as higher wages increase spending at local businesses.
+Q: The claim that raising the minimum wage will lead some employers to hire fewer workers plays which one of the following roles in the economist's argument?
+A: It is the argument's main conclusion. || wrong-part || The conclusion is that the policy deserves support.
+B: It is a premise offered in support of the conclusion that the policy deserves support. || opposite || Fewer hires counts against the policy, not for it.
+C*: It acknowledges a consideration that weighs against the economist's conclusion. || Correct. "Even so" signals that the economist grants this cost and supports the policy anyway.
+D: It is a claim that the economist argues is false. || opposite || The economist says it will "undoubtedly" happen.
+E: It is an intermediate conclusion supported by the claim about local spending. || wrong-part || The point about spending addresses how long the losses last, not whether they occur.
+T: "Even so" after a claim marks a concession: true, but outweighed.
+
+=== h-role-04 | role | hard | causal
+S: Biologist: The fact that the island's lizards have longer legs than their mainland ancestors has been cited as evidence that they adapted genetically to the island's open terrain, where speed matters. But lizards raised in captivity from island stock develop legs no longer than those of mainland lizards, which suggests that the longer legs result from how the lizards grow up on the island rather than from inherited adaptation.
+Q: The claim that the island's lizards have longer legs than their mainland ancestors serves in the biologist's argument as
+A: the conclusion that the biologist argues for || wrong-part || The biologist's conclusion concerns why the legs are longer.
+B*: an observation that has been cited in support of a hypothesis the biologist argues against || Correct. Others use it to support genetic adaptation, and the biologist offers a different explanation.
+C: evidence the biologist offers for the claim that leg length is inherited || opposite || The biologist argues it is not inherited.
+D: a claim the biologist argues is false || opposite || The biologist accepts the observation and disputes only its explanation.
+E: an assumption the biologist makes about the island's terrain || wrong-part || It is about the lizards, not the terrain.
+T: Distinguish accepting a fact from accepting an explanation of it.
+
+=== h-role-05 | role | hard | structure
+S: Legal theorist: Judges should not consult legislators' private correspondence when interpreting a statute. A statute's meaning must be accessible to the citizens bound by it, and citizens have no access to such correspondence. Admittedly, the correspondence can sometimes clarify what legislators intended. But intentions that were never expressed in the statute itself cannot bind anyone.
+Q: The claim that a statute's meaning must be accessible to the citizens bound by it plays which one of the following roles in the theorist's argument?
+A: It is the main conclusion of the argument. || wrong-part || The conclusion is that judges should not consult the correspondence.
+B*: It is a general principle offered as a premise in support of the argument's main conclusion. || Correct. Combined with the fact that citizens can't see the correspondence, it supports the claim that judges shouldn't use it.
+C: It is an intermediate conclusion supported by the claim that citizens have no access to the correspondence. || wrong-part || That claim works alongside the principle. It doesn't support it.
+D: It is a concession to those who favor consulting the correspondence. || wrong-part || The concession is the claim that the correspondence can clarify intent.
+E: It is the conclusion of an argument the theorist rejects. || opposite || The theorist endorses it.
+T: Premises that work together support the conclusion side by side. Neither supports the other.
+
+=== h-meth-01 | method | hard | structure
+S: Philosopher: Some argue that because no one can say exactly how many grains of sand make a heap, there is no real difference between a heap of sand and a few scattered grains. But by the same reasoning, since no one can say exactly when dusk becomes night, there would be no real difference between noon and midnight.
+Q: The philosopher responds to the argument by
+A: offering a precise definition of the term "heap" || unsupported || No definition is offered.
+B*: showing that reasoning of the same form leads to a conclusion that is plainly false || Correct. If vague boundaries erased differences, noon and midnight would be alike, which is absurd.
+C: arguing that the argument's premise is false || opposite || The philosopher accepts that no one can say exactly where the line falls.
+D: appealing to how most people ordinarily use the word "heap" || unsupported || Ordinary usage isn't mentioned.
+E: showing that the argument's conclusion contradicts its premise || wrong-flaw || The problem shown is that the form of reasoning is bad, not that the argument contradicts itself.
+T: "By the same reasoning" signals a parallel counterexample: same form, absurd result.
+
+=== h-meth-02 | method | hard | structure
+S: Scientist: Critics say our finding that the new fertilizer increases crop yields is unreliable because our sample of farms was small. Yet these same critics cite, as evidence that the fertilizer harms soil quality, a study of only four farms, fewer than half as many as we studied.
+Q: The scientist responds to the critics by
+A: showing that the scientist's sample was large enough to support the finding || unsupported || The scientist never defends the sample's size on its merits.
+B: questioning the critics' motives for opposing the fertilizer || unsupported || Motives are never mentioned.
+C*: charging the critics with applying a standard of evidence inconsistently || Correct. The critics reject a small study they dislike while relying on an even smaller one they like.
+D: offering new evidence that the fertilizer increases crop yields || unsupported || No new evidence is offered.
+E: arguing that the fertilizer does not harm soil quality || unsupported || The scientist doesn't address soil quality directly.
+T: Pointing out a double standard is a method. Whether it rescues the original study is a separate question.
+
+=== h-meth-03 | method-reply | hard | structure
+S: Ana: The city should not build the proposed stadium. Similar stadiums in other cities have failed to generate the economic activity their backers promised.
+Raj: Those stadiums were built in suburbs far from existing businesses. The proposed stadium would be downtown, surrounded by restaurants and shops that would benefit from its crowds.
+Q: Raj responds to Ana's argument by
+A: denying that the other stadiums failed to generate the promised activity || unsupported || Raj doesn't dispute that they failed.
+B: offering evidence that stadiums generally succeed || unsupported || Raj makes no general claim.
+C*: pointing out a relevant difference between the cases Ana cites and the case under discussion || Correct. The other stadiums were in suburbs. This one would be downtown, where neighboring businesses could benefit.
+D: questioning Ana's motives for opposing the stadium || unsupported || Motives never come up.
+E: proposing an alternative site for the stadium || unsupported || Raj defends the proposed site.
+T: Replies that say "those cases were different" attack the analogy, not the facts.
+
+=== h-meth-04 | method | hard | structure
+S: Linguist: It is often claimed that the language of the Kaveri people has no words for numbers greater than three, and that the Kaveri therefore cannot reason about larger quantities. Yet when Kaveri traders are shown two piles of goods, they reliably identify the larger pile even when each pile contains more than twenty items and the two differ by a single item.
+Q: The linguist's argument proceeds by
+A: disputing the claim that the Kaveri language lacks words for numbers greater than three || unsupported || The linguist doesn't challenge that claim.
+B*: offering evidence that challenges a conclusion drawn from a claim, without disputing the claim itself || Correct. The linguist leaves the vocabulary claim alone and shows that the inference about reasoning fails.
+C: arguing that number words are necessary for reasoning about quantities || opposite || The evidence suggests the reverse.
+D: generalizing from the Kaveri to all peoples whose languages lack number words || unsupported || No generalization is drawn.
+E: questioning the reliability of those who made the claim || unsupported || The linguist addresses the evidence, not the people.
+T: Separate the premise from the inference. Many arguments accept the first and attack the second.
+
+=== h-dis-01 | dis | hard | causal
+S: Mira: The proposed tax on sugary drinks will reduce consumption of those drinks, since higher prices lower demand. And reduced consumption of sugary drinks will improve public health.
+Tomas: The tax will raise prices, and consumption of sugary drinks will fall. But people will simply get their sugar from other sources, such as candy and baked goods, which the tax does not cover. So public health won't improve.
+Q: Mira and Tomas disagree over whether
+A: the tax will reduce consumption of sugary drinks || agree || Both say consumption will fall.
+B: higher prices lower demand || agree || Tomas grants that consumption will fall when prices rise.
+C*: the reduced consumption of sugary drinks resulting from the tax will improve public health || Correct. Mira says it will, and Tomas says people will replace the sugar elsewhere, so it won't.
+D: people will get their sugar from candy and baked goods || one-speaker || Only Tomas addresses this.
+E: the tax should be extended to cover candy and baked goods || one-speaker || Neither speaker proposes this.
+T: Find the step one speaker accepts and the other denies. Shared steps are traps.
+
+=== h-dis-02 | dis | hard | structure
+S: Lena: Professor Kraus's new theory explains every observation that the old theory explained, plus several that the old theory could not. So her theory should replace the old one.
+Omar: Explaining more observations is a point in its favor. But her theory also predicts that certain particles should decay in ways that experiments have repeatedly failed to detect. Until that conflict is resolved, the old theory should remain the standard.
+Q: Lena and Omar disagree over whether
+A: Kraus's theory explains more observations than the old theory does || agree || Omar doesn't dispute this.
+B: explaining more observations counts in a theory's favor || agree || Omar says it is "a point in its favor."
+C*: Kraus's theory should replace the old theory as the standard now || Correct. Lena says it should. Omar says the old theory should remain the standard for now.
+D: experiments have failed to detect the decay that Kraus's theory predicts || one-speaker || Only Omar raises this.
+E: the old theory makes false predictions || one-speaker || Neither speaker claims this.
+T: Concessions ("a point in its favor") remove choices. What's left is the disagreement.
+
+=== h-dis-03 | dis | hard | assumption
+S: Kofi: Because the novel's narrator is unreliable, readers cannot take her account of her brother's death at face value. The author clearly means for us to suspect that the narrator herself was responsible.
+Priya: The narrator is certainly unreliable about many things, such as her age, her finances, and her marriage. But on the subject of her brother, her account is corroborated by every other character in the novel. The author gives us no reason to doubt it.
+Q: The dialogue most strongly supports the claim that Kofi and Priya disagree over whether
+A: the narrator of the novel is unreliable || agree || Priya grants that she is unreliable about many things.
+B: the narrator's account of her finances is accurate || agree || Neither defends that account.
+C*: readers should accept the narrator's account of her brother's death || Correct. Kofi says it can't be taken at face value. Priya says the author gives no reason to doubt it.
+D: other characters in the novel corroborate the narrator's account of her brother's death || one-speaker || Only Priya mentions the other characters.
+E: the author intends readers to admire the narrator || one-speaker || Neither speaker discusses admiration.
+T: Agreement on a general claim (she's unreliable) can hide disagreement on a specific one (about her brother).
+
+=== h-dis-04 | dis | hard | causal
+S: Hana: The decline in the region's honeybee colonies is caused chiefly by the new class of pesticides. Colonies near farms that use them have collapsed at twice the rate of colonies elsewhere.
+Victor: Those farms also grow single crops over huge areas, which leaves bees poorly fed for much of the year. Colonies near large single-crop farms that don't use the pesticides have collapsed at nearly the same rate.
+Q: Hana and Victor disagree over whether
+A: colonies near farms using the new pesticides have collapsed at a higher rate than colonies elsewhere || agree || Victor doesn't dispute Hana's figure.
+B*: the new class of pesticides is the chief cause of the decline in the region's honeybee colonies || Correct. Hana says it is. Victor points to poor nutrition on single-crop farms as an explanation of the same pattern.
+C: poor nutrition harms honeybee colonies || one-speaker || Only Victor raises nutrition.
+D: large single-crop farms should be banned || one-speaker || Neither speaker proposes a ban.
+E: the region's honeybee colonies are in decline || agree || Both take the decline for granted.
+T: A rival explanation that accepts the data disagrees about the cause, not the facts.
+
+=== h-agr-01 | agr | hard | causal
+S: Sana: The new bike lanes have worsened downtown traffic congestion, and since downtown merchants depend on customers who drive, the lanes are hurting downtown businesses.
+Diego: The lanes aren't what's hurting downtown businesses. Downtown congestion began getting worse a full year before the lanes were built.
+Q: Sana's and Diego's statements provide the most support for the claim that they agree that
+A: the new bike lanes have worsened downtown congestion || disputed || Diego's timeline is meant to show the lanes aren't to blame.
+B: downtown merchants depend on customers who drive || one-speaker || Only Sana says this.
+C*: traffic congestion downtown has grown worse || Correct. Sana blames the lanes for worse congestion, and Diego says it began worsening before them. Both take the worsening for granted.
+D: congestion downtown began worsening before the bike lanes were built || one-speaker || Only Diego says this.
+E: the bike lanes should be removed || one-speaker || Neither speaker says this.
+T: Agreement can be implied. Look for what both speakers take for granted while arguing about something else.
+
+=== h-agr-02 | agr | hard | structure
+S: Inez: The committee rejected Ward's proposal because it lacked a budget, not because of its merits. Had it included a budget, it surely would have been approved.
+Felix: The missing budget was certainly the reason the committee gave. But several members privately opposed the proposal on its merits, so even with a budget it might well have failed.
+Q: Inez and Felix are committed to agreeing that
+A: Ward's proposal would have been approved if it had included a budget || disputed || Felix says it might well have failed anyway.
+B: some committee members opposed the proposal on its merits || one-speaker || Only Felix says this, and Inez implies the opposite.
+C*: Ward's proposal did not include a budget || Correct. Inez says it "lacked a budget" and Felix refers to "the missing budget."
+D: the committee rejected the proposal because of its merits || disputed || Inez denies this, and Felix says only that some members privately objected.
+E: Ward should resubmit the proposal with a budget || one-speaker || Neither speaker says this.
+T: Look for a fact both speakers assume in passing, here the missing budget.
+
+=== h-agr-03 | agr | hard | causal
+S: Theo: The decline in crime over the past decade owes nothing to the city's community policing program. Crime fell just as much in neighboring cities that had no such program.
+Adaeze: Crime did fall in those cities too. But among young adults, the group our program targeted, it fell far less steeply there than here. So the program does seem to have helped.
+Q: Theo and Adaeze agree that
+A: the community policing program contributed to the decline in crime || disputed || Theo denies this.
+B: crime fell just as much in the neighboring cities as in the city || one-speaker || Adaeze grants only that crime fell there, and her point about young adults suggests otherwise.
+C*: crime fell in neighboring cities that had no community policing program || Correct. Theo says so, and Adaeze agrees: "Crime did fall in those cities too."
+D: the program targeted young adults || one-speaker || Only Adaeze mentions this.
+E: crime among young adults fell more steeply in the city than in neighboring cities || one-speaker || Only Adaeze claims this.
+T: "Did fall too" agrees with the fact but not necessarily with its size. Match the answer's strength to what each speaker granted.
+
+=== h-agr-04 | agr | hard | structure
+S: Noor: Translations of poetry inevitably lose the music of the original, so a reader who knows only the translation cannot truly appreciate the poem.
+Elias: Some music is lost in any translation, true. But a skilled translator can create new music in the target language, so readers of a good translation can appreciate a poem, even if not exactly the poem the original readers appreciated.
+Q: Noor and Elias are committed to agreeing that
+A: readers of translations cannot truly appreciate poems || disputed || Elias says readers of good translations can.
+B: skilled translators can create new music in the target language || one-speaker || Only Elias says this.
+C*: translating a poem involves losing some of the music of the original || Correct. Noor says translations lose the music, and Elias grants that some music is lost in any translation.
+D: readers of a good translation appreciate exactly the poem the original readers appreciated || opposite || Elias explicitly denies this.
+E: poetry should not be translated || one-speaker || Neither speaker says this.
+T: Concessions ("true") are where agreements hide.
+
+=== h-par-01 | par-quant | hard | quantifiers
+S: Most of the people attending the conference are researchers, and most of the people attending the conference work at universities. So at least some of the researchers attending the conference work at universities.
+Q: Which one of the following arguments is most similar in its pattern of reasoning to the argument above?
+A: Most researchers work at universities, and most of the people attending the conference are researchers. So most of the people attending the conference work at universities. || different-form || This chains two "most" claims about different groups, which is invalid.
+B*: Most of the trees in the Ellery orchard are apple trees, and most of the trees in the orchard were planted before 1990. So at least some of the apple trees in the orchard were planted before 1990. || Correct. Two majorities of the same group, so at least some overlap.
+C: Some of the paintings in the exhibit are portraits, and some of the paintings in the exhibit are oils. So at least some of the portraits in the exhibit are oils. || different-form || Two "some" claims need not overlap.
+D: Most of the books in the library are novels, and some of the books in the library are in French. So at least some of the novels in the library are in French. || different-form || "Most" plus "some" need not overlap.
+E: All of the musicians in the band play brass instruments, and most of the musicians in the band also play in the orchestra. So at least some of the brass players in the band play in the orchestra. || different-form || This starts from "all," a stronger premise, so its pattern differs from two overlapping majorities.
+T: Match quantifiers exactly. "Most + most" is a different pattern from "all + most."
+
+=== h-par-02 | par-cond | hard | conditional
+S: Whenever the Arno floods, the lowland farms lose their crops, and the lowland farms did not lose their crops this year. So the Arno did not flood this year. And since the regional price of grain rises only when the Arno floods, the price of grain will not rise this year.
+Q: The pattern of reasoning in which one of the following is most similar to that in the argument above?
+A*: Whenever the factory runs a night shift, its parking lot is full at midnight, and the lot was not full at midnight last night. So the factory did not run a night shift last night. And since the factory pays overtime only when it runs a night shift, it paid no overtime last night. || Correct. Same two steps: a contrapositive, then a second "only when" condition that fails.
+B: Whenever the factory runs a night shift, its parking lot is full at midnight, and the lot was full at midnight last night. So the factory ran a night shift last night. And since it pays overtime only when it runs a night shift, it paid overtime last night. || different-form || This affirms the consequent and then treats a requirement as a guarantee.
+C: Whenever the factory runs a night shift, its parking lot is full at midnight, and the factory did not run a night shift last night. So the lot was not full at midnight. And since overtime is paid only when the lot is full, no overtime was paid. || different-form || This denies the antecedent in its first step.
+D: If the factory runs a night shift, it pays overtime, and if it pays overtime, its labor costs rise. Its labor costs did not rise last month. So it did not run a night shift last month. || different-form || Valid, but it chains two conditionals into one conclusion instead of drawing two conclusions in sequence.
+E: Whenever the factory runs a night shift, its parking lot is full at midnight. The lot is rarely full at midnight. So the factory rarely runs a night shift, and it rarely pays overtime. || different-form || This reasons about frequencies, not a single case.
+T: Map each step: rule, failed result, so no cause; second rule, so no second result.
+
+=== h-par-03 | par-gen | hard | structure
+S: Either the error in the report came from faulty data or it came from a mistake in the analysis. A complete recheck showed that the data were accurate. So the error came from a mistake in the analysis, and the report's conclusions, which depend on that analysis, must be withdrawn.
+Q: Which one of the following arguments is most similar in its reasoning to the argument above?
+A*: Either the shipment was delayed at the port or it was delayed at the warehouse. The port's records show it cleared the port on time. So it was delayed at the warehouse, and the warehouse, whose contract penalizes such delays, must pay a fine. || Correct. One of two options is ruled out, the other is accepted, and a consequence of the accepted one follows.
+B: Either the leak is in the roof or it is in the north wall. The roofer found a leak in the roof. So the leak is not in the north wall, and the wall need not be opened. || different-form || Confirming one option doesn't rule out the other.
+C: If the leak were in the roof, the attic would be damp. The attic is damp. So the leak is in the roof, and the roof must be repaired. || different-form || This affirms the consequent.
+D: Most leaks in houses like this one come from the roof. So this leak probably comes from the roof, and the roof should be inspected first. || different-form || This reasons from a generalization about probability.
+E: The last leak in this house came from the north wall. So this leak probably does too, and the wall should be opened first. || different-form || This reasons from one past case.
+T: Disjunctive syllogism: either A or B, not A, so B, then whatever follows from B.
+
+=== h-par-04 | par-quant | hard | quantifiers
+S: No one who has read the auditors' report believes that the project will be finished on time. Yet some members of the board believe the project will be finished on time. So some members of the board have not read the auditors' report.
+Q: Which one of the following exhibits a pattern of reasoning most similar to that exhibited by the argument above?
+A*: No mammal that lives exclusively in the ocean has legs. Some of the animals in the aquarium's main tank have legs. So some of the animals in the main tank are not mammals that live exclusively in the ocean. || Correct. No A has B. Some C have B. So some C are not A.
+B: No cyclist who trains daily loses the club race. Some members of the club did not lose the race. So some members of the club train daily. || different-form || This runs the first premise backward and is invalid.
+C: Every member of the choir can read music. Some of the students in the class can read music. So some of the students in the class are members of the choir. || different-form || Sharing a trait doesn't place someone in the group.
+D: No pilot who has flown the new jet considers it unsafe. Some of the airline's pilots have flown the new jet. So some of the airline's pilots do not consider it unsafe. || different-form || Valid, but the shared term sits in a different place: here the "some" premise names the group, not the trait.
+E: Most of the critics who saw the play disliked it. Some of the critics wrote reviews. So some of the critics who wrote reviews disliked the play. || different-form || "Most" plus "some" doesn't guarantee overlap.
+T: In parallel questions, valid isn't enough. The terms must sit in the same positions.
+
+=== h-par-05 | par-gen | hard | causal
+S: In each of the six years in which the Melton reservoir was stocked with trout, the number of ospreys nesting around it rose. In the one year it was not stocked, the number fell. So stocking the reservoir with trout helps to support its osprey population.
+Q: Which one of the following is most similar in its reasoning to the argument above?
+A*: In each of the four seasons in which the Corner Bakery offered free coffee with breakfast, its morning sales rose. In the one season it dropped the offer, its morning sales fell. So offering free coffee helps to boost the bakery's morning sales. || Correct. The result rises when the factor is present and falls when it is absent, so the factor helps.
+B: Ospreys nest near many reservoirs that are stocked with trout. So stocking a reservoir with trout attracts ospreys. || different-form || One general correlation, with no comparison across years.
+C: The region's leading ornithologist says that stocking reservoirs with trout helps ospreys. So stocking the Melton reservoir will help its ospreys. || different-form || This appeals to an expert.
+D: The bakery's sales rose in the one season it offered free coffee. So any business that offers free coffee will see its sales rise. || different-form || One case is generalized to all businesses.
+E: Whenever the bakery's sales rose, it hired more staff. So hiring more staff increases the bakery's sales. || different-form || This reverses the direction of the observed pattern.
+T: Look for the same evidence structure: presence matched with rises, absence with a fall.
+
+=== h-pfl-01 | pflaw-quant | hard | quantifiers
+S: Most of the volunteers at the Greenway animal shelter are students, and most students at the nearby college own pets. So most of the shelter's volunteers own pets.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A*: Most members of the Ridgeline hiking club are teachers, and most teachers in the district own bicycles. So most members of the hiking club own bicycles. || Correct. Both chain "most" claims and shift from one group (students, teachers) to a broader one (the college, the district).
+B: Most members of the hiking club are teachers, and most members of the hiking club own bicycles. So some teachers in the club own bicycles. || different-form || This is valid: two majorities of one group overlap.
+C: All members of the hiking club are teachers, and some teachers own bicycles. So some members of the club own bicycles. || different-form || This is flawed, but by a different pattern: "all" plus "some."
+D: Most members of the hiking club are teachers, and every club member who is a teacher owns a bicycle. So most members of the club own bicycles. || different-form || This is valid.
+E: The hiking club surveyed its members and found that most own bicycles. So most people in the district own bicycles. || different-form || This is a sampling flaw.
+T: Name the flaw first (chained "most," shifted group), then find the same flaw in different words.
+
+=== h-pfl-02 | pflaw-cond | hard | conditional
+S: If it rains on Saturday, the outdoor festival will be canceled, and if the festival is canceled, the food vendors will lose money. The food vendors lost money on Saturday. So it must have rained on Saturday.
+Q: Which one of the following arguments contains a flaw most similar to the flaw in the argument above?
+A*: If the shipment arrives late, the store will run out of flour, and if the store runs out of flour, it will stop selling bread. The store stopped selling bread on Monday. So the shipment must have arrived late. || Correct. Both affirm the final result of a chain and conclude that its first link happened.
+B: If the shipment arrives late, the store will run out of flour, and if it runs out of flour, it will stop selling bread. The shipment did not arrive late. So the store did not stop selling bread. || different-form || This denies the first link, a different error.
+C: If the shipment arrives late, the store will run out of flour, and if it runs out of flour, it will stop selling bread. The store did not stop selling bread. So the shipment did not arrive late. || different-form || This is valid.
+D: The store will stop selling bread only if it runs out of flour, and it will run out of flour only if the shipment arrives late. The store stopped selling bread. So the shipment arrived late. || different-form || This is valid: each "only if" names a requirement, and the requirements chain back to the shipment.
+E: Whenever the store runs out of flour, customers complain. Customers complained on Monday. So the store will order more flour. || different-form || The conclusion introduces something the premises never mention.
+T: Translate "only if" carefully. Choice D looks like the flaw but is valid.
+
+=== h-pfl-03 | pflaw-gen | hard | causal
+S: Countries with more hospitals per person have longer average life spans. So if a country builds more hospitals, the average life span of its people will increase.
+Q: The flawed reasoning in which one of the following is most similar to that in the argument above?
+A*: Neighborhoods with more coffee shops per block have higher property values. So if a neighborhood gains more coffee shops, its property values will rise. || Correct. Both move from a correlation to a prediction that adding more of one thing will raise the other.
+B: Most people surveyed at a gym said they exercise daily. So most people exercise daily. || different-form || This is a sampling flaw.
+C: Every player on the team is excellent. So the team is excellent. || different-form || This moves from parts to the whole.
+D: The plan's critics stand to lose money if it passes. So the plan must be a good one. || different-form || This attacks the critics.
+E: Coffee shops open where residents can afford their prices. So coffee shops do not raise property values. || different-form || This offers one explanation and rules out another, a different error.
+T: Correlation to intervention ("build more and it will rise") is a classic causal flaw.
+
+=== h-pfl-04 | pflaw-gen | hard | structure
+S: Each player on the Rovers is among the best in the league at her position. So the Rovers must be the best team in the league.
+Q: Which one of the following arguments is most similar in its flawed reasoning to the argument above?
+A*: Every component of the Arden sound system is the finest of its kind on the market. So the Arden system must produce the finest sound of any system on the market. || Correct. Both infer that a whole is the best because each part is.
+B: The Rovers are the best team in the league. So each player on the Rovers must be among the best at her position. || different-form || This reasons from whole to parts, the reverse error.
+C: Several Rovers players were injured last season. So the team will probably play poorly this season. || different-form || This is a prediction from past events.
+D: The Rovers have won the championship three years running. So they will win it again this year. || different-form || This extends a streak.
+E: The Rovers' coach says they are the best team in the league. So they must be. || different-form || This relies on an interested authority.
+T: Composition (parts to whole) and division (whole to parts) are different flaws. Don't mix them up.
+
+=== h-pfl-05 | pflaw-quant | hard | quantifiers
+S: Some of the members of the city council are lawyers, and some lawyers have been disciplined for misconduct. So some members of the city council have been disciplined for misconduct.
+Q: The flawed pattern of reasoning in which one of the following most closely resembles that in the argument above?
+A*: Some of the dishes on the Larkin Cafe's menu are spicy, and some spicy foods cause indigestion. So some of the dishes on the cafe's menu cause indigestion. || Correct. Two "some" claims that share a middle term don't have to overlap.
+B: All of the dishes on the menu are vegetarian, and no vegetarian dish contains meat. So no dish on the menu contains meat. || different-form || This is valid.
+C: Most of the dishes on the menu are spicy, and most spicy dishes cause indigestion. So most dishes on the menu cause indigestion. || different-form || This chains "most" claims, a different flaw.
+D: Some of the dishes on the menu are spicy, and all spicy dishes contain peppers. So some of the dishes on the menu contain peppers. || different-form || This is valid.
+E: None of the dishes on the menu contains nuts, and some desserts contain nuts. So none of the dishes on the menu is a dessert. || different-form || This overreaches from "some desserts," a different pattern.
+T: "Some A are B" and "some B are C" never guarantee that any A is C.

@@ -53,34 +53,51 @@ SUBS = {
  "flaw-sample": ["flaw", "Sampling", "A conclusion drawn from an unrepresentative sample."],
  "flaw-pct": ["flaw", "Relative vs. absolute", "Counts, percentages, and rates treated as if they were interchangeable."],
  "flaw-quant": ["flaw", "Most vs. all", "‘Most’ treated as ‘all.’"],
+ "flaw-part": ["flaw", "Part and whole", "What's true of the parts treated as true of the whole, or the reverse."],
+ "flaw-source": ["flaw", "Attacking the source", "Judging a claim by who makes it: personal attacks, authority, popularity."],
+ "flaw-shift": ["flaw", "Shifting meaning", "A key word changes meaning partway through."],
+ "flaw-absence": ["flaw", "Lack of evidence", "No proof treated as disproof, or 'could be' treated as 'is.'"],
+ "flaw-choice": ["flaw", "False choice", "Two options treated as the only ones."],
+ "flaw-circular": ["flaw", "Circular reasoning", "The conclusion is already assumed in a premise."],
+ "flaw-compare": ["flaw", "Bad comparison", "A comparison or analogy that ignores a relevant difference."],
  "na-defend": ["na", "Defender", "Rules out something that would wreck the argument."],
  "na-bridge": ["na", "Supporter (bridge)", "Links the premise’s idea to the conclusion’s idea."],
  "sa-cond": ["sa", "Conditional bridge", "Diagram the argument and supply the missing link."],
+ "sa-bridge": ["sa", "Bridge the gap", "Link the new idea in the conclusion to the evidence."],
  "str-causal": ["str", "Causal", "Rule out alternatives or show the cause-effect link."],
  "str-sample": ["str", "Sampling", "Show that the sample represents the group in the conclusion."],
  "str-plan": ["str", "Plans and predictions", "Show that people will respond the way the plan needs."],
  "str-evidence": ["str", "Shore up the evidence", "Make the evidence more reliable or more relevant."],
+ "str-except": ["str", "EXCEPT", "Four answers strengthen; find the one that doesn't."],
  "wkn-alt": ["wkn", "Alternate explanation", "Something else could have caused the effect."],
  "wkn-rev": ["wkn", "Reverse causation", "The supposed effect may be the cause."],
  "wkn-sample": ["wkn", "Sampling", "The sample doesn’t represent the group."],
  "wkn-plan": ["wkn", "Plans and predictions", "People could respond in a way that defeats the goal."],
  "wkn-rate": ["wkn", "Rates vs. counts", "The count or share changed because the total changed."],
  "wkn-measure": ["wkn", "Measurement change", "The number changed because what was counted changed."],
+ "wkn-analogy": ["wkn", "Bad comparison", "The things compared differ in a way that matters."],
+ "wkn-except": ["wkn", "EXCEPT", "Four answers weaken; find the one that doesn't."],
  "mbt-cond": ["mbt", "Conditional chains", "Combine rules and use contrapositives."],
  "mbt-quant": ["mbt", "Quantifiers", "Some, most, all, none."],
  "mbt-num": ["mbt", "Numbers", "Totals, averages, and percentages."],
+ "mbt-fact": ["mbt", "Combine the facts", "Put two facts together to get what has to follow."],
  "mss": ["mss", "Most strongly supported", "Very likely, with nothing added."],
+ "mss-blank": ["mss", "Complete the argument", "Fill in the conclusion the premises point to."],
  "mbf-cond": ["mbf", "Conditional rules", "Find the one claim the rules rule out."],
  "mbf-quant": ["mbf", "Quantifiers", "Find the one claim that ‘most,’ ‘all,’ and ‘some’ statements make impossible."],
+ "mbf-num": ["mbf", "Numbers", "Totals, rates, and percentages that rule one claim out."],
  "exp-std": ["par", "Resolve the discrepancy", "Find the fact that makes both observations true."],
  "exp-except": ["par", "EXCEPT", "Four answers explain; find the one that doesn’t."],
  "prj": ["prj", "Justify with a principle", "Pick the rule that yields the conclusion."],
+ "prj-illus": ["prj", "Name the principle", "Pick the principle a situation or judgment illustrates."],
  "prc-suff": ["prc", "If–then principles", "The rule says what follows when its conditions are met."],
  "prc-nec": ["prc", "Only-if principles", "The rule sets requirements; failing one rules the action out."],
  "par-quant": ["parallel", "Quantifier patterns", "Match how the argument combines ‘most,’ ‘all,’ and ‘some.’"],
  "par-cond": ["parallel", "Conditional patterns", "Match the logical form of the argument."],
+ "par-gen": ["parallel", "Everyday patterns", "Match how the argument moves when it isn’t formal logic."],
  "pflaw-quant": ["pflaw", "Quantifier flaws", "Match the same faulty ‘most’ or ‘some’ chain."],
  "pflaw-cond": ["pflaw", "Formal logic errors", "Match the same flaw: a reversal, a negation, or ‘most’ treated as ‘must.’"],
+ "pflaw-gen": ["pflaw", "Everyday flaws", "Match the same reasoning error: cause, sample, part and whole, and more."],
  "dis": ["dis", "Point of disagreement", "One speaker says yes; the other says no."],
  "agr": ["agr", "Point of agreement", "Both speakers are committed to it."],
  "eval-causal": ["eval", "Causal", "Comparison groups and alternative causes."],
@@ -113,7 +130,7 @@ def check_struct(q):
     if q["type"] not in TYPE_ORDER: err(f"{i}: type {q['type']} missing from typeOrder")
     if q.get("sub") not in SUBS: err(f"{i}: unknown sub-type {q.get('sub')}")
     elif SUBS[q["sub"]][0] != q["type"]: err(f"{i}: sub-type {q['sub']} does not belong to type {q['type']}")
-    if q["diff"] not in ("easy", "medium", "hard"): err(f"{i}: difficulty must be easy/medium/hard")
+    if q["diff"] not in ("easy", "medium", "hard", "vhard"): err(f"{i}: difficulty must be easy/medium/hard/vhard")
     for c in q["concepts"]:
         if c not in CONCEPTS: err(f"{i}: unknown concept {c}")
     if len(q["ch"]) != 5: err(f"{i}: needs 5 choices")
@@ -137,7 +154,11 @@ def check_struct(q):
     if not q.get("take"): err(f"{i}: missing takeaway")
 
 for q in lr: check_struct(q)
-GEN_FILES = [ROOT / "site" / n for n in ("q-formal.json", "q-frames.json", "q-hard.json")]
+sys.path.insert(0, str(ROOT / "tools"))
+import real
+real_qs = real.build(SUBS)
+print(f"q-real.json: {len(real_qs)} questions from content/real and content/hard.json")
+GEN_FILES = [ROOT / "site" / n for n in ("q-frames.json", "q-real.json")]
 gen = []
 for gf in GEN_FILES:
     arr = json.loads(gf.read_text())

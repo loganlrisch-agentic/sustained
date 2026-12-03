@@ -1,0 +1,382 @@
+# Main Conclusion, Role, and Method. Modeled on real LSAT structure questions. Most arguments
+# here carry a Main Conclusion and a Role question, like the paired questions on older LSATs.
+
+=== r-mc-01 | mc | easy | structure
+S: Columnist: Some people argue that the city should ban cars from Market Street to make it more pleasant for shoppers. But a ban would hurt the very shops it is meant to help. Most of their customers drive in from the suburbs, and the nearest parking garage is a fifteen-minute walk away.
+Q: Which one of the following most accurately expresses the conclusion drawn in the columnist's argument?
+A: The city should ban cars from Market Street. || opposing || That's the view the columnist argues against.
+B*: Banning cars from Market Street would hurt the shops it is meant to help. || Correct. Everything after the "But" supports this claim.
+C: Most of the Market Street shops' customers drive in from the suburbs. || premise || This is evidence for the conclusion.
+D: The nearest parking garage is too far from Market Street. || premise || Another piece of evidence, and "too far" goes beyond what's said.
+E: Market Street should be made more pleasant for shoppers. || out-of-scope || That's the goal of the opposing view, not the columnist's conclusion.
+T: "Some people argue... But..." usually sets up the opposing view and then the author's conclusion.
+
+=== r-role-01 | role | easy | structure
+S: Columnist: Some people argue that the city should ban cars from Market Street to make it more pleasant for shoppers. But a ban would hurt the very shops it is meant to help. Most of their customers drive in from the suburbs, and the nearest parking garage is a fifteen-minute walk away.
+Q: The claim that most of the shops' customers drive in from the suburbs plays which one of the following roles in the columnist's argument?
+A*: It is offered as support for the argument's main conclusion. || Correct. It helps show that a car ban would hurt the shops.
+B: It is the argument's main conclusion. || wrong-part || The main conclusion is that a ban would hurt the shops.
+C: It is a view the columnist argues against. || opposing || The opposing view is that cars should be banned.
+D: It is a conclusion that supports a further conclusion. || intermediate || Nothing in the argument supports this claim. It's a premise.
+E: It is an example of a general principle stated in the argument. || wrong-part || The argument states no general principle.
+T: Ask what each claim is doing: proving something, or being proven?
+
+=== r-mc-02 | mc | medium | structure
+S: Ecologist: The town should not spray pesticide on the marsh to control mosquitoes this summer. Spraying would kill the dragonflies that live there, and dragonflies eat far more mosquitoes than spraying would kill. So spraying would probably leave the town with more mosquitoes, not fewer.
+Q: Which one of the following most accurately expresses the main conclusion of the ecologist's argument?
+A: Spraying pesticide would kill the marsh's dragonflies. || premise || This is evidence.
+B: Spraying would probably leave the town with more mosquitoes, not fewer. || intermediate || The "So" marks a conclusion, but this one supports the recommendation in the first sentence.
+C*: The town should not spray pesticide on the marsh to control mosquitoes this summer. || Correct. The rest of the argument explains why spraying is a bad idea.
+D: Dragonflies eat more mosquitoes than pesticide kills. || premise || This supports the prediction about more mosquitoes.
+E: The town has too many mosquitoes. || out-of-scope || The ecologist never says this.
+T: Indicator words like "so" can mark an intermediate conclusion. Ask which claim the others ultimately serve.
+
+=== r-role-02 | role | medium | structure
+S: Ecologist: The town should not spray pesticide on the marsh to control mosquitoes this summer. Spraying would kill the dragonflies that live there, and dragonflies eat far more mosquitoes than spraying would kill. So spraying would probably leave the town with more mosquitoes, not fewer.
+Q: Which one of the following most accurately describes the role played in the ecologist's argument by the claim that spraying would probably leave the town with more mosquitoes, not fewer?
+A: It is the argument's main conclusion. || intermediate || It's supported, but it in turn supports the recommendation against spraying.
+B*: It is supported by other claims in the argument and is used to support the argument's main conclusion. || Correct. The dragonfly facts support it, and it supports "the town should not spray."
+C: It is a premise offered without any support. || wrong-part || The dragonfly facts support it.
+D: It is a claim the ecologist rejects. || wrong-part || The ecologist endorses it.
+E: It is a general principle the argument applies to a particular case. || wrong-part || It's a prediction, not a principle.
+T: An intermediate conclusion has arrows coming in and going out. Look for both.
+
+=== r-mc-03 | mc | medium | structure
+S: Editorial: Critics say that the new science museum was a waste of money, because its first-year attendance fell short of projections. It's true that fewer people visited than planners had hoped. But the museum's school programs reached every fourth-grader in the county, something no other institution has done. The museum has already been worth what it cost.
+Q: Which one of the following most accurately expresses the conclusion drawn in the editorial?
+A: The new science museum was a waste of money. || opposing || That's the critics' view.
+B: Attendance at the museum fell short of projections in its first year. || premise || The editorial concedes this.
+C: The museum's school programs reached every fourth-grader in the county. || premise || This is the editorial's evidence.
+D*: The museum has already been worth its cost. || Correct. The concession and the school-program evidence both lead to this verdict.
+E: No other institution has reached every fourth-grader in the county. || premise || Part of the evidence.
+T: Concessions ("It's true that...") are never the conclusion. Read past them to the author's verdict.
+
+=== r-role-03 | role | medium | structure
+S: Editorial: Critics say that the new science museum was a waste of money, because its first-year attendance fell short of projections. It's true that fewer people visited than planners had hoped. But the museum's school programs reached every fourth-grader in the county, something no other institution has done. The museum has already been worth what it cost.
+Q: The statement that fewer people visited than planners had hoped figures in the editorial in which one of the following ways?
+A*: It acknowledges a fact that the critics cite, while the editorial rejects the critics' conclusion. || Correct. The editorial grants the attendance shortfall but still says the museum was worth its cost.
+B: It is offered as support for the editorial's conclusion. || wrong-part || Low attendance, if anything, cuts against the editorial.
+C: It is the editorial's main conclusion. || wrong-part || The main conclusion is that the museum was worth its cost.
+D: It is a claim the editorial argues is false. || wrong-part || The editorial accepts it.
+E: It is an intermediate conclusion that supports the main conclusion. || intermediate || Nothing supports it, and it doesn't support the conclusion.
+T: A concession is a point the author grants without letting it change the conclusion.
+
+=== r-mc-04 | mc | medium | structure
+S: Historian: The letters long attributed to the poet Mara Velt were almost certainly written by her sister. After all, the handwriting matches the sister's diary, and two of the letters mention events that happened after Mara's death.
+Q: Which one of the following most accurately expresses the main conclusion of the historian's argument?
+A*: The letters attributed to Mara Velt were very probably written by her sister. || Correct. "After all" introduces the evidence for this first claim.
+B: The handwriting in the letters matches the sister's diary. || premise || This is evidence.
+C: Two of the letters mention events that happened after Mara Velt's death. || premise || This is evidence too.
+D: Mara Velt wrote no letters at all. || too-strong || The historian is talking about these letters only.
+E: Historians should not rely on handwriting to identify authors. || out-of-scope || The historian relies on handwriting.
+T: "After all" introduces support. The claim before it is often the conclusion.
+
+=== r-role-04 | role | easy | structure
+S: Historian: The letters long attributed to the poet Mara Velt were almost certainly written by her sister. After all, the handwriting matches the sister's diary, and two of the letters mention events that happened after Mara's death.
+Q: The claim that two of the letters mention events that happened after Mara's death plays which one of the following roles in the historian's argument?
+A: It is the argument's main conclusion. || wrong-part || The conclusion is about who wrote the letters.
+B*: It is one of the pieces of evidence offered for the argument's main conclusion. || Correct. Along with the handwriting, it supports the claim that the sister wrote them.
+C: It is a claim the historian argues against. || wrong-part || The historian relies on it.
+D: It is a conclusion drawn from the handwriting evidence. || wrong-part || It's a separate piece of evidence, not drawn from the handwriting.
+E: It explains why the sister wrote the letters. || wrong-part || It's about timing, not motive.
+T: When two facts sit side by side after "after all," each is separate support for the conclusion.
+
+=== r-mc-05 | mc | easy | structure
+S: Psychologist: People often remember events as more pleasant than they actually were. In one study, vacationers who complained throughout their trips described those same trips as wonderful a month later. So we should be cautious about using people's memories to judge how much they enjoyed past experiences.
+Q: Which one of the following most accurately expresses the conclusion drawn in the psychologist's argument?
+A: People often remember events as more pleasant than they were. || intermediate || This general claim supports the advice at the end.
+B: Vacationers complain more than other travelers do. || out-of-scope || The study makes no such comparison.
+C*: We should be cautious about relying on people's memories to judge how much they enjoyed past experiences. || Correct. The general claim and the study both lead to this advice.
+D: Vacations are less enjoyable than people remember them being. || too-strong || The study is an example. The conclusion is about memories in general.
+E: Studies of memory are unreliable. || out-of-scope || The psychologist relies on a study.
+T: Recommendations ("we should...") built on a general claim are usually the main conclusion.
+
+=== r-role-05 | role | medium | structure
+S: Psychologist: People often remember events as more pleasant than they actually were. In one study, vacationers who complained throughout their trips described those same trips as wonderful a month later. So we should be cautious about using people's memories to judge how much they enjoyed past experiences.
+Q: The description of the study of vacationers plays which one of the following roles in the psychologist's argument?
+A: It is the argument's main conclusion. || wrong-part || The conclusion is the advice to be cautious.
+B: It is a claim the psychologist sets out to refute. || wrong-part || The psychologist relies on it.
+C*: It is offered as evidence for a general claim, which in turn supports the argument's main conclusion. || Correct. The study backs up the claim that people misremember events as pleasant, which supports the advice.
+D: It is a counterexample to the claim that people misremember events. || wrong-part || It supports that claim.
+E: It is a principle used to justify the conclusion. || wrong-part || It's a specific study, not a principle.
+T: Examples usually support the general claim they illustrate. Trace where that claim leads.
+
+=== r-mc-06 | mc | medium | structure
+S: Astronomer: Some have proposed that the dimming of the star KX-14 is caused by a swarm of comets passing in front of it. But a comet swarm would block more blue light than red light, and the star's dimming affects all colors equally. The dimming must have another cause.
+Q: Which one of the following most accurately expresses the main conclusion of the astronomer's argument?
+A: The dimming of KX-14 is caused by a swarm of comets. || opposing || The astronomer rejects this.
+B: A comet swarm would block more blue light than red light. || premise || This is evidence against the comet explanation.
+C: The dimming of KX-14 affects all colors equally. || premise || Also evidence.
+D*: Something other than a comet swarm is causing KX-14 to dim. || Correct. The evidence rules out comets, and the last sentence concludes the cause is something else.
+E: Astronomers cannot determine why KX-14 is dimming. || too-strong || The astronomer says only that it isn't comets.
+T: When an argument rejects a hypothesis, the conclusion is the rejection, not the hypothesis.
+
+=== r-role-06 | role | medium | structure
+S: Astronomer: Some have proposed that the dimming of the star KX-14 is caused by a swarm of comets passing in front of it. But a comet swarm would block more blue light than red light, and the star's dimming affects all colors equally. The dimming must have another cause.
+Q: The claim that a comet swarm would block more blue light than red light plays which one of the following roles in the astronomer's argument?
+A: It is the hypothesis the astronomer rejects. || opposing || The hypothesis is that comets cause the dimming.
+B*: It helps support the conclusion that a proposed explanation is wrong. || Correct. Together with the even dimming, it rules out the comet explanation.
+C: It is the argument's main conclusion. || wrong-part || The conclusion is that the dimming has another cause.
+D: It is a fact the comet explanation was meant to explain. || wrong-part || The explanation was meant to account for the dimming.
+E: It is a concession that weakens the astronomer's conclusion. || wrong-part || It strengthens the conclusion.
+T: Premises that knock down a rival view still support the author's conclusion.
+
+=== r-mc-07 | mc | medium | structure
+S: Coach: Our team lost its last three games because the players were exhausted. They had played five games in eight days. So the league should limit teams to three games a week.
+Q: Which one of the following most accurately expresses the conclusion drawn in the coach's argument?
+A: The team lost its last three games because the players were exhausted. || intermediate || This is supported by the schedule and supports the recommendation.
+B: The team played five games in eight days. || premise || This is the basic evidence.
+C*: The league should limit teams to three games a week. || Correct. The schedule explains the losses, and the losses support the proposed limit.
+D: Exhausted players are more likely to get hurt. || out-of-scope || Injuries aren't mentioned.
+E: The team would have won its last three games if the players had rested. || too-strong || The coach doesn't claim this.
+T: When a claim is both supported and supporting, it's intermediate. The main conclusion supports nothing else.
+
+=== r-role-07 | role | medium | structure
+S: Coach: Our team lost its last three games because the players were exhausted. They had played five games in eight days. So the league should limit teams to three games a week.
+Q: The claim that the team lost its last three games because the players were exhausted plays which one of the following roles in the coach's argument?
+A: It is the argument's main conclusion. || intermediate || The main conclusion is the proposed limit.
+B*: It is supported by another claim and in turn supports the argument's main conclusion. || Correct. The five-games-in-eight-days fact supports it, and it supports the recommendation.
+C: It is an assumption the coach rejects. || wrong-part || The coach asserts it.
+D: It is offered as an example of a general rule. || wrong-part || No general rule is stated.
+E: It is a premise for which no support is given. || wrong-part || The schedule supports it.
+T: The first sentence isn't always a premise. Check whether anything supports it.
+
+=== r-mc-08 | mc | medium | structure
+S: Critic: Halvorsen's later novels have been dismissed as weaker than her early work. Yet they sell more copies every year, are taught in more college courses, and have won two major prizes. Clearly the dismissal reflects critics' fondness for her early style more than any real decline. Her early novels, after all, established the style those critics still prefer.
+Q: Which one of the following most accurately expresses the main conclusion of the critic's argument?
+A: Halvorsen's later novels are weaker than her early work. || opposing || That's the view the critic is pushing back on.
+B: Halvorsen's later novels sell more copies every year. || premise || This is evidence.
+C*: The view that Halvorsen's later novels are weaker reflects critics' preference for her early style rather than a real decline. || Correct. The sales, courses, and prizes support this, and so does the last sentence.
+D: Halvorsen's early novels established the style critics prefer. || premise || "After all" marks this as support, even though it comes last.
+E: Halvorsen's later novels are her best work. || too-strong || The critic says only that the dismissal is unfair.
+T: The conclusion can sit in the middle. Support can come before and after it.
+
+=== r-role-08 | role | medium | structure
+S: Critic: Halvorsen's later novels have been dismissed as weaker than her early work. Yet they sell more copies every year, are taught in more college courses, and have won two major prizes. Clearly the dismissal reflects critics' fondness for her early style more than any real decline. Her early novels, after all, established the style those critics still prefer.
+Q: The claim that Halvorsen's early novels established the style those critics still prefer plays which one of the following roles in the argument?
+A: It is the argument's main conclusion. || wrong-part || "After all" marks it as support.
+B: It is a view the critic argues against. || wrong-part || The critic asserts it.
+C*: It is offered in support of the argument's main conclusion. || Correct. It explains why critics might favor the early style, which supports the main conclusion.
+D: It is an intermediate conclusion supported by the sales figures. || intermediate || The sales figures don't support this claim.
+E: It is a concession that the later novels are weaker. || wrong-part || It concedes nothing about quality.
+T: Position doesn't decide role. A claim at the end can still be a premise.
+
+=== r-mc-09 | mc | easy | structure
+S: Doctor: Patients recovering from knee surgery should begin gentle exercise within a day of the operation. Studies show that patients who start exercising early regain full movement weeks sooner than those who wait.
+Q: Which one of the following most accurately expresses the conclusion drawn in the doctor's argument?
+A*: Patients who have had knee surgery should begin gentle exercise within a day of the operation. || Correct. The study results support this recommendation.
+B: Patients who exercise early regain full movement sooner. || premise || This is the evidence.
+C: Knee surgery is becoming more common. || out-of-scope || Not mentioned.
+D: Patients should exercise vigorously right after surgery. || too-strong || The doctor says "gentle" exercise.
+E: Doctors often tell patients to wait before exercising. || out-of-scope || Not mentioned.
+T: Recommendations backed by study results: the recommendation is the conclusion.
+
+=== r-role-09 | role | easy | structure
+S: Doctor: Patients recovering from knee surgery should begin gentle exercise within a day of the operation. Studies show that patients who start exercising early regain full movement weeks sooner than those who wait.
+Q: The statement about what studies show plays which one of the following roles in the doctor's argument?
+A*: It is evidence offered for the argument's main conclusion. || Correct. It supports the recommendation to exercise early.
+B: It is the argument's main conclusion. || wrong-part || The conclusion is the recommendation.
+C: It is a claim the doctor disputes. || wrong-part || The doctor relies on it.
+D: It is a conclusion drawn from the doctor's recommendation. || wrong-part || Support runs the other way.
+E: It is an exception to the doctor's recommendation. || wrong-part || It supports the recommendation.
+T: Study results are almost always evidence.
+
+=== r-mc-10 | mc | medium | structure
+S: Planner: The city should turn the old rail line into a bike trail. One might object that few residents ride bikes, so the trail would go unused. But in every city that has built such a trail, cycling has more than doubled within five years. Building the trail would create its own riders.
+Q: Which one of the following most accurately expresses the main conclusion of the planner's argument?
+A*: The city should turn the old rail line into a bike trail. || Correct. The rest of the argument answers an objection to this proposal.
+B: Few residents of the city ride bikes. || opposing || This is part of the objection.
+C: Building the trail would create its own riders. || intermediate || This answers the objection, which supports the proposal.
+D: Cycling more than doubles in cities that build such trails. || premise || This is evidence.
+E: The rail line will never again be used for trains. || out-of-scope || Not mentioned.
+T: In an objection-and-reply argument, the conclusion is the claim the objection was aimed at.
+
+=== r-role-10 | role | medium | structure
+S: Planner: The city should turn the old rail line into a bike trail. One might object that few residents ride bikes, so the trail would go unused. But in every city that has built such a trail, cycling has more than doubled within five years. Building the trail would create its own riders.
+Q: The claim that few residents ride bikes plays which one of the following roles in the planner's argument?
+A: It supports the planner's main conclusion. || wrong-part || It's part of an objection to that conclusion.
+B*: It is part of an objection to the planner's proposal, which the planner goes on to answer. || Correct. It is the premise of the "one might object" point that the evidence about other cities answers.
+C: It is the planner's main conclusion. || wrong-part || The conclusion is the proposal.
+D: It is evidence that the trail would be heavily used. || wrong-part || It points the other way.
+E: It is a claim the planner accepts and uses to limit the conclusion. || wrong-part || The planner doesn't limit the proposal because of it.
+T: "One might object" marks a view the author is about to answer.
+
+=== r-mc-11 | mc | medium | structure
+S: Economist: Many people assume that a rising stock market means the economy is healthy. But stock prices reflect what investors expect companies to earn, not how ordinary households are doing. In the past decade, stock prices tripled while median household income stayed flat. A rising market is a poor measure of economic health.
+Q: The conclusion drawn in the economist's argument is that
+A: a rising stock market shows that the economy is healthy || opposing || That's the assumption the economist rejects.
+B: stock prices reflect what investors expect companies to earn || premise || This is a reason for the conclusion.
+C: median household income stayed flat over the past decade || premise || This is evidence.
+D*: a rising stock market is not a good indicator of the economy's health || Correct. The last sentence states it, and everything else supports it.
+E: investors care more about company earnings than about households || out-of-scope || The economist doesn't compare what investors care about.
+T: Paraphrased answers are common. Match the meaning of the conclusion, not its wording.
+
+=== r-role-11 | role | medium | structure
+S: Economist: Many people assume that a rising stock market means the economy is healthy. But stock prices reflect what investors expect companies to earn, not how ordinary households are doing. In the past decade, stock prices tripled while median household income stayed flat. A rising market is a poor measure of economic health.
+Q: The claim that stock prices reflect what investors expect companies to earn plays which one of the following roles in the economist's argument?
+A: It is the argument's main conclusion. || wrong-part || The conclusion is about measuring economic health.
+B*: It is offered as a reason to accept the argument's main conclusion. || Correct. It explains why the market can rise without households doing well.
+C: It is the assumption the economist sets out to refute. || opposing || The assumption is that a rising market means a healthy economy.
+D: It is an example illustrating the main conclusion. || wrong-part || The decade of data is the example, not this claim.
+E: It is a conclusion supported by the data on household income. || wrong-part || The data support the main conclusion, not this claim.
+T: A general explanation ("prices reflect expectations") is usually a premise, not an example.
+
+=== r-mc-12 | mc | medium | structure
+S: Nutritionist: Schools should stop selling sugary drinks. Students who drink them daily are twice as likely to develop cavities, and school is where many students buy them. Moreover, schools that removed the drinks found that students simply bought water or milk instead, so those schools lost little revenue.
+Q: Which one of the following most accurately expresses the conclusion drawn in the nutritionist's argument?
+A*: Schools should stop selling sugary drinks. || Correct. The health facts and the revenue facts both support it.
+B: Students who drink sugary drinks daily are twice as likely to develop cavities. || premise || This is evidence.
+C: Schools that removed sugary drinks lost little revenue. || intermediate || It's supported by what students bought instead, and it supports the recommendation.
+D: Students prefer water to sugary drinks. || out-of-scope || They switched when the drinks were gone, which doesn't show a preference.
+E: Cavities are the most serious health problem among students. || too-strong || Not claimed.
+T: "Moreover" adds more support. It doesn't introduce the conclusion.
+
+=== r-role-12 | role | easy | structure
+S: Nutritionist: Schools should stop selling sugary drinks. Students who drink them daily are twice as likely to develop cavities, and school is where many students buy them. Moreover, schools that removed the drinks found that students simply bought water or milk instead, so those schools lost little revenue.
+Q: The claim that schools that removed the drinks lost little revenue plays which one of the following roles in the nutritionist's argument?
+A: It is the argument's main conclusion. || wrong-part || The conclusion is the recommendation.
+B*: It is offered as further support for the argument's main conclusion. || Correct. It answers a likely worry about cost and so supports the recommendation.
+C: It is a claim the nutritionist rejects. || wrong-part || The nutritionist asserts it.
+D: It is a conclusion supported by the claim about cavities. || wrong-part || The cavity data don't support it.
+E: It is an example of students' food preferences. || wrong-part || It's about revenue.
+T: Claims that head off an objection still count as support.
+
+=== r-mc-13 | mc | medium | structure
+S: Zoologist: The Arden cave fish has no eyes, yet it reacts instantly to changes in light. Thus it must detect light some other way. Its skin contains the same light-sensitive proteins found in the eyes of related species. So the fish most likely detects light through its skin.
+Q: Which one of the following most accurately expresses the main conclusion of the zoologist's argument?
+A: The Arden cave fish has no eyes. || premise || This is a starting fact.
+B: The Arden cave fish must detect light by some means other than eyes. || intermediate || "Thus" marks it, but it supports the more specific claim at the end.
+C*: The Arden cave fish most likely detects light through its skin. || Correct. The earlier claims build to this final, specific conclusion.
+D: The fish's skin contains light-sensitive proteins. || premise || This is evidence for the final claim.
+E: Related species detect light with their eyes. || premise || Background fact.
+T: When an argument has two conclusions, the main one is the one the other supports.
+
+=== r-role-13 | role | medium | structure
+S: Zoologist: The Arden cave fish has no eyes, yet it reacts instantly to changes in light. Thus it must detect light some other way. Its skin contains the same light-sensitive proteins found in the eyes of related species. So the fish most likely detects light through its skin.
+Q: The claim that the fish must detect light some other way plays which one of the following roles in the zoologist's argument?
+A: It is the argument's main conclusion. || intermediate || It supports the final conclusion about the skin.
+B*: It is drawn from earlier claims and helps support the argument's final conclusion. || Correct. It follows from the missing eyes and the quick reactions, and it sets up the skin conclusion.
+C: It is a hypothesis the zoologist rejects. || wrong-part || The zoologist accepts it.
+D: It is a premise offered without support. || wrong-part || It's supported by the first sentence.
+E: It is evidence that related species have eyes. || wrong-part || It says nothing about related species.
+T: "Thus" in the middle of an argument often marks an intermediate conclusion.
+
+=== r-mc-14 | mc | easy | structure
+S: Restaurant reviewer: Bella Cucina deserves its new Michelin star. Its pasta is made fresh each morning, its wine list is thoughtfully chosen, and its staff remembers regulars by name.
+Q: Which one of the following most accurately expresses the conclusion drawn in the reviewer's argument?
+A*: Bella Cucina deserves the Michelin star it recently received. || Correct. The pasta, wine list, and staff are all reasons for it.
+B: Bella Cucina makes its pasta fresh every morning. || premise || One of the reasons.
+C: Bella Cucina's staff remembers its regular customers. || premise || Another reason.
+D: Bella Cucina is the best restaurant in the city. || too-strong || The reviewer doesn't go this far.
+E: Michelin stars are hard to earn. || out-of-scope || Not mentioned.
+T: A list of reasons points back to one claim. That claim is the conclusion.
+
+=== r-role-14 | role | easy | structure
+S: Restaurant reviewer: Bella Cucina deserves its new Michelin star. Its pasta is made fresh each morning, its wine list is thoughtfully chosen, and its staff remembers regulars by name.
+Q: The claim that Bella Cucina's staff remembers regulars by name plays which one of the following roles in the reviewer's argument?
+A: It is the reviewer's main conclusion. || wrong-part || The conclusion is about the star.
+B*: It is one of several claims offered in support of the reviewer's conclusion. || Correct. It's listed with the pasta and the wine list as reasons the star is deserved.
+C: It explains why the pasta is made fresh. || wrong-part || The claims are separate reasons.
+D: It is a reason given for doubting that the restaurant deserves its star. || wrong-part || It supports the star.
+E: It is a conclusion supported by the claim about the wine list. || wrong-part || The two are parallel reasons.
+T: Items in a list are usually parallel premises.
+
+=== r-mc-15 | mc | medium | structure
+S: Ethicist: People are responsible for the foreseeable results of their actions. When the Lakeview factory dumped waste into the river, its managers knew it would kill fish downstream. So the managers are responsible for the fish that died.
+Q: Which one of the following most accurately expresses the conclusion drawn in the ethicist's argument?
+A: People are responsible for the foreseeable results of their actions. || premise || This is the principle the argument applies.
+B: The factory's managers knew the waste would kill fish. || premise || This is the fact the principle applies to.
+C*: The Lakeview factory's managers are responsible for the deaths of the fish. || Correct. The principle plus the managers' knowledge leads here.
+D: The factory should pay to restock the river. || out-of-scope || Remedies aren't discussed.
+E: Dumping waste into rivers should be illegal. || out-of-scope || The law isn't discussed.
+T: Principle plus case gives a verdict. The verdict is the conclusion.
+
+=== r-role-15 | role | medium | structure
+S: Ethicist: People are responsible for the foreseeable results of their actions. When the Lakeview factory dumped waste into the river, its managers knew it would kill fish downstream. So the managers are responsible for the fish that died.
+Q: The claim that people are responsible for the foreseeable results of their actions plays which one of the following roles in the ethicist's argument?
+A: It is the argument's main conclusion. || wrong-part || The conclusion is about the managers.
+B*: It is a general principle that the argument applies to a particular case. || Correct. The argument applies it to the managers who knew the fish would die.
+C: It is a claim the ethicist argues against. || wrong-part || The ethicist relies on it.
+D: It is an intermediate conclusion supported by the facts about the factory. || intermediate || The facts don't support the principle. They're what it applies to.
+E: It is an example illustrating a broader conclusion. || wrong-part || It's general, not an example.
+T: A general rule followed by a specific case: the rule is a premise of a special kind, a principle being applied.
+
+=== r-mc-16 | mc | medium | causal
+S: Some analysts have concluded that the decline in Port Hale's fishing catch is due to overfishing. That conclusion is premature. Ocean temperatures off Port Hale rose sharply during the same period, and warmer water drives the region's main catch species north.
+Q: Which one of the following most accurately expresses the main conclusion of the argument?
+A: Overfishing caused the decline in Port Hale's fishing catch. || opposing || That's the analysts' view.
+B*: It is too early to conclude that overfishing caused the decline in Port Hale's catch. || Correct. "That conclusion is premature" is the main point, and the temperature facts support it.
+C: Ocean temperatures off Port Hale rose sharply. || premise || This is evidence.
+D: Warmer water caused the decline in Port Hale's catch. || too-strong || The argument says only that the overfishing conclusion is premature.
+E: Warmer water drives the region's main catch species north. || premise || More evidence.
+T: "That conclusion is premature" is a measured claim. Don't upgrade it to "the cause was something else."
+
+=== r-role-16 | role | medium | causal
+S: Some analysts have concluded that the decline in Port Hale's fishing catch is due to overfishing. That conclusion is premature. Ocean temperatures off Port Hale rose sharply during the same period, and warmer water drives the region's main catch species north.
+Q: The statement that ocean temperatures off Port Hale rose sharply during the same period plays which one of the following roles in the argument?
+A: It is the conclusion the argument rejects. || opposing || The rejected conclusion is about overfishing.
+B: It is the argument's main conclusion. || wrong-part || The main conclusion is that the analysts' view is premature.
+C*: It is part of the support for the claim that the analysts' conclusion is premature. || Correct. It raises another possible cause, which is why the overfishing conclusion is premature.
+D: It is a claim the analysts use to support their conclusion. || wrong-part || The analysts don't cite it.
+E: It is a concession that overfishing played some role. || wrong-part || It concedes nothing about overfishing.
+T: Another possible cause supports "too early to say," not "the other cause did it."
+
+=== r-role-17 | role | easy | structure
+S: Gardener: Frost damages young tomato plants. In this region, the last frost usually comes in mid-April. So tomatoes here should not be planted before mid-April.
+Q: The claim that the last frost usually comes in mid-April plays which one of the following roles in the gardener's argument?
+A*: It is a premise that, together with another premise, supports the conclusion. || Correct. Combined with the fact that frost harms young plants, it supports waiting until mid-April.
+B: It is the argument's conclusion. || wrong-part || The conclusion is the planting advice.
+C: It is a claim the gardener argues against. || wrong-part || The gardener relies on it.
+D: It is a conclusion supported by the claim that frost damages tomatoes. || wrong-part || The frost claim doesn't support the date.
+E: It is an exception to a general rule. || wrong-part || No rule or exception is stated.
+T: Two premises can work together. Neither one alone gets you to the conclusion.
+
+=== r-meth-06 | method | medium | structure
+S: Columnist: We require drivers to pass a test before they're licensed because cars can cause serious harm in unskilled hands. Drones can also cause serious harm when flown carelessly. So drone pilots should also have to pass a test before flying.
+Q: The columnist's argument proceeds by
+A*: drawing an analogy between two activities and concluding that a requirement for one should apply to the other || Correct. Driving and flying drones are compared on the risk of harm, and the testing requirement is carried over.
+B: citing statistics showing that drones cause more accidents than cars do || does-task || No statistics are given.
+C: rejecting an opposing view by questioning the motives of those who hold it || does-task || No opposing view is discussed.
+D: showing that a proposal would have unacceptable consequences || does-task || The columnist supports the proposal.
+E: generalizing from a single case to a broad rule about all machines || does-task || The argument compares two cases. It doesn't generalize to all machines.
+T: Describe the move in general terms: here it's "like A, so treat it like A."
+
+=== r-meth-07 | method | medium | structure
+S: Philosopher: Some say that any action that harms no one is morally permissible. But if that were true, it would be permissible to break a solemn promise to a dying friend as long as no one ever found out, since breaking it would harm no one. That is plainly not permissible. So the claim is false.
+Q: Which one of the following most accurately describes the technique of reasoning employed by the philosopher?
+A*: showing that a general claim has a consequence that is clearly unacceptable || Correct. The philosopher derives the promise-breaking result from the claim and rejects the claim because the result is unacceptable.
+B: offering evidence that breaking promises actually harms people || does-task || The argument grants that this case harms no one.
+C: arguing that a principle is true because no one has disproved it || does-task || The philosopher argues a principle is false.
+D: questioning the reliability of the people who hold the view || does-task || No one's reliability is discussed.
+E: distinguishing two senses of the word "harm" || does-task || The meaning of "harm" never shifts.
+T: Showing that a claim leads to an absurd result is a way to refute it. That's reductio ad absurdum.
+
+=== r-meth-08 | method | easy | structure
+S: Detective: The vase was broken between 9 and 10 p.m. Only three people were in the house then: the cook, the gardener, and the butler. The cook was in the kitchen with guests the whole hour, and the gardener was seen in the greenhouse. So the butler broke the vase.
+Q: The detective's argument proceeds by
+A*: ruling out all but one of a limited set of possibilities || Correct. Three suspects, two ruled out, so the third.
+B: inferring a cause from a correlation || does-task || There's no correlation in the argument.
+C: relying on the testimony of an expert || does-task || No expert is cited.
+D: arguing that a claim is true because it hasn't been proven false || does-task || The detective rules out alternatives instead.
+E: drawing a general conclusion from a single example || does-task || The conclusion is about one person, not a general rule.
+T: Elimination arguments list the options and rule all but one out.
+
+=== r-meth-09 | method | medium | structure
+S: Some economists cite the rising number of new businesses as proof that the economy is strong. But most of the new businesses were started by people who lost their jobs and couldn't find new ones. A rise in new businesses, then, may signal weakness rather than strength.
+Q: The argument proceeds by
+A: denying that the number of new businesses has risen || does-task || The argument accepts that it has risen.
+B*: arguing that the evidence cited for a conclusion could instead point the other way || Correct. It reinterprets the rise in new businesses as possible evidence of weakness.
+C: questioning the economists' expertise || does-task || Their expertise isn't discussed.
+D: arguing that a strong economy always produces fewer new businesses || too-strong || The argument says only "may signal weakness."
+E: providing a counterexample to a general law of economics || does-task || No general law is stated.
+T: Reinterpreting evidence, without disputing it, is a common method. Watch the strength of the conclusion: "may."
+
+=== r-meth-10 | method | easy | sampling
+S: In a random survey of 1,200 Fairhaven voters, 64 percent said they support the new transit plan. So most Fairhaven voters probably support the plan.
+Q: The reasoning in the argument proceeds by
+A*: drawing a conclusion about a whole group from a sample of that group || Correct. It moves from a random sample to the voters in general.
+B: applying a general rule to a particular case || does-task || The movement is from sample to group, not rule to case.
+C: arguing from an analogy between two cities || does-task || Only one city is discussed.
+D: citing an expert's opinion || does-task || No expert is cited.
+E: rejecting a claim because of who made it || does-task || No claim is rejected.
+T: Name the direction of the reasoning: from part to whole, rule to case, or case to case.

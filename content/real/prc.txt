@@ -1,0 +1,283 @@
+# Principle (apply / conform). Modeled on real LSAT "conforms to the principle" questions: a
+# stated rule, then five short cases with judgments. The right one meets every condition and
+# reaches the rule's result, or fails a requirement and concludes the action isn't allowed.
+
+=== r-prc-01 | prc-suff | easy | conditional
+S: Principle: A company should give an employee a raise if the employee has exceeded her performance goals for two years in a row.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: Because Leo exceeded his performance goals this year, his company should give him a raise. || half-right || One year isn't two years in a row.
+B: Because Mia received a raise this year, she must have exceeded her goals for two years in a row. || reversal || The principle says when a raise is called for. A raise doesn't prove the condition was met.
+C*: Because Dana exceeded her performance goals both last year and this year, her company should give her a raise. || Correct. Dana meets the condition, two straight years above her goals, so the principle calls for a raise.
+D: Because Raj did not exceed his goals last year, his company should not give him a raise. || negation || The principle gives one reason for a raise. It doesn't rule out raises for other reasons.
+E: Because Tia has worked at her company for two years, she should receive a raise. || out-of-scope || Time on the job isn't the condition. Performance is.
+T: For an if-then principle, the right case meets every condition and draws the principle's result.
+
+=== r-prc-02 | prc-suff | easy | conditional
+S: Editorial policy: A newspaper should publish a correction whenever it has printed a factual error that could mislead readers.
+Q: Which one of the following judgments most closely conforms to the policy above?
+A: The Ledger misspelled a minor character's name in a book review, an error that could not have misled any reader. Since it was an error, the Ledger should publish a correction. || half-right || The policy covers errors that could mislead. This one couldn't.
+B*: The Ledger reported that the city council approved a budget by a vote of 6 to 1, when the vote was actually 4 to 3. Since readers could be misled about the council's support, the Ledger should publish a correction. || Correct. A factual error that could mislead readers meets the policy's condition, so a correction is called for.
+C: The Ledger published a correction last week, so it must have printed a misleading error. || reversal || A correction doesn't prove the condition held.
+D: A Ledger columnist expressed an opinion that many readers rejected, so the Ledger should publish a correction. || out-of-scope || An opinion isn't a factual error.
+E: The Ledger's story about the parade contained no errors, so the Ledger should not have published it. || out-of-scope || The policy is about corrections, not about which stories to run.
+T: Check every word of the condition. "Could mislead" excludes harmless errors.
+
+=== r-prc-03 | prc-nec | medium | conditional
+S: Medical ethics principle: A doctor may prescribe a medication for a use that regulators have not approved only if published research supports that use and the patient has been told that the use is unapproved.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: Dr. Park told his patient that using Lumex for insomnia is unapproved, and published research supports that use. So Dr. Park was obligated to prescribe Lumex. || reversal || Meeting the requirements makes prescribing allowed, not required.
+B: Dr. Ali prescribed Tervin for an approved use without saying anything about approval, so he acted wrongly. || out-of-scope || The principle covers only unapproved uses.
+C*: Dr. Kim prescribed Zelor for migraines, an unapproved use, after telling her patient it was unapproved. But no published research supports that use, so Dr. Kim should not have prescribed it. || Correct. One of the two requirements, published support, wasn't met, so the prescription wasn't allowed.
+D: Published research supports using Velin for back pain, so Dr. Cho may prescribe it for that unapproved use. || half-right || The patient also has to be told the use is unapproved, and nothing says Dr. Cho did that.
+E: Dr. Diaz has never prescribed Orvex for an unapproved use, so no published research must support such a use. || unsupported || Not prescribing tells you nothing about the research.
+T: For an "only if" principle, the strongest case fails a requirement and concludes the action wasn't allowed. Meeting the requirements never forces the action.
+
+=== r-prc-04 | prc-suff | medium | conditional
+S: Housing principle: If a landlord fails to make a repair affecting a tenant's health or safety within thirty days of being asked, the tenant may withhold rent until the repair is made.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: Mr. Sol asked his landlord to repaint his kitchen two months ago. Since it still hasn't been done, Mr. Sol may withhold rent. || half-right || Repainting doesn't affect health or safety.
+B*: Ms. Ray asked her landlord to fix her apartment's broken smoke detector six weeks ago, and it still isn't fixed. She may withhold rent until it is. || Correct. A smoke detector is a safety repair, and more than thirty days have passed, so withholding is allowed.
+C: Ms. Uba's heater broke yesterday, and she asked her landlord to fix it. She may withhold rent until it's fixed. || half-right || The thirty days haven't passed.
+D: Mr. Vo is withholding rent, so his landlord must have failed to make a safety repair. || reversal || Withholding rent doesn't prove the condition.
+E: Ms. Wen's landlord fixed her broken lock within a week, so Ms. Wen must pay her rent on time. || unsupported || The principle says when rent may be withheld. It doesn't address other cases.
+T: Two-part conditions trap you with cases that meet only one part. Check both: the kind of repair and the time.
+
+=== r-prc-05 | prc-nec | easy | conditional
+S: Course policy: A student may retake an exam only if she missed the original exam because of an emergency.
+Q: Which one of the following judgments most closely conforms to the policy above?
+A: Since Omar missed the exam because of a family emergency, he must be allowed to retake it. || reversal || An emergency is required for a retake, but the policy doesn't guarantee one.
+B: Since Pia took the exam and failed it, she should be allowed to retake it. || out-of-scope || The policy covers missed exams, not failed ones.
+C*: Since Jada missed the chemistry exam because she overslept, which was not an emergency, she should not be allowed to retake it. || Correct. Jada's reason fails the requirement, so a retake isn't allowed.
+D: Since Quinn missed the exam because of an emergency, his professor was wrong to give him a makeup essay instead. || out-of-scope || The policy says nothing about makeup essays.
+E: Since Rae was allowed to retake the exam, she must have failed the original. || unsupported || A retake requires a missed exam because of an emergency, not a failure.
+T: "May only if" sets a requirement. The cleanest application shows the requirement failing.
+
+=== r-prc-06 | prc-suff | medium | conditional
+S: Ethics rule: Whenever a public official accepts a gift from someone whose business is pending before the official, the official should recuse herself from deciding that business.
+Q: Which one of the following judgments most closely conforms to the rule above?
+A: Commissioner Ito accepted a gift from a developer whose project he approved last year. So he should recuse himself from all future votes. || half-right || The business isn't pending, and "all future votes" goes beyond the rule.
+B*: Commissioner Hale accepted concert tickets from a developer whose zoning request is before her commission. So she should recuse herself from deciding that request. || Correct. A gift from someone with pending business meets the condition, so she should step aside on that business.
+C: Commissioner Juarez recused herself from a vote, so she must have accepted a gift from someone involved. || reversal || Officials can recuse for many reasons.
+D: Commissioner Kerr declined a gift from a developer, so she may decide the developer's request. || unsupported || The rule says when to recuse. It doesn't say who may decide.
+E: A developer gave a gift to a commissioner's spouse, so the developer should withdraw his request. || out-of-scope || The rule tells officials what to do, not developers.
+T: Match the timing words. "Pending" means the business is still undecided.
+
+=== r-prc-07 | prc-nec | medium | conditional
+S: Editorial principle: An editor should publish an opinion piece anonymously only if the author faces a real risk of harm from being named and the editor has verified the author's identity.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: The Gazette's editor verified the identity of an author who feared retaliation, so the editor was obligated to publish her essay anonymously. || reversal || Meeting the requirements allows anonymous publication but doesn't require it.
+B*: The Tribune's editor published an anonymous essay by a government employee who feared losing her job, but the editor never confirmed who the author was. So the editor should not have published it anonymously. || Correct. The verification requirement wasn't met, so anonymous publication wasn't justified.
+C: The Courier's editor published a signed essay by a well-known author, so the editor violated the principle. || out-of-scope || The principle covers anonymous pieces only.
+D: The Herald's editor refused to publish an anonymous essay, so its author must not have faced any risk. || unsupported || A refusal could have many reasons.
+E: The Ledger received an essay from an author who faces real risk, so the Ledger should publish it anonymously. || half-right || The editor also has to verify the author's identity.
+T: Count the requirements. A case that fails one of them is the cleanest application of an "only if" rule.
+
+=== r-prc-08 | prc-suff | medium | conditional
+S: Preservation principle: A city should preserve a building as a landmark if it is at least seventy-five years old and either is architecturally distinctive or was the site of a historically significant event, unless preserving it would endanger public safety.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: The Barnes Mill is a hundred years old and architecturally distinctive, but its walls are crumbling onto a busy sidewalk. The city should still preserve it. || opposite || The safety exception applies, so the principle no longer calls for preservation.
+B: The Crane Building is architecturally distinctive and sixty years old, so the city should preserve it. || half-right || It fails the age requirement.
+C*: The Holt Theater, built ninety years ago, hosted the city's first integrated concert, and preserving it would pose no danger to the public. So the city should preserve it. || Correct. It's old enough, it was the site of a significant event, and the safety exception doesn't apply.
+D: The city preserved the Dorr House as a landmark, so it must be architecturally distinctive. || reversal || It might have qualified through a historic event instead.
+E: The Ellis Hotel is eighty years old but neither distinctive nor historically significant, so the city must demolish it. || unsupported || Failing the condition means the principle doesn't call for preservation. It doesn't require demolition.
+T: Untangle the structure: an age requirement, an either-or, and an exception. The right case clears all three.
+
+=== r-prc-09 | prc-nec | medium | conditional
+S: Research principle: A researcher may publish data collected from human participants only if every participant consented to publication and no participant can be identified from the published data.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: Every participant in Dr. Orr's study consented to publication, and her data are fully anonymous, so Dr. Orr is required to publish them. || reversal || Meeting both requirements allows publication but doesn't require it.
+B: No participant can be identified from Dr. Pak's data, so he may publish them. || half-right || Nothing says his participants consented.
+C*: All of Dr. Ngo's survey participants agreed to have their answers published, but her tables list each participant's hometown and profession, which together identify several of them. So she should not have published the tables. || Correct. Consent was given, but participants can be identified, so the second requirement fails.
+D: Dr. Quill has published none of her data, so some of her participants must not have consented. || unsupported || Not publishing has many possible reasons.
+E: Dr. Reyes collected data from laboratory animals, which cannot consent, so she may not publish the data. || out-of-scope || The principle covers human participants only.
+T: Hard versions hide a failed requirement in a detail, here identifying details that together reveal people.
+
+=== r-prc-10 | prc-suff | easy | conditional
+S: Ethicist: Anyone who borrows money from a friend should repay it by the date they agreed on.
+Q: Which one of the following judgments most closely conforms to the ethicist's principle?
+A: Since Marcus lent his friend Tess $200, Tess should repay him whenever she can. || opposite || This lets Tess ignore any agreed date.
+B: Since Nora borrowed money from her bank, she should repay it early. || out-of-scope || A bank isn't a friend, and the principle doesn't call for early repayment.
+C*: Since Marcus borrowed $200 from his friend Tess and promised to repay her by June 1, he should repay her by June 1. || Correct. A loan from a friend with an agreed date meets the condition, so he should repay by that date.
+D: Since Omar has repaid his friend, the two of them must have agreed on a date. || reversal || Repayment doesn't prove there was an agreed date.
+E: Since Pia and her friend never agreed on a date, Pia never has to repay her. || negation || The principle doesn't cover loans without a date, so it can't excuse Pia.
+T: When a principle has no exception for a case, don't invent one.
+
+=== r-prc-11 | prc-nec | easy | quantifiers
+S: Advertising rule: A restaurant may advertise a dish as locally sourced only if most of its ingredients come from farms within one hundred miles.
+Q: Which one of the following judgments most closely conforms to the rule above?
+A: Most ingredients in the Oak Grill's burger come from nearby farms, so the Grill must advertise it as locally sourced. || reversal || Meeting the requirement allows the label but doesn't require it.
+B*: Most of the ingredients in Fern Café's harvest salad come from a farm three hundred miles away, so Fern Café should not advertise the salad as locally sourced. || Correct. Most ingredients come from farther than one hundred miles, so the requirement fails.
+C: Lark Bistro advertises its soup as locally sourced, so every ingredient in it must come from nearby farms. || too-strong || The rule requires most, not all.
+D: Mira's Deli doesn't call any of its dishes locally sourced, so none of its ingredients are local. || unsupported || Not advertising proves nothing about the ingredients.
+E: Some ingredients in the Pier's chowder come from a local farm, so the Pier may call it locally sourced. || half-right || "Some" isn't "most."
+T: Quantifiers matter in principles too. "Most" requires more than "some" and less than "all."
+
+=== r-prc-12 | prc-suff | medium | conditional
+S: Workplace principle: An employer should allow an employee to work from home on any day when the employee's job requires no in-person tasks and the employee's home has a reliable internet connection.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: Ben's job involves meeting clients in person on Mondays, but his internet connection is reliable. His employer should let him work from home on Mondays. || half-right || Mondays require in-person tasks.
+B: Cal works from home every Friday, so his job must require no in-person tasks on Fridays. || reversal || Working from home doesn't prove the conditions are met.
+C*: On Thursdays, Ana's job involves only writing reports, and her home internet connection is reliable. Her employer should let her work from home on Thursdays. || Correct. Both conditions hold on Thursdays, so the principle says to allow it.
+D: Dee's home internet is unreliable, so her employer should fire her. || out-of-scope || The principle is about working from home, not firing.
+E: Eve's job requires no in-person tasks, so she should be allowed to work from home every day, whatever her internet connection. || half-right || The internet condition is ignored.
+T: The right case satisfies every condition on the day in question. One condition is never enough.
+
+=== r-prc-13 | prc-nec | medium | conditional
+S: Coaching principle: A coach should play an athlete who has been injured only if a doctor has cleared the athlete and the athlete wants to play.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: A doctor cleared Max after his injury, and Max wants to play, so his coach must start him. || reversal || Meeting the requirements doesn't oblige the coach to play him, let alone start him.
+B: Nia wants to play despite her injury, so her coach should play her. || half-right || There's no doctor's clearance.
+C*: Although the team doctor cleared Lena after her ankle injury, Lena said she wasn't ready to play. So her coach should not play her. || Correct. Lena doesn't want to play, so one requirement fails and she shouldn't play.
+D: Oz is not injured, so his coach should not play him until a doctor clears him. || out-of-scope || The principle covers injured athletes only.
+E: Pam's coach played her, so she must not have been injured. || unsupported || She may have been injured and cleared.
+T: Look for the case where one required piece is missing, even when the other is present.
+
+=== r-prc-14 | prc-suff | medium | conditional
+S: Ethicist: Anyone who finds lost property should make a reasonable effort to return it to its owner, unless the property has only trivial value.
+Q: Which one of the following judgments most closely conforms to the ethicist's principle?
+A: Iris found a pencil on the sidewalk, so she should make a reasonable effort to find its owner. || opposite || A pencil has trivial value, so the exception applies.
+B*: Hugo found a wallet holding a driver's license and $300 on a park bench, so he should make a reasonable effort to return it to its owner. || Correct. The wallet isn't trivial, so the duty to try to return it applies.
+C: Jon lost his watch, so whoever finds it deserves a reward. || out-of-scope || Rewards aren't part of the principle.
+D: Kim made a reasonable effort to return a lost phone, so the phone must have been valuable. || reversal || Making the effort doesn't prove the item was valuable.
+E: Maya found a valuable bracelet, so she may keep it if its owner doesn't claim it within a day. || out-of-scope || The principle says nothing about keeping unclaimed items.
+T: An "unless" clause carves out an exception. Make sure the case doesn't fall inside it.
+
+=== r-prc-15 | prc-nec | medium | conditional
+S: Civil liberties principle: A government may restrict a public protest only if the restriction is needed to protect public safety and it applies equally to all groups, whatever their message.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: Bellport barred all marches on its old bridge because the bridge cannot hold large crowds safely. So Bellport was required to bar the marches. || reversal || The principle allows such restrictions. It never requires them.
+B: Corvale applied its noise limits equally to every protest group, so the limits were proper. || half-right || Equal treatment is only one requirement. Nothing shows the limits were needed for safety.
+C: Delmar restricted no protests last year, so no protest there posed a safety risk. || unsupported || A lack of restrictions proves nothing about risk.
+D*: Arden barred one group from marching on Main Street at rush hour because the march would block ambulances, but it let a group with a different message march there at the same hour. So the restriction was improper. || Correct. The restriction wasn't applied equally, so it fails a requirement even if safety was a real concern.
+E: A private shopping mall barred a group from protesting inside, so the mall acted improperly. || out-of-scope || The principle governs governments, not private owners.
+T: The hard case meets one requirement on the surface. Check whether the other one, equal treatment, actually holds.
+
+=== r-prc-16 | prc-suff | easy | conditional
+S: School policy: A teacher should give students extra time on a test if a fire alarm interrupts it.
+Q: Which one of the following judgments most closely conforms to the policy above?
+A: Ms. Ellis gave her students extra time, so a fire alarm must have interrupted her test. || reversal || Extra time can be given for other reasons.
+B: No fire alarm interrupted Mr. Fox's test, so he must not give any student extra time. || negation || The policy doesn't forbid extra time in other situations.
+C: A fire alarm went off during lunch, so the afternoon tests should be canceled. || out-of-scope || No test was interrupted, and canceling isn't in the policy.
+D*: A fire alarm went off twenty minutes into Mr. Diaz's history test, so he should give his students extra time. || Correct. An alarm interrupted the test, so the policy calls for extra time.
+E: Several students arrived late to Ms. Gil's test, so she should give them extra time. || out-of-scope || Late arrivals aren't covered.
+T: Easy principle questions still test reversals and negations. Apply the rule forward only.
+
+=== r-prc-17 | prc-nec | medium | conditional
+S: Homeowners' association bylaw: The association may fine a resident only if the resident received written notice of the violation and was given at least ten days to correct it.
+Q: Which one of the following judgments most closely conforms to the bylaw above?
+A: Ms. Iyer received written notice and two weeks to fix her lawn but didn't, so the association was required to fine her. || reversal || The bylaw allows a fine in that case but doesn't require one.
+B*: The association sent Mr. Hart written notice that his fence broke the rules and fined him three days later. The fine was improper. || Correct. He didn't get ten days to correct the problem, so the fine fails a requirement.
+C: Mr. Jain was fined, so he must have received written notice at least ten days earlier. || unsupported || The bylaw says when a fine is allowed. It can't prove that a fine followed the rules.
+D: Ms. Kemp corrected her violation within ten days, so the association should reward her. || out-of-scope || Rewards aren't covered.
+E: The association gave Mr. Lowe fifteen days to fix his roof but never told him in writing. It may still fine him. || half-right || Written notice is also required.
+T: Procedural rules list steps that must all happen. One missing step makes the action improper.
+
+=== r-prc-18 | prc-suff | medium | conditional
+S: Funding principle: A charity should fund a project if, and only if, the project serves the charity's mission and can show measurable results within two years.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: A literacy project can show results within a year, so the Clearwater Fund, whose mission is clean drinking water, should fund it. || half-right || The project doesn't serve the Fund's mission.
+B: The Clearwater Fund declined to fund a water filter project, so that project must not serve the Fund's mission. || unsupported || It may have failed the two-year results requirement instead.
+C*: The Clearwater Fund's mission is clean drinking water. A proposed well project serves that mission but can't show measurable results for five years. So the Fund should not fund it. || Correct. Under "if and only if," failing either condition means the charity shouldn't fund the project.
+D: A water project serves the Fund's mission and can show results within two years, but the Fund may decline it if its budget is tight. || opposite || Under the principle, meeting both conditions means the Fund should fund it.
+E: Another charity funds projects that take five years to show results, so the Clearwater Fund should too. || out-of-scope || Other charities' practices don't matter.
+T: "If and only if" works both ways: meet both conditions and you should fund, miss one and you shouldn't.
+
+=== r-prc-19 | prc-nec | easy | conditional
+S: Park rule: A child under twelve may ride the Vortex roller coaster only if an adult rides with the child.
+Q: Which one of the following judgments most closely conforms to the rule above?
+A: Ten-year-old Tia rode with her father, so the operator was required to let her ride. || reversal || The rule allows her to ride. It doesn't require the operator to let her.
+B: Fourteen-year-old Uma rode alone, so the operator broke the rule. || out-of-scope || The rule covers children under twelve.
+C*: Eight-year-old Sam wanted to ride the Vortex alone, so he should not have been allowed to ride. || Correct. Sam is under twelve and had no adult with him, so the requirement fails.
+D: Nine-year-old Vic didn't ride the Vortex, so no adult offered to ride with him. || unsupported || He could have skipped it for any reason.
+E: Eleven-year-old Wes rode with his sixteen-year-old brother, so he was allowed to ride under the rule. || half-right || A sixteen-year-old isn't an adult.
+T: Check who counts. A requirement like "an adult" isn't met by someone close to it.
+
+=== r-prc-20 | prc-suff | medium | conditional
+S: Consumer protection principle: If a product's label makes a health claim that the manufacturer cannot support with scientific evidence, the product should be pulled from stores until the label is changed.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: Zest Water's label says it tastes refreshing, which can't be scientifically proven, so it should be pulled from stores. || half-right || "Tastes refreshing" isn't a health claim.
+B*: Vita Crunch cereal's label claims that it boosts immunity, but its maker has no scientific evidence for that claim. So the cereal should be pulled from stores until the label is changed. || Correct. It's an unsupported health claim, which meets the condition.
+C: Pure Oats was pulled from stores, so its label must have made an unsupported health claim. || reversal || Products are pulled for many reasons.
+D: Nutri Bar's label makes a health claim backed by strong evidence, so stores must carry it. || out-of-scope || The principle never requires stores to carry anything.
+E: Glow Juice's label made an unsupported health claim, so its maker should be fined. || out-of-scope || Fines aren't the principle's remedy.
+T: The right case meets the condition and reaches the principle's own remedy, not a different one.
+
+=== r-prc-21 | prc-nec | medium | conditional
+S: Labor principle: An employer may require employees to work overtime only when an unexpected event creates an urgent need, and only if it pays them at least one and a half times their normal rate for the extra hours.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: Cobb Foods paid double for extra hours during an unexpected rush, so it was right to require overtime every weekend afterward. || half-right || Routine weekends aren't an unexpected urgent need.
+B*: After a storm knocked out power to its warehouse, Brix Supply ordered its staff to work extra hours to save perishable goods, paying them their normal rate. Brix should not have required the overtime on those terms. || Correct. The need was urgent and unexpected, but the pay requirement fails.
+C: Dane Corp required overtime after an unexpected system failure and paid time and a half, so its workers were obligated to accept more overtime the next month. || out-of-scope || One proper case doesn't justify later demands.
+D: Elm Bakery asked for volunteers to work extra hours at normal pay, so it broke the principle. || out-of-scope || Asking for volunteers isn't requiring overtime.
+E: Fyfe Inc. never requires overtime, so it must never face urgent needs. || unsupported || It could face urgent needs and handle them another way.
+T: When a principle stacks requirements, the hard case usually meets the obvious one and fails the detail.
+
+=== r-prc-22 | prc-suff | easy | conditional
+S: Library policy: The library should buy a book whenever at least five patrons request it.
+Q: Which one of the following judgments most closely conforms to the policy above?
+A: The library bought the novel Tidewater, so at least five patrons must have requested it. || reversal || The library may buy books for other reasons.
+B: Only three patrons requested the cookbook, so the library should not buy it. || negation || The policy doesn't rule out buying books with fewer requests.
+C*: Seven patrons have asked the library to buy the novel Driftwood, so the library should buy it. || Correct. Seven requests meets the threshold of five.
+D: Five patrons asked the library to remove a book, so it should buy more copies of that book. || out-of-scope || Requests to remove a book aren't requests to buy it.
+E: A popular author asked the library to buy her new book, so it should buy it. || out-of-scope || One author's request doesn't meet the policy's condition.
+T: Apply the threshold exactly, and don't run the rule backward or deny it.
+
+=== r-prc-23 | prc-nec | medium | conditional
+S: Journalism principle: A journalist should report information from a confidential source only if at least one other independent source has confirmed it.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: Two independent sources confirmed what a confidential source told a reporter, so she must report it. || reversal || Confirmation allows reporting but doesn't require it.
+B: A reporter confirmed a public official's statement with an independent source, so she should report it. || out-of-scope || A public statement isn't from a confidential source.
+C*: A reporter learned from a confidential source that the mayor plans to resign, but she could find no one else to confirm it. So she should not report it. || Correct. Without independent confirmation, the requirement fails.
+D: A reporter didn't report what a confidential source told her, so the information must have been false. || unsupported || Not reporting proves nothing about truth.
+E: A confidential source and the source's close friend both told a reporter the same thing, so she may report it. || half-right || The friend may simply be repeating the source, so the confirmation isn't independent.
+T: Watch qualifiers like "independent." A case can look like it meets a requirement while missing its key word.
+
+=== r-prc-24 | prc-suff | medium | conditional
+S: Museum ethics principle: A museum should return an artifact to its country of origin if the artifact was removed without that country's consent and the country requests its return. But a museum need not return an artifact that the country of origin cannot store safely.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: The Kell Museum holds a mask removed from Doran without Doran's consent, but Doran has not asked for it back. The museum should return it anyway. || half-right || Without a request, the principle doesn't call for return.
+B: The Lisle Museum holds a vase bought from Ostria with Ostria's consent, and Ostria now wants it back. So the museum should return it. || half-right || The vase was removed with consent.
+C*: The Halden Museum holds a statue removed from Varnia without Varnia's consent. Varnia has requested it and has built a climate-controlled gallery for it. So the museum should return the statue. || Correct. Both conditions hold, and the safe-storage exception doesn't apply.
+D: The Marr Museum returned a carving to Pelland, so the carving must have been removed without Pelland's consent. || reversal || A museum can return things for other reasons.
+E: Tarsia has requested an artifact removed without its consent but has no safe place to store it. So the museum is forbidden to return it. || too-strong || "Need not return" isn't "may not return."
+T: Read the exception's strength carefully. "Need not" removes a duty; it doesn't create a ban.
+
+=== r-prc-25 | prc-nec | medium | conditional
+S: Family rule: A parent should allow a teenager to drive friends only after the teenager has held a license for six months without a traffic violation.
+Q: Which one of the following judgments most closely conforms to the rule above?
+A: Sara has had her license for a year without a violation, so her parents must let her drive her friends. || reversal || Meeting the requirement allows it but doesn't require it.
+B: Theo got a parking ticket in his first month of driving, so he should never be allowed to drive his friends. || too-strong || The rule sets a six-month wait, not a lifetime ban.
+C: Uma's parents let her drive her friends, so she must have had her license for at least a year. || too-strong || The rule requires six months, not a year.
+D*: Rafi got his license four months ago and has had no violations. His parents should not yet let him drive his friends. || Correct. Four months falls short of the six required, so he shouldn't drive friends yet.
+E: Vince has driven for six months without a violation, so he should be allowed to drive his younger siblings to school. || out-of-scope || The rule is about driving friends.
+T: Requirement rules support "not yet" or "not allowed" judgments. Be wary of choices that demand or forbid more than the rule does.
+
+=== r-prc-26 | prc-suff | easy | conditional
+S: Team principle: When a team member's mistake causes the team to miss a deadline, that member should acknowledge the mistake to the whole team.
+Q: Which one of the following judgments most closely conforms to the principle above?
+A: The team met its deadline even though Jo made a mistake, so Jo need not tell anyone about it. || negation || The principle doesn't excuse mistakes that didn't cost a deadline. It's silent on them.
+B: Kara told the team about a mistake, so her mistake must have caused the team to miss a deadline. || reversal || People acknowledge mistakes for many reasons.
+C: The team missed its deadline because the client changed its request, so the team leader should apologize. || out-of-scope || No team member's mistake caused the miss.
+D*: Because Ivan forgot to send the client files on time, the team missed its deadline. Ivan should tell the whole team about his mistake. || Correct. Ivan's mistake caused the missed deadline, so he should acknowledge it to the team.
+E: Luis's mistake caused the team to miss a deadline, so he should be removed from the team. || out-of-scope || The principle calls for an acknowledgment, not removal.
+T: The right answer reaches exactly the principle's result: here, acknowledging the mistake.
+
+=== r-prc-27 | prc-nec | easy | conditional
+S: Park rule: A dog may be off its leash in Linden Park only if it has passed an obedience test.
+Q: Which one of the following judgments most closely conforms to the rule above?
+A: Since Rex passed an obedience test, his owner must let him off the leash in Linden Park. || reversal || Passing makes it allowed, not required.
+B: Since Max is on his leash in Linden Park, he must not have passed an obedience test. || unsupported || A dog that passed can still be leashed.
+C*: Since Biscuit has never taken an obedience test, his owner should keep him on his leash in Linden Park. || Correct. Biscuit fails the requirement, so he may not be off leash there.
+D: Since Bella passed an obedience test, she may be off her leash in any park. || too-strong || The rule covers Linden Park only.
+E: Since Coco is a cat, she may roam Linden Park freely. || out-of-scope || The rule covers dogs only.
+T: "Only if" means the test is a requirement, so the clean application is a dog that hasn't passed.
+
+=== r-prc-28 | prc-suff | medium | conditional
+S: School policy: A teacher should report a student's absences to the school counselor if the student has missed more than three classes in a month and has given no reason for any of those absences.
+Q: Which one of the following judgments most closely conforms to the policy above?
+A: Finn has missed five classes this month but brought a doctor's note for each one. Mr. Gray should report the absences anyway. || half-right || Finn gave reasons, so the second condition fails.
+B: Gia has missed three classes this month without giving any reason. Ms. Hill should report the absences. || half-right || Three isn't more than three.
+C: Ms. Ives reported a student's absences to the counselor, so the student must have missed more than three classes. || reversal || A report doesn't prove the policy's condition held.
+D*: Ella has missed five of Ms. Ford's classes this month without giving a reason for any of them. Ms. Ford should report the absences to the counselor. || Correct. Five is more than three, and no reasons were given, so the policy calls for a report.
+E: Hal has never missed a class, so his teacher should praise him to the counselor. || out-of-scope || The policy says nothing about praise.
+T: Exact thresholds matter. "More than three" excludes exactly three.

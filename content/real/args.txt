@@ -1,0 +1,554 @@
+# Strengthen, Weaken, Necessary Assumption, and Evaluate. Modeled on real LSAT questions,
+# including the EXCEPT versions and the sub-types prep courses teach: sampling, plans,
+# measurement changes, bad comparisons, alternative causes, and rates versus counts.
+# Some arguments carry two questions (for example Weaken and Assumption), as older LSATs did.
+
+=== r-str-01 | str-sample | medium | sampling
+S: Market researcher: In a survey of 500 shoppers at the Glenview Mall, 70 percent said they would use a same-day delivery service if the mall offered one. So a same-day delivery service would be popular with the mall's shoppers.
+Q: Which one of the following, if true, most strengthens the researcher's argument?
+A: Same-day delivery services at other malls have lost money. || no-effect || Profit isn't popularity. The argument is only about whether shoppers would use the service.
+B*: The 500 shoppers were chosen at random from shoppers at the mall on different days and at different times. || Correct. A random sample spread across days and times is likely to represent the mall's shoppers, which supports generalizing from it.
+C: Many of the shoppers who said they would use the service live far from the mall. || no-effect || Where they live doesn't make the sample more or less representative.
+D: The survey was taken on a single Saturday in December. || opposite || Holiday-weekend shoppers may not be typical, so this weakens the argument.
+E: People often say they will use services that they never end up using. || opposite || This casts doubt on the survey answers.
+T: Sampling arguments get stronger when you learn the sample was random and representative.
+
+=== r-na-01 | na-defend | medium | sampling
+S: Market researcher: In a survey of 500 shoppers at the Glenview Mall, 70 percent said they would use a same-day delivery service if the mall offered one. So a same-day delivery service would be popular with the mall's shoppers.
+Q: The researcher's argument depends on assuming which one of the following?
+A: Most of the mall's shoppers live near the mall. || not-assumed || Distance isn't needed for the survey to represent shoppers.
+B: The mall plans to offer the service soon. || not-assumed || The conclusion is about popularity, whenever it's offered.
+C*: The shoppers surveyed were not much more interested in delivery services than the mall's shoppers in general. || Correct. If the surveyed shoppers were far more interested than typical shoppers, the 70 percent wouldn't carry over. The argument needs this.
+D: Every shopper surveyed answered the delivery question. || not-assumed || A few non-answers wouldn't sink the argument.
+E: A same-day delivery service would be profitable for the mall. || out-of-scope || Profit isn't part of the conclusion.
+T: Negate a choice. If the negated version wrecks the argument, it's a necessary assumption.
+
+=== r-str-02 | str-plan | medium | causal
+S: Transit director: To reduce crowding on the Red Line during rush hour, we will cut fares in half for trips taken before 7 a.m. Many riders will shift their trips earlier to save money, which will ease crowding at peak times.
+Q: Which one of the following, if true, most strengthens the director's argument?
+A: The Red Line is the most crowded line in the system. || no-effect || That explains why the plan is wanted. It doesn't show the plan will work.
+B: Fares on the Red Line have risen in each of the past three years. || no-effect || Past fare increases don't show riders will shift.
+C*: Most Red Line riders have work schedules that would let them start their trips before 7 a.m. || Correct. The plan works only if riders can actually travel earlier. This shows they can.
+D: Riders who now travel before 7 a.m. complain about long waits between trains. || no-effect || Complaints don't show whether others will shift earlier.
+E: Half-price fares will cost the transit agency millions in revenue. || out-of-scope || Cost doesn't bear on whether crowding will ease.
+T: To strengthen a plan, show that the people involved can and will respond the way the plan needs.
+
+=== r-na-02 | na-defend | easy | causal
+S: Transit director: To reduce crowding on the Red Line during rush hour, we will cut fares in half for trips taken before 7 a.m. Many riders will shift their trips earlier to save money, which will ease crowding at peak times.
+Q: Which one of the following is an assumption required by the director's argument?
+A: Most riders currently travel during rush hour. || not-assumed || The plan needs only enough riders to shift.
+B: Crowding on the Red Line is worse than on any other line. || not-assumed || Other lines don't matter.
+C: Every rider would prefer to travel earlier. || too-strong || The argument doesn't need every rider.
+D*: The fare savings will matter enough to at least some rush-hour riders to change when they travel. || Correct. If the savings changed no one's behavior, the plan couldn't ease crowding.
+E: The transit agency can easily afford the fare cut. || not-assumed || Affordability doesn't affect whether crowding eases.
+T: Plans assume people will respond to the incentive. That's often the required assumption.
+
+=== r-str-03 | str-plan | medium | causal
+S: City council member: Our downtown has too few shoppers on weekday evenings. If we make parking in city garages free after 5 p.m., more people will come downtown in the evenings, and our shops and restaurants will benefit.
+Q: Which one of the following, if true, most strengthens the council member's argument?
+A: Downtown restaurants are busier on weekends than on weekdays. || no-effect || This describes the problem, not whether free parking solves it.
+B: The city's garages are often full on weekday afternoons. || no-effect || Afternoon use doesn't show evening parking costs keep people away.
+C*: In a recent survey, most residents who rarely go downtown in the evening named the cost of parking as their main reason. || Correct. If parking cost is what keeps people away, free evening parking targets the real obstacle.
+D: Many downtown shops close by 6 p.m. || opposite || If shops are closed, more evening visitors won't help them, so this weakens the argument.
+E: Most people who come downtown in the evening take public transit. || opposite || If parking isn't how people come, free parking may not matter.
+T: The best plan strengtheners show that the plan removes the actual cause of the problem.
+
+=== r-str-04 | str-evidence | medium | assumption
+S: Paleontologist: The newly discovered dinosaur Velocisaurus had hollow bones like those of modern birds. So Velocisaurus was probably closely related to the ancestors of birds.
+Q: Which one of the following, if true, most strengthens the paleontologist's argument?
+A: Velocisaurus was much larger than any modern bird. || no-effect || Size doesn't bear on the relationship.
+B: Some modern mammals also have partly hollow bones. || opposite || If hollow bones appear in unrelated animals, they're weaker evidence of relationship.
+C*: Among dinosaurs, hollow bones are rare and are found mainly in species known to be closely related to birds' ancestors. || Correct. This makes hollow bones a strong marker of relationship to birds' ancestors.
+D: Velocisaurus lived about 150 million years ago. || no-effect || The date alone doesn't connect it to birds.
+E: Paleontologists disagree about how to classify many dinosaurs. || no-effect || General disagreement doesn't help or hurt this argument.
+T: Strengthen evidence by showing the clue really points to the conclusion and not to many other possibilities.
+
+=== r-na-03 | na-bridge | medium | assumption
+S: Paleontologist: The newly discovered dinosaur Velocisaurus had hollow bones like those of modern birds. So Velocisaurus was probably closely related to the ancestors of birds.
+Q: The paleontologist's argument relies on the assumption that
+A: Velocisaurus could fly || not-assumed || The argument is about relationship, not flight.
+B: all dinosaurs related to birds' ancestors had hollow bones || too-strong || The argument needs hollow bones to be a sign of relationship, not a feature of every relative.
+C: no dinosaur without hollow bones was related to birds' ancestors || too-strong || Far more than the argument needs.
+D*: sharing a feature such as hollow bones with modern birds is at least some sign of a close relationship to birds' ancestors || Correct. If hollow bones said nothing about relationship, the premise would give no support for the conclusion.
+E: modern birds evolved directly from Velocisaurus || too-strong || The conclusion is only "closely related."
+T: Bridge assumptions connect the premise's evidence (hollow bones) to the conclusion's idea (relationship). Keep them modest.
+
+=== r-str-05 | str-except | medium | causal
+S: Nutritionist: People who eat breakfast every day are less likely to be overweight than people who skip it. So eating breakfast helps people keep their weight down.
+Q: Each of the following, if true, strengthens the nutritionist's argument EXCEPT:
+A: In a controlled study, people randomly assigned to eat breakfast gained less weight over a year than people assigned to skip it. || does-task || A controlled study supports the causal claim directly.
+B: People who eat breakfast tend to eat fewer calories later in the day. || does-task || This gives a way breakfast could keep weight down.
+C: The link between breakfast and lower weight holds even among people with similar diets and exercise habits. || does-task || This rules out diet and exercise as alternative explanations.
+D*: People who are overweight are more likely than others to skip breakfast in an effort to diet. || Correct. This suggests weight causes skipping breakfast, not the reverse, so it weakens the argument rather than strengthening it.
+E: People who start eating breakfast regularly tend to lose weight afterward. || does-task || A change in breakfast followed by a change in weight supports causation.
+T: In Strengthen EXCEPT questions, four answers help. The answer either hurts or does nothing.
+
+=== r-str-06 | str-except | medium | causal
+S: Archaeologist: The stone tools found at the Kessa site are about 40,000 years old. No human remains that old have ever been found in the region, so the tools show that people arrived in the region much earlier than scientists had believed.
+Q: Each of the following, if true, strengthens the archaeologist's argument EXCEPT:
+A: Two independent laboratories, using different methods, both dated the tools to about 40,000 years ago. || does-task || This makes the date more reliable.
+B: The tools show chipping patterns that only human toolmakers are known to produce. || does-task || This supports the claim that humans made them.
+C*: Large apes that lived in the region at the time are known to have made similar stone tools. || Correct. If apes could have made the tools, the tools may not show human presence. This weakens the argument.
+D: The soil layers around the tools have not been disturbed since the tools were buried. || does-task || This rules out the tools having been moved into older soil.
+E: Animal bones found beside the tools show marks of butchering and cooking. || does-task || More signs of human activity at the same time.
+T: The argument needs three things: the date is right, humans made the tools, and the tools weren't moved. Four choices support those. The answer attacks one.
+
+=== r-str-07 | str-except | medium | causal
+S: Manager: Our new four-day workweek has made employees more productive. Since we switched six months ago, the number of projects finished each month has risen by 20 percent.
+Q: Each of the following, if true, strengthens the manager's argument EXCEPT:
+A: The company hired no new employees during the past six months. || does-task || This rules out more staff as the reason more projects were finished.
+B: The projects finished in the past six months were no smaller or simpler than earlier projects. || does-task || This rules out a change in what counts as a project.
+C: Productivity rose most among the teams that switched to the four-day week first. || does-task || The timing pattern supports the four-day week as the cause.
+D*: Most employees prefer the four-day week to the five-day week. || Correct. Liking the schedule says nothing about whether it raised productivity, so this doesn't strengthen the argument.
+E: Employees report feeling more rested and focused since the switch. || does-task || This suggests how the change could raise output.
+T: An EXCEPT answer can be neutral. Preferences and popularity often have no effect on a causal claim.
+
+=== r-str-08 | str-except | medium | causal
+S: Ecologist: The decline of the Sorrel River's salmon is due to the Hadley Dam, which was finished twelve years ago. Salmon numbers began falling the year after the dam was completed.
+Q: Each of the following, if true, strengthens the ecologist's argument EXCEPT:
+A: The dam blocks salmon from reaching most of their traditional spawning grounds upriver. || does-task || This explains how the dam could cause the decline.
+B: Salmon numbers in nearby rivers without dams have held steady over the same period. || does-task || Nearby rivers without dams serve as a comparison group, and their numbers didn't fall.
+C*: Commercial fishing for salmon at the mouth of the Sorrel increased sharply twelve years ago. || Correct. This offers another cause from the same time, which weakens the argument.
+D: Before the dam was built, the Sorrel's salmon numbers had been stable for decades. || does-task || This rules out a decline that was already under way.
+E: Salmon numbers have fallen far more above the dam than below it. || does-task || A pattern centered on the dam supports the dam as the cause.
+T: Alternative causes that start at the same time are the classic way to weaken, so they can't be strengtheners.
+
+=== r-wkn-01 | wkn-measure | medium | causal
+S: Police chief: Reported burglaries in Ashton fell 30 percent last year after we added nighttime patrols. The patrols are clearly deterring burglars.
+Q: Which one of the following, if true, most seriously weakens the police chief's argument?
+A: Burglaries also fell in other towns that added patrols. || opposite || This supports the idea that patrols work.
+B*: Last year Ashton began requiring residents to file burglary reports online, and many older residents found the new system too hard to use. || Correct. If fewer burglaries were reported because reporting got harder, the drop may not reflect fewer burglaries.
+C: The nighttime patrols cost more than the department had budgeted. || no-effect || Cost doesn't bear on whether they deter burglars.
+D: Residents say they feel safer since the patrols began. || no-effect || Feelings don't show whether burglaries fell.
+E: Ashton's population grew slightly last year. || no-effect || Slight growth would, if anything, make a drop more impressive.
+T: When the evidence is a reported count, ask whether the reporting changed instead of the thing itself.
+
+=== r-na-04 | na-defend | medium | causal
+S: Police chief: Reported burglaries in Ashton fell 30 percent last year after we added nighttime patrols. The patrols are clearly deterring burglars.
+Q: The police chief's argument depends on the assumption that
+A: nighttime patrols are the most effective way to deter burglars || too-strong || The chief needs only that patrols deterred some burglaries.
+B: burglaries in Ashton had been rising before last year || not-assumed || A prior trend isn't required.
+C*: the drop in reported burglaries reflects a real drop in burglaries rather than a change in how often burglaries are reported || Correct. If the drop were only in reporting, it would say nothing about deterrence.
+D: every burglary in Ashton happens at night || too-strong || Far more than the argument needs.
+E: the patrols will continue this year || not-assumed || The conclusion is about last year's effect.
+T: Necessary assumptions often rule out a measurement problem: the numbers mean what the arguer thinks.
+
+=== r-wkn-02 | wkn-measure | medium | causal
+S: Health official: Diagnoses of autism in Varnia have tripled over the past twenty years. Something in the modern environment must be causing far more children to develop autism.
+Q: Which one of the following, if true, most seriously weakens the official's argument?
+A: Autism is diagnosed more often in boys than in girls. || no-effect || This doesn't explain the rise.
+B: Varnia's population of children has stayed roughly the same over the past twenty years. || opposite || This rules out population growth as an explanation, which helps the official.
+C: Some environmental toxins have been linked to developmental disorders. || opposite || This makes an environmental cause more plausible.
+D*: Over the past twenty years, Varnia broadened its definition of autism to include milder conditions that were previously diagnosed as other disorders. || Correct. Diagnoses could triple because of the new definition, without any more children actually developing autism.
+E: Autism diagnoses have also risen in many other countries. || no-effect || That fits several explanations equally well.
+T: A rise in diagnoses isn't necessarily a rise in cases. Check whether the definition or detection changed.
+
+=== r-wkn-03 | wkn-measure | medium | causal
+S: Principal: Our school's graduation rate rose from 80 percent to 92 percent in the three years since we started our new tutoring program. The program is clearly helping students graduate.
+Q: Which one of the following, if true, most seriously weakens the principal's argument?
+A: Students in the tutoring program say they enjoy it. || no-effect || Enjoyment doesn't show the program raised graduation.
+B: Graduation rates at nearby schools without the program stayed the same. || opposite || That supports the program's effect.
+C*: Three years ago, the state lowered the number of credits students need in order to graduate. || Correct. Easier requirements could raise the graduation rate on their own, with no help from tutoring.
+D: The tutoring program is expensive to run. || no-effect || Cost doesn't bear on whether it works.
+E: Most tutors in the program are volunteers from a local college. || no-effect || Who tutors doesn't show whether it helped.
+T: If the standard for success changed, a better number may not mean better results.
+
+=== r-na-05 | na-defend | easy | causal
+S: Principal: Our school's graduation rate rose from 80 percent to 92 percent in the three years since we started our new tutoring program. The program is clearly helping students graduate.
+Q: Which one of the following is an assumption on which the principal's argument depends?
+A: Every student who used the tutoring program graduated. || too-strong || The program can help without working for everyone.
+B: The tutoring program is the school's most effective program. || too-strong || A comparison with other programs isn't needed.
+C: Students who weren't tutored had lower grades than tutored students. || not-assumed || The argument doesn't rely on comparing grades.
+D*: The requirements for graduating did not become much easier to meet during the past three years. || Correct. If the requirements had been relaxed, the higher rate wouldn't show the program helped.
+E: The program will continue to receive funding. || not-assumed || Future funding doesn't affect the past effect.
+T: A defender assumption rules out an alternative explanation, here an easier standard.
+
+=== r-wkn-04 | wkn-measure | medium | numbers
+S: Economist: The number of people in Corvale counted as unemployed fell by 15 percent last year. So more Corvale residents found jobs last year.
+Q: Which one of the following, if true, most seriously weakens the economist's argument?
+A: Corvale's largest employer added 300 jobs last year. || opposite || More jobs supports the conclusion.
+B: Wages in Corvale rose slightly last year. || no-effect || Wages don't tell us how many people found work.
+C*: Corvale counts people as unemployed only if they have looked for work in the past month, and many residents gave up looking for work last year. || Correct. People who stopped looking drop out of the count, so unemployment can fall without anyone finding a job.
+D: Unemployment fell even more in neighboring towns. || no-effect || Other towns don't explain Corvale's number.
+E: Many of the jobs added in Corvale last year were part-time. || no-effect || Part-time jobs are still jobs.
+T: Know how the number is defined. Changes in who counts can move the number without the reality changing.
+
+=== r-wkn-05 | wkn-analogy | medium | assumption
+S: Zoo director: Our new chimpanzee habitat, which makes the animals forage for their food, cut stress behaviors among our chimps by half. So a similar foraging habitat will reduce stress behaviors among our snow leopards.
+Q: Which one of the following, if true, most seriously weakens the director's argument?
+A: The chimpanzee habitat cost more than any other exhibit at the zoo. || no-effect || Cost doesn't bear on whether the leopards would benefit.
+B: Stress behaviors among the zoo's chimpanzees had been rising before the new habitat opened. || no-effect || This doesn't show the leopards would respond differently.
+C: Visitors spend more time at the new chimpanzee habitat than at the old one. || no-effect || Visitor behavior is irrelevant.
+D*: Snow leopards in the wild hunt prey rather than forage, and foraging tasks hold little interest for them. || Correct. This is a relevant difference: what calmed the chimps may do nothing for the leopards.
+E: Snow leopards in many zoos show stress behaviors. || no-effect || This says the problem exists, not whether the fix would work.
+T: Arguments from one species, place, or group to another are weakened by a relevant difference.
+
+=== r-na-06 | na-bridge | medium | assumption
+S: Zoo director: Our new chimpanzee habitat, which makes the animals forage for their food, cut stress behaviors among our chimps by half. So a similar foraging habitat will reduce stress behaviors among our snow leopards.
+Q: The director's argument relies on the assumption that
+A: snow leopards are more stressed than chimpanzees || not-assumed || A comparison of stress levels isn't needed.
+B: a foraging habitat is the only way to reduce stress in snow leopards || too-strong || The argument needs only that it would help.
+C: chimpanzees and snow leopards eat the same foods || too-strong || The habitats can differ in food as long as the stress benefit carries over.
+D*: whatever made foraging reduce stress in the chimpanzees would also apply to snow leopards || Correct. If the reason it worked for chimps didn't apply to leopards, the chimp results wouldn't support the prediction.
+E: the zoo can afford to build the new habitat || not-assumed || Cost doesn't affect whether it would reduce stress.
+T: An argument by analogy assumes the two cases are alike in the way that matters.
+
+=== r-wkn-06 | wkn-analogy | medium | causal
+S: Mayor: When Fairport turned its waterfront into a park, tourism there doubled within three years. Our city should turn its waterfront into a park, since we can expect the same result.
+Q: Which one of the following, if true, most seriously weakens the mayor's argument?
+A: Building the park in Fairport cost less than expected. || no-effect || Cost doesn't predict tourism here.
+B: Many of our city's residents have visited Fairport's park. || no-effect || Residents' visits elsewhere don't matter.
+C*: Fairport is a beach town that already drew large summer crowds, while our waterfront is an industrial port that few visitors have heard of. || Correct. Fairport had built-in tourist appeal the city lacks, so the same park might not draw the same crowds.
+D: Our city's waterfront is larger than Fairport's. || no-effect || If anything, more space could help.
+E: Tourism in Fairport had been flat for a decade before the park opened. || opposite || That supports the park as the cause of Fairport's growth.
+T: "It worked there, so it will work here" falls apart when the two places differ in a way that matters.
+
+=== r-wkn-07 | wkn-analogy | medium | assumption
+S: Coach: The Riverton Hawks improved dramatically after switching to a fast-paced offense. Our team should switch to a fast-paced offense too.
+Q: Which one of the following, if true, most seriously weakens the coach's argument?
+A: Fast-paced offenses are popular with fans. || no-effect || Popularity doesn't show it will help this team.
+B: Our team won more games than the Hawks last year. || no-effect || Past records don't show whether the switch would help.
+C: Several other teams have also adopted fast-paced offenses. || no-effect || What others do doesn't bear on this team.
+D*: The Hawks' players are among the fastest in the league, while ours are among the slowest. || Correct. A fast-paced offense may suit fast players and fail with slow ones.
+E: The Hawks scored more points after the switch. || opposite || That supports the switch.
+T: Ask what made the strategy work in the original case, and whether the new case has it.
+
+=== r-na-07 | na-bridge | medium | assumption
+S: Coach: The Riverton Hawks improved dramatically after switching to a fast-paced offense. Our team should switch to a fast-paced offense too.
+Q: Which one of the following is an assumption required by the coach's argument?
+A: A fast-paced offense is the best offense for every team. || too-strong || The argument concerns only this team.
+B: Our team lost most of its games last year. || not-assumed || The record isn't part of the reasoning.
+C*: Our team is similar enough to the Hawks, in the ways that matter, for a fast-paced offense to help it too. || Correct. If the teams differed in ways that decide whether the offense works, the Hawks' success wouldn't support switching.
+D: The Hawks will keep using a fast-paced offense. || not-assumed || The Hawks' future plans don't matter.
+E: Fans prefer fast-paced offenses. || out-of-scope || Fans aren't part of the argument.
+T: In analogy arguments, the required assumption is that the cases match where it counts.
+
+=== r-wkn-08 | wkn-analogy | medium | assumption
+S: Pharmacologist: The drug Ostrin lowered blood pressure in laboratory mice without causing side effects. So Ostrin will lower blood pressure in humans without causing side effects.
+Q: Which one of the following, if true, most seriously weakens the pharmacologist's argument?
+A: Ostrin is cheaper to produce than most blood pressure drugs. || no-effect || Cost doesn't affect safety or effectiveness.
+B: Many drugs that lower blood pressure in mice also do so in humans. || opposite || That supports the argument.
+C*: Mice break down Ostrin far faster than humans do, so humans would be exposed to much higher levels of the drug for much longer. || Correct. A difference in how the drug is processed could cause side effects in humans that the mice never showed.
+D: High blood pressure is more common in humans than in mice. || no-effect || How common the condition is doesn't affect the drug's safety.
+E: The mice in the study received Ostrin for six weeks. || no-effect || The length of the study doesn't by itself undercut the comparison.
+T: Animal-to-human arguments are weakened by biological differences relevant to the result.
+
+=== r-na-08 | na-defend | medium | assumption
+S: Pharmacologist: The drug Ostrin lowered blood pressure in laboratory mice without causing side effects. So Ostrin will lower blood pressure in humans without causing side effects.
+Q: The pharmacologist's argument depends on assuming which one of the following?
+A: Ostrin is the most effective blood pressure drug ever tested on mice. || too-strong || A ranking isn't needed.
+B: Humans and mice have identical blood pressure. || too-strong || The argument needs relevant similarity, not identical bodies.
+C: The mice had normal blood pressure before the study. || not-assumed || That isn't needed. In fact the drug had to lower their pressure.
+D*: No difference between mice and humans would make Ostrin cause side effects in humans that it did not cause in mice. || Correct. If such a difference existed, the mouse results wouldn't show Ostrin is safe for people.
+E: Ostrin will be approved for human use. || not-assumed || Approval isn't part of the conclusion.
+T: Negate the answer: "Some difference would cause new side effects in humans." The argument collapses, so it's required.
+
+=== r-wkn-09 | wkn-except | medium | causal
+S: Restaurant owner: Since we started offering outdoor seating in March, our sales have risen 25 percent. The outdoor seating has drawn in new customers.
+Q: Each of the following, if true, weakens the owner's argument EXCEPT:
+A: A large office building opened next door to the restaurant in March. || does-task || Office workers could explain the new business.
+B: The restaurant raised its prices by 25 percent in March. || does-task || Higher prices could raise sales without any new customers.
+C: Sales rose just as much at nearby restaurants that have no outdoor seating. || does-task || If restaurants without patios did as well, the seating may not be the cause.
+D*: Customers who sit outdoors order dessert more often than customers who sit indoors. || Correct. This doesn't touch the claim that the seating drew new customers, so it doesn't weaken the argument.
+E: Most of the restaurant's outdoor tables are used by longtime regular customers. || does-task || If regulars fill the patio, the seating may not be drawing new people.
+T: Four answers weaken, often with alternative causes or a mismatch with the conclusion. The odd one out has no effect.
+
+=== r-wkn-10 | wkn-except | medium | causal
+S: Biologist: Since the government banned the pesticide clorvane ten years ago, the number of bald eagles in the region has tripled. So clorvane had been harming the eagles.
+Q: Each of the following, if true, weakens the biologist's argument EXCEPT:
+A: The region created several large wildlife refuges ten years ago. || does-task || The refuges could explain the eagles' recovery.
+B: Eagle numbers tripled over the same period in regions where clorvane was never used. || does-task || If eagles recovered where there was no clorvane, the ban may not be the reason.
+C: Hunting bald eagles was banned in the region at about the same time clorvane was banned. || does-task || Another explanation from the same time.
+D: Tests of eagle eggs from before the ban found no trace of clorvane. || does-task || If eagles weren't exposed, clorvane likely wasn't harming them.
+E*: Clorvane is known to thin the eggshells of several other birds of prey. || Correct. This supports the idea that clorvane harmed eagles, so it doesn't weaken the argument.
+T: In Weaken EXCEPT, the answer is often a strengthener in disguise.
+
+=== r-wkn-11 | wkn-except | medium | structure
+S: Analyst: Most people who bought the Tempo smartwatch in its first month returned it within thirty days. So the Tempo will not sell well.
+Q: Each of the following, if true, weakens the analyst's argument EXCEPT:
+A: Most of the returns were caused by a battery defect that the company has since fixed. || does-task || If the problem is fixed, future buyers may keep the watch.
+B: First-month buyers of new smartwatches are enthusiasts who return devices far more often than ordinary buyers do. || does-task || The early buyers may not represent later ones.
+C: The Tempo's maker has just signed a deal to sell it in thousands of new stores. || does-task || Wider availability could boost sales despite early returns.
+D*: The Tempo costs more than most other smartwatches. || Correct. A high price doesn't make strong sales more likely, so this doesn't weaken the argument.
+E: Most buyers who returned the Tempo exchanged it for a different Tempo model. || does-task || Exchanges keep the sale within the Tempo line.
+T: Read each choice against the conclusion: "won't sell well." Anything suggesting future sales could be fine weakens it.
+
+=== r-wkn-12 | wkn-except | medium | causal
+S: Councilor: Since the town installed speed cameras on Route 9 last year, accidents on Route 9 have fallen by 40 percent. So the cameras made Route 9 safer.
+Q: Each of the following, if true, weakens the councilor's argument EXCEPT:
+A: Last year Route 9 was repaved, and its sharpest curve was straightened. || does-task || Road improvements could explain the drop.
+B: Traffic on Route 9 fell sharply last year after a new highway opened nearby. || does-task || Fewer cars could mean fewer accidents without the road being safer to drive.
+C: Accidents fell by the same amount last year on roads without speed cameras. || does-task || The same drop without cameras suggests something else is at work.
+D*: Fines from the speed cameras go into the town's road repair budget. || Correct. Where fine money goes says nothing about whether the cameras reduced accidents.
+E: Many drivers now avoid Route 9 by taking side streets. || does-task || Diverted traffic could explain fewer accidents on Route 9.
+T: When a count of accidents falls, check for a drop in traffic before crediting a safety change.
+
+=== r-wkn-13 | wkn-sample | medium | sampling
+S: Sociologist: In a survey of members of the Lakeside Book Club, 85 percent said they read at least one novel a month. So most adults in Lakeside read at least one novel a month.
+Q: Which one of the following, if true, most seriously weakens the sociologist's argument?
+A: The book club has more than two hundred members. || no-effect || A larger sample of the same kind of people doesn't fix the bias.
+B: Novels are the most popular kind of book in Lakeside. || no-effect || This doesn't show how many adults read them.
+C: The survey was conducted by a respected research firm. || no-effect || A good firm can't fix who was surveyed.
+D*: Members of the Lakeside Book Club read far more than the town's adults in general do. || Correct. The sample is unrepresentative, so its 85 percent says little about all adults.
+E: Lakeside's library lends more novels than any other kind of book. || no-effect || Lending patterns don't show what most adults read.
+T: The fastest way to weaken a survey argument is to show the sample differs from the group in the conclusion.
+
+=== r-na-09 | na-defend | easy | sampling
+S: Sociologist: In a survey of members of the Lakeside Book Club, 85 percent said they read at least one novel a month. So most adults in Lakeside read at least one novel a month.
+Q: The sociologist's argument relies on the assumption that
+A: every member of the book club answered the survey || not-assumed || Most members answering would be enough.
+B: most adults in Lakeside belong to the book club || too-strong || The sample only needs to be representative.
+C*: the book club's members are not much more devoted to reading than other adults in Lakeside || Correct. If the members were far more devoted readers, their habits wouldn't reflect the town's.
+D: Lakeside's adults read more than adults in other towns || not-assumed || Other towns don't matter.
+E: novels are more popular than nonfiction || out-of-scope || The type of book isn't the issue.
+T: Survey arguments assume the sample isn't skewed on the very trait being measured.
+
+=== r-wkn-14 | wkn-plan | medium | causal
+S: School board member: To cut down on students eating junk food, we will remove all vending machines from the high school. Students will then eat the healthier meals served in the cafeteria.
+Q: Which one of the following, if true, most seriously weakens the board member's argument?
+A: The vending machines earned the school several thousand dollars a year. || out-of-scope || Lost revenue doesn't affect whether students eat better.
+B: The cafeteria's meals have won awards for nutrition. || opposite || That makes the plan look more promising.
+C: Some students bring lunch from home. || no-effect || This doesn't affect students who used the machines.
+D*: Students may leave campus at lunch, and several fast-food restaurants are a short walk from the school. || Correct. Students could swap vending machine snacks for fast food instead of cafeteria meals.
+E: The vending machines are located near the gym. || no-effect || Location doesn't matter once they're gone.
+T: Plans fail when people have another way around them. Look for the easy substitute.
+
+=== r-na-10 | na-defend | easy | causal
+S: School board member: To cut down on students eating junk food, we will remove all vending machines from the high school. Students will then eat the healthier meals served in the cafeteria.
+Q: Which one of the following is an assumption required by the board member's argument?
+A: All students currently buy junk food from the vending machines. || too-strong || The plan can help even if only some students use the machines.
+B: The vending machines are the school's main source of revenue. || out-of-scope || Revenue doesn't affect what students eat.
+C*: Students will not simply replace vending machine snacks with junk food from other sources. || Correct. If they just got junk food elsewhere, removing the machines wouldn't send them to the cafeteria.
+D: Cafeteria meals are cheaper than vending machine snacks. || not-assumed || Price isn't needed for the plan to work.
+E: Removing the machines will save the school money. || out-of-scope || Savings don't matter.
+T: Plan assumptions often say that people won't find a way around the plan.
+
+=== r-na-11 | na-bridge | easy | assumption
+S: Critic: The film Silver Coast was shot entirely on location in Portugal. So it captures the look of the Portuguese coast accurately.
+Q: The critic's argument depends on the assumption that
+A: every film shot in Portugal captures its coast accurately || too-strong || The argument needs only that location filming helps.
+B*: filming on location helps a film capture the look of the place where it was filmed || Correct. If location filming did nothing for accuracy, the premise wouldn't support the conclusion.
+C: Silver Coast is the best film ever made about Portugal || out-of-scope || Quality rankings aren't part of the argument.
+D: films shot in studios never capture a place's look || too-strong || The argument doesn't need studio films to fail.
+E: the director of Silver Coast is Portuguese || not-assumed || The director's background isn't mentioned.
+T: Bridge assumptions link the evidence ("filmed on location") to the conclusion ("accurate look"), as weakly as possible.
+
+=== r-na-12 | na-bridge | medium | assumption
+S: Linguist: The Kalo language has no word for "blue." So speakers of Kalo do not distinguish blue from green.
+Q: Which one of the following is an assumption on which the linguist's argument depends?
+A*: The color words a language has reflect which colors its speakers tell apart. || Correct. If color words had nothing to do with which colors people distinguish, the missing word wouldn't show anything.
+B: No language has a word for every color. || not-assumed || Other languages don't matter.
+C: Kalo speakers cannot see the color blue. || too-strong || The conclusion is about telling colors apart, not seeing them.
+D: Every language with a word for "blue" also has one for "green." || not-assumed || This isn't needed.
+E: Kalo is spoken by fewer than a million people. || out-of-scope || The number of speakers is irrelevant.
+T: When the argument moves from language to thought, the assumption links the two.
+
+=== r-na-13 | na-bridge | easy | assumption
+S: Editorial: The governor's new budget cuts funding for state parks by 20 percent. So the governor does not value the state's natural heritage.
+Q: The editorial's argument relies on the assumption that
+A: the governor has never visited a state park || not-assumed || Visits aren't relevant to the reasoning.
+B*: the state's parks are part of its natural heritage || Correct. If parks weren't part of the state's natural heritage, cutting their funding would say nothing about valuing that heritage.
+C: the budget cuts funding for every state program || not-assumed || If anything, broad cuts would weaken the editorial's point.
+D: anyone who cuts park funding dislikes nature || too-strong || The argument doesn't need a claim about everyone.
+E: park attendance has fallen in recent years || out-of-scope || Attendance doesn't connect the cut to the governor's values.
+T: Look for two terms the argument treats as connected but never links: parks and natural heritage.
+
+=== r-na-14 | na-defend | medium | causal
+S: Ecologist: The Gorran wetland has lost most of its frogs over the past decade. Since frogs are especially sensitive to water pollution, the wetland's water must have become more polluted.
+Q: Which one of the following is an assumption required by the ecologist's argument?
+A: Frogs are more sensitive to pollution than any other wetland animal. || too-strong || Being especially sensitive is enough. They needn't be the most sensitive.
+B: Pollution in the wetland comes mostly from nearby farms. || not-assumed || The source of pollution doesn't matter.
+C*: The frogs' decline was not caused entirely by something other than water pollution. || Correct. If disease or habitat loss fully explained the decline, it would show nothing about pollution.
+D: The frogs will not recover even if pollution is reduced. || not-assumed || Recovery isn't part of the argument.
+E: Every frog species in the wetland has declined. || too-strong || "Most of its frogs" is enough.
+T: Causal arguments assume no other cause fully explains the effect. Watch for "entirely" in good answers.
+
+=== r-na-15 | na-bridge | medium | assumption
+S: Historian: The diary of Lady Ashworth describes the Duke of Halden as kind and generous. Since Lady Ashworth knew the Duke for over thirty years, her description shows what the Duke was really like.
+Q: The historian's argument depends on assuming which one of the following?
+A: Lady Ashworth was the Duke's closest friend. || too-strong || Long acquaintance is enough. She needn't be his closest friend.
+B*: Knowing someone for many years tends to give a person an accurate sense of that person's character. || Correct. The historian's only reason is the thirty years. If long acquaintance didn't make her view more accurate, that reason would count for nothing.
+C: The Duke was kind and generous to everyone he met. || too-strong || The conclusion is about his character in general, not every encounter.
+D: Diaries are the most reliable kind of historical source. || too-strong || A ranking of sources isn't needed.
+E: Lady Ashworth's diary has been published. || out-of-scope || Publication doesn't bear on accuracy.
+T: When an argument gives one reason, it assumes that reason actually supports the conclusion.
+
+=== r-eval-01 | eval-sample | medium | sampling
+S: Restaurant owner: We asked the customers who came in last Saturday night whether they'd like us to stay open later on weekends, and most said yes. So staying open later on weekends would bring in more business.
+Q: Which one of the following would be most useful to know in evaluating the owner's argument?
+A*: whether customers who eat late on Saturday nights are more likely than other customers to want later hours || Correct. If late Saturday diners are unusually keen on later hours, their answers overstate how much business later hours would bring.
+B: whether the restaurant's prices are higher than its competitors' || no-effect || Prices don't bear on the survey's reliability.
+C: how many people work in the restaurant's kitchen || no-effect || Staff size doesn't affect the reasoning.
+D: whether the restaurant has been open for more than five years || no-effect || Its age is irrelevant.
+E: what the restaurant's most popular dish is || no-effect || The menu isn't part of the argument.
+T: Good evaluate answers are questions whose answers would push the argument one way or the other.
+
+=== r-eval-02 | eval-sample | medium | sampling
+S: Pollster: In our phone survey of 2,000 randomly selected households with landlines, 58 percent of respondents said they plan to vote for Mayor Ruiz. So Ruiz is likely to win the election.
+Q: The answer to which one of the following questions would be most helpful in evaluating the pollster's argument?
+A: Has Ruiz won elections before? || no-effect || Past wins don't affect whether this sample represents voters.
+B*: Do people with landlines differ in their voting plans from people without them? || Correct. If landline households lean toward Ruiz more than other voters, the survey overstates his support. If they don't, the survey stands.
+C: How many households in the city have more than one phone? || no-effect || Extra phones don't bear on the sample's bias.
+D: Did the survey ask about other races on the ballot? || no-effect || Other races don't matter.
+E: What are Ruiz's main campaign issues? || no-effect || Issues don't test the survey's reliability.
+T: Random isn't the same as representative. Ask who could never have been sampled.
+
+=== r-eval-03 | eval-sample | medium | sampling
+S: Professor: Every student in my upper-level economics seminar said the new textbook was easy to follow. So the textbook will work well for the department's introductory course.
+Q: Which one of the following would it be most useful to determine in evaluating the professor's argument?
+A: whether the textbook's author teaches at the professor's university || no-effect || The author's job doesn't bear on how clear the book is to beginners.
+B*: whether students in the introductory course have as much background in economics as the seminar students || Correct. Advanced students may find a book easy that beginners would struggle with. The answer decides whether the seminar's view carries over.
+C: how much the textbook costs compared with the current one || no-effect || Cost doesn't affect whether students can follow it.
+D: whether the seminar meets more than once a week || no-effect || Meeting schedules are irrelevant.
+E: how many pages the textbook has || no-effect || Length doesn't decide whether beginners can follow it.
+T: Ask whether the people sampled match the people in the conclusion in the trait that matters.
+
+=== r-eval-04 | eval-sample | easy | sampling
+S: Website editor: Of the readers who left comments on our article about the new stadium, 90 percent opposed it. So most of our readers oppose the new stadium.
+Q: Which one of the following would be most useful to know in evaluating the editor's argument?
+A: whether the article was written by a sports reporter || no-effect || The writer doesn't affect who commented.
+B: how long the article was || no-effect || Length is irrelevant.
+C*: whether readers who leave comments hold views typical of the site's readers in general || Correct. Commenters choose themselves. If they're unusually opposed, they don't represent all readers.
+D: whether the stadium will actually be built || no-effect || That doesn't bear on readers' views.
+E: how many other articles the site published that week || no-effect || Other articles don't matter.
+T: Self-selected groups, like commenters or callers, are often unrepresentative. That's what to check.
+
+=== r-eval-05 | eval-plan | medium | causal
+S: Library director: To bring more teenagers into the library, we will add a video game room. Teenagers love video games, so the room will draw them in.
+Q: The answer to which one of the following questions would be most useful in evaluating the director's argument?
+A: Do the library's adult patrons enjoy video games? || no-effect || The plan targets teenagers.
+B: How many books does the library own? || no-effect || The book collection doesn't bear on the plan.
+C*: Do most teenagers in the area already have easy access to video games at home? || Correct. If they do, a game room offers little reason to come. If they don't, it could draw them in.
+D: Were video games invented before 1980? || no-effect || History is irrelevant.
+E: Does the library's staff include a teen librarian? || no-effect || Staffing doesn't decide whether the room draws teens.
+T: For plans, ask whether the target group actually lacks what the plan offers.
+
+=== r-eval-06 | eval-plan | medium | causal
+S: Transportation official: Building a new lane on Highway 12 will reduce rush-hour traffic jams, since the highway will then be able to carry 30 percent more cars.
+Q: Which one of the following would be most useful to know in evaluating the official's argument?
+A: how much the new lane will cost || no-effect || Cost doesn't decide whether jams will ease.
+B: whether Highway 12 is the state's oldest highway || no-effect || Age is irrelevant.
+C*: whether adding the lane would lead more people to drive on Highway 12 at rush hour || Correct. If extra capacity attracts enough new drivers, the jams could return. If not, the lane should help.
+D: whether the construction crews have built lanes before || no-effect || Experience doesn't affect the traffic outcome.
+E: whether most rush-hour drivers on Highway 12 listen to the radio || no-effect || Irrelevant.
+T: Plans can change behavior in ways that undo them. Ask how people will respond.
+
+=== r-eval-07 | eval-plan | medium | causal
+S: Store manager: To reduce shoplifting, we'll install clearly visible security cameras near the entrance. Shoplifters who see the cameras will be deterred.
+Q: The answer to which one of the following questions would be most helpful in evaluating the manager's argument?
+A: How much will the cameras cost? || no-effect || Cost doesn't affect deterrence.
+B: Do the store's employees support the plan? || no-effect || Employee opinion doesn't test whether it works.
+C: Does the store sell electronics? || no-effect || Product mix doesn't decide deterrence.
+D*: Do shoplifters steal less in stores with visible cameras than in similar stores without them? || Correct. That comparison directly tests whether visible cameras deter shoplifting.
+E: What color are the cameras? || no-effect || Irrelevant.
+T: The most useful question often asks for the comparison that would confirm or refute the key claim.
+
+=== r-eval-08 | eval-plan | medium | numbers
+S: City council member: To reduce the police department's total costs, we will hire ten more officers. With more officers available, the department won't need to pay existing officers overtime to cover shifts.
+Q: In evaluating the council member's argument, it would be most useful to determine whether
+A: the city's firefighters also work overtime || no-effect || Firefighters aren't part of the police budget.
+B*: the cost of employing ten more officers would be less than what the department now spends on overtime || Correct. The plan cuts total costs only if the savings on overtime exceed the new salaries and benefits.
+C: most residents feel safe in their neighborhoods || no-effect || Safety doesn't bear on costs.
+D: the department employed more officers ten years ago || no-effect || Past staffing levels don't settle this comparison.
+E: overtime work makes officers tired || no-effect || That might be a reason to cut overtime, but it doesn't affect total costs.
+T: Cost-saving plans need the savings to beat the new costs. Look for that comparison.
+
+=== r-eval-09 | eval-plan | easy | causal
+S: Principal: To improve attendance, we will throw a pizza party for every class that has perfect attendance for a month. Students love pizza parties, so attendance will improve.
+Q: Which one of the following would be most useful to know in evaluating the principal's argument?
+A: whether the pizza will be delivered or made at school || no-effect || The source of the pizza doesn't matter.
+B: how many classes the school has || no-effect || This doesn't test the plan.
+C: whether the teachers like pizza || no-effect || The plan targets students.
+D*: whether most student absences are caused by things students can control || Correct. If most absences come from illness or family emergencies, a reward won't change them. If students choose to skip, it might.
+E: whether the school's cafeteria serves pizza || no-effect || Cafeteria menus don't affect the incentive.
+T: Incentives only change choices. Ask whether the problem is a choice at all.
+
+=== r-eval-10 | eval-numbers | medium | numbers
+S: Researcher: The number of bicycle accidents in Lindale doubled over the past five years. So cycling in Lindale has become more dangerous.
+Q: Which one of the following would be most useful to know in evaluating the researcher's argument?
+A: whether Lindale has more bike lanes than nearby towns || no-effect || A comparison with other towns doesn't test the change in Lindale.
+B*: whether the number of people cycling in Lindale has also changed over the past five years || Correct. If cycling doubled too, the risk per cyclist hasn't changed. If cycling held steady, cycling did get riskier.
+C: whether most accidents involved cars || no-effect || That doesn't show whether risk rose.
+D: whether Lindale's mayor rides a bicycle || no-effect || Irrelevant.
+E: whether helmets are required by law || no-effect || Helmet laws don't decide whether the danger changed.
+T: More accidents can mean more riders. Always ask about the rate, not just the count.
+
+=== r-eval-11 | eval-numbers | medium | numbers
+S: Economist: The average income in Halvern rose 12 percent last year. So most of Halvern's residents are better off than they were a year ago.
+Q: The answer to which one of the following questions would be most useful in evaluating the economist's argument?
+A: Is Halvern's average income higher than the national average? || no-effect || That compares levels, not the change for most residents.
+B: How many residents does Halvern have? || no-effect || Population size doesn't reveal how the gains were spread.
+C*: Did the rise in average income come mostly from large gains by a small number of very high earners? || Correct. If a few huge gains drove the average, most residents might not be better off. If gains were broad, the conclusion holds up.
+D: Did income in Halvern also rise the year before? || no-effect || Earlier years don't affect this year's conclusion.
+E: Do most of Halvern's residents own their homes? || no-effect || Homeownership doesn't bear on this change in income.
+T: An average can rise because of a few outliers. Ask how the change was distributed.
+
+=== r-eval-12 | eval-numbers | medium | numbers
+S: Hospital administrator: Our hospital treated 20 percent more patients this year than last year. So our emergency room has become more crowded.
+Q: Which one of the following would be most useful to know in evaluating the administrator's argument?
+A: whether the hospital's parking lot was expanded || no-effect || Parking doesn't bear on emergency room crowding.
+B: how many doctors graduated from medical school this year || no-effect || National numbers don't matter here.
+C*: whether the increase in patients came from emergency room visits or from other departments || Correct. If the growth came elsewhere, the emergency room may be no busier.
+D: whether most patients were satisfied with their care || no-effect || Satisfaction doesn't decide crowding.
+E: how much the hospital charges for an emergency visit || no-effect || Price doesn't tell us about crowding.
+T: A total can grow while the part you care about doesn't. Ask where the change happened.
+
+=== r-eval-13 | eval-numbers | medium | numbers
+S: Analyst: Brightway's share of the national grocery market fell from 12 percent to 10 percent over the past three years. So Brightway is selling fewer groceries than it did three years ago.
+Q: The answer to which one of the following questions would be most helpful in evaluating the analyst's argument?
+A: Does Brightway's main competitor have a larger market share? || no-effect || A competitor's share doesn't tell us Brightway's sales.
+B: Are Brightway's prices lower than average? || no-effect || Prices don't settle whether sales fell.
+C: How many different products does Brightway sell? || no-effect || Product range doesn't determine sales volume.
+D*: Did the total amount of groceries sold nationwide grow over the past three years? || Correct. If the market grew enough, 10 percent of it could be more than 12 percent of the old market. If it didn't, Brightway's sales fell.
+E: Has Brightway's stock price fallen? || no-effect || Stock prices don't show grocery sales.
+T: A falling share can hide rising sales if the whole market grew. Ask about the total.
+
+=== r-eval-14 | eval-numbers | easy | numbers
+S: Teacher: This year 30 of my students earned an A, compared with only 15 last year. So my students did better this year.
+Q: Which one of the following would be most useful to know in evaluating the teacher's argument?
+A: what subject the teacher teaches || no-effect || The subject doesn't affect the comparison.
+B: whether the students enjoyed the class || no-effect || Enjoyment isn't performance.
+C: whether the teacher has taught for many years || no-effect || Experience doesn't settle the comparison.
+D*: how many students the teacher had in each year || Correct. If the class doubled in size, 30 A's is the same share as 15 was. The count alone can't show improvement.
+E: whether the class met in the morning || no-effect || Schedule is irrelevant.
+T: Counts need a denominator. Ask "out of how many?"
+
+=== r-eval-15 | eval-causal | medium | causal
+S: Dermatologist: People who use Clarine face cream have fewer wrinkles than people who don't. So Clarine prevents wrinkles.
+Q: Which one of the following would be most useful to know in evaluating the dermatologist's argument?
+A: how much Clarine costs || no-effect || Price doesn't bear on whether it works.
+B: whether Clarine has a pleasant scent || no-effect || Irrelevant.
+C*: whether people who use Clarine also tend to stay out of the sun more than people who don't || Correct. Sun exposure causes wrinkles. If Clarine users avoid the sun more, that could explain their skin instead of the cream.
+D: whether Clarine is sold in other countries || no-effect || Where it's sold doesn't matter.
+E: how long Clarine has been on the market || no-effect || Its age doesn't test the causal claim.
+T: For correlation arguments, ask whether the two groups differ in some other way that could explain the result.
+
+=== r-eval-16 | eval-causal | medium | causal
+S: Sleep researcher: Children who have a television in their bedroom sleep, on average, an hour less per night than other children. So televisions in children's bedrooms cause them to lose sleep.
+Q: The answer to which one of the following questions would be most useful in evaluating the researcher's argument?
+A: Are televisions more expensive than radios? || no-effect || Irrelevant.
+B: How many hours of television do adults watch? || no-effect || Adults aren't part of the argument.
+C*: Are children who already sleep poorly more likely than others to be given a television for their bedroom? || Correct. If poor sleepers get TVs to help pass the time, the poor sleep may cause the TV rather than the reverse.
+D: Do children prefer cartoons to other programs? || no-effect || Program choice doesn't test the causal direction.
+E: Do most families own more than one television? || no-effect || That doesn't tell us which way the causation runs.
+T: Ask whether the supposed effect could be the cause.
+
+=== r-eval-17 | eval-causal | medium | causal
+S: Factory manager: After we started playing music on the factory floor, the number of defective parts dropped by a third. So the music improved our workers' accuracy.
+Q: In evaluating the manager's argument, it would be most useful to determine whether
+A: the music played was mostly classical || no-effect || The type of music doesn't test whether something else changed.
+B: the factory is in a large city || no-effect || Location is irrelevant.
+C: the factory makes more parts each day than its competitors || no-effect || Output relative to rivals doesn't bear on defects.
+D*: anything else about the factory's operations changed when the music started || Correct. New equipment, training, or materials at the same time could explain the drop instead of the music.
+E: other factories play music on their floors || no-effect || Other factories don't decide what happened here.
+T: Before-and-after arguments need everything else held constant. Ask what else changed.
+
+=== r-eval-18 | eval-causal | medium | causal
+S: Education researcher: Students at schools that offer Latin score higher on reading tests than students at schools that don't. So studying Latin improves students' reading.
+Q: Which one of the following would be most useful to know in evaluating the researcher's argument?
+A: whether Latin is harder to learn than Spanish || no-effect || Difficulty doesn't bear on the causal claim.
+B: how many teachers at those schools speak Latin || no-effect || Staffing doesn't explain test scores.
+C*: whether schools that offer Latin differ from other schools in ways that affect reading scores, such as family income || Correct. Wealthier schools may offer Latin and also have stronger readers for other reasons.
+D: whether Latin was once required in most schools || no-effect || History doesn't test the current comparison.
+E: whether students enjoy studying Latin || no-effect || Enjoyment isn't the issue.
+T: When groups chose themselves, look for a third factor behind both the choice and the outcome.

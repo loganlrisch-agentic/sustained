@@ -354,6 +354,52 @@ textarea{resize:vertical}
 html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}button,.btn,.tile,.ch,.chip,.plan,#tabs,.topbar,.icon,.scene{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .setlegal{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin-top:2px}.setlegal a{color:var(--blue)}
 @media (max-height:740px){.topbar{margin-bottom:8px}.proj{margin:6px 0 10px;padding-top:10px!important;padding-bottom:10px!important}.pscore{font-size:46px}.hero{padding-top:12px;padding-bottom:14px}.htitle{font-size:23px;margin-top:6px}.htitle br{display:none}.hero .scene{margin:4px -18px 8px}}
+
+/* ---------- responsive: iPad, laptop, phone held sideways ---------- */
+:root{--colw:720px}
+.app{max-width:var(--colw)}
+body::before{left:max(6px,calc(50% - var(--colw) / 2 - 18px))}
+.tabs{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+@media (min-width:768px){.stim p{font-size:18px;line-height:1.62}.stem{font-size:18px}.ch{font-size:17px}}
+@media (min-width:960px){
+ body[data-view=home],body[data-view=session]{--colw:1140px}
+ body[data-view=drill]{--colw:960px}
+ .tabs{padding-left:max(env(safe-area-inset-left),calc(50% - 400px));padding-right:max(env(safe-area-inset-right),calc(50% - 400px))}
+ .home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:auto auto auto 1fr;column-gap:32px;align-items:start}
+ .stop{display:grid;grid-template-columns:minmax(0,600px) minmax(0,1fr);column-gap:24px;align-items:end;margin-bottom:14px}
+ .stop .srow{justify-content:flex-end}
+ .qgrid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);column-gap:34px;align-items:start}
+ .qpass{position:sticky;top:calc(16px + env(safe-area-inset-top));max-height:calc(100vh - 136px - env(safe-area-inset-top) - env(safe-area-inset-bottom));max-height:calc(100dvh - 136px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow:auto;padding-right:4px}
+ .typegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;align-items:start;margin-top:16px}
+}
+@media (orientation:landscape) and (max-height:520px){
+ body[data-view]{--colw:100%}
+ body::before{left:calc(env(safe-area-inset-left) + 4px)}
+ .app{padding-top:calc(8px + env(safe-area-inset-top));padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+ .tabs{padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+ .tabs button{min-height:48px;gap:0;font-size:11px}
+ .act{padding-top:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
+ .act .btn{min-height:46px;font-size:19px}
+ .home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto 1fr;column-gap:20px;align-items:start}
+ .stop{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:center;margin-bottom:10px}
+ .chm{padding:8px 12px}.chm .scene{display:none}
+ .hero .scene{width:auto;max-width:calc(100% + 36px);height:max(120px,calc(100vh - 236px));height:max(120px,calc(100dvh - 236px));margin:2px auto 8px}
+ .qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:20px;align-items:start}
+ .qpass{position:sticky;top:calc(8px + env(safe-area-inset-top));max-height:calc(100vh - 100px - env(safe-area-inset-bottom));max-height:calc(100dvh - 100px - env(safe-area-inset-bottom));overflow:auto;padding-right:4px}
+ .qcard{padding:12px 14px 12px}.tip{display:none}
+ .stim p{font-size:16px;line-height:1.55}.stem{font-size:16px}.ch{min-height:46px;padding:9px 10px;font-size:15px}
+ .typegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;margin-top:16px}
+}
+@media (min-width:960px),(orientation:landscape) and (max-height:520px){
+ .home>.topbar{grid-column:1;grid-row:1}
+ .home>.proj{grid-column:1;grid-row:2}
+ .home>.hero{grid-column:2;grid-row:1/span 4;margin-top:4px}
+ .home>.btn.big{grid-column:1;grid-row:3;margin-top:16px}
+ .home>.tm{grid-column:1;grid-row:4}
+ .stop .chead,.stop .shead,.stop .srow{margin-bottom:0}
+ .qside>.stem{margin-top:0}
+ .typegrid>.card{margin-top:0}
+}
 </style>
 </head>
 <body>
@@ -528,7 +574,7 @@ function weakness(){const by={};for(const a of lrAtts(state).slice(-240)){const 
  const w={};for(const[k,arr]of Object.entries(by)){const l=arr.slice(-12);if(l.length>=3){const acc=l.reduce((s,x)=>s+x,0)/l.length;if(acc<.75)w[k]=1-acc;}}return w;}
 const TW={flaw:4,na:3,str:2.5,wkn:2.5,sa:2,mbt:2,mss:2,mbf:.5,par:1.5,mc:1.5,method:1.5,prj:1.5,role:1,prc:1,parallel:1,pflaw:1,dis:1,agr:.5,eval:.5};
 function wpick(arr,wf){const ws=arr.map(wf),tot=ws.reduce((x,y)=>x+y,0);let r=Math.random()*tot;for(let i=0;i<arr.length;i++){r-=ws[i];if(r<=0)return arr[i];}return arr[arr.length-1];}
-function chooseLR(n,o={}){const now=Date.now(),pool=(o.ids||Object.keys(Q)).filter(id=>!o.diff||Q[id].diff===o.diff);const recA=state.att.filter(a=>a[1]==='lr').slice(-40),ra=recA.length>=15?recA.reduce((t,a)=>t+a[3],0)/recA.length:0;const due=shuffle(pool.filter(id=>{const s=state.q[id];return s&&(s.miss||s.flag)&&s.due<=now;}));
+function chooseLR(n,o={}){const now=Date.now(),pool=(o.ids||Object.keys(Q)).filter(id=>!o.diff||Q[id].diff===o.diff||(o.diff==='hard'&&Q[id].diff==='vhard'));const recA=state.att.filter(a=>a[1]==='lr').slice(-40),ra=recA.length>=15?recA.reduce((t,a)=>t+a[3],0)/recA.length:0;const due=shuffle(pool.filter(id=>{const s=state.q[id];return s&&(s.miss||s.flag)&&s.due<=now;}));
  if(o.review)return due.slice(0,n);
  const w=weakness(),f=state.settings.focus,out=due.slice(0,Math.ceil(n/2)),stims=new Set(out.map(id=>Q[id].stim)),usedT={};
  const cc=id=>Q[id].concepts.some(c=>c==='conditional'||c==='causal');
@@ -537,7 +583,7 @@ function chooseLR(n,o={}){const now=Date.now(),pool=(o.ids||Object.keys(Q)).filt
  const live=t=>Object.values(groups[t]).some(a=>a.length);
  const tW=t=>{let x=f==='all'?1:(TW[t]||1);if(!Object.values(groups[t]).some(a=>a.some(id=>!state.q[id])))x*=.12;if(f==='auto')x*=1+4*(w['t:'+t]||0);if(f==='cc'&&Object.values(groups[t]).some(a=>a.some(cc)))x*=2;return x;};
  const sW=(t,s)=>{let x=groups[t][s].some(id=>!state.q[id])?1:.12;if(f==='auto')x*=1+4*(w['s:'+s]||0);if(f==='cc'&&groups[t][s].some(cc))x*=2;return x;};
- const qW=id=>{const q=Q[id];let x=q.src==='hand'?3:q.src==='frame'?1.5:1;if(q.diff==='hard'&&!o.diff&&!o.ids)x*=ra>=.8?1:ra>=.65?.35:.06;if(stimLast[q.stim]&&now-stimLast[q.stim]<3*DAY)x*=.2;if(f==='cc'&&cc(id))x*=2;if(f==='auto')x*=1+3*q.concepts.reduce((m,c)=>Math.max(m,w[c]||0),0);return x;};
+ const qW=id=>{const q=Q[id];let x=q.src==='hand'?3:q.src==='frame'?1.5:1;if((q.diff==='hard'||q.diff==='vhard')&&!o.diff&&!o.ids)x*=ra>=.8?1:ra>=.65?.35:.06;if(stimLast[q.stim]&&now-stimLast[q.stim]<3*DAY)x*=.2;if(f==='cc'&&cc(id))x*=2;if(f==='auto')x*=1+3*q.concepts.reduce((m,c)=>Math.max(m,w[c]||0),0);return x;};
  while(out.length<n){const types=Object.keys(groups).filter(live);if(!types.length)break;
   let cand=types.filter(t=>!usedT[t]);if(!cand.length)cand=types;
   const t=wpick(cand,tW);usedT[t]=1;
@@ -649,14 +695,15 @@ function confirmDelete(){modal(`<h2>Delete your account?</h2><p>This permanently
  and a date-seeded pick comes from each band, easiest first. One miss ends the climb; ten in a row is the summit. */
 const CLIMB_N=10;
 const TYPE_HARD={mc:0,role:.3,flaw:.2,wkn:.2,str:.25,eval:.4,na:.6,sa:.6,mbt:.4,mss:.6,mbf:.7,par:.45,prj:.6,prc:.5,parallel:.9,pflaw:1,dis:.55,agr:.55,method:.7};
-function qHard(q){return(q.diff==='hard'?2:q.diff==='medium'?1:0)+(TYPE_HARD[q.type]??.4)+Math.min(.5,(q.stim||'').length/900);}
+function qHard(q){return(q.diff==='vhard'?3:q.diff==='hard'?2:q.diff==='medium'?1:0)+(TYPE_HARD[q.type]??.4)+Math.min(.5,(q.stim||'').length/900);}
 function seeded(str){let h=2166136261>>>0;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return()=>{h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;return h/4294967296;};}
-function climbIds(day){const all=Object.values(Q).filter(q=>q.ch&&q.ch.length===5),r=seeded('climb:'+day),out=[],stims=new Set(),used={};
- const tiers=all.some(q=>q.diff==='hard')?[['easy',3],['medium',3],['hard',4]]:[['easy',4],['medium',6]];
+function climbIds(day){const all=Object.values(Q).filter(q=>q.ch&&q.ch.length===5),out=[],stims=new Set(),dn=Math.floor(Date.parse(day+'T12:00:00Z')/DAY)||0;
+ const hasH=all.some(q=>q.diff==='hard'),hasV=all.some(q=>q.diff==='vhard');
+ const tiers=hasH?(hasV?[['easy',3],['medium',3],['hard',3],['vhard',1]]:[['easy',3],['medium',3],['hard',4]]):[['easy',4],['medium',6]];
  for(const[d,k]of tiers){const tier=all.filter(q=>q.diff===d).sort((a,b)=>qHard(a)-qHard(b)||(a.id<b.id?-1:1));
-  for(let j=0;j<k;j++){const band=tier.slice(Math.floor(tier.length*j/k),Math.floor(tier.length*(j+1)/k)).filter(q=>!stims.has(q.stim));
-   const by={};band.forEach(q=>(by[q.type]=by[q.type]||[]).push(q));const types=Object.keys(by).sort(),least=Math.min(...types.map(t=>used[t]||0)),pool=types.filter(t=>(used[t]||0)===least);
-   const t=pool[Math.floor(r()*pool.length)],q=by[t][Math.floor(r()*by[t].length)];out.push(q.id);stims.add(q.stim);used[t]=(used[t]||0)+1;}}
+  for(let j=0;j<k;j++){const band=tier.slice(Math.floor(tier.length*j/k),Math.floor(tier.length*(j+1)/k));if(!band.length)continue;
+   const r=seeded('band:'+d+':'+j+':'+band.length),perm=band.map(q=>[r(),q]).sort((a,b)=>a[0]-b[0]||(a[1].id<b[1].id?-1:1)).map(x=>x[1]),n=perm.length;
+   let q=null;for(let s=0;s<n&&!q;s++){const c=perm[(dn+s)%n];if(!stims.has(c.stim))q=c;}q=q||perm[dn%n];out.push(q.id);stims.add(q.stim);}}
  return out;}
 function climbToday(){const c=state.climb;return c&&c.d===dk()?c:null;}
 function liveClimb(){const c=state.climb;return !!(c&&sess&&sess.climb&&sess.day===c.d);}
@@ -777,7 +824,7 @@ function projection(){const cut=Date.now()-30*DAY,rec=state.att.filter(a=>a[1]==
  const off=(state.lrSec||[]).slice(-3);
  if(rec.length<PROJ_MIN&&!off.length)return{need:PROJ_MIN-rec.length,n:rec.length};
  let acc=null;
- if(rec.length){let ew=0,ec=0,mw=0,mc=0,hw=0,hc=0,hn=0;rec.forEach((a,i)=>{const w=Math.pow(.5,(rec.length-1-i)/50),d=Q[a[2]].diff;if(d==='easy'){ew+=w;ec+=w*a[3];}else if(d==='hard'){hw+=w;hc+=w*a[3];hn++;}else{mw+=w;mc+=w*a[3];}});
+ if(rec.length){let ew=0,ec=0,mw=0,mc=0,hw=0,hc=0,hn=0;rec.forEach((a,i)=>{const w=Math.pow(.5,(rec.length-1-i)/50),d=Q[a[2]].diff;if(d==='easy'){ew+=w;ec+=w*a[3];}else if(d==='hard'||d==='vhard'){hw+=w;hc+=w*a[3];hn++;}else{mw+=w;mc+=w*a[3];}});
   const e=ew?ec/ew:null,m=mw?mc/mw:null;let em=e!=null&&m!=null?(e+m)/2:e!=null?e-.08:m!=null?Math.min(1,m+.05):Math.min(1,hc/hw+.2);em=Math.max(0,Math.min(1,em));
   const hEst=Math.max(.2,Math.min(.5,.2+(em-.5)*.6)),h=hn>=5?(hc/hw*hn+hEst*5)/(hn+5):hEst;acc=(2*em+h)/3;}
  if(off.length){const oc=off.reduce((t,x)=>t+x.c,0),on=off.reduce((t,x)=>t+x.n,0),oa=oc/on;acc=acc==null||rec.length<PROJ_FULL?oa:.7*oa+.3*acc;}
@@ -820,7 +867,7 @@ function strike(k){if(!sess||sess.checked)return;const it=cur(),orig=it.perm[k];
  $$('.chw').forEach((w,j)=>{w.classList.toggle('struck',sess.struck.includes(it.perm[j]));const b=w.querySelector('.ch');b.classList.toggle('sel',sess.pick===it.perm[j]);});paintAction();}
 function toggleHL(i){if(!sess||sess.kind!=='lr')return;const a=sess.hl,j=a.indexOf(i);if(j>=0)a.splice(j,1);else a.push(i);const el=$(`.sen[data-s="${i}"]`);if(el)el.classList.toggle('hl',j<0);}
 function check(){if(!sess||sess.pick==null||sess.checked)return;const it=cur(),q=Q[it.id];sess.ms=Date.now()-sess.t0;sess.checked=true;stopTick();
- const ok=recordLR(q,sess.pick,sess.ms,sess.flag);let g=0;if(ok){sess.combo++;sess.maxCombo=Math.max(sess.maxCombo,sess.combo);g=Math.round((q.diff==='hard'?18:q.diff==='medium'?14:10)*mult(sess.combo));}else sess.combo=0;
+ const ok=recordLR(q,sess.pick,sess.ms,sess.flag);let g=0;if(ok){sess.combo++;sess.maxCombo=Math.max(sess.maxCombo,sess.combo);g=Math.round((q.diff==='hard'||q.diff==='vhard'?18:q.diff==='medium'?14:10)*mult(sess.combo));}else sess.combo=0;
  if(sess.combo>state.best.combo)state.best.combo=sess.combo;sess.lastXP=g;sess.res.push({id:q.id,ok,ms:sess.ms,flag:sess.flag,pick:sess.pick,xp:g});if(!sess.climb)useFree();
  if(liveClimb()){state.climb.steps=sess.res.filter(x=>x.ok).length;if(!ok)state.climb.out=true;}
  const r=addXP(g);save();renderSession(true);
@@ -846,7 +893,7 @@ function quit(){if(!sess){go('home');return;}if(sess.climb){const c=state.climb;
 function setReason(r){if(!sess||sess.reason)return;sess.reason=r;state.reasons[r]=(state.reasons[r]||0)+1;state.stats.whys++;const rr=addXP(3);save();
  $$('[data-act=reason]').forEach(b=>{b.classList.toggle('on',b.dataset.r===r);b.disabled=true;});toast('Noted · +3 XP for owning the miss');reward(rr);}
 function toggleExp(k){const it=cur(),orig=it.perm[k],q=Q[it.id],el=$('#exp'+k);if(!el)return;const opening=el.hidden;el.hidden=!opening;const wt=el.previousElementSibling&&el.previousElementSibling.querySelector('.whyt');if(wt)wt.textContent=opening?'Hide':'Why?';
- if(opening&&!sess.open.includes(orig)){sess.open.push(orig);if(orig!==q.ans&&orig!==sess.pick&&sess.extraXP<4){sess.extraXP++;const r=addXP(1);save();reward(r);}}}
+ if(opening&&!sess.open.includes(orig)){sess.open.push(orig);if(orig!==sess.pick&&sess.extraXP<4){sess.extraXP++;const r=addXP(1);save();reward(r);}}}
 
 /* ---------------- render ---------------- */
 function go(v){view=v;if(['home','drill','learn','stats','log'].includes(v)){try{history.replaceState(null,'',v==='home'?location.pathname+location.search:'#'+v);}catch(e){}}render();window.scrollTo(0,0);}
@@ -863,7 +910,7 @@ function stopTick(){clearInterval(timerId);timerId=null;}
 function tick(){if(view!=='session'||!sess){stopTick();return;}
  if(sess.kind==='blitz'){const left=Math.max(0,sess.end-Date.now());const b=$('#bbar');if(b)b.style.width=(left/600)+'%';const t=$('#btime');if(t)t.textContent=Math.ceil(left/1000);document.body.classList.toggle('hurry',left<=10000);if(left<=0&&!sess.lock)endBlitz();return;}
  if(sess.checked)return;const el=(Date.now()-sess.t0)/1000,t=$('#timer');if(t)t.textContent=mmss(el);const p=PACE[state.settings.pace];if(p){const bar=$('#pace');if(bar){bar.style.width=Math.min(100,el/p*100)+'%';bar.classList.toggle('over',el>p);}}}
-function head(){if(sess.climb){const at=sess.res.filter(x=>x.ok).length,S=sceneFor(sess.day);return `<div class="chead"><button class="icon" data-act="quit" aria-label="Pause the climb">${ICON.back}</button><div class="chm" style="${sceneVars(S)}"><span class="kicker">${esc(S.name)} · Camp ${Math.min(CLIMB_N,sess.i+1)} of ${CLIMB_N}${sess.i>=6?' · Hard':''}</span>${hillSVG(at,{mini:true,won:at>=CLIMB_N,day:sess.day})}</div></div>`;}
+function head(){if(sess.climb){const at=sess.res.filter(x=>x.ok).length,S=sceneFor(sess.day);return `<div class="chead"><button class="icon" data-act="quit" aria-label="Pause the climb">${ICON.back}</button><div class="chm" style="${sceneVars(S)}"><span class="kicker">${esc(S.name)} · Camp ${Math.min(CLIMB_N,sess.i+1)} of ${CLIMB_N}${sess.i>=CLIMB_N-1?' · Summit':sess.i>=6?' · Hard':''}</span>${hillSVG(at,{mini:true,won:at>=CLIMB_N,day:sess.day})}</div></div>`;}
  const dots=sess.items.map((_,i)=>`<i class="${i<sess.res.length?(sess.res[i].ok?'ok':'no'):(i===sess.i?'cur':'')}"></i>`).join('');
  return `<div class="shead"><button class="icon" data-act="quit" aria-label="End session">${ICON.x}</button><div class="dots">${dots}</div><span class="combo ${sess.lastXP&&sess.combo>=2?'pop':''}" ${sess.combo>=2?'':'hidden'}>${ICON.flame}${sess.combo}</span><button class="icon" data-act="sound" aria-label="Sound ${state.settings.sound?'on':'off'}">${state.settings.sound?ICON.sound:ICON.mute}</button></div>`;}
 function stimHTML(t){let si=0;return t.split('\n').map(par=>{let label='';const m=par.match(/^([A-Z][^:.!?]{1,40}):\s+/);if(m){label=m[1];par=par.slice(m[0].length);}
@@ -871,22 +918,22 @@ function stimHTML(t){let si=0;return t.split('\n').map(par=>{let label='';const 
  return `<p>${label?`<b class="spk">${esc(label)}:</b> `:''}${ss.map(s=>`<span class="sen${sess.hl.includes(si)?' hl':''}" data-act="hl" data-s="${si++}">${esc(s)}</span>`).join(' ')}</p>`;}).join('');}
 function renderSession(anim=false){if(!sess){go('home');return;}if(sess.kind==='blitz')return renderBlitz();
  const it=cur(),isLR=it.k==='lr',q=isLR?Q[it.id]:it,name=isLR?TYPES[q.type].name:DRILLS[it.k].name;
- app.innerHTML=head()+`<div class="srow"><span class="chip">${esc(name)}</span>${isLR&&q.diff==='hard'?'<span class="chip hard">Hard</span>':''}${isLR&&subName(q)?`<span class="chip soft">${esc(subName(q))}</span>`:''}${isLR&&!sess.checked?`<button class="flag ${sess.flag?'on':''}" data-act="flag" aria-pressed="${sess.flag}">${ICON.flag}Not sure</button>`:''}<span class="timer" id="timer">${sess.checked?mmss(sess.ms/1000):'0:00'}</span></div>
+ app.innerHTML=`<div class="stop">${head()}<div class="srow"><span class="chip">${esc(name)}</span>${isLR&&(q.diff==='hard'||q.diff==='vhard')?`<span class="chip hard">${sess.climb&&q.diff==='vhard'?'Summit':'Hard'}</span>`:''}${isLR&&subName(q)?`<span class="chip soft">${esc(subName(q))}</span>`:''}${isLR&&!sess.checked?`<button class="flag ${sess.flag?'on':''}" data-act="flag" aria-pressed="${sess.flag}">${ICON.flag}Not sure</button>`:''}<span class="timer" id="timer">${sess.checked?mmss(sess.ms/1000):'0:00'}</span></div></div>
  ${isLR&&PACE[state.settings.pace]&&!sess.checked?'<div class="pace"><i id="pace"></i></div>':''}${isLR?lrCard(q,it,anim):drillCard(it,anim)}`;
  paintAction();if(!sess.checked)startTick();
  if(anim&&isLR)requestAnimationFrame(()=>{const c=$('.vrow')||$('.cwrap');if(c){const y=c.getBoundingClientRect().top+scrollY-80;window.scrollTo({top:Math.max(0,y),behavior:reduce?'auto':'smooth'});}});}
 function lrCard(q,it,anim){const ch=sess.checked,okNow=sess.pick===q.ans,P=it.perm;
  const rows=P.map((o,k)=>{let cls='ch';if(!ch&&sess.pick===o)cls+=' sel';if(ch){if(o===q.ans)cls+=' right';else if(o===sess.pick)cls+=' wrong';}
-  const open=ch&&(state.settings.allexp||o===q.ans||o===sess.pick||sess.open.includes(o));
-  return `<div class="chw ${!ch&&sess.struck.includes(o)?'struck':''}"><button class="${cls}" data-act="${ch?'toggle':'choose'}" data-k="${k}" aria-pressed="${sess.pick===o}"><span class="bub">${LET[k]}</span><span class="ctext">${esc(q.ch[o])}</span>${ch&&o===q.ans?`<span class="mark">${ICON.check}</span>`:ch&&o===sess.pick?`<span class="mark">${ICON.x}</span>`:ch?`<span class="whyt">${open?'Hide':'Why?'}</span>`:''}</button>${ch?'':`<button class="x" data-act="strike" data-k="${k}" aria-label="Cross out ${LET[k]}">${ICON.slash}</button>`}</div>${ch?`<div class="exp" id="exp${k}" ${open?'':'hidden'}>${o!==q.ans&&q.trap[o]?`<span class="trap">Trap: ${esc(BANK.traps[q.trap[o]]||q.trap[o])}</span>`:''}<p>${esc(nt(q.why[o]))}</p></div>`:''}`;}).join('');
+  const open=ch&&(state.settings.allexp||o===sess.pick||sess.open.includes(o));
+  return `<div class="chw ${!ch&&sess.struck.includes(o)?'struck':''}"><button class="${cls}" data-act="${ch?'toggle':'choose'}" data-k="${k}" aria-pressed="${sess.pick===o}"><span class="bub">${LET[k]}</span><span class="ctext">${esc(q.ch[o])}</span>${ch&&o===q.ans?`${o!==sess.pick?`<span class="whyt">${open?'Hide':'Why?'}</span>`:''}<span class="mark">${ICON.check}</span>`:ch&&o===sess.pick?`<span class="mark">${ICON.x}</span>`:ch?`<span class="whyt">${open?'Hide':'Why?'}</span>`:''}</button>${ch?'':`<button class="x" data-act="strike" data-k="${k}" aria-label="Cross out ${LET[k]}">${ICON.slash}</button>`}</div>${ch?`<div class="exp" id="exp${k}" ${open?'':'hidden'}>${o!==q.ans&&q.trap[o]?`<span class="trap">Trap: ${esc(BANK.traps[q.trap[o]]||q.trap[o])}</span>`:''}<p>${esc(nt(q.why[o]))}</p></div>`:''}`;}).join('');
  const tl=BANK.typeLesson[q.type],links=[...q.concepts.map(c=>[c,BANK.concepts[c]]),[tl,LES[tl]?LES[tl].title:'']].filter(x=>x[1]);
- return `<article class="qcard ${anim&&ch&&!okNow?'shake':''}">${ch?'':`<p class="tip">Tap a sentence to highlight it. Tap ⊘ to cross out a choice.</p>`}<div class="stim">${stimHTML(q.stim)}</div><p class="stem">${esc(q.stem)}</p>
+ return `<article class="qcard ${anim&&ch&&!okNow?'shake':''}"><div class="qgrid"><div class="qpass">${ch?'':`<p class="tip">Tap a sentence to highlight it. Tap ⊘ to cross out a choice.</p>`}<div class="stim">${stimHTML(q.stim)}</div></div><div class="qside"><p class="stem">${esc(q.stem)}</p>
  <div class="cwrap">${ch?`<div class="vrow"><div class="stamp ${okNow?'':'no'} ${anim?'anim':''}">${okNow?'Sustained':'Overruled'}</div>${anim&&sess.lastXP?`<span class="xpf">+${sess.lastXP} XP</span>`:''}</div>`:''}<div class="choices">${rows}</div></div>
- ${ch?`<p class="hint">${okNow?'':`The answer is (${LET[P.indexOf(q.ans)]}). `}${state.settings.allexp?'Tap a choice to hide or show its explanation.':`Tap another choice to see why it’s wrong${okNow?'':' (+1 XP each)'}.`}</p>
+ ${ch?`<p class="hint">${okNow?'':`The answer is (${LET[P.indexOf(q.ans)]}). `}${state.settings.allexp?'Tap a choice to hide or show its explanation.':okNow?'Tap another choice to see why it’s wrong.':'Tap it to see why it’s right, or tap the others to see why they’re wrong (+1 XP each).'}</p>
  <aside class="take"><span class="hand">Takeaway</span><p>${esc(nt(q.take))}</p></aside>
  <div class="pills">${links.map(([id,t])=>`<button class="pill" data-act="lesson" data-l="${id}">${esc(t)}</button>`).join('')}</div>
  ${okNow?'':`<div class="pills"><p>What went wrong? (+3 XP)</p>${REASONS.map(([k,t])=>`<button class="pill ${sess.reason===k?'on':''}" data-act="reason" data-r="${k}" ${sess.reason?'disabled':''}>${t}</button>`).join('')}</div>`}
-`:''}</article>`;}
+`:''}</div></div></article>`;}
 function drillCard(it,anim){const ch=sess.checked,ok=sess.pick===it.ans;
  return `<article class="qcard drill ${anim&&ch&&!ok?'shake':''}"><span class="hand">${esc(it.pre)}</span><p class="prompt">${esc(it.prompt)}</p>${it.fact?`<p class="fact">You learn: <b>${esc(it.fact)}</b></p>`:''}<p class="stem">${esc(it.ask)}</p>
  <div class="cwrap">${ch?`<div class="vrow"><div class="stamp ${ok?'':'no'} ${anim?'anim':''}">${ok?'Sustained':'Overruled'}</div>${anim&&sess.lastXP?`<span class="xpf">+${sess.lastXP} XP</span>`:''}</div>`:''}<div class="choices ${it.two?'two':''}">${it.choices.map((c,k)=>{let cls='ch';if(ch){if(k===it.ans)cls+=' right';else if(k===sess.pick)cls+=' wrong';}
@@ -918,11 +965,11 @@ function renderResults(){if(!sess){go('home');return;}
 function countUp(n){const el=$('#xpc');if(!el)return;if(reduce||!n){el.textContent=n;return;}const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/900);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);};requestAnimationFrame(f);}
 
 function renderHome(){settleClimbs();const lv=levelOf(state.xp),lo=thresh(lv),hi=thresh(lv+1),into=state.xp-lo,need=hi-lo,st=streak(state),c=climbToday();
- app.innerHTML=`<header class="topbar">${seal(lv+1,46)}<div class="tb-mid"><b class="rank">${esc(rankOf(lv))}</b><div class="xpbar"><i style="width:${Math.round(into/need*100)}%"></i></div></div><div class="streak" title="Day streak">${ICON.flame}<span>${st}</span></div><button class="icon" data-act="settings" aria-label="Settings">${ICON.gear}</button></header>
+ app.innerHTML=`<div class="home"><header class="topbar">${seal(lv+1,46)}<div class="tb-mid"><b class="rank">${esc(rankOf(lv))}</b><div class="xpbar"><i style="width:${Math.round(into/need*100)}%"></i></div></div><div class="streak" title="Day streak">${ICON.flame}<span>${st}</span></div><button class="icon" data-act="settings" aria-label="Settings">${ICON.gear}</button></header>
  ${projCard()}
  ${heroClimb()}
  <button class="btn ${c&&c.done?'':'alt '}big" data-act="start-lr">${ICON.redo}<span>${c&&c.done?'Keep practicing':'Warm up first'}<small>${state.settings.setLen} LR questions, untimed${isPro()?'':` · ${freeLeft()} free left today`}</small></span></button>
- <p class="muted tm">LSAT® is a registered trademark of the Law School Admission Council, Inc., which is not affiliated with, and does not endorse, this product. All practice questions here are original and are not official LSAT questions.</p>`;
+ <p class="muted tm">LSAT® is a registered trademark of the Law School Admission Council, Inc., which is not affiliated with, and does not endorse, this product. All practice questions here are original and are not official LSAT questions.</p></div>`;
  animateProj();if(c&&c.done)paintCurve($('#curvebox'),c.d,c.steps);}
 function drawTally(){const s=$('#tally');if(!s)return;const draw=()=>{if(!s.isConnected)return;const W=s.clientWidth||320,start=sod(new Date(state.created)),today=sod(new Date());
  let total=Math.round((TEST-start)/DAY)+1;if(total<1)total=1;if(total>400)total=400;const gw=36,gap=6.4,rowH=42,h=26,per=Math.max(1,Math.floor((W-24)/(gw+10)));const groups=Math.ceil(total/5),rows=Math.ceil(groups/per),H=rows*rowH+4;
@@ -941,10 +988,10 @@ function renderDrill(){const st=subStats(),order=BANK.typeOrder;const subsOf=t=>
  <button class="btn alt hardset" data-act="hard-set">${ICON.bolt}<span>Hard set<small>5 hard-level questions · +18 XP each</small></span></button>
  <h3 class="sect">Logic reps <small>10 quick ones · combos stack XP</small></h3>
  <div class="tiles">${Object.entries(DRILLS).map(([k,d])=>{const s=state.drill[k];return `<button class="tile" data-act="drill" data-d="${k}"><b>${d.name}</b><span>${d.sub}</span>${s&&s.n?`<em>${pct(s.c,s.n)}% · ${s.n} reps</em>`:''}</button>`;}).join('')}</div>
- <h3 class="sect">By question type</h3><p class="lead">${Object.keys(Q).length.toLocaleString()} questions. Pick a type, then drill one sub-type at a time. The sub-types follow the categories LSAT prep courses use.</p>
- ${order.map(t=>{const subs=subsOf(t).filter(([id])=>count(id)>=3);if(!subs.length)return'';const tot=subs.reduce((s,[id])=>s+count(id),0),ts=st['t:'+t],open=openType===t;
+ <h3 class="sect">By question type</h3><p class="lead">Pick a type, then drill one sub-type at a time. The sub-types follow the categories LSAT prep courses use.</p>
+ <div class="typegrid">${order.map(t=>{const subs=subsOf(t).filter(([id])=>count(id)>=3);if(!subs.length)return'';const tot=subs.reduce((s,[id])=>s+count(id),0),ts=st['t:'+t],open=openType===t;
   return `<section class="card typecard"><button data-act="type" data-t="${t}" aria-expanded="${open}"><span><b>${esc(TYPES[t].name)}</b><small>${subs.length>1?`${subs.length} sub-types`:esc(TYPES[t].short||'')}</small></span>${ts?`<em class="${ts.c/ts.n<.7?'weak':''}" style="font-style:normal;font-weight:700;color:${ts.c/ts.n<.7?'var(--red)':'var(--blue)'}">${pct(ts.c,ts.n)}%</em>`:''}</button>
-  ${open?`<div class="subs">${subs.length>1?`<div class="subrow"><span><b>All ${esc(TYPES[t].name)}</b><small>Mixed sub-types</small></span><button class="btn sm" data-act="drill-type" data-t="${t}">Start</button></div>`:''}${subs.map(([id,s])=>{const n=count(id),x=st[id];return `<div class="subrow"><span><b>${esc(s[1])}</b><small>${esc(s[2])}</small><span class="cnt">${x?`${pct(x.c,x.n)}% right`:''}</span></span><button class="btn sm ${n?'':'alt'}" data-act="drill-sub" data-s="${id}" ${n?'':'disabled'}>Start</button></div>`;}).join('')}</div>`:''}</section>`;}).join('')}`;}
+  ${open?`<div class="subs">${subs.length>1?`<div class="subrow"><span><b>All ${esc(TYPES[t].name)}</b><small>Mixed sub-types</small></span><button class="btn sm" data-act="drill-type" data-t="${t}">Start</button></div>`:''}${subs.map(([id,s])=>{const n=count(id),x=st[id];return `<div class="subrow"><span><b>${esc(s[1])}</b><small>${esc(s[2])}</small><span class="cnt">${x?`${pct(x.c,x.n)}% right`:''}</span></span><button class="btn sm ${n?'':'alt'}" data-act="drill-sub" data-s="${id}" ${n?'':'disabled'}>Start</button></div>`;}).join('')}</div>`:''}</section>`;}).join('')}</div>`;}
 
 function lessonStats(){const by={};for(const a of lrAtts(state)){const q=Q[a[2]];if(!q)continue;const keys=new Set([...q.concepts,BANK.typeLesson[q.type]]);if(q.concepts.includes('conditional'))keys.add('cond-words');for(const k of keys)(by[k]=by[k]||[]).push(a[3]);}
  const o={};for(const[k,arr]of Object.entries(by)){const l=arr.slice(-20);o[k]={n:arr.length,c:arr.filter(Boolean).length,acc:l.reduce((s,x)=>s+x,0)/l.length};}return o;}
@@ -1014,7 +1061,7 @@ function radio(name,label,opts){return `<h3>${esc(label)}</h3>${opts.map(([v,t])
 function openSettings(){modal(`<h2>Settings</h2>${accountBlock()}${radio('pace','Timer for LR questions',[['off','Off (shows elapsed time only)'],['std','Standard pace · about 1:24 per question'],['x15','1.5× pace · about 2:06 per question']])}
  ${radio('setLen','Questions per rapid-fire set',[[5,'5'],[10,'10']])}${radio('focus','What to serve first',[['cc','Conditional and causal reasoning'],['auto','My weakest concepts'],['all','Everything evenly']])}
  ${radio('goal','Daily XP goal',[[40,'40 XP'],[60,'60 XP'],[100,'100 XP']])}${radio('sound','Sound effects',[[true,'On'],[false,'Off']])}${radio('autoNext','Logic reps: jump to the next one after a right answer',[[true,'On'],[false,'Off']])}
- ${radio('allexp','After you answer',[[false,'Explain my pick and the answer, tap others for why'],[true,'Explain every choice at once']])}
+ ${radio('allexp','After you answer',[[false,'Explain only my pick, tap others for why'],[true,'Explain every choice at once']])}
  ${radio('notation','Negation in diagrams',[['slash','/A'],['not','not A']])}
  ${NATIVE?radio('remind','Daily study reminder',[['off','Off'],[8,'8:00 a.m.'],[12,'Noon'],[17,'5:00 p.m.'],[20,'8:00 p.m.']]):''}
  <h3>About</h3><p class="muted tm">LSAT® is a registered trademark of the Law School Admission Council, Inc., which is not affiliated with, and does not endorse, this product. All practice questions here are original and are not official LSAT questions.</p><h3>Reset</h3><p class="muted">Erase all progress, stats, trophies, and your official log.</p><button class="btn warn sm" data-act="reset">Reset progress</button><div class="row2"><button class="btn" data-act="close">Done</button></div>`);}

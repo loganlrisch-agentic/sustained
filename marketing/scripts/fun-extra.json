@@ -46,9 +46,10 @@
    "cap": "Keep your main prep. Add the fun part."
   },
   {
-   "say": "SustainedPrep. LSAT prep that keeps your attention. Coming soon to the App Store.",
+   "say": "SustainedPrep. LSAT prep that keeps your attention. Download it free on the App Store.",
    "show": "end",
    "cap": ""
   }
- ]
+ ],
+ "cta": "Free on the App Store"
 }

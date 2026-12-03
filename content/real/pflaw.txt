@@ -1,0 +1,293 @@
+# Parallel Flaw. Modeled on real LSAT parallel-flaw questions: a short flawed argument, five
+# arguments on other topics, and one that makes the same error. Wrong answers are valid or
+# make a different error.
+
+=== r-pfl-01 | pflaw-cond | easy | conditional
+S: Everyone who belongs to the Tidewater Rowing Club owns a pair of racing oars. Ellis owns a pair of racing oars. So Ellis must belong to the Tidewater Rowing Club.
+Q: The flawed pattern of reasoning in which one of the following arguments is most similar to that in the argument above?
+A*: Every dish at Ostro is made with olive oil. This pasta is made with olive oil. So it must have come from Ostro. || Correct. Same flaw: all A are B, this is B, so it must be A. Having the trait doesn't place something in the group.
+B: Every ticket for the Friday show was sold online. Gina's ticket is for the Friday show. So it was sold online. || different-form || This is valid. It applies the rule to a member of the group.
+C: Every bike in the race has carbon wheels. Luca's bike doesn't have carbon wheels. So it isn't in the race. || different-form || Also valid: lacking the trait rules out membership.
+D: Every candidate who wins the primary raises a million dollars. Ortega did not win the primary. So he did not raise a million dollars. || wrong-flaw || A real flaw, but a different one: it denies the condition instead of affirming the result.
+E: Most houses on Glen Road have basements. The Park house is on Glen Road. So it must have a basement. || wrong-flaw || This treats "most" as "all," which is not the stimulus's error.
+T: Name the flaw in letters first: all A are B, x is B, so x is A. Then find the choice with exactly that error.
+
+=== r-pfl-02 | pflaw-cond | easy | conditional
+S: If a restaurant earns three stars from the Halden Guide, its reservations sell out for months. The Larkspur did not earn three stars. So the Larkspur's reservations will not sell out for months.
+Q: Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+A*: If the city builds a new stadium, downtown traffic will increase. The city has decided not to build the stadium. So downtown traffic will not increase. || Correct. Same flaw: if A, then B; not A; so not B. Traffic could rise for other reasons.
+B: If a plant gets too much water, its leaves turn yellow. The fern's leaves turned yellow. So it got too much water. || wrong-flaw || This affirms the result, a reversal. The stimulus denies the condition.
+C: If the museum extends its hours, attendance will rise. The museum extended its hours. So attendance will rise. || different-form || Valid. It affirms the condition.
+D: If the bakery runs out of flour, it closes early. It did not close early. So it did not run out of flour. || different-form || Valid. This is the contrapositive at work.
+E: Most people who buy season tickets live in the city. Raya lives in the city. So she probably buys season tickets. || wrong-flaw || A different error: it runs a "most" statement backward.
+T: Denying a guarantee's condition proves nothing. Find the choice that makes that same move.
+
+=== r-pfl-03 | pflaw-quant | medium | quantifiers
+S: Most of the employees at Corvid Labs hold advanced degrees. Most people who hold advanced degrees earn high salaries. So most of the employees at Corvid Labs earn high salaries.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Most of the paintings in the Elm Gallery are oils. Every oil painting in the gallery is insured. So most of the gallery's paintings are insured. || different-form || Valid: a "most" followed by an "all" carries through.
+B*: Most of the residents of Garnet Street own dogs. Most dog owners walk at least two miles a day. So most of the residents of Garnet Street walk at least two miles a day. || Correct. Same flaw: two "most" statements chained into a "most" conclusion. The Garnet Street dog owners might be the ones who don't walk much.
+C: Some of the restaurants downtown serve brunch. Some restaurants that serve brunch have patios. So some downtown restaurants have patios. || wrong-flaw || Flawed, but with two "some" statements rather than two "most" statements.
+D: Most of the members of the chess club are seniors. So most seniors are members of the chess club. || wrong-flaw || This flips a single "most" statement. It doesn't chain two.
+E: Every athlete on the swim team trains before dawn, and every athlete who trains before dawn naps after lunch. So every swimmer naps after lunch. || different-form || Valid. Two "all" links chain.
+T: "Most" plus "most" guarantees nothing. Match the quantifiers in both premises and the conclusion.
+
+=== r-pfl-04 | pflaw-quant | medium | quantifiers
+S: Some of the senators who voted for the farm bill are former governors. Some former governors have written memoirs. So some of the senators who voted for the farm bill have written memoirs.
+Q: The flawed pattern of reasoning in which one of the following arguments is most similar to that in the argument above?
+A*: Some of the volunteers at the shelter are nurses. Some nurses work night shifts. So some of the volunteers at the shelter work night shifts. || Correct. Same flaw: some A are B, some B are C, so some A are C. The two "some" groups may never overlap.
+B: Some of the cars on the lot are hybrids, and every hybrid on the lot has a warranty. So some cars on the lot have warranties. || different-form || Valid. The second link is "every," so the overlap is guaranteed.
+C: Most of the songs on the album are ballads, and most ballads are slow. So most of the songs on the album are slow. || wrong-flaw || A similar gap, but built from "most" statements and a "most" conclusion.
+D: All of the shirts in the shop are cotton. So any cotton shirt is from the shop. || wrong-flaw || This reverses an "all" statement, a different error.
+E: No player on the team is under eighteen. So no one under eighteen is on the team. || different-form || Valid: "no" statements can be flipped.
+T: Two "some" statements don't have to share any members. That's the flaw to match.
+
+=== r-pfl-05 | pflaw-quant | medium | quantifiers
+S: Every member of the Lark Quartet studied at the Tessaro Conservatory. Some of the musicians in the city orchestra studied at the Tessaro Conservatory. So some of the musicians in the city orchestra are members of the Lark Quartet.
+Q: Which one of the following arguments is most similar in its flawed reasoning to the argument above?
+A: Every employee in the firm's legal department is a lawyer. Some people at the conference work in the legal department. So some people at the conference are lawyers. || different-form || Valid. The "some" group falls inside the "every" group.
+B*: Every bird in the city aviary was raised in captivity. Some of the parrots at the pet store were raised in captivity. So some of the parrots at the pet store came from the city aviary. || Correct. Same flaw: all A are B, some C are B, so some C are A. Sharing a trait doesn't put the parrots in the aviary.
+C: Most of the students in the band play two instruments, and Ari is in the band. So Ari must play two instruments. || wrong-flaw || This treats "most" as "all."
+D: Nearly everyone who answered the online survey loves the new park. So nearly everyone in town loves it. || wrong-flaw || A sampling flaw, not a quantifier one.
+E: No one in the cycling club smokes, and every member of the triathlon team is in the cycling club. So no member of the triathlon team smokes. || different-form || Valid.
+T: "All A are B" says nothing about which B's are A's. Look for the choice that uses the shared trait to sneak someone into the group.
+
+=== r-pfl-06 | pflaw-quant | easy | quantifiers
+S: Most of the apartments in the Carlton Building have river views. Apartment 12B is in the Carlton Building. So apartment 12B must have a river view.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A*: Most of the pastries at Belle's Bakery contain nuts. The croissant Leo bought is from Belle's. So it must contain nuts. || Correct. Same flaw: most A are B, x is A, so x must be B. "Most" can't guarantee anything about one case.
+B: Most of the cars sold at Ruiz Motors are used. Ana bought her car at Ruiz Motors. So her car is probably used. || different-form || The hedged "probably" makes this reasonable. The stimulus says "must."
+C: Every hotel on the boardwalk has a pool. The Seaview Hotel is on the boardwalk. So it has a pool. || different-form || Valid. "Every" supports a certain conclusion.
+D: Every hotel on the boardwalk has a pool. The Tidewater Inn has a pool. So it is on the boardwalk. || wrong-flaw || A reversal, not a "most" treated as "all."
+E: The Comets won most of their games last season. So they will win most of their games this season. || wrong-flaw || This assumes the past will repeat, a different error.
+T: Check the strength of the conclusion. "Most" can support "probably," never "must."
+
+=== r-pfl-07 | pflaw-gen | medium | causal
+S: Cities with more public libraries per resident have lower crime rates. So building more public libraries would reduce a city's crime rate.
+Q: The flawed pattern of reasoning in which one of the following arguments is most similar to that in the argument above?
+A: In an experiment, students randomly assigned to a tutoring program improved more than similar students who weren't. So the tutoring helps. || different-form || A controlled experiment supports a causal conclusion, so this isn't flawed the same way.
+B*: People who own pets report being happier than people who don't. So getting a pet would make a person happier. || Correct. Same flaw: a correlation between groups is taken to show cause. Happier people may be likelier to get pets, or something else may drive both.
+C: Ever since the café started playing jazz, its sales have risen. So the jazz increased sales. || wrong-flaw || This reasons from a sequence in time. The stimulus compares groups.
+D: A famous economist says that pets make people happier, so they must. || wrong-flaw || An appeal to authority outside the expert's field.
+E: Most of the students surveyed at the campus gym said they exercise daily. So most students exercise daily. || wrong-flaw || A sampling error.
+T: Group comparison to "doing X would cause Y" is the classic correlation-causation leap. Match the source of the evidence, not just the topic of causes.
+
+=== r-pfl-08 | pflaw-gen | easy | causal
+S: Last spring the Kesler School moved to a later start time, and this year its students' test scores rose. So the later start time raised the students' scores.
+Q: Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+A*: The week after the city painted bike lanes on Elm Street, two cyclists were injured there. So the bike lanes made Elm Street more dangerous. || Correct. Same flaw: B followed A, so A caused B. Something else could explain the injuries.
+B: Towns with more bike lanes have fewer cycling injuries per rider. So bike lanes make cycling safer. || wrong-flaw || A correlation across towns, not a sequence of events.
+C: If a street has bike lanes, more people cycle on it. More people cycle on Elm Street. So Elm Street has bike lanes. || wrong-flaw || A conditional reversal.
+D: Most of the cyclists we asked at the bike shop support more bike lanes. So most residents support them. || wrong-flaw || A biased sample.
+E: The mayor rides a bike, so her support for bike lanes can't be trusted. || wrong-flaw || This attacks the person rather than the reasoning.
+T: "After this, therefore because of this" is its own flaw. Look for one event followed by another and a causal conclusion.
+
+=== r-pfl-09 | pflaw-gen | medium | sampling
+S: The Riverton Gazette asked readers to vote online on whether the city should build a new arena, and 78 percent of the votes favored it. So most of the city's residents favor building the arena.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: A random sample of 1,000 adults found that 30 percent exercise four times a week. So about 30 percent of adults do. || different-form || A random sample with a hedged conclusion is sound.
+B: Dr. Patel, a well-known trainer, says most adults exercise too little. So they do. || wrong-flaw || An appeal to authority.
+C*: A fitness magazine asked its readers how often they exercise, and most said at least four times a week. So most adults exercise at least four times a week. || Correct. Same flaw: a self-selected group is treated as representative. Fitness-magazine readers who answer a survey aren't typical adults, just as Gazette readers who vote online aren't typical residents.
+D: People who exercise more tend to sleep better. So exercise improves sleep. || wrong-flaw || A correlation treated as cause.
+E: Most of the gyms in town are open late. The Ridge Gym is in town. So it must be open late. || wrong-flaw || "Most" treated as "all."
+T: Ask who was in the sample and how they got there. A self-selected or narrow sample is the flaw to match.
+
+=== r-pfl-10 | pflaw-gen | medium | structure
+S: Every player on the Harlow Hawks is among the best in the league at his position. So the Hawks must be the best team in the league.
+Q: Which one of the following arguments is most similar in its flawed reasoning to the argument above?
+A: The Lindell Orchestra is world famous. So each of its musicians must be world famous. || wrong-flaw || The reverse error, from whole to part.
+B*: Each ingredient in this recipe tastes wonderful on its own. So the finished dish will taste wonderful. || Correct. Same flaw: what's true of each part is assumed true of the whole. Great ingredients can still clash, just as great players can fail as a team.
+C: Every ingredient in this dish is organic. So the dish is made entirely of organic ingredients. || different-form || Valid. "Made entirely of organic ingredients" just restates the premise.
+D: Most critics loved the dish, so it must be good. || wrong-flaw || An appeal to opinion.
+E: The chef once burned down a restaurant's kitchen, so the dish can't be good. || wrong-flaw || An attack on the chef, not on the dish.
+T: Part-to-whole: a trait of each member doesn't automatically belong to the group.
+
+=== r-pfl-11 | pflaw-gen | medium | structure
+S: The Fenwick Corporation is one of the most profitable companies in the country. So each of its divisions must be highly profitable.
+Q: The flawed pattern of reasoning in which one of the following arguments is most similar to that in the argument above?
+A: Every family in the Lakeside neighborhood has a high income. So Lakeside must have a high average income. || different-form || Valid. If every family's income is high, the average is high too.
+B: Each room in the Marsh house is small. So the house must be small. || wrong-flaw || Part-to-whole, the reverse direction.
+C*: The Lakeside neighborhood has the highest average income in the city. So every family in Lakeside must have a high income. || Correct. Same flaw: a trait of the whole is assumed to hold for each part. A high average can hide low-income families, as a profitable company can hide a losing division.
+D: Lakeside's average income has risen every year for a decade. So it will rise next year. || wrong-flaw || An assumption that a trend will continue.
+E: Most families in Lakeside own their homes. The Ortizes live in Lakeside. So they must own their home. || wrong-flaw || "Most" treated as "all." The tempting part is that both this and the stimulus move from a group to a member, but this one starts from a statistic about members, not a trait of the whole group.
+T: Whole-to-part and part-to-whole are different errors. Check which direction the stimulus moves.
+
+=== r-pfl-12 | pflaw-gen | easy | structure
+S: Councilor Byrne argues that the city should expand its recycling program. But Byrne owns shares in a recycling company. So her argument should be rejected.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A*: Dr. Ames claims that the new allergy drug is safe. But Dr. Ames was paid by the drug's manufacturer to run the trial. So her claim must be rejected. || Correct. Same flaw: a claim is dismissed because of the speaker's interests, without looking at the evidence for it.
+B: Dr. Ames's trial showed the drug is safe, but the trial included only twelve patients. So it doesn't establish that the drug is safe. || different-form || This criticizes the evidence, which is legitimate.
+C: Most doctors believe the drug is safe. So it is safe. || wrong-flaw || An appeal to popular belief.
+D: If a drug is safe, regulators approve it. Regulators approved this drug. So it is safe. || wrong-flaw || A conditional reversal.
+E: Dr. Ames is a famous surgeon, and she says the drug is safe, so it must be. || wrong-flaw || An appeal to authority, the opposite move.
+T: Attacking the source instead of the argument is a personal attack, even when the source has a stake in the outcome.
+
+=== r-pfl-13 | pflaw-gen | easy | structure
+S: Most people in the town of Arden believe that the old mill is haunted. So the old mill must be haunted.
+Q: Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+A: The senator who wrote the new tax law was once convicted of fraud, so the law must be bad. || wrong-flaw || An attack on the author.
+B*: Nearly everyone in my office believes the new tax law will raise their taxes. So it will raise their taxes. || Correct. Same flaw: something is taken to be true because many people believe it.
+C: The tax law raised taxes in every state that adopted it, and our state's tax system is similar to theirs. So it will probably raise taxes here. || different-form || A reasonable argument by analogy.
+D: Since the law passed, prices have risen. So the law caused higher prices. || wrong-flaw || A causal conclusion from a sequence.
+E: Each provision of the law is simple. So the law as a whole is simple. || wrong-flaw || Part-to-whole.
+T: Belief isn't evidence. Look for the choice that turns "many people think so" into "so it's true."
+
+=== r-pfl-14 | pflaw-gen | medium | structure
+S: Our new Pulse phone is the most popular phone on the market, since more people buy it than buy any other phone.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Hartwell is the safest city in the region, since it has the lowest crime rate per resident. || different-form || This offers real evidence: crime rates are a reason to think a city is safe.
+B: Hartwell's mayor says it is the safest city in the region, so it must be. || wrong-flaw || An appeal to a biased authority.
+C: Most residents of Hartwell say they feel safe, so it must be the safest city in the region. || wrong-flaw || Opinion is taken as fact, and residents of other cities aren't compared.
+D*: Hartwell is the safest city in the region, since no other city in the region is less dangerous. || Correct. Same flaw: the premise just restates the conclusion. "More people buy it" is what "most popular" means, and "no city is less dangerous" is what "safest" means.
+E: Crime in Hartwell fell after the new police chief arrived, so the chief made the city safer. || wrong-flaw || A causal leap from a sequence.
+T: Circular arguments restate the conclusion as a premise, often in different words. Test the premise: does it say anything new?
+
+=== r-pfl-15 | pflaw-gen | medium | structure
+S: Ken lost fifteen pounds this year without ever doing intense exercise. So he must have followed a strict diet.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: The bakery's sales rose either because it advertised or because it lowered its prices. It didn't advertise. So it lowered its prices. || different-form || Valid. The either-or is stated as a premise.
+B*: The Corner Bakery's sales rose this month even though it did no advertising. So it must have lowered its prices. || Correct. Same flaw: the argument assumes there are only two possible explanations and rules out one, ignoring the others.
+C: The bakery's sales rose after it lowered its prices. So lowering prices raised its sales. || wrong-flaw || A causal leap from a sequence.
+D: If the bakery lowers its prices, its sales rise. Its sales rose. So it lowered its prices. || wrong-flaw || A conditional reversal.
+E: Most bakeries that advertise see sales rise. The Corner Bakery advertised. So its sales must have risen. || wrong-flaw || "Most" treated as "all."
+T: When an argument rules out one option and lands on another, ask whether it ever said those were the only two. If it didn't, that's a false choice.
+
+=== r-pfl-16 | pflaw-gen | medium | structure
+S: The word "organic" means derived from living matter. Every apple sold at Corley's Market was derived from living matter. So every apple at Corley's is organic, which means it was grown without synthetic pesticides.
+Q: The flawed pattern of reasoning in which one of the following arguments is most similar to that in the argument above?
+A: Anything grown without pesticides is organic. These apples were grown without pesticides. So they are organic. || different-form || Valid, and every term keeps one meaning.
+B: Most organic apples are grown nearby. These apples are organic. So they must be grown nearby. || wrong-flaw || "Most" treated as "all."
+C*: A substance is natural if it occurs in nature. Arsenic occurs in nature. So arsenic is natural, which means it's good for you. || Correct. Same flaw: a word is defined one way, then used in a different sense. "Natural" shifts from "occurs in nature" to "healthy," as "organic" shifts from "derived from living matter" to "pesticide-free."
+D: Organic farming is popular, so it must be good for the environment. || wrong-flaw || An appeal to popularity.
+E: Since the market began selling organic apples, its sales have risen. So organic apples caused the rise. || wrong-flaw || A causal leap from a sequence.
+T: Watch for a key word that changes meaning partway through. That shift is called equivocation.
+
+=== r-pfl-17 | pflaw-gen | medium | structure
+S: No one has ever proven that the old Hargrove Bridge is unsafe. So the bridge must be safe.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Researchers showed that the dye in Bluecrest candy makes mice sick. So it may make people sick too. || different-form || A cautious inference from real evidence.
+B*: Researchers have never shown that the dye in Bluecrest candy causes illness. So the dye must be harmless. || Correct. Same flaw: a lack of proof that something is harmful is treated as proof that it's safe.
+C: Most candy dyes are harmless. This is a candy dye. So it must be harmless. || wrong-flaw || "Most" treated as "all."
+D: The company that makes Bluecrest says the dye is harmless, and it would know. So it's harmless. || wrong-flaw || A biased source is trusted.
+E: Every dye that regulators approve has been tested. This dye has been tested. So regulators approved it. || wrong-flaw || A conditional reversal.
+T: "Not proven false" isn't "proven true." Match the choice that leaps from an absence of evidence.
+
+=== r-pfl-18 | pflaw-gen | medium | numbers
+S: Sixty percent of the drivers involved in accidents in Dale County last year had been driving for less than five years. So drivers with less experience are more likely to have accidents than drivers with more experience.
+Q: Which one of the following arguments is most similar in its flawed reasoning to the argument above?
+A: The number of sunburns treated at Cove Beach rose last summer. So fewer beachgoers must have used sunscreen. || wrong-flaw || A causal guess about a count, with no share or base rate involved.
+B: Beachgoers who wore sunscreen at Cove Beach got fewer sunburns per hour in the sun than those who didn't. So sunscreen helps prevent sunburn. || different-form || A fair rate comparison.
+C*: Most of the people treated for sunburn at Cove Beach last summer had been wearing sunscreen. So sunscreen does not help prevent sunburn. || Correct. Same flaw: the argument ignores how common the group is overall. If most beachgoers wear sunscreen, most sunburn cases could involve sunscreen even if it helps, just as inexperienced drivers may simply be most of the drivers.
+D: Dermatologists agree that sunscreen prevents sunburn. So it does. || wrong-flaw || An appeal to expert agreement, which isn't the stimulus's error.
+E: Since the beach began handing out free sunscreen, sunburns have fallen. So the free sunscreen reduced sunburns. || wrong-flaw || A causal leap from a sequence.
+T: A group's share of the cases means nothing until you know its share of the population. Look for the same missing base rate.
+
+=== r-pfl-19 | pflaw-cond | medium | conditional
+S: Only students who have completed the safety course may use the woodshop. Theo has completed the safety course. So Theo may use the woodshop.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Only people with a valid passport can board the ferry to Kell Island. Mara boarded the ferry. So she has a valid passport. || different-form || Valid: boarding requires a passport.
+B*: Only people with a valid passport can board the ferry to Kell Island. Mara has a valid passport. So she can board the ferry. || Correct. Same flaw: "only" sets a requirement, and the argument treats meeting it as a guarantee.
+C: Only people with a valid passport can board the ferry. Mara has no passport. So she can't board. || different-form || Valid: failing the requirement rules out boarding.
+D: Anyone with a valid passport can board the ferry. Mara has one. So she can board. || different-form || Valid: here the passport is stated as enough.
+E: Most people with passports board the ferry without trouble. Mara has one. So she will board without trouble. || wrong-flaw || "Most" treated as "all."
+T: "Only A may do B" means B requires A, not that A guarantees B.
+
+=== r-pfl-20 | pflaw-cond | medium | conditional
+S: The Grove Street library will close early on Friday unless the new shipment of books arrives. The shipment arrived on Thursday. So the library will not close early on Friday.
+Q: Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+A: Ines will miss the concert unless she finishes her paper. She did not finish her paper. So she will miss the concert. || different-form || Valid: "A unless B" means if not B, then A.
+B*: The hiking trip will be canceled unless at least ten people sign up. Twelve people signed up. So the trip will not be canceled. || Correct. Same flaw: "A unless B" guarantees A when B fails, but says nothing when B happens. The trip, like the library, could still be affected for other reasons.
+C: The trip will be canceled unless ten people sign up. It wasn't canceled. So at least ten people signed up. || different-form || Valid: if A didn't happen, B must have.
+D: If Ines finishes her paper, she will go to the concert. She went to the concert. So she finished her paper. || wrong-flaw || A plain reversal of an if-then.
+E: Ines usually skips concerts when she has a paper due. She has a paper due. So she'll skip this concert. || wrong-flaw || A tendency treated as a certainty.
+T: Translate "A unless B" as "if not B, then A." When B happens, the rule goes quiet.
+
+=== r-pfl-21 | pflaw-gen | easy | sampling
+S: The first two episodes of the new series Driftwood were dull. So the whole series must be dull.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A*: The two dishes I tried at Mango Tree were too salty. So everything on its menu must be too salty. || Correct. Same flaw: a sweeping conclusion drawn from two cases.
+B: Out of 400 randomly chosen dishes ordered at Mango Tree last year, few were sent back. So most diners there are satisfied. || different-form || A large random sample with a moderate conclusion.
+C: The chef at Mango Tree was rude to me once, so the food must be bad. || wrong-flaw || An attack on a person instead of evidence about the food.
+D: Since Mango Tree hired a new chef, it has gotten busier. So the new chef brought in more diners. || wrong-flaw || A causal leap.
+E: Every restaurant on the strip serves lunch. Mango Tree serves lunch. So it's on the strip. || wrong-flaw || A conditional reversal.
+T: Two examples are too few to support "everything." That hasty generalization is the error to match.
+
+=== r-pfl-22 | pflaw-gen | easy | structure
+S: The tennis star Lisa Varga says the Vitalite diet improves heart health. So the Vitalite diet must improve heart health.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: A panel of cardiologists who reviewed every trial found that the diet lowers cholesterol. So it probably improves heart health. || different-form || Relevant experts reviewing evidence is a fair basis for a hedged conclusion.
+B: Most people who try Vitalite say they feel better. So it must improve heart health. || wrong-flaw || Popular opinion, not authority.
+C*: The pop star Mateo King says the new tax law will help small businesses. So the law must help small businesses. || Correct. Same flaw: a celebrity's view on a subject outside their expertise is treated as proof.
+D: The diet's critics are paid by rival companies, so the diet must work. || wrong-flaw || This attacks the critics instead of testing the claim.
+E: Since Varga started the diet, she has won three tournaments. So the diet improved her game. || wrong-flaw || A causal leap from a sequence.
+T: Fame isn't expertise. Find the choice that leans on someone whose authority doesn't cover the topic.
+
+=== r-pfl-23 | pflaw-cond | medium | conditional
+S: If the Dunmore factory reopens, the town will gain jobs, and if the town gains jobs, housing prices there will rise. Housing prices in the town have risen. So the Dunmore factory must have reopened.
+Q: The flawed pattern of reasoning in which one of the following arguments is most similar to that in the argument above?
+A: If Priya wins the scholarship, she will attend Wexley College, and if she attends Wexley, she will move to Boston. Priya won the scholarship. So she will move to Boston. || different-form || Valid. It runs the chain forward.
+B: If Priya wins the scholarship, she will attend Wexley, and if she attends Wexley, she will move to Boston. Priya has not moved to Boston. So she did not win the scholarship. || different-form || Valid. It runs the chain backward from a denied result.
+C*: If Priya wins the scholarship, she will attend Wexley College, and if she attends Wexley, she will move to Boston. Priya has moved to Boston. So she must have won the scholarship. || Correct. Same flaw: a chain of conditionals, then the final result is used to conclude the first condition. People move to Boston for many reasons.
+D: If Priya wins the scholarship, she will attend Wexley, and if she attends Wexley, she will move to Boston. Priya did not win the scholarship. So she won't move to Boston. || wrong-flaw || This denies the first condition, a negation error.
+E: If Priya wins the scholarship, she will attend Wexley. She is attending Wexley. So she won the scholarship. || different-form || Also a reversal, but with one conditional instead of a chain, so its pattern is less similar.
+T: Match the whole structure: the number of links and which end is affirmed or denied.
+
+=== r-pfl-24 | pflaw-cond | medium | conditional
+S: A painting sells for over a million dollars at the Hollis auction whenever it is both signed by the artist and in excellent condition. The Halvorsen landscape is signed but is not in excellent condition. So it will not sell for over a million dollars.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: A runner sets a course record whenever the weather is cool and the course is dry. No one set a record today. So it was not both cool and dry. || different-form || Valid. Denying the result rules out the pair of conditions.
+B*: A runner sets a course record whenever the weather is cool and the course is dry. Today was cool, but the course was wet. So no one set a course record today. || Correct. Same flaw: the two conditions together guarantee the result. When one fails, the argument concludes the result fails, but it might still happen another way.
+C: A runner sets a record only if it is cool and the course is dry. Today was cool and dry. So someone set a record. || wrong-flaw || This treats requirements as a guarantee, a reversal error.
+D: Most course records are set on cool days. Today was cool. So a record was set. || wrong-flaw || A tendency treated as a certainty.
+E: A runner sets a course record whenever the weather is cool and the course is dry. Today was cool and dry. So someone set a record. || different-form || Valid. Both conditions held.
+T: When two conditions are enough together, missing one tells you nothing. Don't confuse "enough" with "required."
+
+=== r-pfl-25 | pflaw-quant | medium | quantifiers
+S: Not every film directed by Ana Kovacs has been a box-office hit. So none of her films has been a box-office hit.
+Q: Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+A: None of the apples in this basket is ripe. So not all of them are ripe. || different-form || Valid, as long as the basket isn't empty.
+B*: Not all of the tomatoes in this crate are ripe. So none of them is ripe. || Correct. Same flaw: "not all" is treated as "none." Some tomatoes may still be ripe, just as some films may still be hits.
+C: Most of the apples in this basket are ripe. So all of them are ripe. || wrong-flaw || "Most" treated as "all," a different quantifier error.
+D: Some of the apples in this basket are ripe. So some of them are not ripe. || wrong-flaw || "Some" treated as "some but not all."
+E: All of the apples in this basket are ripe, and this apple is from the basket. So it's ripe. || different-form || Valid.
+T: "Not all" means at least one isn't. It leaves room for most, or all but one, to be.
+
+=== r-pfl-26 | pflaw-gen | medium | conditional
+S: Every Olympic marathon champion of the past fifty years trained at high altitude. So any runner who trains at high altitude will become an Olympic marathon champion.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Every bestselling cookbook last year had glossy photographs. The cookbook Fennel was a bestseller last year. So it had glossy photographs. || different-form || Valid. It applies the pattern to a member.
+B*: Every bestselling cookbook last year had glossy photographs. So any cookbook with glossy photographs will become a bestseller. || Correct. Same flaw: a trait shared by every success is treated as a guarantee of success. Plenty of failures may share it too.
+C: Most bestselling cookbooks last year had glossy photographs, so this year's bestsellers probably will too. || different-form || A hedged prediction from a pattern.
+D: Since the publisher added glossy photographs, its sales have risen. So the photographs raised sales. || wrong-flaw || A causal leap from a sequence.
+E: The author of Fennel was rude to her fans, so the book must be bad. || wrong-flaw || A personal attack.
+T: "All winners had X" doesn't mean "X makes winners." That reversal is the flaw to match.
+
+=== r-pfl-27 | pflaw-gen | medium | structure
+S: It is possible that the missing documents were taken by someone in the accounting office, since everyone in that office had access to the file room. So someone in the accounting office took the documents.
+Q: The flawed pattern of reasoning in which one of the following arguments is most similar to that in the argument above?
+A: The fire at the Lowry warehouse started either from faulty wiring or from a candle. It didn't start from a candle. So it started from faulty wiring. || different-form || Valid elimination.
+B*: It is possible that the fire at the Lowry warehouse was started by faulty wiring, since the building's wiring was old. So faulty wiring started the fire. || Correct. Same flaw: the argument shows only that something could have happened and concludes that it did.
+C: Investigators found that the fire began at a melted outlet and ruled out every other source. So faulty wiring probably started it. || different-form || A reasonable conclusion from real evidence.
+D: Most fires in old warehouses are caused by faulty wiring. The Lowry warehouse is old. So faulty wiring must have caused its fire. || wrong-flaw || "Most" treated as "all."
+E: The warehouse's owner has been sued before, so he must have started the fire. || wrong-flaw || Character used as proof.
+T: "Could have" isn't "did." Look for the choice that jumps from a possibility to a fact.
+
+=== r-pfl-28 | pflaw-quant | medium | quantifiers
+S: Most of the restaurants in the Harbor District have outdoor seating. All of the restaurants that opened this year are in the Harbor District. So most of the restaurants that opened this year have outdoor seating.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: Most of the books in the Elm Library are hardcovers, and every hardcover in the library has a dust jacket. So most of the library's books have dust jackets. || different-form || Valid: a "most" followed by an "all."
+B*: Most of the books in the Elm Library are hardcovers. All of the books Jun borrowed this month came from the Elm Library. So most of the books Jun borrowed this month are hardcovers. || Correct. Same flaw: a "most" about a big group is applied to a smaller group inside it. Jun's books, like the new restaurants, could be in the minority.
+C: All of the books Jun borrowed came from the library, and no book in the library is a paperback. So none of Jun's books is a paperback. || different-form || Valid.
+D: Most of the books in the library are hardcovers. So most hardcovers are in the library. || wrong-flaw || This flips a "most" statement.
+E: Some books Jun borrowed are novels, and some novels are hardcovers. So some books Jun borrowed are hardcovers. || wrong-flaw || A "some plus some" error.
+T: A "most" about a group doesn't pass down to a subgroup. The subgroup could sit in the minority.
+
+=== r-pfl-29 | pflaw-gen | easy | structure
+S: Our town has held its harvest fair on the first Saturday of October for a hundred years. So the fair should stay on that date.
+Q: The flawed pattern of reasoning in which one of the following is most similar to that in the argument above?
+A: The bakery's sales have fallen since it changed its recipes, and customers say they miss the old ones. So it should bring the old recipes back. || different-form || This gives real reasons for the recommendation.
+B: Most bakeries in town open at 6 a.m. So this one should too. || wrong-flaw || This leans on what others do now, not on tradition.
+C: If the bakery changes its hours, it will lose customers. It didn't change its hours. So it won't lose customers. || wrong-flaw || A negation error.
+D: The bakery's new owner once ran a failed restaurant, so his ideas are bad. || wrong-flaw || A personal attack.
+E*: The Ellison family has run its bakery the same way for three generations. So the bakery should keep doing everything exactly the same way. || Correct. Same flaw: a practice is defended only because it's old.
+T: "We've always done it this way" is an appeal to tradition, which gives no reason the practice is good.

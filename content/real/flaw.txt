@@ -1,0 +1,404 @@
+# Flaw. Modeled on real LSAT flaw questions, with every standard flaw family: reversal,
+# negation, quantifiers, part and whole, attacking the source, shifting meaning, lack of
+# evidence, false choice, circular reasoning, and bad comparisons. Answer choices describe
+# reasoning in general terms, the way the LSAT does.
+
+=== r-flaw-01 | flaw-rev | easy | conditional
+S: Real estate agent: Every house in the Glenwood neighborhood that sold for over $800,000 last year had a renovated kitchen. The Patel house, which is in Glenwood, has a renovated kitchen. So it will sell for over $800,000.
+Q: The reasoning in the agent's argument is most vulnerable to criticism on the grounds that the argument
+A*: takes a feature that every high-priced sale had as a guarantee of a high price || Correct. A renovated kitchen came with every big sale, but that doesn't mean a renovated kitchen produces one.
+B: relies on sales data from only one neighborhood || wrong-flaw || The Patel house is in Glenwood, so Glenwood's data are the right data.
+C: assumes that a renovated kitchen is the most valuable feature a house can have || wrong-flaw || The argument makes no such ranking.
+D: attacks the motives of people who might disagree || wrong-flaw || No one's motives come up.
+E: treats an expert's opinion as conclusive || wrong-flaw || The agent gives data, not an appeal to authority.
+T: "Every X had Y, this has Y, so it's an X" is the classic reversal.
+
+=== r-flaw-02 | flaw-rev | medium | conditional
+S: Hiring manager: Every employee who has been promoted to manager here in the past five years had completed our leadership course. Kenji has completed the leadership course, so he will soon be promoted to manager.
+Q: The hiring manager's reasoning is flawed because the argument
+A: generalizes from too small a group of employees || wrong-flaw || Five years of promotions is a reasonable basis. The problem is the direction of the inference.
+B*: treats completing the course, which every recent promotion has required, as enough to ensure a promotion || Correct. The course came with every promotion, but plenty of people who complete it may never be promoted.
+C: overlooks the possibility that the leadership course is not useful || wrong-flaw || Usefulness doesn't matter to the inference.
+D: assumes that Kenji wants to be promoted || wrong-flaw || Even if he does, the course still wouldn't guarantee the promotion.
+E: confuses a cause with its effect || wrong-flaw || No cause-and-effect reversal is involved.
+T: A requirement that every success met is not a ticket to success.
+
+=== r-flaw-03 | flaw-rev | medium | conditional
+S: Wine critic: Only wines aged in oak barrels develop vanilla notes. This wine has been aged in oak barrels, so it will develop vanilla notes.
+Q: Which one of the following most accurately describes a flaw in the critic's reasoning?
+A: It relies on the authority of a critic. || wrong-flaw || The critic gives a reason, not just an opinion.
+B: It fails to consider that some wines develop vanilla notes without oak aging. || wrong-flaw || That would contradict the premise. The flaw is in how the premise is used.
+C*: It treats a condition that is required for vanilla notes as if it guaranteed them. || Correct. "Only oak-aged wines develop vanilla notes" means vanilla requires oak, not that oak produces vanilla.
+D: It assumes that all wines aged in oak taste the same. || wrong-flaw || Taste in general isn't the issue.
+E: It confuses a wine's age with its quality. || wrong-flaw || Quality never comes up.
+T: Translate "only A are B" as B → A. Then check which way the argument runs.
+
+=== r-flaw-04 | flaw-neg | easy | conditional
+S: Parent: If my son studies for at least an hour every night, he'll pass his chemistry class. But he refuses to study that much. So he's going to fail chemistry.
+Q: The parent's reasoning is most vulnerable to criticism on the grounds that it
+A*: overlooks the possibility that the son could pass chemistry without studying an hour every night || Correct. Studying an hour a night guarantees passing, but nothing says it's the only way to pass.
+B: assumes that studying an hour a night is enough to pass || wrong-flaw || That's a premise. The flaw is in what's concluded from it.
+C: relies on an unrepresentative sample || wrong-flaw || No sample is involved.
+D: attacks the son's character instead of addressing his studying || wrong-flaw || There's no personal attack.
+E: confuses passing a class with mastering its material || wrong-flaw || Mastery never comes up.
+T: If A guarantees B, missing A tells you nothing about B. Look for the choice that names other routes to B.
+
+=== r-flaw-05 | flaw-neg | medium | conditional
+S: Mayor: If the new factory opens in Riverton, unemployment in the town will drop. But the factory's owners have decided to build in Dalton instead. So unemployment in Riverton will not drop.
+Q: The mayor's argument is flawed because it
+A: assumes that the factory would have hired Riverton residents || wrong-flaw || The premise already says unemployment would drop, so this isn't where the reasoning goes wrong.
+B: takes for granted that Dalton needs the factory more than Riverton does || wrong-flaw || No comparison of need is made.
+C*: treats the factory's opening as the only thing that could lower unemployment in Riverton || Correct. The factory would have been enough to cut unemployment, but other things could cut it too.
+D: relies on a prediction about the future || wrong-flaw || Predictions aren't flawed in themselves.
+E: confuses the factory's owners with the town's officials || wrong-flaw || No such confusion appears.
+T: "One way to get B is gone, so no B" ignores all the other ways.
+
+=== r-flaw-06 | flaw-neg | easy | conditional
+S: Whenever the Delmar Symphony performs an all-Beethoven program, the concert hall sells out. Next month's concerts include no Beethoven at all, so they will not sell out.
+Q: The reasoning in the argument is most vulnerable to criticism on the grounds that it
+A: fails to consider that some Beethoven programs might not sell out || wrong-flaw || The premise says they always do.
+B*: overlooks the possibility that other programs could also sell out the hall || Correct. Beethoven guarantees a sellout, but other music might fill the hall too.
+C: assumes that Beethoven is the most popular composer || wrong-flaw || The argument doesn't rank composers.
+D: generalizes from a single concert || wrong-flaw || "Whenever" describes a pattern, not one concert.
+E: assumes that the Delmar Symphony will perform next month's concerts || wrong-flaw || That's fair background, not the flaw.
+T: Negation flaws assume the guaranteed route is the only route.
+
+=== r-flaw-07 | flaw-neg | medium | conditional
+S: Product manager: Our app will reach a million users this year if we launch the new version by June. Because the launch has been delayed until September, the app will fall short of a million users this year.
+Q: Which one of the following most accurately describes a flaw in the product manager's reasoning?
+A*: It treats something that would be enough to reach a million users as if it were required to reach that goal. || Correct. A June launch would guarantee the goal, but a September launch, or something else, could still get there.
+B: It fails to consider that the September version might have fewer features. || wrong-flaw || Features don't bear on the logical gap.
+C: It assumes that competitors will not launch apps this year. || wrong-flaw || Competitors aren't part of the argument.
+D: It relies on the company's own projections, which may be biased. || wrong-flaw || The flaw is in the logic, not the source.
+E: It confuses downloads with active users. || wrong-flaw || The argument never mentions downloads.
+T: LSAT flaw answers often describe a negation as "treats a sufficient condition as necessary." Learn to recognize both phrasings.
+
+=== r-flaw-08 | flaw-quant | easy | quantifiers
+S: Most of the students in Professor Ruiz's statistics course are economics majors. Sam is in Professor Ruiz's statistics course. So Sam is an economics major.
+Q: The argument's reasoning is flawed because the argument
+A*: treats what is true of most members of a group as true of one particular member || Correct. "Most" leaves room for Sam to be one of the exceptions.
+B: assumes economics majors are better at statistics || wrong-flaw || Ability never comes up.
+C: relies on a sample that is too small || wrong-flaw || No sample is used.
+D: confuses a requirement with a guarantee || wrong-flaw || There's no conditional here, just "most."
+E: overlooks that Sam might take other courses || wrong-flaw || Irrelevant to his major.
+T: "Most" supports "probably," never "definitely."
+
+=== r-flaw-09 | flaw-quant | medium | quantifiers
+S: Survey analyst: Most of the people who attended the Harbor Festival live in Port Allen. Most Port Allen residents support the proposed ferry route. So most of the festival's attendees support the proposed ferry route.
+Q: The analyst's reasoning is most vulnerable to criticism on the grounds that it
+A: relies on a survey that may not represent Port Allen residents || wrong-flaw || The argument presents both facts as given. The problem is how they're combined.
+B*: fails to consider that the Port Allen residents who attended the festival might be among those who oppose the route || Correct. Two "most" statements don't chain. The festival-goers from Port Allen could be the minority that opposes the route.
+C: assumes that the festival was held in Port Allen || wrong-flaw || The location doesn't matter.
+D: confuses support for the ferry route with support for the festival || wrong-flaw || No such confusion appears.
+E: treats a claim about some residents as a claim about all of them || wrong-flaw || The argument never says "all."
+T: Most of A are B, most of B are C: the A's that are B might all be among the B's that aren't C.
+
+=== r-flaw-10 | flaw-quant | medium | quantifiers
+S: Not every restaurant on Bay Street passed its most recent health inspection. So none of the restaurants on Bay Street can be trusted to serve safe food.
+Q: The reasoning in the argument is flawed because the argument
+A*: moves from the claim that some restaurants failed to a conclusion about every restaurant || Correct. "Not every one passed" means at least one failed. It doesn't mean all of them failed.
+B: assumes that health inspections are always accurate || wrong-flaw || Even accurate inspections wouldn't fix the leap from some to all.
+C: relies on outdated inspection results || wrong-flaw || The results are the most recent ones.
+D: attacks the restaurants' owners rather than their food || wrong-flaw || There's no personal attack.
+E: confuses passing an inspection with serving good food || wrong-flaw || The argument is about safety, which is what inspections check.
+T: "Not all" isn't "none." Watch for conclusions that jump from a few to everyone.
+
+=== r-flaw-11 | flaw-quant | medium | quantifiers
+S: Most of the apartments in the Lindell complex are rent-controlled. All of the apartments listed for rent this month are in the Lindell complex. So most of the apartments listed for rent this month are rent-controlled.
+Q: Which one of the following most accurately describes a flaw in the argument?
+A: It assumes that the complex's managers set rents fairly. || wrong-flaw || Fairness doesn't matter.
+B: It confuses being listed for rent with being rented. || wrong-flaw || The argument stays with listed apartments throughout.
+C*: It overlooks the possibility that this month's listings come mostly from the complex's units that aren't rent-controlled. || Correct. A "most" about the whole complex says nothing about a small group within it.
+D: It treats a claim about all apartments as a claim about most of them. || wrong-flaw || That's not the mistake.
+E: It relies on evidence about a single month. || wrong-flaw || The conclusion is about this month only.
+T: A subgroup can sit entirely in the minority. "Most" doesn't pass down to a part.
+
+=== r-flaw-12 | flaw-part | easy | structure
+S: Each member of the Halvorsen String Quartet is an outstanding soloist. So the quartet must be an outstanding ensemble.
+Q: The argument's reasoning is flawed because the argument
+A*: assumes that a group must have a quality simply because each of its members has it || Correct. Great soloists can still make a poor ensemble if they don't play well together.
+B: assumes that what is true of a group is true of each of its members || wrong-flaw || That's the reverse error, from whole to part.
+C: relies on the musicians' opinions of themselves || wrong-flaw || No one's opinion is cited.
+D: confuses being a soloist with being a member of the quartet || wrong-flaw || The members are both.
+E: generalizes from too few performances || wrong-flaw || No performances are mentioned.
+T: Part to whole: each piece's quality doesn't guarantee the group's.
+
+=== r-flaw-13 | flaw-part | medium | structure
+S: The Ardmore School District has the highest average test scores in the state. So Lincoln Elementary, one of Ardmore's schools, must have high test scores.
+Q: Which one of the following most accurately describes a flaw in the argument?
+A: It assumes that test scores measure what students learn. || wrong-flaw || The argument is about scores, not learning.
+B*: It infers that a part of a whole has a property merely because the whole has it. || Correct. A district can have a high average while one of its schools scores low.
+C: It infers that a whole has a property because each of its parts has it. || wrong-flaw || That's the reverse error.
+D: It relies on a single year of test scores. || wrong-flaw || No years are mentioned.
+E: It confuses the district with the state. || wrong-flaw || The comparison to the state is just context.
+T: Whole to part is the mirror image of part to whole. Check the direction.
+
+=== r-flaw-14 | flaw-part | medium | structure
+S: City planner: Each of the proposed changes to the downtown bus routes would save the city money. So adopting all of the changes together would save the city money.
+Q: The planner's reasoning is most vulnerable to criticism on the grounds that it
+A*: presumes that what holds of each change considered separately also holds when the changes are combined || Correct. Changes that each save money alone might interact, for example by stranding riders or requiring a new depot, so the combination could cost more.
+B: assumes that the changes would be popular with riders || wrong-flaw || Popularity isn't part of the argument.
+C: fails to consider that some changes would save more than others || wrong-flaw || Different savings don't matter if each one saves.
+D: relies on the planner's own estimates || wrong-flaw || The source isn't the issue.
+E: confuses saving money with reducing service || wrong-flaw || Service levels aren't mentioned.
+T: Hard part-to-whole flaws look reasonable. Ask whether the parts might interact.
+
+=== r-flaw-15 | flaw-part | medium | numbers
+S: The average salary at Corvid Tech is over $150,000. So Corvid Tech's receptionists must be well paid.
+Q: The argument is flawed because it
+A: assumes that a high salary makes a job enjoyable || wrong-flaw || Enjoyment isn't discussed.
+B: confuses Corvid Tech with other technology companies || wrong-flaw || Only Corvid is discussed.
+C: relies on a salary figure that may be outdated || wrong-flaw || Even a current figure wouldn't fix the flaw.
+D*: takes for granted that a figure describing the company as a whole applies to every group within it || Correct. A high average can come from engineers and executives while receptionists earn far less.
+E: fails to consider that receptionists may also receive bonuses || wrong-flaw || Bonuses would only help the conclusion.
+T: Averages describe the whole. They don't tell you about any particular group.
+
+=== r-flaw-16 | flaw-source | easy | structure
+S: Councilmember Ortiz claims that the new bike lanes will make streets safer. But Ortiz rides a bike to work every day, so of course she would say that. Her claim should be dismissed.
+Q: The reasoning in the argument is flawed because the argument
+A*: rejects a claim because of something about the person making it rather than the evidence for it || Correct. Ortiz's commute says nothing about whether the lanes improve safety.
+B: relies on an unrepresentative sample of cyclists || wrong-flaw || No sample is used.
+C: confuses safety for cyclists with safety for drivers || wrong-flaw || The argument doesn't break down safety.
+D: assumes that bike lanes are expensive || wrong-flaw || Cost isn't mentioned.
+E: treats a correlation as proof of cause || wrong-flaw || No correlation is cited.
+T: Attacking the speaker instead of the claim is the personal-attack (ad hominem) flaw.
+
+=== r-flaw-17 | flaw-source | medium | structure
+S: The actor Theo Lane, who played a doctor on television for ten years, says that the Reviva supplement improves memory. With that kind of experience behind his endorsement, Reviva must work.
+Q: Which one of the following most accurately describes a flaw in the argument?
+A: It rejects a claim because of who makes it. || wrong-flaw || It does the opposite, accepting a claim because of who makes it.
+B*: It treats as authoritative a source whose experience doesn't make him an expert on the subject. || Correct. Playing a doctor on TV isn't medical expertise.
+C: It generalizes from one person's experience with the supplement. || wrong-flaw || Lane's own use isn't mentioned.
+D: It confuses memory with intelligence. || wrong-flaw || Intelligence never comes up.
+E: It assumes that the supplement is safe. || wrong-flaw || Safety isn't part of the argument.
+T: Ask whether the cited authority is an expert in this specific field.
+
+=== r-flaw-18 | flaw-source | medium | structure
+S: Over two million people have bought the Sleepwell mattress, and nearly all of them give it five stars online. So the Sleepwell must be the best mattress for people with back pain.
+Q: The argument's reasoning is most vulnerable to criticism on the grounds that it
+A*: takes a product's popularity as proof that it suits a specific need || Correct. Many happy buyers doesn't show the mattress is best for back pain in particular.
+B: rejects the views of experts on back pain || wrong-flaw || No experts are mentioned.
+C: confuses buying a mattress with sleeping on it || wrong-flaw || No such confusion appears.
+D: relies on the testimony of a single customer || wrong-flaw || It relies on millions.
+E: assumes that mattresses cause back pain || wrong-flaw || The argument doesn't say what causes back pain.
+T: Popularity can be evidence of something, but rarely of the specific claim being made.
+
+=== r-flaw-19 | flaw-source | medium | structure
+S: Dr. Kim argues that people should eat less sugar to protect their health. But Dr. Kim herself eats dessert every night. So her argument is unpersuasive.
+Q: The reasoning in the argument is flawed because it
+A*: criticizes the person who made an argument rather than the argument itself || Correct. Whether Dr. Kim follows her own advice has no bearing on whether the advice is sound.
+B: assumes that dessert is unhealthy || wrong-flaw || The flaw is judging the argument by the arguer's habits.
+C: confuses eating sugar with eating dessert || wrong-flaw || The two are closely linked here, and that isn't the problem.
+D: relies on an expert's opinion || wrong-flaw || It does the reverse, dismissing an expert.
+E: generalizes from a single dinner || wrong-flaw || "Every night" is a habit, not one dinner.
+T: Hypocrisy doesn't make an argument wrong. The "you too" attack is a kind of ad hominem.
+
+=== r-flaw-20 | flaw-source | medium | structure
+S: Brightside Energy has released a study showing that its new wind turbines kill fewer birds than older designs. But Brightside sells those turbines. So the study's findings are false.
+Q: Which one of the following most accurately describes a flaw in the argument?
+A: It fails to consider that older turbines might kill more birds. || wrong-flaw || That's exactly what the study says.
+B*: It concludes that a study's findings are false merely because the company that produced them has an interest in them. || Correct. A stake in the outcome might be a reason to check the study, but it doesn't show the findings are wrong.
+C: It assumes that turbines are the only thing that harms birds. || wrong-flaw || The argument doesn't say this.
+D: It relies on a study that is too small. || wrong-flaw || Study size isn't mentioned.
+E: It confuses killing birds with harming wildlife in general. || wrong-flaw || The study and the argument both stick to birds.
+T: Bias is a reason for caution, not proof of falsehood. Hard versions hinge on "false" versus "doubtful."
+
+=== r-flaw-21 | flaw-shift | medium | structure
+S: Critic: Several reviewers have praised the novel's ending as unbelievable. And a story that's unbelievable can't be taken seriously as realistic fiction. So the novel fails as realistic fiction.
+Q: The critic's reasoning is flawed because it
+A*: uses a key word in two different senses || Correct. The reviewers meant "unbelievable" as amazing, while the critic treats it as implausible.
+B: relies on reviewers who may be biased || wrong-flaw || Bias isn't the problem. The meaning of the word is.
+C: treats a few reviewers' opinion as representative || wrong-flaw || The issue is meaning, not sample size.
+D: assumes that realistic fiction must have a happy ending || wrong-flaw || Happy endings never come up.
+E: attacks the reviewers instead of the novel || wrong-flaw || The critic relies on the reviewers' word.
+T: When praise turns into criticism mid-argument, look for a word that changed meaning.
+
+=== r-flaw-22 | flaw-shift | medium | numbers
+S: Economist: The government says inflation is "under control" because it has stayed below 3 percent a year. But prices are still rising every month, and something that keeps rising isn't under control. So the government's claim is false.
+Q: The economist's reasoning is most vulnerable to criticism on the grounds that it
+A: relies on an inaccurate inflation figure || wrong-flaw || The economist accepts the figure.
+B: assumes that the government wants to mislead the public || wrong-flaw || Motives aren't discussed.
+C*: takes a phrase to mean something different from what the government meant by it || Correct. The government meant inflation is within its target. The economist treats "under control" as meaning prices aren't rising at all.
+D: fails to consider that inflation might rise above 3 percent in the future || wrong-flaw || The future isn't the issue.
+E: generalizes from a single month of prices || wrong-flaw || Prices rising every month is a pattern.
+T: A claim can be "refuted" only in the sense it was made. Swapping in another sense is equivocation.
+
+=== r-flaw-23 | flaw-shift | easy | structure
+S: Museum visitor: The sign says that the Ancient Wonders exhibit is free to members. I'm a member of the public, so I can see the exhibit for free.
+Q: The visitor's reasoning is flawed because it
+A*: shifts from one meaning of a word to another || Correct. The sign means museum members, but the visitor uses "member" in the sense of "member of the public."
+B: assumes that the sign is accurate || wrong-flaw || Trusting the sign is reasonable.
+C: relies on a single sign || wrong-flaw || One sign is enough if it's read correctly.
+D: confuses the exhibit with the museum || wrong-flaw || No such confusion appears.
+E: assumes the visitor has been to the museum before || wrong-flaw || Past visits aren't mentioned.
+T: Ask whether a repeated word means the same thing each time.
+
+=== r-flaw-24 | flaw-shift | medium | numbers
+S: The researchers reported a "significant" difference in memory scores between people who took the supplement and people who didn't. So the supplement has a significant effect on memory, and everyone worried about memory loss should take it.
+Q: Which one of the following most accurately describes a flaw in the argument?
+A*: It takes a term used in a technical sense to carry its everyday meaning. || Correct. In research, "significant" means unlikely to be due to chance, not large or important. A tiny effect can be statistically significant.
+B: It relies on a study that may have been too small. || wrong-flaw || Size isn't the problem the argument shows.
+C: It assumes that memory loss is common. || wrong-flaw || The argument doesn't depend on that.
+D: It confuses the people who took the supplement with those who didn't. || wrong-flaw || The groups are kept apart.
+E: It rejects the study's findings without good reason. || wrong-flaw || It accepts them, and reads too much into them.
+T: Technical words like "significant," "theory," and "normal" are common equivocation traps.
+
+=== r-flaw-25 | flaw-absence | easy | structure
+S: No study has ever shown that the herb kava helps people sleep. So kava does not help people sleep.
+Q: The reasoning in the argument is flawed because the argument
+A*: treats a lack of evidence that kava helps as evidence that it doesn't || Correct. No one showing it works isn't the same as showing it doesn't work.
+B: relies on studies that may be flawed || wrong-flaw || The argument relies on the absence of studies.
+C: assumes that sleep problems have a single cause || wrong-flaw || Causes of sleep problems aren't discussed.
+D: attacks the people who sell kava || wrong-flaw || Sellers aren't mentioned.
+E: confuses helping people sleep with curing insomnia || wrong-flaw || Insomnia never comes up.
+T: Absence of evidence isn't evidence of absence.
+
+=== r-flaw-26 | flaw-absence | medium | structure
+S: Investigator: We found no fingerprints at the scene that match the suspect's. So the suspect was never at the scene.
+Q: The investigator's reasoning is most vulnerable to criticism on the grounds that it
+A: relies on an unreliable witness || wrong-flaw || There's no witness.
+B*: takes the absence of one kind of evidence to prove that something did not happen || Correct. The suspect could have worn gloves or touched nothing.
+C: assumes the suspect had a motive || wrong-flaw || Motive isn't mentioned.
+D: confuses fingerprints with other kinds of evidence || wrong-flaw || No confusion between kinds of evidence appears.
+E: generalizes from one crime to all crimes || wrong-flaw || Only one crime is discussed.
+T: Missing evidence rules something out only if it would have been found had the thing happened.
+
+=== r-flaw-27 | flaw-absence | medium | structure
+S: Since the proposed road could bring heavy traffic through the Elm Street neighborhood, building it will make the neighborhood more dangerous for children.
+Q: Which one of the following most accurately describes a flaw in the argument?
+A*: It treats something that could happen as something that will happen. || Correct. "Could bring heavy traffic" doesn't support "will make it more dangerous."
+B: It assumes that traffic is the only danger to children. || wrong-flaw || The argument needs only that traffic is a danger.
+C: It relies on the opinions of neighborhood parents. || wrong-flaw || No opinions are cited.
+D: It confuses the road with the neighborhood. || wrong-flaw || No such confusion appears.
+E: It generalizes from one neighborhood to the whole city. || wrong-flaw || The conclusion is about Elm Street only.
+T: Possible isn't probable, and probable isn't certain. Match the conclusion's strength to its support.
+
+=== r-flaw-28 | flaw-absence | medium | structure
+S: Historian: The general was the only officer with the authority to order the retreat, so it is possible that he ordered it himself. Therefore, the general ordered the retreat.
+Q: The historian's reasoning is flawed because it
+A: relies on records that may be incomplete || wrong-flaw || No records are cited.
+B*: infers that something happened merely because it was possible for it to happen || Correct. Having authority makes it possible he gave the order. It doesn't show he did. Someone could have retreated without orders.
+C: assumes that the general was a poor leader || wrong-flaw || His leadership isn't judged.
+D: confuses authority with responsibility || wrong-flaw || The leap is from possible to actual, not authority to blame.
+E: rejects other historians' views without argument || wrong-flaw || No other views are mentioned.
+T: When "possible" appears in the premises and "did" in the conclusion, that's the gap.
+
+=== r-flaw-29 | flaw-choice | easy | structure
+S: School board member: We either cut the music program or raise student fees. Students can't afford higher fees. So we must cut the music program.
+Q: The board member's reasoning is most vulnerable to criticism on the grounds that it
+A*: presents two options as the only ones when there may be others || Correct. Cutting other costs or finding new funding might be possible.
+B: assumes that the music program is unpopular || wrong-flaw || Popularity isn't discussed.
+C: attacks students who oppose higher fees || wrong-flaw || No one is attacked.
+D: relies on a small sample of students || wrong-flaw || No sample is used.
+E: confuses the music program with the arts program || wrong-flaw || Only music is discussed.
+T: "Either A or B" deserves a second look. Are those really the only choices?
+
+=== r-flaw-30 | flaw-choice | medium | structure
+S: Since the new mayor hasn't cut taxes, she must want to raise them.
+Q: The reasoning in the argument is flawed because the argument
+A: relies on what the mayor's opponents say || wrong-flaw || No opponents are cited.
+B*: overlooks the possibility that the mayor wants to keep taxes where they are || Correct. Not cutting taxes leaves a middle option: keeping them the same.
+C: assumes that tax cuts are always good || wrong-flaw || The argument makes no value judgment.
+D: treats the mayor's past statements as reliable || wrong-flaw || No statements are cited.
+E: generalizes from one mayor to all mayors || wrong-flaw || Only this mayor is discussed.
+T: False choices are often hidden: "not A, so the opposite of A" skips the middle ground.
+
+=== r-flaw-31 | flaw-choice | medium | structure
+S: Activist: Anyone who isn't with us is against us. The Harper Foundation declined to sign our petition. So the Harper Foundation opposes our cause.
+Q: The activist's argument is flawed because it
+A*: assumes that anyone who does not support the cause must oppose it || Correct. The foundation might be neutral, or might support the cause but avoid petitions.
+B: attacks the foundation's motives || wrong-flaw || No motives are discussed.
+C: relies on a petition that few people signed || wrong-flaw || The number of signers isn't mentioned.
+D: confuses signing a petition with donating money || wrong-flaw || Donations aren't mentioned.
+E: generalizes from one foundation to all foundations || wrong-flaw || The conclusion is about Harper only.
+T: "With us or against us" leaves out neutral and other in-between positions.
+
+=== r-flaw-32 | flaw-choice | medium | causal
+S: Biologist: The frog population in Clear Lake has fallen sharply. Tests found no pesticide in the lake. So the new fungus spreading through the region must be responsible for the decline.
+Q: Which one of the following most accurately describes a flaw in the biologist's reasoning?
+A*: It assumes, without justification, that pesticide and the fungus are the only possible causes of the decline. || Correct. Ruling out pesticide leaves many other possible causes, such as habitat loss, predators, or drought.
+B: It assumes that frogs are more sensitive to pesticides than other animals are. || wrong-flaw || No comparison with other animals is made.
+C: It confuses a decline in frogs with their extinction. || wrong-flaw || The argument speaks only of a decline.
+D: It generalizes from one lake to every lake in the region. || wrong-flaw || The conclusion is about Clear Lake.
+E: It treats the fungus as both a cause and an effect. || wrong-flaw || There's no such circularity.
+T: Eliminating one cause supports a second cause only if they're the only two. Watch for an unstated either-or.
+
+=== r-flaw-33 | flaw-circular | easy | structure
+S: The Ridgeline is the most reliable car on the market, since no other car on the market is as dependable.
+Q: The reasoning in the argument is flawed because the argument
+A*: offers as support a claim that simply restates the conclusion || Correct. "No other car is as dependable" just means "it's the most reliable."
+B: relies on a survey of car owners || wrong-flaw || No survey is cited.
+C: confuses reliability with safety || wrong-flaw || Safety never comes up.
+D: generalizes from a single car || wrong-flaw || There's no generalization.
+E: attacks the makers of other cars || wrong-flaw || No one is attacked.
+T: If the premise and the conclusion say the same thing in different words, the argument is circular.
+
+=== r-flaw-34 | flaw-circular | medium | structure
+S: Editor: The Daily Ledger's reporting is accurate. After all, the Ledger has a strict policy of printing only accurate stories, and the Ledger's editors confirm that the policy is always followed.
+Q: The editor's reasoning is most vulnerable to criticism on the grounds that it
+A*: relies on the very source whose reliability is in question to establish that source's reliability || Correct. Whether the Ledger is accurate is the question, so the Ledger's own assurances can't settle it.
+B: attacks rival newspapers instead of defending the Ledger || wrong-flaw || No rivals are mentioned.
+C: confuses accuracy with fairness || wrong-flaw || Fairness never comes up.
+D: generalizes from a few stories to all of the Ledger's reporting || wrong-flaw || No particular stories are cited.
+E: relies on the opinions of the Ledger's readers || wrong-flaw || Readers aren't mentioned.
+T: Asking a source to vouch for itself assumes the very thing in question.
+
+=== r-flaw-35 | flaw-circular | medium | structure
+S: Jazz is the most sophisticated form of music. After all, it takes a more sophisticated ear to appreciate jazz than to appreciate any other kind of music.
+Q: Which one of the following most accurately describes a flaw in the argument?
+A*: It supports its conclusion with a claim that amounts to the same thing. || Correct. Saying jazz takes the most sophisticated ear is just another way of saying it's the most sophisticated music.
+B: It relies on the opinions of jazz musicians. || wrong-flaw || No one's opinion is cited.
+C: It confuses popularity with sophistication. || wrong-flaw || Popularity isn't mentioned.
+D: It generalizes from a single jazz performance. || wrong-flaw || No performance is mentioned.
+E: It attacks people who dislike jazz. || wrong-flaw || No one is attacked.
+T: Test the premise: would anyone who doubts the conclusion accept it? If not, the argument may be circular.
+
+=== r-flaw-36 | flaw-compare | medium | structure
+S: Commentator: Running a country is like running a household. Both need a budget that balances. Families can't spend more than they earn for long, so neither can national governments.
+Q: The commentator's reasoning is flawed because it
+A*: draws a conclusion from a comparison while ignoring relevant differences between the things compared || Correct. Governments can borrow for decades, issue currency, and grow their tax base in ways households can't.
+B: relies on the experience of a single family || wrong-flaw || No particular family is cited.
+C: attacks people who favor government spending || wrong-flaw || No one is attacked.
+D: confuses spending with saving || wrong-flaw || No such confusion appears.
+E: assumes that all families manage their budgets well || wrong-flaw || The argument doesn't depend on that.
+T: An analogy is only as strong as the similarities that matter for the conclusion.
+
+=== r-flaw-37 | flaw-compare | medium | causal
+S: Last year, patients who had surgery at Kesler Hospital died at a higher rate than patients who had surgery at nearby Lowell Clinic. So patients who need surgery should choose Lowell Clinic.
+Q: Which one of the following most accurately describes a flaw in the argument?
+A: It assumes that Lowell Clinic's surgeons are better paid. || wrong-flaw || Pay isn't mentioned.
+B*: It fails to consider that the two hospitals may treat patients who differ in how sick they are. || Correct. If Kesler takes the hardest cases, its higher death rate could reflect sicker patients, not worse care.
+C: It confuses death rates with numbers of deaths. || wrong-flaw || The argument correctly compares rates.
+D: It attacks Kesler's surgeons rather than their results. || wrong-flaw || It relies only on results.
+E: It generalizes from one surgeon to all surgeons. || wrong-flaw || No individual surgeon is discussed.
+T: Before comparing outcomes, ask whether the groups started out alike.
+
+=== r-flaw-38 | flaw-compare | medium | structure
+S: Dorran's new high-speed rail line was a huge success, carrying millions of riders in its first year. So a high-speed line between the small towns of Elk Creek and Pine Falls would also be a success.
+Q: The argument is flawed because it
+A*: overlooks differences between the two cases that could affect whether the line succeeds || Correct. A big city like Dorran can supply millions of riders. Two small towns may not.
+B: relies on a single year of ridership || wrong-flaw || One strong year is fair evidence of success.
+C: confuses ridership with profit || wrong-flaw || The argument measures success by ridership throughout.
+D: assumes that high-speed rail is better than driving || wrong-flaw || Driving isn't mentioned.
+E: attacks critics of high-speed rail || wrong-flaw || No critics are mentioned.
+T: Successful in one place doesn't mean successful everywhere. Look for the difference that matters.
+
+=== r-flaw-39 | flaw-circular | medium | structure
+S: Councilor: Residents clearly support the new recycling rules. After all, the rules were adopted by the city council, and the council represents the residents. And we know the council represents the residents because it adopts rules that residents support.
+Q: The reasoning in the councilor's argument is most vulnerable to criticism on the grounds that the argument
+A: relies on a survey that may not reflect residents' views || wrong-flaw || No survey is cited.
+B: attacks opponents of the recycling rules instead of addressing their concerns || wrong-flaw || No opponents are mentioned.
+C*: uses a claim to support a premise that itself depends on that claim || Correct. Residents' support is proved by the council representing them, and the council's representing them is proved by residents' support. The argument runs in a circle.
+D: confuses the council's adopting rules with enforcing them || wrong-flaw || Enforcement never comes up.
+E: assumes that recycling rules are popular in every city || wrong-flaw || Other cities aren't mentioned.
+T: Trace each claim's support. If you end up where you started, the argument is circular.
+
+=== r-flaw-40 | flaw-compare | easy | structure
+S: Student: My older brother aced Professor Lin's history course without ever doing the reading. So I can skip the reading in Professor Lin's chemistry course and still do well.
+Q: The student's reasoning is flawed because it
+A*: assumes that what worked in one course will work in another course that differs in relevant ways || Correct. A history course and a chemistry course can demand very different things, even with the same professor.
+B: relies on the testimony of a family member || wrong-flaw || The brother's experience is the evidence, and it isn't doubted. The problem is applying it to a different course.
+C: confuses doing the reading with understanding the material || wrong-flaw || No such confusion appears.
+D: attacks Professor Lin's teaching || wrong-flaw || Nothing negative is said about the professor.
+E: generalizes from many students to one || wrong-flaw || It reasons from one student to another.
+T: A comparison holds only if the two cases match in the ways that matter. Different subjects can break it.

@@ -1,0 +1,324 @@
+# Hard tier: argument-based types (Flaw, Necessary and Sufficient Assumption, Strengthen,
+# Weaken, Evaluate). Each follows a pattern from the hardest real LSAT questions:
+# share vs. amount, chained "most" claims, hidden overlap assumptions, contrapositive bridges,
+# alternative causes that split two hypotheses, and measurement changes. All text is original.
+
+=== h-flaw-01 | flaw-pct | hard | numbers
+S: Health economist: Ten years ago, elective procedures accounted for nearly one-third of the surgeries performed at Vandermeer Hospital; today they account for barely one-fifth, even though Vandermeer's operating rooms are now booked further in advance than at any time in its history. Clearly, then, Vandermeer performs considerably fewer elective procedures than it did a decade ago.
+Q: The reasoning in the economist's argument is flawed because the argument
+A: presumes that the operating rooms are booked further in advance because more elective procedures are being scheduled || wrong-flaw || The argument never explains the bookings, and that presumption would cut against its own conclusion.
+B: draws a conclusion about hospitals in general from evidence about a single hospital || wrong-flaw || The conclusion is only about Vandermeer.
+C*: infers a decrease in the number of procedures of a certain kind from a decrease in the proportion of all procedures that are of that kind || Correct. A smaller share of a bigger total can be a bigger number, and the record bookings hint that the total has grown.
+D: takes for granted that elective procedures are less urgent than the other surgeries the hospital performs || wrong-flaw || Urgency plays no part in the reasoning.
+E: predicts that a trend will continue merely because it has persisted for a decade || wrong-flaw || The argument makes no prediction. Its conclusion is about the present.
+T: A share is not an amount. When a share falls, ask what happened to the total.
+
+=== h-flaw-02 | flaw-quant | hard | quantifiers
+S: Transit analyst: Most of the people who responded to our survey said they would ride the new light-rail line at least once a week. And most people who say they will ride a transit line at least once a week end up buying a monthly pass. So we can expect most of our survey's respondents to buy monthly passes.
+Q: The reasoning in the analyst's argument is most vulnerable to criticism on the grounds that it
+A: relies on survey respondents who may not be representative of the city's population as a whole || wrong-flaw || The conclusion concerns only the respondents, so how well they represent the city doesn't matter.
+B: treats people's predictions about their own behavior as conclusive evidence of how they will behave || wrong-flaw || The second premise supplies separate evidence about what such people actually do, so the argument doesn't rest on the predictions alone.
+C*: fails to recognize that a majority of a majority of a group need not be a majority of that group || Correct. If 60 percent of respondents said they'd ride weekly and 60 percent of those buy passes, only 36 percent of all respondents buy passes.
+D: presumes that anyone who buys a monthly pass will ride the line at least once a week || reversal || The argument runs from weekly riders to pass buyers, not the other way.
+E: overlooks the possibility that some respondents who will not ride weekly will buy monthly passes anyway || opposite || That possibility would only help the conclusion, so overlooking it is no flaw.
+T: Two "most" claims don't chain. Multiply: 60 percent of 60 percent is 36 percent.
+
+=== h-flaw-03 | flaw-part | hard | structure
+S: Literary critic: Each of the stories collected in the new anthology of 1920s short fiction is the single most characteristic work of the writer who produced it. The anthology as a whole, therefore, gives a faithful picture of the range of short fiction written in the 1920s.
+Q: Which one of the following most accurately describes a flaw in the critic's reasoning?
+A: It takes for granted that the most characteristic work of a writer is also that writer's best work. || wrong-flaw || Quality never comes up. The argument is about what is characteristic.
+B: It assumes that all the writers in the anthology wrote in the same style. || opposite || The argument assumes nothing of the kind, and that assumption would undercut its claim about range.
+C: It relies on a phrase, "most characteristic," that is too vague to be applied to any work of fiction. || wrong-flaw || The phrase may be loose, but the reasoning fails even if we grant that it applies.
+D*: It presumes that because each item in a collection is typical of its own source, the collection must be typical of the larger body of work from which its sources are drawn. || Correct. Each story may perfectly represent its author while the authors chosen represent only a narrow slice of the decade.
+E: It confuses the writers who produced the stories with the readers who first admired them. || out-of-scope || Readers are never mentioned.
+T: Typical parts don't make a typical whole. Ask how the parts were chosen.
+
+=== h-flaw-04 | flaw-shift | hard | structure
+S: Nutrition researcher: Our study found a statistically significant difference in cholesterol levels between people who eat oat bran daily and people who do not. And any significant difference in cholesterol levels deserves the attention of physicians who advise patients about their diets. Physicians who advise patients about their diets should therefore attend to the difference our study found.
+Q: The reasoning in the researcher's argument is flawed because the argument
+A: fails to consider that people who eat oat bran daily may differ from others in ways that affect their cholesterol || wrong-flaw || The argument never claims that oat bran causes the difference, only that the difference deserves attention.
+B*: relies on a key term in one sense in one premise and in a different sense in another premise || Correct. "Statistically significant" means unlikely to be due to chance. A difference can be that and still be too small to matter. The second premise needs "significant" in the sense of important.
+C: presumes, without justification, that physicians are not already aware of the difference || wrong-flaw || Nothing in the reasoning depends on what physicians already know.
+D: draws a conclusion from a study whose sample size is not reported || wrong-flaw || A result reported as statistically significant has already been judged against its sample size.
+E: treats a claim about what deserves physicians' attention as if it were a claim about what physicians actually do || wrong-flaw || The conclusion is about what physicians should do, which matches the premise.
+T: Watch for a word that changes meaning between premises. "Significant" is a favorite.
+
+=== h-flaw-05 | flaw-absence | hard | assumption
+S: Paleontologist: Proponents of the view that a sudden climate shift wiped out the region's giant tortoises rely on three lines of evidence: pollen records, sediment cores, and the dates of the last known tortoise fossils. But the pollen records are too sparse to support firm conclusions, the sediment cores come from sites far outside the tortoises' range, and the fossil dates carry wide margins of error. Thus a sudden climate shift was not what wiped out the region's giant tortoises.
+Q: The reasoning in the paleontologist's argument is most vulnerable to criticism on the grounds that it
+A: rejects a hypothesis without proposing an alternative explanation of the phenomenon that the hypothesis was meant to explain || wrong-flaw || An argument can show that a hypothesis is unsupported without offering a replacement.
+B*: treats the inadequacy of the evidence offered for a hypothesis as sufficient grounds for concluding that the hypothesis is false || Correct. Weak evidence leaves a hypothesis unproven, not disproven. A climate shift could still be what killed the tortoises.
+C: criticizes the people who hold a view instead of addressing the evidence for that view || wrong-flaw || The paleontologist addresses each line of evidence directly.
+D: relies on sediment cores taken from sites far outside the region where the tortoises lived || wrong-part || Those are the proponents' cores. The paleontologist criticizes them rather than relying on them.
+E: assumes that fossil dates with wide margins of error can never be of any scientific use || too-strong || The paleontologist says only that these dates can't support a firm conclusion here.
+T: "The evidence for X is weak" supports "X is unproven," never "X is false."
+
+=== h-flaw-06 | flaw-rev | hard | conditional
+S: Editorial: The city's new zoning code permits a building to exceed six stories only if the building either provides public open space at street level or includes affordable housing units. The developers of the proposed Larkspur Tower have revised their plans so that the tower will include a substantial number of affordable housing units. Thus the city cannot lawfully deny the developers permission to build the tower to its planned height of twelve stories.
+Q: The editorial's reasoning is flawed because it
+A: presumes, without justification, that the developers' revised plans will actually be carried out || wrong-flaw || The conclusion concerns whether permission can be denied for the plans as submitted, not whether the plans will be built.
+B: overlooks the possibility that the tower will also provide public open space at street level || opposite || Extra open space would only strengthen the developers' position.
+C*: treats a condition that the code requires a building to meet in order to exceed six stories as though meeting it entitled the building to exceed six stories || Correct. "Only if" names a requirement, not a guarantee. The code may impose other requirements the tower fails to meet.
+D: relies on the term "affordable" without specifying what makes a housing unit affordable || wrong-flaw || Even granting that the units qualify, permission still doesn't follow.
+E: assumes that the city intends to deny the developers permission to build the tower || wrong-flaw || The city's intentions play no part in the reasoning.
+T: "Only if" introduces a necessary condition. Meeting it opens the door, but nothing guarantees you get through.
+
+=== h-flaw-07 | flaw-causal | hard | causal
+S: Sociologist: Neighborhoods with many active civic associations, such as block clubs, parent groups, and volunteer fire brigades, tend to have unusually low rates of residential turnover. Evidently, civic associations give residents ties that make them reluctant to move away. Cities hoping to stabilize their neighborhoods should therefore fund the creation of such associations.
+Q: The sociologist's reasoning is most vulnerable to criticism on the grounds that it
+A: takes for granted that low residential turnover is beneficial to a neighborhood || wrong-flaw || The recommendation is addressed to cities that already want stability, so the argument doesn't need to show stability is good.
+B: presumes that every resident of a neighborhood with many civic associations belongs to at least one of them || too-strong || The argument needs only that associations create ties for some residents.
+C*: fails to consider that residents who stay in a neighborhood for many years may be the ones who form and sustain civic associations || Correct. Stability could produce the associations rather than the reverse. In that case funding associations wouldn't stabilize anything.
+D: treats the kinds of civic associations it mentions as the only kinds that exist || wrong-flaw || The examples are illustrations. Nothing turns on their being the only kinds.
+E: overlooks the possibility that some neighborhoods with few civic associations also have low residential turnover || no-effect || A few exceptions fit comfortably with the tendency the sociologist describes.
+T: Before accepting "A causes B," ask whether B could be producing A.
+
+=== h-flaw-08 | flaw-source | hard | assumption
+S: Columnist: Senator Albright now argues that the state's rainy-day fund is too large and that much of it should be returned to taxpayers. Yet five years ago, when the fund was about the same size as it is today and her party was out of power, she warned that the fund was dangerously small. Her current position is plainly a matter of political convenience, and so it should be rejected: the fund is not too large.
+Q: The columnist's reasoning is flawed because it
+A: fails to consider that the size of the rainy-day fund may have changed over the past five years || wrong-flaw || The columnist says the fund is about the same size as it was then, so this possibility is addressed.
+B*: concludes that a position is mistaken on the basis of a claim about why a particular person holds it || Correct. Even if the senator's motives are purely political, her claim about the fund could still be true. Motives don't settle how large a fund should be.
+C: presumes that taxpayers would rather have money returned to them than kept in reserve || wrong-flaw || Taxpayers' preferences play no part in the reasoning.
+D: draws a conclusion about politicians in general from the behavior of a single senator || wrong-flaw || The conclusion concerns only the fund and this senator's position.
+E: treats a claim made five years ago as more reliable than a claim made today || wrong-flaw || The columnist never appeals to the earlier claim. The conclusion rests on the senator's motives.
+T: Attacking why someone holds a view is not the same as showing the view is wrong.
+
+=== h-na-01 | na-defend | hard | numbers
+S: Economist: Over the past decade, the average price of a newly built home in Corvallen has risen by 60 percent, while the average household income there has risen by only 15 percent. It follows that a smaller proportion of Corvallen's households can afford a newly built home today than could a decade ago.
+Q: Which one of the following is an assumption on which the economist's argument depends?
+A: Household incomes in Corvallen will not rise faster than home prices over the next decade. || out-of-scope || The conclusion compares today with a decade ago. The future doesn't matter.
+B: No household that could afford a newly built home in Corvallen a decade ago can afford one today. || too-strong || The conclusion needs only that the proportion fell, not that every such household lost out.
+C*: The cost of borrowing to buy a home in Corvallen has not fallen by enough to offset the gap between the rise in prices and the rise in incomes. || Correct. Negate it: if much cheaper mortgages made up the gap, monthly payments might be no harder to meet than before, and the conclusion would collapse.
+D: Most households in Corvallen would prefer a newly built home to an older one. || out-of-scope || Preferences don't bear on what households can afford.
+E: The average price of a newly built home has risen faster in Corvallen than in any neighboring town. || out-of-scope || The argument compares Corvallen with its own past, not with other towns.
+T: Necessary assumptions often defend the argument against one specific way it could fail.
+
+=== h-na-02 | na-defend | hard | causal
+S: Researcher: In our five-year study of adults over seventy, participants who regularly played a musical instrument showed markedly slower cognitive decline than participants who did not. Playing a musical instrument, therefore, helps to slow cognitive decline in older adults.
+Q: The researcher's argument depends on assuming which one of the following?
+A: Playing a musical instrument slows cognitive decline more effectively than any other leisure activity does. || too-strong || The argument claims only that playing helps, not that it beats everything else.
+B: None of the participants who played a musical instrument also had other mentally demanding hobbies. || too-strong || Players could have other hobbies too, as long as those hobbies don't fully account for the difference.
+C*: The difference between the two groups is not fully explained by participants' having given up playing as their cognitive abilities began to decline. || Correct. Negate it: if declining participants simply stopped playing, the players would be the people who weren't declining anyway, and playing would explain nothing.
+D: Participants who did not play an instrument were, on average, older than those who did. || opposite || That would give a rival explanation for the difference, which hurts the argument.
+E: Most adults over seventy who once played a musical instrument still play one regularly. || not-assumed || The argument compares current players with non-players and needs nothing about how many former players keep going.
+T: In causal arguments, the necessary assumption is often a modest one: the reverse cause doesn't fully explain the result.
+
+=== h-na-03 | na-bridge | hard | quantifiers
+S: Critic: Every film honored by the Vesper Prize jury over the past decade was produced by a major studio. Yet several of the decade's most innovative films were produced independently. Clearly, then, the jury failed to honor at least some of the decade's most innovative films.
+Q: The critic's argument requires assuming which one of the following?
+A: The Vesper Prize jury considers a film's innovativeness when deciding which films to honor. || not-assumed || The conclusion is only that some innovative films went unhonored. Why the jury chose as it did is irrelevant.
+B: Films produced by major studios are generally less innovative than independently produced films. || out-of-scope || The argument compares no groups of films this way.
+C*: At least one of the decade's most innovative independently produced films was not also produced by a major studio. || Correct. If every such film had a major studio as a co-producer, the jury could have honored all of them, and the conclusion would fail.
+D: The Vesper Prize jury honored at least one film in each year of the past decade. || not-assumed || How often the jury gave honors doesn't matter.
+E: No independently produced film has ever been honored by the Vesper Prize jury. || too-strong || The argument concerns only the past decade, and it needs only one innovative film to be ineligible.
+T: When the right answer looks too obvious to matter, negate it. If the argument breaks, it was needed.
+
+=== h-na-04 | na-defend | hard | numbers
+S: Spokesperson: Since we adopted our new recruitment policy two years ago, the proportion of our engineers who are women has risen from 20 percent to 30 percent. Clearly, then, the company employs more women engineers now than it did two years ago.
+Q: Which one of the following is an assumption required by the spokesperson's argument?
+A: The proportion of the company's engineers who are women will continue to rise. || out-of-scope || The conclusion concerns now versus two years ago.
+B*: The total number of engineers employed by the company has not fallen by a third or more over the past two years. || Correct. If the staff shrank from 300 to 200, 20 percent of 300 and 30 percent of 200 are both 60 women. Any bigger drop would mean fewer.
+C: The company has hired no male engineers in the past two years. || too-strong || Men could have been hired as long as the totals work out.
+D: The proportion of engineers who are women is higher at this company than at its competitors. || out-of-scope || Competitors are irrelevant.
+E: The total number of engineers employed by the company has increased over the past two years. || too-strong || The total could fall somewhat, by less than a third, and the number of women would still rise.
+T: For share-to-number arguments, find the exact break-even point. Anything stronger is too strong.
+
+=== h-na-05 | na-defend | hard | assumption
+S: Linguist: Speakers of Tavran use a single word for both blue and green. Yet in experiments, Tavran speakers distinguish blue chips from green chips as quickly and accurately as do speakers of languages that have separate words for the two colors. This shows that a language's color vocabulary does not shape how its speakers perceive color.
+Q: The linguist's argument depends on the assumption that
+A: speakers of languages with separate words for blue and green perceive those colors more accurately than other speakers do || opposite || That would contradict the experimental result the linguist relies on.
+B: color is the only domain in which vocabulary might be thought to shape perception || out-of-scope || The conclusion is about color only.
+C: most of the world's languages have separate words for blue and green || not-assumed || How common the distinction is doesn't matter to the test.
+D*: the Tavran speakers tested had not acquired the blue-green distinction from another language that names the two colors separately || Correct. If they were fluent in such a language, the test wouldn't isolate the effect of having a single word, and the evidence would prove nothing.
+E: all speakers of a given language perceive colors in exactly the same way || too-strong || The argument works with ordinary individual differences.
+T: Experiments isolate one factor. The necessary assumption often says nothing else supplied that factor.
+
+=== h-sa-01 | sa-cond | hard | conditional
+S: Ecologist: A species cannot be successfully reintroduced into a habitat unless every factor that originally eliminated it from that habitat has been removed. Overtrapping was one of the factors that eliminated the river otter from the Selden basin, and trapping in the basin is now strictly prohibited. Nevertheless, the river otter cannot be successfully reintroduced into the Selden basin.
+Q: The conclusion of the ecologist's argument follows logically if which one of the following is assumed?
+A: Overtrapping was not the only factor that eliminated the river otter from the Selden basin. || too-weak || The other factors might already have been removed.
+B*: Some factor other than overtrapping that helped eliminate the river otter from the Selden basin is still present there. || Correct. Then not every eliminating factor has been removed, and the first premise rules out a successful reintroduction.
+C: If every factor that eliminated a species from a habitat has been removed, the species can be successfully reintroduced there. || reversal || This tells us when reintroduction succeeds, not when it fails.
+D: Prohibitions on trapping are not always obeyed. || too-weak || "Not always" doesn't show that trapping continues in the Selden basin.
+E: Overtrapping was the most important factor in eliminating the river otter from the Selden basin. || no-effect || However important it was, it has been removed.
+T: To prove a "cannot," show that a required condition fails. "Not the only factor" isn't enough.
+
+=== h-sa-02 | sa-bridge | hard | assumption
+S: Art historian: Infrared analysis shows that the figures in the Fiora altarpiece were extensively reworked while it was being painted; several were moved, and one was painted out entirely. The altarpiece, therefore, cannot be the work of Andrea Molini, who throughout his career worked strictly from detailed drawings that his patrons had approved before he began painting.
+Q: Which one of the following, if assumed, enables the art historian's conclusion to be properly drawn?
+A: Most painters of Molini's era did not work from drawings approved in advance by their patrons. || out-of-scope || Other painters' habits say nothing about whether Molini painted this work.
+B*: No painter who works strictly from a detailed drawing approved in advance extensively reworks the figures in a painting while painting it. || Correct. Molini always worked that way, so he didn't rework figures. These figures were reworked, so he didn't paint them.
+C: Any painter who never reworks the figures in a painting works from detailed drawings approved in advance. || reversal || This tells us about painters who don't rework, not about painters who work from approved drawings.
+D: Extensive reworking of a painting's figures can usually be detected by infrared analysis. || no-effect || The reworking here has already been detected.
+E: Molini sometimes made small changes to his paintings that his patrons had not approved. || opposite || If anything this makes it easier to imagine Molini reworking a painting.
+T: A sufficient assumption joins the new idea in the premises (working from approved drawings) to the new idea in the conclusion (no reworking).
+
+=== h-sa-03 | sa-cond | hard | quantifiers
+S: Most of the delegates to the regional assembly are farmers, and every delegate who is a farmer represents a rural district. Hence at least one delegate who represents a rural district will vote for the irrigation bill.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Most farmers will vote for the irrigation bill. || too-weak || This is about farmers in general, and farmer delegates could be the exception.
+B: Every delegate who represents a rural district is a farmer. || reversal || This reverses the second premise and says nothing about votes.
+C: Some delegates who are not farmers will vote for the irrigation bill. || too-weak || Those delegates might not represent rural districts.
+D*: More than half of the delegates to the regional assembly will vote for the irrigation bill. || Correct. Two groups that each make up more than half of the delegates must overlap, so some farmer delegate votes for the bill, and that delegate represents a rural district.
+E: At least one delegate who is a farmer opposes the irrigation bill. || opposite || This is no help in showing that someone from a rural district supports it.
+T: Two majorities of the same group always share at least one member.
+
+=== h-sa-04 | sa-bridge | hard | assumption
+S: Historian: The treaty's final draft contains a clause guaranteeing navigation rights on the Serra River, but none of the earlier drafts do. The only delegation at the negotiations with any interest in navigation on the Serra was the Ostrian delegation. So the Ostrian delegation must have been responsible for adding the navigation clause.
+Q: Which one of the following, if assumed, allows the historian's conclusion to be properly inferred?
+A: The Ostrian delegation had a stronger interest in the treaty's success than any other delegation did. || out-of-scope || A general interest in the treaty doesn't connect Ostria to this clause.
+B: Any delegation with an interest in the subject of a clause would have urged that the clause be added. || reversal || This says interested delegations push for clauses. It doesn't say that only interested delegations do.
+C*: No clause was added to the treaty except at the urging of a delegation with an interest in the clause's subject. || Correct. The navigation clause needed an interested sponsor, and Ostria was the only delegation interested in Serra navigation.
+D: The navigation clause benefited the Ostrian delegation more than any other clause did. || too-weak || Benefiting from a clause doesn't show who added it.
+E: The earlier drafts were written before the Ostrian delegation joined the negotiations. || too-weak || This is suggestive, but someone else could still have added the clause.
+T: "Only X had a motive" proves X did it only if nothing happens without a motive.
+
+=== h-sa-05 | sa-cond | hard | conditional
+S: Legal scholar: An appellate court may set aside a jury's verdict only if the verdict is unsupported by the evidence or the jury was improperly instructed. In the Halvard case, the jury was properly instructed, a point even the appellants concede. Thus the appellate court may not set aside the verdict in the Halvard case.
+Q: The legal scholar's conclusion follows logically if which one of the following is assumed?
+A: A verdict reached by a properly instructed jury may be set aside only if it is unsupported by the evidence. || too-weak || This follows from the first premise, but it doesn't tell us whether the Halvard verdict is supported.
+B: If a jury was improperly instructed, its verdict is unsupported by the evidence. || reversal || This is about improperly instructed juries, and the Halvard jury was properly instructed.
+C*: Any verdict that is unsupported by the evidence was reached by an improperly instructed jury. || Correct. By the contrapositive, a properly instructed jury's verdict is supported, so the Halvard verdict meets neither condition for setting it aside.
+D: Appellate courts seldom set aside verdicts reached by properly instructed juries. || too-weak || "Seldom" leaves room for this case.
+E: The appellants would not concede that the instructions were proper unless they were. || no-effect || The instructions are already given as proper. The gap is about the evidence.
+T: The right answer may hide in a conditional. Take its contrapositive and see what it gives you.
+
+=== h-str-01 | str-causal | hard | causal
+S: Biologist: In lakes where the invasive zebra mussel has become established, the water has grown markedly clearer and native sunfish populations have declined. Some researchers attribute the decline to increased predation: clearer water makes sunfish easier for predatory birds to spot. But I believe the mussels harm sunfish directly, by filtering out the plankton on which young sunfish feed.
+Q: Which one of the following, if true, most strongly supports the biologist's hypothesis over the competing one?
+A: Predatory birds congregate in greater numbers at clear lakes than at murky ones. || opposite || This supports the predation hypothesis instead.
+B*: In lakes where zebra mussels are established but runoff has kept the water murky, sunfish populations have declined just as sharply as elsewhere. || Correct. Here the mussels are present without the clearer water, so bird predation can't explain the decline, but the loss of plankton can.
+C: Zebra mussels filter plankton out of the water far faster than any native mussel species does. || half-right || This makes the plankton story plausible but is equally compatible with the predation story, so it doesn't favor one.
+D: Sunfish populations have also declined in several lakes that zebra mussels have never reached. || no-effect || This points to some third cause and so supports neither hypothesis.
+E: The water in lakes with established zebra mussels is clearer than it was before the mussels arrived. || premise || Both sides already accept this.
+T: To favor one explanation over another, find a case where the two make different predictions.
+
+=== h-str-02 | str-evidence | hard | assumption
+S: Economist: When the province of Dalmar lowered its tax on gasoline last year, gasoline sales there rose by 12 percent. The neighboring province of Kerrin is now considering a similar reduction. Kerrin's officials should therefore expect gasoline sales in their province to rise by roughly 12 percent if they lower the tax.
+Q: Which one of the following, if true, most strengthens the economist's argument?
+A: Kerrin has nearly twice as many registered drivers as Dalmar. || no-effect || The prediction is a percentage, which doesn't depend on the province's size.
+B: Several provinces that lowered their gasoline taxes in earlier years saw much smaller increases in sales. || opposite || This suggests 12 percent may be unusually high.
+C*: Little of the increase in Dalmar's gasoline sales came from drivers who crossed into Dalmar from neighboring provinces to buy gasoline. || Correct. If Dalmar's gain were mostly Kerrin drivers chasing cheaper gas, it would say little about how Kerrin's own market will respond. Ruling that out makes the comparison sound.
+D: Gasoline stations in Dalmar advertised the tax reduction heavily. || opposite || Heavy advertising may have inflated Dalmar's increase, which makes it a weaker guide for Kerrin.
+E: Kerrin's officials expect the tax reduction to cost the province substantial revenue. || out-of-scope || Revenue doesn't bear on how much sales will rise.
+T: Strengthen an analogy by ruling out a feature of the first case that wouldn't carry over.
+
+=== h-str-03 | str-plan | hard | causal
+S: Transit official: To reduce crowding on the Line 4 subway during the morning rush, we will offer a 50 percent fare discount to riders who enter the system before 7 a.m. Many riders who now travel at the peak will shift to earlier trains to take advantage of the discount, and crowding at the peak will ease.
+Q: Which one of the following, if true, most strongly supports the official's prediction?
+A: The transit authority can easily absorb the revenue it will lose because of the discount. || out-of-scope || Cost doesn't bear on whether crowding will ease.
+B: Crowding on Line 4 is worse during the evening rush than during the morning rush. || out-of-scope || The plan concerns the morning peak.
+C*: Most riders who now travel on Line 4 at the morning peak have jobs whose starting times would allow them to travel before 7 a.m. || Correct. The plan works only if peak riders can actually shift earlier, and this shows that most of them can.
+D: Many riders who already travel before 7 a.m. do so because their jobs begin early. || no-effect || These riders aren't part of the peak crowd the plan targets.
+E: Riders who enter the system before 7 a.m. currently make up a small fraction of Line 4's ridership. || no-effect || This doesn't show that peak riders can or will move.
+T: For plans, the strongest support usually removes the biggest practical obstacle.
+
+=== h-str-04 | str-except | hard | causal
+S: Ecologist: Over the past twenty years, the population of the Sennet River's native trout has fallen by half, while that of the nonnative brown trout, introduced to the river thirty years ago, has tripled. The brown trout, which compete with native trout for food and prey on their young, are responsible for the native trout's decline.
+Q: Each of the following, if true, strengthens the ecologist's argument EXCEPT:
+A: In tributaries of the Sennet that brown trout cannot reach, native trout populations have remained stable. || does-task || Natives held steady wherever brown trout were absent.
+B: Stomach-content analyses show that brown trout in the Sennet regularly eat young native trout. || does-task || This confirms the predation mechanism.
+C: Water temperature and quality in the Sennet have changed little over the past twenty years. || does-task || This rules out a rival environmental cause.
+D: In other rivers into which brown trout were introduced, native trout declined after the brown trout became established. || does-task || The same pattern appears elsewhere.
+E*: The brown trout were stocked in the Sennet thirty years ago because the native trout population had already begun to fall sharply. || Correct. If the natives were already falling before the brown trout arrived, something else was driving the decline, which weakens the argument.
+T: In Strengthen EXCEPT questions, the answer can weaken the argument or do nothing at all.
+
+=== h-str-05 | str-sample | hard | sampling
+S: Pollster: In our survey of 2,000 randomly chosen registered voters, 58 percent said they favor the proposed transit levy. Since the levy needs only a simple majority to pass, it will almost certainly pass in next month's election.
+Q: Which one of the following, if true, most strengthens the pollster's argument?
+A: The survey's margin of error was smaller than that of the pollster's previous surveys. || no-effect || Precision about registered voters doesn't address who will actually vote.
+B: Most voters who favor the levy also favor other public transit measures. || out-of-scope || Views on other measures don't matter.
+C*: Registered voters who favor the levy are at least as likely as those who oppose it to vote in next month's election. || Correct. The survey sampled registered voters, but only actual voters decide. This closes the gap between the two.
+D: Opponents of the levy have spent more on advertising than its supporters have. || opposite || This suggests support may erode.
+E: Several similar levies in other cities have passed by wide margins. || too-weak || Other cities are a weak guide compared with direct evidence about this electorate.
+T: When a sample is of one group and the conclusion is about another, the best strengthener links the two.
+
+=== h-wkn-01 | wkn-alt | hard | causal
+S: Hospital spokesperson: Since we began requiring all surgical staff to complete a safety checklist before every operation, the rate of postoperative infections at our hospital has fallen by 40 percent. The checklist, therefore, has substantially reduced infections.
+Q: Which one of the following, if true, most seriously weakens the spokesperson's argument?
+A: Some surgical staff have complained that completing the checklist delays operations. || out-of-scope || Complaints don't bear on whether infections fell because of the checklist.
+B: Other hospitals that adopted similar checklists also saw their infection rates fall. || opposite || This supports the checklist's effect.
+C: The checklist includes several items that have nothing to do with infection control. || no-effect || The items that do concern infection could still be doing the work.
+D*: Since the checklist was introduced, the hospital has been transferring its most medically complex surgical cases to a newly opened regional center. || Correct. Complex cases carry the highest infection risk. Losing them would lower the infection rate whether or not the checklist did anything.
+E: Infections are more common after long operations than after short ones. || no-effect || Without a change in operation length, this explains nothing.
+T: A rate can fall because the group being measured changed. Look for shifts in who is counted.
+
+=== h-wkn-02 | wkn-measure | hard | numbers
+S: Criminologist: Reported burglaries in Fenwick fell by 30 percent in the two years after the city installed security cameras on its main commercial streets. The cameras, then, have deterred burglars.
+Q: Which one of the following, if true, most seriously weakens the criminologist's argument?
+A: Burglaries in towns bordering Fenwick increased during the same two years. || no-effect || If burglars moved elsewhere to avoid the cameras, the cameras did deter them from Fenwick. This fits the conclusion.
+B*: Shortly before the cameras were installed, Fenwick began requiring burglary victims to file their reports in person rather than by telephone. || Correct. A more burdensome reporting process could cut the number of reported burglaries even if actual burglaries didn't fall.
+C: Security cameras are costly to install and maintain. || out-of-scope || Cost doesn't bear on whether the cameras deterred anyone.
+D: Some burglaries in Fenwick are committed by people who are unaware of the cameras. || too-weak || That some burglars are unaware is consistent with many others being deterred.
+E: Fenwick's population grew slightly during the two years. || opposite || More residents would make a drop in burglaries more notable, not less.
+T: "Reported" is a red flag. A change in reporting can fake a change in the underlying thing.
+
+=== h-wkn-03 | wkn-analogy | hard | assumption
+S: Agricultural economist: When the island nation of Peltra banned imports of foreign rice, its domestic rice production doubled within five years. The mainland nation of Ostrava, which also imports much of its rice, should therefore expect its rice production to double if it bans rice imports.
+Q: Which one of the following, if true, most seriously weakens the economist's argument?
+A: Peltra eventually lifted its ban on rice imports. || no-effect || What happened later doesn't change what the ban did while it lasted.
+B: Rice prices in Peltra rose sharply after the ban took effect. || no-effect || Higher prices may be how the ban spurred production. They don't separate the two cases.
+C*: Unlike Peltra at the time of its ban, Ostrava already cultivates nearly all of its land that is suitable for growing rice. || Correct. Peltra could double production by planting more land. Ostrava has almost no land left to plant, so the comparison breaks down.
+D: Ostrava imports a larger share of its rice than Peltra did before its ban. || no-effect || If anything, more imports to replace leaves more room for domestic growth.
+E: Some Peltran farmers switched from other crops to rice after the ban. || no-effect || This describes how Peltra increased production and doesn't show Ostrava differs.
+T: To weaken an analogy, find a difference that matters to the result.
+
+=== h-wkn-04 | wkn-except | hard | causal
+S: Researcher: Children who eat breakfast every day score higher, on average, on standardized tests than do children who skip breakfast. Eating breakfast, therefore, improves children's academic performance.
+Q: Each of the following, if true, weakens the researcher's argument EXCEPT:
+A: Children from higher-income households are both more likely to eat breakfast daily and more likely to attend well-funded schools. || does-task || A common cause could explain both.
+B: In a study that randomly assigned children to receive a free daily breakfast, the children's test scores did not change. || does-task || The controlled test found no effect.
+C: Children who get more sleep are both more likely to have time for breakfast and more likely to perform well on tests. || does-task || Sleep is a rival cause of both.
+D: Children who struggle in school often skip breakfast because they feel anxious about going to school. || does-task || Poor performance may cause skipped breakfasts, not the reverse.
+E*: Children who eat breakfast report feeling less hungry and better able to concentrate during morning classes. || Correct. This supplies a way breakfast could improve performance, so it strengthens the argument rather than weakening it.
+T: In Weaken EXCEPT questions, the answer is often a strengthener in disguise.
+
+=== h-wkn-05 | wkn-rate | hard | numbers
+S: Safety analyst: Of the bicycle accidents in Marston last year that resulted in serious injury, 70 percent involved riders who were wearing helmets. Clearly, wearing a helmet does little to protect Marston's cyclists from serious injury.
+Q: Which one of the following, if true, most seriously weakens the analyst's argument?
+A: Most serious bicycle accidents in Marston involve collisions with motor vehicles. || no-effect || The type of accident doesn't tell us how helmets affect injury.
+B*: More than 90 percent of the people who rode bicycles in Marston last year wore helmets. || Correct. If 90 percent of riders wear helmets but only 70 percent of the seriously injured did, helmet wearers are injured less than their numbers predict.
+C: Helmets sold in Marston must meet national safety standards. || too-weak || Meeting a standard doesn't address what the accident figures show.
+D: The number of bicycle accidents in Marston rose last year. || no-effect || The total number doesn't affect the comparison.
+E: Some cyclists who were not wearing helmets suffered only minor injuries in accidents. || too-weak || A few lucky riders say nothing about the overall pattern.
+T: A big share of cases means nothing until you compare it with that group's share of the whole population.
+
+=== h-eval-01 | eval-causal | hard | causal
+S: Nutritionist: In a recent study, 400 volunteers were randomly divided into two groups. One group took a daily vitamin D supplement throughout the winter; the other took nothing. At the end of the winter, members of the supplement group reported having had significantly fewer colds. So vitamin D supplements help prevent colds.
+Q: Which one of the following would be most useful to know in evaluating the nutritionist's argument?
+A: whether the two groups were similar in age and general health at the start of the study || no-effect || Random assignment of 400 people already makes the groups comparable.
+B: whether vitamin D can also be obtained from sunlight || out-of-scope || Other sources of vitamin D don't explain the difference between groups.
+C*: whether the volunteers knew which group they had been assigned to || Correct. The results are self-reports. If the supplement group knew they were being treated, expectation could lower their reported colds without any real effect.
+D: how many volunteers in the supplement group had at least one cold || no-effect || The comparison between groups already accounts for this.
+E: whether vitamin D supplements have side effects || out-of-scope || Side effects don't bear on whether the supplement prevents colds.
+T: Randomization handles who's in each group. It doesn't handle what people know or report.
+
+=== h-eval-02 | eval-plan | hard | numbers
+S: Library director: Our system spends about $40,000 a year on postage for overdue notices. Since sending notices by e-mail costs us virtually nothing, switching to e-mailed notices will eliminate nearly all of that postage expense.
+Q: The answer to which one of the following questions would be most useful in evaluating the director's argument?
+A: Do patrons return books more promptly after receiving an e-mailed notice than after receiving a mailed one? || no-effect || The claim is about postage, which doesn't depend on how fast books come back.
+B*: What proportion of patrons who receive overdue notices have given the library an e-mail address at which they can be reached? || Correct. Patrons without e-mail would still need mailed notices, and the postage would continue for them.
+C: How much does the library spend each year to replace books that are never returned? || out-of-scope || Replacement costs aren't postage.
+D: Have postage rates risen over the past five years? || no-effect || Past rates don't affect whether the current expense can be eliminated.
+E: Do other library systems send overdue notices by e-mail? || out-of-scope || Other systems' practices don't settle this one.
+T: Evaluate answers decide the argument whichever way they come out. Ask what the plan quietly takes for granted.
+
+=== h-eval-03 | eval-sample | hard | sampling
+S: Magazine editor: We invited readers to tell us, through a form on our website, whether they would pay extra for a premium edition of our magazine. Of the 3,000 readers who responded, 72 percent said they would. Clearly, most of our readers would pay extra for a premium edition.
+Q: Which one of the following would it be most useful to know in order to evaluate the editor's argument?
+A: how many readers the magazine has in all || no-effect || The size of the readership matters less than whether the respondents resemble it.
+B*: whether the readers who chose to fill out the form were more enthusiastic about the magazine than its readers generally are || Correct. Respondents picked themselves. If they were the magazine's biggest fans, their answers would overstate how many readers would pay extra.
+C: whether competing magazines offer premium editions || out-of-scope || Competitors don't bear on these readers' willingness.
+D: whether the magazine's readership has grown over the past year || out-of-scope || Growth doesn't tell us whether the respondents are representative.
+E: whether the form asked readers how much extra they would be willing to pay || no-effect || The conclusion matches the question asked. The issue is who answered it.
+T: When respondents choose themselves, ask how they differ from those who didn't respond.
+
+=== h-eval-04 | eval-numbers | hard | numbers
+S: City official: Last year, 12 percent of the city's residents commuted to work by public transit, up from 10 percent five years earlier. So more of the city's residents commute by public transit now than did five years ago.
+Q: The answer to which one of the following questions would be most helpful in evaluating the official's argument?
+A: What percentage of the city's commuters drove to work last year? || no-effect || This doesn't affect how many residents used transit.
+B: Did the transit system add new routes during the five years? || out-of-scope || The argument makes no claim about why ridership changed.
+C: How many of the city's residents commute to jobs outside the city? || no-effect || The figures already cover all residents who commute by transit.
+D*: Did the city's population fall by one-sixth or more over the five years? || Correct. Twelve percent of five-sixths of the old population equals ten percent of the old population. A drop that large or larger would leave no more transit commuters than before.
+E: Has the cost of a transit fare risen over the five years? || out-of-scope || Fares don't affect the arithmetic.
+T: Percent-to-number arguments turn on the total. Find the break-even point.

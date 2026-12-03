@@ -1,0 +1,264 @@
+# Sufficient Assumption. Modeled on real LSAT "conclusion follows logically if... assumed" /
+# "enables the conclusion to be properly drawn" questions: an argument with one gap, and one
+# choice that closes it completely. Wrong answers reverse the link, only make it likely, or
+# miss the gap.
+
+=== r-sa-01 | sa-bridge | easy | assumption
+S: Food critic: The new restaurant Ember uses only ingredients grown within fifty miles of the city. So Ember's menu will change with the seasons.
+Q: The critic's conclusion follows logically if which one of the following is assumed?
+A*: Any restaurant that uses only ingredients grown near its city has a menu that changes with the seasons. || Correct. Ember uses only nearby ingredients, so with this rule its menu must change with the seasons.
+B: Any restaurant whose menu changes with the seasons uses only locally grown ingredients. || reversal || This runs the link backward. It doesn't get you from local ingredients to a changing menu.
+C: Most restaurants that use local ingredients change their menus with the seasons. || too-weak || "Most" makes the conclusion likely, not certain.
+D: Ember's chef prefers to cook with seasonal ingredients. || too-weak || A preference doesn't guarantee the menu will change.
+E: Ingredients grown far from the city are less fresh than local ones. || out-of-scope || Freshness doesn't connect to the menu changing.
+T: Find the idea that appears only in the conclusion, here a changing menu, and link the premise's idea to it.
+
+=== r-sa-02 | sa-bridge | easy | assumption
+S: Every student who completed the summer reading program at Lindell Library read at least ten books. So every student who completed the program improved their reading score.
+Q: Which one of the following, if assumed, enables the conclusion above to be properly drawn?
+A: Every student who improved their reading score completed the program. || reversal || This goes from improved scores to the program, the wrong direction.
+B*: Every student who reads at least ten books in a summer improves their reading score. || Correct. Program students read ten or more books, and this rule says that guarantees improvement.
+C: Some students who read ten books improved their reading scores. || too-weak || "Some" can't guarantee that every student improved.
+D: The reading program was popular with students. || out-of-scope || Popularity says nothing about scores.
+E: Students who read fewer than ten books did not improve their reading scores. || reversal || This says improvement requires ten books. The argument needs ten books to guarantee improvement.
+T: The gap runs from "read ten books" to "improved." The answer must state that link in that direction.
+
+=== r-sa-03 | sa-cond | medium | conditional
+S: If the city council approves the new transit budget, bus service will expand to the north side. If bus service expands to the north side, the Fenwick factory can recruit workers from there. So if the council approves the budget, the Fenwick factory will be able to fill its open positions.
+Q: The conclusion follows logically if which one of the following is assumed?
+A*: If the Fenwick factory can recruit workers from the north side, it will be able to fill its open positions. || Correct. This adds the missing last link: budget, then bus service, then recruiting, then filled positions.
+B: If the Fenwick factory fills its open positions, bus service must have expanded to the north side. || reversal || This runs from the result back to bus service, which doesn't complete the chain.
+C: The Fenwick factory can fill its open positions only if bus service expands to the north side. || reversal || This makes bus service a requirement for filling positions, not a guarantee.
+D: Most of the factory's open positions could be filled by north-side residents. || too-weak || Most positions isn't all of them, and "could" isn't "will."
+E: The council is likely to approve the transit budget. || out-of-scope || The conclusion is an if-then. Whether the budget passes doesn't matter.
+T: Diagram the chain and spot the break: recruiting from the north side never connected to filling the positions.
+
+=== r-sa-04 | sa-bridge | medium | causal
+S: Ecologist: Wolves were reintroduced to Kestrel Valley ten years ago, and their presence has made the valley's elk stop grazing along the riverbanks. Therefore, the reintroduction of wolves has allowed the willows along the valley's riverbanks to recover.
+Q: Which one of the following, if assumed, enables the ecologist's conclusion to be properly drawn?
+A: Wolves prey on elk more than on any other animal in the valley. || out-of-scope || This never mentions the willows.
+B*: Whenever elk stop grazing along a riverbank, the willows there recover. || Correct. Wolves stopped the grazing, and with this rule, stopping the grazing makes the willows recover.
+C: The willows along the riverbanks began recovering after the wolves returned. || too-weak || Recovery after the wolves returned doesn't show the wolves allowed it.
+D: Elk grazing is one of several things that harm riverbank willows. || too-weak || With other harms still present, ending the grazing might not be enough.
+E: Before the wolves returned, the valley's elk population had been growing. || out-of-scope || The elk population's earlier trend doesn't link grazing to the willows.
+T: Causal chains need every link. Here the missing link is "no grazing → willows recover."
+
+=== r-sa-05 | sa-cond | medium | conditional
+S: No one can become a partner at the law firm of Hale & Ortiz without first spending at least six years as an associate there. Priya Shah joined Hale & Ortiz as an associate four years ago. So Priya Shah will not become a partner at Hale & Ortiz this year.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Most associates at Hale & Ortiz become partners only after eight years. || out-of-scope || A typical timeline says nothing certain about Shah.
+B*: Priya Shah had never worked as an associate at Hale & Ortiz before she joined four years ago. || Correct. Without an earlier stint, she can have at most five years as an associate by year's end, short of the six required.
+C: Priya Shah hopes to become a partner at Hale & Ortiz. || out-of-scope || Her hopes don't affect the requirement.
+D: Anyone who spends six years as an associate at Hale & Ortiz becomes a partner. || reversal || This makes six years a guarantee, which doesn't help show she won't make partner.
+E: Hale & Ortiz names no more than two new partners each year. || out-of-scope || A cap doesn't rule Shah out.
+T: Hard sufficient assumptions sometimes close a loophole instead of adding a rule. Ask how the conclusion could still fail.
+
+=== r-sa-06 | sa-bridge | easy | assumption
+S: Every painting in the Wendell collection was painted before 1900. So none of the paintings in the Wendell collection is an acrylic painting.
+Q: The conclusion follows logically if which one of the following is assumed?
+A*: No painting made before 1900 is an acrylic painting. || Correct. Every Wendell painting is from before 1900, and this rule says none of those is acrylic.
+B: Some paintings made after 1900 are acrylic paintings. || too-weak || This says nothing about paintings from before 1900.
+C: Most paintings in the Wendell collection are oil paintings. || too-weak || "Most" leaves room for an acrylic painting.
+D: Acrylic paint became popular after many painters had stopped using oils. || out-of-scope || This doesn't date acrylics before or after 1900.
+E: No painting in the Wendell collection was painted after 1950. || out-of-scope || This repeats information about dates and never mentions acrylic.
+T: When the conclusion says "none," the assumption needs a "no" or "all" link, never a "some" or "most."
+
+=== r-sa-07 | sa-bridge | medium | causal
+S: Economist: The new tariff will raise the price of imported steel. So domestic carmakers will raise the prices of their cars.
+Q: The economist's conclusion follows logically if which one of the following is assumed?
+A: Domestic carmakers use only imported steel. || too-weak || Costs would rise, but the carmakers could absorb them instead of raising prices.
+B: Car buyers will pay higher prices if they have to. || out-of-scope || What buyers will tolerate doesn't show carmakers will raise prices.
+C*: Whenever the price of imported steel rises, domestic carmakers raise the prices of their cars. || Correct. The tariff raises the steel price, and this rule turns that into higher car prices.
+D: Domestic carmakers raised their prices the last time a tariff was imposed. || too-weak || One past example doesn't guarantee this time.
+E: The tariff will reduce the amount of steel that is imported. || out-of-scope || Import volume doesn't link to car prices.
+T: Tempting wrong answers make the conclusion more likely. The right one makes it certain.
+
+=== r-sa-08 | sa-cond | medium | conditional
+S: The Ridgeview Orchestra will tour Europe next summer unless its main sponsor withdraws. The orchestra's main sponsor is the Calder Foundation, which will withdraw from every sponsorship it holds if its endowment falls this year. So if the Calder Foundation's endowment falls this year, the orchestra will not tour Europe next summer.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: If the orchestra does not tour Europe next summer, its main sponsor must have withdrawn. || reversal || This is just the contrapositive of the "unless" statement. It adds nothing.
+B*: The orchestra will tour Europe next summer only if its main sponsor does not withdraw. || Correct. The "unless" premise says no withdrawal means a tour. This adds that a withdrawal means no tour, which completes the chain.
+C: The Calder Foundation's endowment is likely to fall this year. || out-of-scope || The conclusion is an if-then, so the odds of the endowment falling don't matter.
+D: The orchestra has toured Europe every summer its sponsor supported it. || too-weak || A track record doesn't tell you what happens after a withdrawal.
+E: If the Calder Foundation's endowment does not fall, the orchestra will tour Europe. || negation || This addresses the opposite case.
+T: "A unless B" only tells you what happens when B fails. If the conclusion needs the case where B happens, that's the gap.
+
+=== r-sa-09 | sa-bridge | medium | assumption
+S: Biologist: The Halvern salamander breeds only in caves that stay below 12°C all year. Rising temperatures have pushed every cave in the Corran Hills above 12°C for part of each year. So the Halvern salamander will soon disappear from the Corran Hills.
+Q: Which one of the following, if assumed, enables the biologist's conclusion to be properly drawn?
+A: The Halvern salamander cannot survive temperatures above 12°C for long. || too-weak || "For long" is vague, and the caves get warm for only part of the year.
+B*: Any salamander population that cannot breed in an area will soon disappear from that area. || Correct. No Corran cave stays cold all year, so the Halvern can't breed there, and this rule says it will soon disappear.
+C: Some salamanders in the Corran Hills breed outside caves. || out-of-scope || Other salamanders don't matter, and the Halvern breeds only in caves.
+D: Temperatures in the Corran Hills will keep rising. || out-of-scope || The caves are already too warm, so further rises aren't needed.
+E: The Halvern salamander lives nowhere except the Corran Hills. || out-of-scope || Where else it lives doesn't decide whether it disappears from the Corran Hills.
+T: The premises get you to "can't breed here." The answer has to carry you from there to "will disappear."
+
+=== r-sa-10 | sa-cond | easy | conditional
+S: Every candidate the Teachers' Union endorsed supports raising teacher salaries. Councilor Reyes was endorsed by the Teachers' Union. So Councilor Reyes will vote for the salary bill.
+Q: The conclusion follows logically if which one of the following is assumed?
+A*: Anyone who supports raising teacher salaries will vote for the salary bill. || Correct. Reyes supports raising salaries, so this rule guarantees her vote.
+B: Anyone who votes for the salary bill supports raising teacher salaries. || reversal || This runs from the vote back to support.
+C: Most candidates the union endorses vote for the bills it favors. || too-weak || "Most" doesn't guarantee Reyes's vote.
+D: Councilor Reyes was endorsed by other unions as well. || out-of-scope || Other endorsements don't link support to a vote.
+E: The salary bill will pass. || out-of-scope || Passage says nothing about how Reyes votes.
+T: Supporting a goal and voting for a particular bill are different ideas. The assumption must join them.
+
+=== r-sa-11 | sa-bridge | medium | assumption
+S: Critic: Every film that has won the Golden Lens award this decade was shot on film rather than digitally. Therefore, none of this decade's Golden Lens winners was made on a budget of less than one million dollars.
+Q: The critic's conclusion follows logically if which one of the following is assumed?
+A: Most low-budget films made this decade were shot digitally. || too-weak || "Most" leaves room for a low-budget film shot on film.
+B*: No film shot on film this decade was made for less than one million dollars. || Correct. Every winner was shot on film, and this rule rules out low budgets for those films.
+C: Every film made this decade for over one million dollars was shot on film. || reversal || This goes from big budgets to film, the wrong direction.
+D: Films shot digitally rarely win the Golden Lens award. || out-of-scope || This says nothing about budgets.
+E: The Golden Lens jury prefers films with big budgets. || too-weak || A preference doesn't make every winner a big-budget film.
+T: Match the conclusion's strength: "none" requires a "no" rule.
+
+=== r-sa-12 | sa-cond | medium | conditional
+S: Mayor: The new stadium will be profitable only if it hosts at least forty events a year. And it will host forty events a year only if the city's hockey team moves there. So the stadium will not be profitable.
+Q: The mayor's conclusion follows logically if which one of the following is assumed?
+A: If the hockey team moves to the stadium, the stadium will be profitable. || reversal || This treats a requirement as a guarantee, and it can't show the stadium won't be profitable.
+B: Most new stadiums host fewer than forty events a year. || too-weak || What's typical doesn't settle this stadium.
+C*: The city's hockey team will not move to the new stadium. || Correct. Profit requires forty events, which requires the hockey team. If the team won't move, the stadium won't be profitable.
+D: The stadium will host forty events a year only if it is profitable. || reversal || This reverses the first premise and doesn't break the chain.
+E: The city's hockey team wants a new arena. || out-of-scope || Wanting a new arena doesn't show whether the team moves.
+T: A chain of requirements needs one failed link at the end. Supply the fact that fails it.
+
+=== r-sa-13 | sa-bridge | medium | assumption
+S: Ethicist: Kenji discovered that his company had been overcharging its customers, and he reported this to the company's board. The board told him to keep quiet. So Kenji was justified in reporting the overcharges to regulators.
+Q: Which one of the following principles, if assumed, enables the ethicist's conclusion to be properly drawn?
+A: Employees should report wrongdoing to their employer before going to regulators. || too-weak || This only says what should come first. It doesn't justify going to regulators.
+B*: An employee who reports wrongdoing to his employer's leaders and is told to keep quiet is justified in reporting it to regulators. || Correct. Kenji reported to the board and was told to keep quiet, so this principle justifies going to regulators.
+C: Companies should never overcharge their customers. || too-weak || This condemns the company but doesn't justify Kenji's report.
+D: An employee is justified in reporting wrongdoing to regulators only if he has told his employer first. || reversal || This states a requirement, which Kenji meets, but meeting a requirement doesn't justify the act.
+E: Regulators should protect employees who report wrongdoing. || out-of-scope || This is about regulators, not about whether Kenji was justified.
+T: Sufficient-assumption questions can be worded as principles. The principle must guarantee the conclusion, not just set a requirement.
+
+=== r-sa-14 | sa-cond | medium | conditional
+S: Anyone who completes the advanced first-aid course is certified to work as a counselor at Camp Arden. No certified counselor at Camp Arden is allowed to supervise the swimming dock without also passing a swim test. Ray has completed the advanced first-aid course. So Ray is allowed to supervise the swimming dock.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Ray has passed the swim test. || too-weak || Passing is required, but the premises never say it's enough.
+B*: Ray has passed the swim test, and any certified counselor who has passed it is allowed to supervise the swimming dock. || Correct. Ray is certified. This gives the fact that he passed and the rule that certified counselors who pass may supervise.
+C: Every counselor who is allowed to supervise the dock has passed the swim test. || too-weak || This restates a requirement and never gives permission.
+D: Most counselors at Camp Arden have passed the swim test. || too-weak || "Most" says nothing certain about Ray.
+E: Anyone allowed to supervise the dock has completed the first-aid course. || reversal || This goes from permission back to the course.
+T: When the premises give only requirements, the assumption must add a guarantee. A fact that meets a requirement isn't enough.
+
+=== r-sa-15 | sa-bridge | easy | assumption
+S: Every member of the Ashford Chess Club has played in at least one tournament. Therefore, every member of the Ashford Chess Club has a national rating.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Every player who has a national rating has played in a tournament. || reversal || This runs from ratings back to tournaments.
+B: Most players who have played in a tournament have national ratings. || too-weak || "Most" can't support "every member."
+C*: Anyone who has played in a tournament has a national rating. || Correct. Every member has played in a tournament, and this rule gives each of them a rating.
+D: The Ashford Chess Club requires its members to play in tournaments. || out-of-scope || This repeats the premise and never mentions ratings.
+E: Some club members have high national ratings. || too-weak || "Some" doesn't cover every member.
+T: Premise term to conclusion term, in that direction, with "any" or "every."
+
+=== r-sa-16 | sa-bridge | medium | assumption
+S: Archaeologist: The pottery found at the Tel Sura site was made on a fast-turning potter's wheel. So the people who made it must have traded with the coastal city of Amara.
+Q: Which one of the following, if assumed, enables the archaeologist's conclusion to be properly drawn?
+A: Amara's potters used fast-turning wheels. || too-weak || Others may have used them too, so this doesn't tie the wheel to trade with Amara.
+B: Pottery from Amara has been found at Tel Sura. || too-weak || Amaran pottery at the site doesn't prove that the makers of this pottery traded with Amara.
+C*: No one in the region could have made pottery on a fast-turning wheel without having traded with Amara. || Correct. The pottery was made on such a wheel, so its makers must have traded with Amara.
+D: Some people who traded with Amara learned to use fast-turning wheels. || too-weak || "Some" traders using the wheel doesn't mean every wheel user traded.
+E: The Tel Sura site was occupied for several centuries. || out-of-scope || How long the site was occupied doesn't link the wheel to Amara.
+T: "Must have" conclusions need a requirement: the clue (the wheel) must be impossible without the conclusion (trade).
+
+=== r-sa-17 | sa-cond | easy | conditional
+S: If a bill passes both houses of the state legislature, it goes to the governor. The farm subsidy bill has passed both houses. So the governor will sign the farm subsidy bill.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: The governor supports farm subsidies. || too-weak || Support isn't a guarantee that she signs this bill.
+B*: The governor signs every bill that reaches her. || Correct. The bill passed both houses, so it reaches the governor, and she signs every bill that does.
+C: If the governor signs a bill, it passed both houses. || reversal || This runs from signing back to passage.
+D: The farm subsidy bill passed both houses by wide margins. || too-weak || Margins don't make her sign.
+E: Most bills that reach the governor are signed. || too-weak || "Most" can't guarantee this one.
+T: The premises stop at "goes to the governor." The answer must carry that to "signed."
+
+=== r-sa-18 | sa-bridge | easy | assumption
+S: Nutritionist: Fernbrook Farms' new yogurt contains live bacterial cultures. Therefore, the yogurt aids digestion.
+Q: The nutritionist's conclusion follows logically if which one of the following is assumed?
+A*: Any yogurt that contains live bacterial cultures aids digestion. || Correct. Fernbrook's yogurt has live cultures, so this rule guarantees it aids digestion.
+B: Every food that aids digestion contains live bacterial cultures. || reversal || This goes from aiding digestion back to cultures.
+C: Some yogurts that contain live cultures aid digestion. || too-weak || "Some" doesn't guarantee Fernbrook's does.
+D: Fernbrook's yogurt contains more live cultures than any competitor's. || too-weak || More cultures doesn't by itself mean it aids digestion.
+E: Live bacterial cultures are found in many fermented foods. || out-of-scope || This doesn't link cultures to digestion.
+T: Bridge the new term, "aids digestion," to the premise term, "live cultures," in the right direction.
+
+=== r-sa-19 | sa-cond | medium | conditional
+S: To be eligible for the Morrow Fellowship, an applicant must submit either a research proposal or a portfolio of published work. Dana Kirsch did not submit a research proposal. So Dana Kirsch is not eligible for the fellowship.
+Q: The conclusion follows logically if which one of the following is assumed?
+A*: Dana Kirsch did not submit a portfolio of published work. || Correct. Eligibility requires one of the two, and she submitted neither, so she's not eligible.
+B: Dana Kirsch has published several articles. || opposite || Having published work suggests she could have submitted a portfolio.
+C: Applicants who submit research proposals are more likely to win the fellowship. || out-of-scope || Odds of winning don't affect eligibility.
+D: Every applicant who submits a portfolio of published work is eligible. || too-weak || This is about portfolios, and it says nothing about whether Kirsch sent one.
+E: Dana Kirsch applied after the fellowship's deadline. || out-of-scope || The premises don't tie the deadline to eligibility.
+T: An either-or requirement is failed only when both options fail. The premises rule out one, so the assumption must rule out the other.
+
+=== r-sa-20 | sa-bridge | medium | assumption
+S: Historian: The Treaty of Valmont was signed in 1712, but the earliest surviving copy dates from 1790. Since copies made long after an original are less reliable than copies made close to it, the 1790 copy of the treaty is not fully reliable.
+Q: The historian's conclusion follows logically if which one of the following is assumed?
+A: The 1790 copy differs from the original treaty in several places. || too-weak || We can't compare without the original, and this would be new evidence, not the missing link.
+B*: No copy of a document is fully reliable unless it was made close to the time of the original. || Correct. The 1790 copy was made long after the original, so under this rule it isn't fully reliable.
+C: Copies made close to the time of an original are always fully reliable. || reversal || This is about early copies. It says nothing about late ones.
+D: Most historians distrust copies made decades after the original. || too-weak || What historians think doesn't establish reliability.
+E: The original Treaty of Valmont has been lost. || out-of-scope || That's why the copy matters, but it doesn't close the gap.
+T: Watch for a comparison in the premise ("less reliable") and an absolute in the conclusion ("not fully reliable"). The assumption must bridge them.
+
+=== r-sa-21 | sa-cond | easy | conditional
+S: At Dorsey Middle School, only students on the honor roll may join the debate team. Marco has a grade point average of 3.2. So Marco may not join the debate team.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Every student with a grade point average of at least 3.5 is on the honor roll. || reversal || This says who makes the honor roll, not who is kept off it.
+B*: Every student on the honor roll has a grade point average of at least 3.5. || Correct. Marco's 3.2 keeps him off the honor roll, and only honor-roll students may join.
+C: Marco has never tried out for the debate team. || out-of-scope || Whether he tried out has nothing to do with whether he may join.
+D: Most debate team members have grade point averages above 3.5. || too-weak || "Most" doesn't set a requirement.
+E: Students with grade point averages below 3.0 may not join any team. || too-weak || Marco's 3.2 is above 3.0, so this doesn't cover him.
+T: To keep someone out, show that they fail a requirement. Here the missing piece is what the honor roll requires.
+
+=== r-sa-22 | sa-bridge | medium | causal
+S: City planner: Ridgeway Avenue will get protected bike lanes next year. So more residents of the Ridgeway neighborhood will bike to work next year.
+Q: The planner's conclusion follows logically if which one of the following is assumed?
+A: Most Ridgeway residents would like to bike to work. || too-weak || Wanting to doesn't mean more will.
+B: Protected bike lanes reduce accidents. || too-weak || Safer streets don't guarantee more riders.
+C: Residents who bike to work prefer streets with protected lanes. || too-weak || A preference among current riders doesn't add new ones.
+D*: Whenever a street gets protected bike lanes, more residents of its neighborhood bike to work. || Correct. Ridgeway Avenue gets the lanes, so this rule guarantees more residents bike to work.
+E: More residents biked to work last year in neighborhoods that got bike lanes. || too-weak || One year's evidence makes the conclusion likely, not certain.
+T: Evidence that makes a conclusion likely belongs in Strengthen questions. Here you need a rule that guarantees it.
+
+=== r-sa-23 | sa-cond | medium | quantifiers
+S: Some of the nurses at Bayview Hospital work night shifts. So some of the nurses at Bayview Hospital receive a pay bonus.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Every Bayview nurse who receives a pay bonus works night shifts. || reversal || This runs from the bonus back to night shifts.
+B*: Every Bayview nurse who works night shifts receives a pay bonus. || Correct. Some nurses work nights, and every night-shift nurse gets a bonus, so some nurses get a bonus.
+C: Some Bayview employees who work night shifts receive a pay bonus. || too-weak || The bonus earners might not be nurses.
+D: Most nurses at Bayview work night shifts. || out-of-scope || This never mentions the bonus.
+E: Night shifts are harder than day shifts. || out-of-scope || Difficulty doesn't guarantee a bonus.
+T: To carry a "some" through, the link must be an "all" that covers that group.
+
+=== r-sa-24 | sa-bridge | medium | numbers
+S: Consumer advocate: The Brightline phone's battery is rated for 500 full charging cycles. Most Brightline owners fully charge their phones once a day. So most Brightline batteries will need to be replaced within two years of purchase.
+Q: The advocate's conclusion follows logically if which one of the following is assumed?
+A: Some Brightline batteries fail before reaching 500 charging cycles. || too-weak || Some failures don't establish most.
+B*: Every phone battery needs to be replaced by the time it has completed the number of full charging cycles it is rated for. || Correct. Charging once a day reaches 500 cycles in well under two years, and this rule says the battery must then be replaced.
+C: Owners who charge their phones twice a day wear out their batteries faster. || out-of-scope || The argument is about once-a-day chargers.
+D: The Brightline's battery is rated for fewer cycles than competitors' batteries. || out-of-scope || A comparison doesn't fix when replacement is needed.
+E: Most phone batteries last longer than their ratings suggest. || opposite || This undercuts the conclusion.
+T: Numbers can hide a conceptual gap. 500 days is under two years, but nothing yet says a rating means replacement.
+
+=== r-sa-25 | sa-cond | medium | conditional
+S: If the Harper Museum receives the Lowell grant, it will expand its education program. The museum will not hire any new educators this year. So the museum will not receive the Lowell grant this year.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: If the museum hires new educators, it will expand its education program. || reversal || This runs from hiring to expanding, the wrong direction.
+B*: The museum cannot expand its education program without hiring new educators. || Correct. No new educators means no expansion, and no expansion means no grant, by the contrapositive of the first premise.
+C: The Lowell grant goes only to museums that hire new staff. || too-weak || New staff could be people other than educators, so this doesn't connect.
+D: The museum has applied for the Lowell grant. || out-of-scope || Applying doesn't link hiring to the grant.
+E: Most museums that receive grants expand their programs. || too-weak || "Most" doesn't produce a certain conclusion.
+T: Find the two ideas the argument never connected, here expanding and hiring, and link them so the contrapositive runs.
+
+=== r-sa-26 | sa-bridge | easy | assumption
+S: Every apartment in the Carver Building has south-facing windows. So every apartment in the Carver Building gets plenty of winter sunlight.
+Q: The conclusion follows logically if which one of the following is assumed?
+A: Every apartment that gets plenty of winter sunlight has south-facing windows. || reversal || This goes from sunlight back to windows.
+B: Most apartments with south-facing windows get plenty of winter sunlight. || too-weak || "Most" can't support "every apartment."
+C: The Carver Building is taller than the buildings around it. || too-weak || Height helps, but nothing says it guarantees plenty of sunlight.
+D*: Any apartment with south-facing windows gets plenty of winter sunlight. || Correct. Every Carver apartment has south-facing windows, and this rule guarantees each one plenty of sunlight.
+E: Winter sunlight lowers heating bills. || out-of-scope || Heating bills aren't part of the argument.
+T: In sufficient assumption questions, the answer is often a plain rule: anything with the premise's trait has the conclusion's trait.

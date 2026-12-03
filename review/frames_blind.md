@@ -1,47 +1,5 @@
 # Frame questions (no key)
 
-### f-a01-wk1  (Weaken · Alternate explanation, easy)
-
-Café owner: Since we started playing classical music in the café each afternoon, average afternoon sales per customer have risen by 15 percent. Clearly, the classical music is encouraging customers to spend more.
-
-**Which one of the following, if true, most undermines the café owner’s argument?**
-
-(A) At the same time the café began playing classical music, it added a line of pastries that cost more than anything it sold before.
-(B) Several other cafés in the neighborhood play music in the afternoons.
-(C) The café has been at its current location for eight years.
-(D) The café’s prices, menu, and staffing were the same before and after it began playing classical music.
-(E) The café is busier in the morning than in the afternoon.
-
----
-
-### f-a01-wk2  (Weaken · Alternate explanation, easy)
-
-Café owner: Since we started playing classical music in the café each afternoon, average afternoon sales per customer have risen by 15 percent. Clearly, the classical music is encouraging customers to spend more.
-
-**Which one of the following, if true, casts the most doubt on the café owner’s conclusion?**
-
-(A) When it began playing classical music in the afternoons, the café also raised its drink prices.
-(B) The café is busier in the morning than in the afternoon.
-(C) The café has been at its current location for eight years.
-(D) The café’s prices, menu, and staffing were the same before and after it began playing classical music.
-(E) The café pays a monthly fee for the streaming service that supplies its music.
-
----
-
-### f-a01-st1  (Strengthen · Causal, easy)
-
-Café owner: Since we started playing classical music in the café each afternoon, average afternoon sales per customer have risen by 15 percent. Clearly, the classical music is encouraging customers to spend more.
-
-**Which one of the following, if true, provides the most support for the café owner’s conclusion?**
-
-(A) At the same time the café began playing classical music, it added a line of pastries that cost more than anything it sold before.
-(B) On afternoons when the music system was broken and no music played, average sales per customer fell back to their earlier level.
-(C) The café has been at its current location for eight years.
-(D) The café is busier in the morning than in the afternoon.
-(E) The café pays a monthly fee for the streaming service that supplies its music.
-
----
-
 ### f-a01-st2  (Strengthen · Causal, easy)
 
 Café owner: Since we started playing classical music in the café each afternoon, average afternoon sales per customer have risen by 15 percent. Clearly, the classical music is encouraging customers to spend more.
@@ -53,20 +11,6 @@ Café owner: Since we started playing classical music in the café each afternoo
 (C) The café’s prices, menu, and staffing were the same before and after it began playing classical music.
 (D) The café pays a monthly fee for the streaming service that supplies its music.
 (E) When it began playing classical music in the afternoons, the café also raised its drink prices.
-
----
-
-### f-a01-na  (Necessary Assumption · Defender, medium)
-
-Café owner: Since we started playing classical music in the café each afternoon, average afternoon sales per customer have risen by 15 percent. Clearly, the classical music is encouraging customers to spend more.
-
-**The café owner’s argument depends on assuming which one of the following?**
-
-(A) The café is busier in the morning than in the afternoon.
-(B) The rise in average sales per customer is not entirely the result of changes to the café’s prices or menu.
-(C) The café pays a monthly fee for the streaming service that supplies its music.
-(D) Classical music is the only factor that influences how much customers spend.
-(E) The café has been at its current location for eight years.
 
 ---
 
@@ -98,20 +42,6 @@ Café owner: Since we started playing classical music in the café each afternoo
 
 ---
 
-### f-a02-wk1  (Weaken · Reverse causation, easy)
-
-Education researcher: Students who read for pleasure at least an hour a day have larger vocabularies than students who rarely read for pleasure. So reading for pleasure expands students’ vocabularies.
-
-**Which one of the following, if true, casts the most doubt on the education researcher’s conclusion?**
-
-(A) Some students read on electronic devices rather than in printed books.
-(B) In a study, students who were randomly assigned to read for pleasure for an hour a day showed greater vocabulary growth over a year than similar students who were not assigned to read.
-(C) Most school libraries are open before classes begin.
-(D) Vocabulary tests are given to students in several grades.
-(E) Students who already have large vocabularies find reading easier and are therefore more likely to read for pleasure.
-
----
-
 ### f-a02-wk2  (Weaken · Alternate explanation, easy)
 
 Education researcher: Students who read for pleasure at least an hour a day have larger vocabularies than students who rarely read for pleasure. So reading for pleasure expands students’ vocabularies.
@@ -123,34 +53,6 @@ Education researcher: Students who read for pleasure at least an hour a day have
 (C) Many students prefer reading fiction to reading nonfiction.
 (D) Vocabulary tests are given to students in several grades.
 (E) Individual students’ vocabularies grew faster during the years when they read for pleasure than during the years when they did not.
-
----
-
-### f-a02-st1  (Strengthen · Causal, easy)
-
-Education researcher: Students who read for pleasure at least an hour a day have larger vocabularies than students who rarely read for pleasure. So reading for pleasure expands students’ vocabularies.
-
-**Which one of the following, if true, most strongly supports the education researcher’s argument?**
-
-(A) Students who read for pleasure are much more likely than other students to grow up in homes where adults often discuss books and current events.
-(B) Many students prefer reading fiction to reading nonfiction.
-(C) Most school libraries are open before classes begin.
-(D) Vocabulary tests are given to students in several grades.
-(E) In a study, students who were randomly assigned to read for pleasure for an hour a day showed greater vocabulary growth over a year than similar students who were not assigned to read.
-
----
-
-### f-a02-st2  (Strengthen · Causal, easy)
-
-Education researcher: Students who read for pleasure at least an hour a day have larger vocabularies than students who rarely read for pleasure. So reading for pleasure expands students’ vocabularies.
-
-**Which one of the following, if true, most strengthens the argument?**
-
-(A) Most school libraries are open before classes begin.
-(B) Individual students’ vocabularies grew faster during the years when they read for pleasure than during the years when they did not.
-(C) Some students read on electronic devices rather than in printed books.
-(D) Vocabulary tests are given to students in several grades.
-(E) Students who read for pleasure are much more likely than other students to grow up in homes where adults often discuss books and current events.
 
 ---
 
@@ -179,76 +81,6 @@ Education researcher: Students who read for pleasure at least an hour a day have
 (C) assumes that reading for pleasure is the only way to expand one’s vocabulary
 (D) relies on the testimony of students who have a stake in the conclusion
 (E) treats a condition that is sufficient for a large vocabulary as if it were necessary
-
----
-
-### f-a02-ev  (Evaluate · Causal, easy)
-
-Education researcher: Students who read for pleasure at least an hour a day have larger vocabularies than students who rarely read for pleasure. So reading for pleasure expands students’ vocabularies.
-
-**Which one of the following would it be most useful to know in order to evaluate the argument?**
-
-(A) what time of year the vocabulary tests are given
-(B) whether students prefer to read in the morning or in the evening
-(C) whether students’ vocabularies tend to grow after they begin reading for pleasure or were already larger before they began
-(D) whether school libraries are open on weekends
-(E) whether the vocabulary tests are timed
-
----
-
-### f-a03-wk1  (Weaken · Alternate explanation, easy)
-
-City planner: Neighborhoods in Fairview that have more street trees report fewer heat-related emergency calls in summer than neighborhoods with fewer trees. Planting more street trees, therefore, would reduce heat-related emergency calls.
-
-**Which one of the following, if true, most weakens the city planner’s reasoning?**
-
-(A) Neighborhoods in Fairview with more street trees also have much higher rates of air-conditioning use.
-(B) Planting a street tree costs the city about $400.
-(C) Fairview’s summers have grown slightly hotter over the past decade.
-(D) Among neighborhoods with similar air-conditioning use and similar shares of elderly residents, those with more street trees still had fewer heat-related calls.
-(E) Some residents complain that street trees drop leaves on their cars.
-
----
-
-### f-a03-wk2  (Weaken · Alternate explanation, easy)
-
-City planner: Neighborhoods in Fairview that have more street trees report fewer heat-related emergency calls in summer than neighborhoods with fewer trees. Planting more street trees, therefore, would reduce heat-related emergency calls.
-
-**Which one of the following, if true, most seriously weakens the argument?**
-
-(A) In neighborhoods where Fairview planted many new trees five years ago, heat-related calls declined afterward, while calls in similar neighborhoods without new trees did not.
-(B) Planting a street tree costs the city about $400.
-(C) The neighborhoods with fewer trees have a much larger share of elderly residents, who are especially vulnerable to heat.
-(D) Fairview’s summers have grown slightly hotter over the past decade.
-(E) Some residents complain that street trees drop leaves on their cars.
-
----
-
-### f-a03-st1  (Strengthen · Causal, easy)
-
-City planner: Neighborhoods in Fairview that have more street trees report fewer heat-related emergency calls in summer than neighborhoods with fewer trees. Planting more street trees, therefore, would reduce heat-related emergency calls.
-
-**Which one of the following, if true, most strengthens the argument?**
-
-(A) Some residents complain that street trees drop leaves on their cars.
-(B) Among neighborhoods with similar air-conditioning use and similar shares of elderly residents, those with more street trees still had fewer heat-related calls.
-(C) Fairview’s summers have grown slightly hotter over the past decade.
-(D) The neighborhoods with fewer trees have a much larger share of elderly residents, who are especially vulnerable to heat.
-(E) Planting a street tree costs the city about $400.
-
----
-
-### f-a03-st2  (Strengthen · Causal, easy)
-
-City planner: Neighborhoods in Fairview that have more street trees report fewer heat-related emergency calls in summer than neighborhoods with fewer trees. Planting more street trees, therefore, would reduce heat-related emergency calls.
-
-**Which one of the following, if true, provides the most support for the city planner’s conclusion?**
-
-(A) Street trees in Fairview are pruned every three years.
-(B) Fairview’s summers have grown slightly hotter over the past decade.
-(C) Planting a street tree costs the city about $400.
-(D) In neighborhoods where Fairview planted many new trees five years ago, heat-related calls declined afterward, while calls in similar neighborhoods without new trees did not.
-(E) The neighborhoods with fewer trees have a much larger share of elderly residents, who are especially vulnerable to heat.
 
 ---
 
@@ -308,62 +140,6 @@ Gym manager: After we installed new music speakers in the weight room, the avera
 
 ---
 
-### f-a04-wk2  (Weaken · Alternate explanation, easy)
-
-Gym manager: After we installed new music speakers in the weight room, the average length of members’ weight-room workouts increased by ten minutes. The new speakers must be motivating members to work out longer.
-
-**Which one of the following, if true, most undermines the gym manager’s argument?**
-
-(A) In the gym’s cardio room, which did not get new speakers, average workout length did not change during the same period.
-(B) The higher average was measured in January, when many members start the year resolving to exercise more, while the earlier average came from November.
-(C) The gym’s staff members are certified personal trainers.
-(D) The weight room is the gym’s most popular area.
-(E) The gym’s membership fees have not changed in three years.
-
----
-
-### f-a04-st1  (Strengthen · Causal, easy)
-
-Gym manager: After we installed new music speakers in the weight room, the average length of members’ weight-room workouts increased by ten minutes. The new speakers must be motivating members to work out longer.
-
-**Which one of the following, if true, provides the most support for the gym manager’s conclusion?**
-
-(A) The gym’s membership fees have not changed in three years.
-(B) In the gym’s cardio room, which did not get new speakers, average workout length did not change during the same period.
-(C) The weight room is the gym’s most popular area.
-(D) The new speakers cost more than the old ones.
-(E) The higher average was measured in January, when many members start the year resolving to exercise more, while the earlier average came from November.
-
----
-
-### f-a04-st2  (Strengthen · Causal, easy)
-
-Gym manager: After we installed new music speakers in the weight room, the average length of members’ weight-room workouts increased by ten minutes. The new speakers must be motivating members to work out longer.
-
-**Which one of the following, if true, most strongly supports the gym manager’s argument?**
-
-(A) The higher average was measured in January, when many members start the year resolving to exercise more, while the earlier average came from November.
-(B) On days when the new speakers were turned off for repairs, average workout length in the weight room returned to its earlier level.
-(C) The new speakers cost more than the old ones.
-(D) The gym’s staff members are certified personal trainers.
-(E) The gym’s membership fees have not changed in three years.
-
----
-
-### f-a04-na  (Necessary Assumption · Defender, medium)
-
-Gym manager: After we installed new music speakers in the weight room, the average length of members’ weight-room workouts increased by ten minutes. The new speakers must be motivating members to work out longer.
-
-**The gym manager’s argument depends on assuming which one of the following?**
-
-(A) Members would not have worked out any longer without the new speakers.
-(B) The weight room is the gym’s most popular area.
-(C) The new speakers cost more than the old ones.
-(D) The gym’s membership fees have not changed in three years.
-(E) The longer workouts are not entirely the result of other changes made at the gym around the same time.
-
----
-
 ### f-a04-fl  (Flaw · Causal reasoning, easy)
 
 Gym manager: After we installed new music speakers in the weight room, the average length of members’ weight-room workouts increased by ten minutes. The new speakers must be motivating members to work out longer.
@@ -406,34 +182,6 @@ Economist: Cities with more public libraries per resident have higher average in
 
 ---
 
-### f-a05-wk2  (Weaken · Alternate explanation, easy)
-
-Economist: Cities with more public libraries per resident have higher average incomes. Building more libraries would therefore raise a city’s average income.
-
-**Which one of the following, if true, casts the most doubt on the economist’s conclusion?**
-
-(A) Library cards are free in most cities.
-(B) Average incomes vary widely between neighborhoods within the same city.
-(C) Library use is highest on weekday evenings.
-(D) Cities with many libraries also tend to have large universities, which attract high-paying employers.
-(E) Among cities with similar tax revenue and similar universities, those with more libraries still had higher average incomes.
-
----
-
-### f-a05-st1  (Strengthen · Causal, easy)
-
-Economist: Cities with more public libraries per resident have higher average incomes. Building more libraries would therefore raise a city’s average income.
-
-**Which one of the following, if true, most strongly supports the economist’s argument?**
-
-(A) Cities with higher average incomes collect more tax revenue, which lets them build more libraries.
-(B) Library buildings in older cities are often historic landmarks.
-(C) Average incomes vary widely between neighborhoods within the same city.
-(D) Cities that built several new libraries saw their average incomes rise faster over the following decade than similar cities that built none.
-(E) Library use is highest on weekday evenings.
-
----
-
 ### f-a05-st2  (Strengthen · Causal, easy)
 
 Economist: Cities with more public libraries per resident have higher average incomes. Building more libraries would therefore raise a city’s average income.
@@ -448,20 +196,6 @@ Economist: Cities with more public libraries per resident have higher average in
 
 ---
 
-### f-a05-na  (Necessary Assumption · Defender, medium)
-
-Economist: Cities with more public libraries per resident have higher average incomes. Building more libraries would therefore raise a city’s average income.
-
-**Which one of the following is an assumption on which the economist’s argument relies?**
-
-(A) The link between libraries and income is not entirely explained by wealthier cities being able to afford more libraries.
-(B) Libraries are the most important factor in determining a city’s average income.
-(C) Average incomes vary widely between neighborhoods within the same city.
-(D) Library cards are free in most cities.
-(E) Library buildings in older cities are often historic landmarks.
-
----
-
 ### f-a05-fl  (Flaw · Causal reasoning, easy)
 
 Economist: Cities with more public libraries per resident have higher average incomes. Building more libraries would therefore raise a city’s average income.
@@ -473,34 +207,6 @@ Economist: Cities with more public libraries per resident have higher average in
 (C) fails to consider that higher incomes might be what allows a city to build more libraries
 (D) takes for granted that libraries are used mostly by low-income residents
 (E) confuses a city’s average income with the income of every resident
-
----
-
-### f-a05-ev  (Evaluate · Causal, easy)
-
-Economist: Cities with more public libraries per resident have higher average incomes. Building more libraries would therefore raise a city’s average income.
-
-**In order to evaluate the economist’s argument, it would be most helpful to know**
-
-(A) whether library cards are free
-(B) whether libraries are open on Sundays
-(C) whether library buildings are historic landmarks
-(D) whether cities typically gained their libraries before or after their incomes rose
-(E) how many librarians have graduate degrees
-
----
-
-### f-a06-wk1  (Weaken · Alternate explanation, easy)
-
-School principal: Since our school started serving lunch twenty minutes later, the number of students sent to the nurse’s office in the afternoon has dropped by a third. The later lunch has clearly reduced afternoon illness.
-
-**Which one of the following, if true, casts the most doubt on the school principal’s conclusion?**
-
-(A) The school’s nurse has worked there for over ten years.
-(B) This year the school also hired an aide who now handles minor complaints that used to be sent to the nurse.
-(C) The school library is open during lunch.
-(D) On the few days this year when lunch was served at the old time, afternoon nurse visits rose to their previous level.
-(E) The school’s sports teams practice after school.
 
 ---
 
@@ -532,20 +238,6 @@ School principal: Since our school started serving lunch twenty minutes later, t
 
 ---
 
-### f-a06-st2  (Strengthen · Causal, easy)
-
-School principal: Since our school started serving lunch twenty minutes later, the number of students sent to the nurse’s office in the afternoon has dropped by a third. The later lunch has clearly reduced afternoon illness.
-
-**Which one of the following, if true, provides the most support for the school principal’s conclusion?**
-
-(A) The later lunch began in the fall, and the comparison was with the previous winter, when colds are far more common.
-(B) The school library is open during lunch.
-(C) On the few days this year when lunch was served at the old time, afternoon nurse visits rose to their previous level.
-(D) The school’s sports teams practice after school.
-(E) The school’s nurse has worked there for over ten years.
-
----
-
 ### f-a06-na  (Necessary Assumption · Defender, medium)
 
 School principal: Since our school started serving lunch twenty minutes later, the number of students sent to the nurse’s office in the afternoon has dropped by a third. The later lunch has clearly reduced afternoon illness.
@@ -557,34 +249,6 @@ School principal: Since our school started serving lunch twenty minutes later, t
 (C) The school library is open during lunch.
 (D) The drop in nurse visits is not entirely the result of students with minor complaints being handled somewhere other than the nurse’s office.
 (E) The school’s nurse has worked there for over ten years.
-
----
-
-### f-a06-fl  (Flaw · Causal reasoning, easy)
-
-School principal: Since our school started serving lunch twenty minutes later, the number of students sent to the nurse’s office in the afternoon has dropped by a third. The later lunch has clearly reduced afternoon illness.
-
-**The reasoning in the school principal’s argument is flawed because the argument**
-
-(A) overlooks the possibility that something other than the later lunch explains why fewer students visited the nurse
-(B) confuses a sufficient condition for illness with a necessary one
-(C) assumes that every student eats lunch at school
-(D) rejects a view because of the motives of the people who hold it
-(E) draws a conclusion about every school from evidence about one school
-
----
-
-### f-a06-ev  (Evaluate · Causal, easy)
-
-School principal: Since our school started serving lunch twenty minutes later, the number of students sent to the nurse’s office in the afternoon has dropped by a third. The later lunch has clearly reduced afternoon illness.
-
-**Which one of the following would it be most useful to know in order to evaluate the argument?**
-
-(A) whether students prefer the later lunch time
-(B) whether the drop in nurse visits coincided with any change in how minor complaints are handled at the school
-(C) how many students attend after-school programs
-(D) what the cafeteria serves on Fridays
-(E) whether teachers eat lunch with students
 
 ---
 
@@ -602,20 +266,6 @@ Marketing director: Customers who subscribe to our email newsletter spend twice 
 
 ---
 
-### f-a07-wk2  (Weaken · Alternate explanation, easy)
-
-Marketing director: Customers who subscribe to our email newsletter spend twice as much in our online store each year as customers who do not subscribe. So the newsletter is driving customers to spend more.
-
-**Which one of the following, if true, most seriously weakens the argument?**
-
-(A) Individual customers spent more after they subscribed than they had before subscribing.
-(B) The newsletter is sent every Tuesday.
-(C) Most of the store’s customers live in large cities.
-(D) Subscribers are far more likely than nonsubscribers to belong to the store’s loyalty program, which gives members free shipping on every order.
-(E) The store also sells gift cards.
-
----
-
 ### f-a07-st1  (Strengthen · Causal, easy)
 
 Marketing director: Customers who subscribe to our email newsletter spend twice as much in our online store each year as customers who do not subscribe. So the newsletter is driving customers to spend more.
@@ -627,20 +277,6 @@ Marketing director: Customers who subscribe to our email newsletter spend twice 
 (C) The store redesigned its website last year.
 (D) The store also sells gift cards.
 (E) Customers who already shop often in the store are much more likely than occasional shoppers to sign up for the newsletter.
-
----
-
-### f-a07-st2  (Strengthen · Causal, easy)
-
-Marketing director: Customers who subscribe to our email newsletter spend twice as much in our online store each year as customers who do not subscribe. So the newsletter is driving customers to spend more.
-
-**Which one of the following, if true, most strongly supports the marketing director’s argument?**
-
-(A) Subscribers are far more likely than nonsubscribers to belong to the store’s loyalty program, which gives members free shipping on every order.
-(B) Individual customers spent more after they subscribed than they had before subscribing.
-(C) The store redesigned its website last year.
-(D) The newsletter is sent every Tuesday.
-(E) Most of the store’s customers live in large cities.
 
 ---
 
@@ -658,48 +294,6 @@ Marketing director: Customers who subscribe to our email newsletter spend twice 
 
 ---
 
-### f-a07-fl  (Flaw · Causal reasoning, easy)
-
-Marketing director: Customers who subscribe to our email newsletter spend twice as much in our online store each year as customers who do not subscribe. So the newsletter is driving customers to spend more.
-
-**The marketing director’s argument is most vulnerable to criticism on the grounds that it**
-
-(A) takes a condition that is necessary for spending to be sufficient for it
-(B) fails to consider that customers who already spend a lot may be more likely to subscribe
-(C) draws a conclusion about all online stores from one store’s data
-(D) assumes that customers read every newsletter they receive
-(E) confuses the number of customers with the amount they spend
-
----
-
-### f-a07-ev  (Evaluate · Causal, easy)
-
-Marketing director: Customers who subscribe to our email newsletter spend twice as much in our online store each year as customers who do not subscribe. So the newsletter is driving customers to spend more.
-
-**In order to evaluate the marketing director’s argument, it would be most helpful to know**
-
-(A) whether the newsletter includes photos
-(B) whether competitors also send newsletters
-(C) how many employees write the newsletter
-(D) whether customers’ spending tends to rise after they subscribe or was already high before they subscribed
-(E) what day of the week customers shop most
-
----
-
-### f-a08-wk1  (Weaken · Alternate explanation, easy)
-
-Mayor: Two years ago, Brookdale hired twenty additional police officers. Since then, the number of burglaries in Brookdale has fallen by 30 percent. Hiring the officers clearly reduced burglaries.
-
-**Which one of the following, if true, most seriously weakens the argument?**
-
-(A) Some residents would like the police to focus more on traffic enforcement.
-(B) Most burglaries in Brookdale happen during the day.
-(C) The drop in burglaries was concentrated in the neighborhoods where the new officers were assigned to patrol.
-(D) Burglaries are less common than car thefts in Brookdale.
-(E) Over the same two years, burglaries fell by a similar percentage in neighboring towns that did not add any officers.
-
----
-
 ### f-a08-wk2  (Weaken · Alternate explanation, easy)
 
 Mayor: Two years ago, Brookdale hired twenty additional police officers. Since then, the number of burglaries in Brookdale has fallen by 30 percent. Hiring the officers clearly reduced burglaries.
@@ -711,48 +305,6 @@ Mayor: Two years ago, Brookdale hired twenty additional police officers. Since t
 (C) The drop in burglaries was concentrated in the neighborhoods where the new officers were assigned to patrol.
 (D) Some residents would like the police to focus more on traffic enforcement.
 (E) When it hired the officers, Brookdale also began giving free door locks and alarms to homeowners.
-
----
-
-### f-a08-st1  (Strengthen · Causal, easy)
-
-Mayor: Two years ago, Brookdale hired twenty additional police officers. Since then, the number of burglaries in Brookdale has fallen by 30 percent. Hiring the officers clearly reduced burglaries.
-
-**Which one of the following, if true, most strongly supports the mayor’s argument?**
-
-(A) The new officers were trained at the state police academy.
-(B) Some residents would like the police to focus more on traffic enforcement.
-(C) Neighboring towns that did not hire additional officers saw no decline in burglaries over the same period.
-(D) Most burglaries in Brookdale happen during the day.
-(E) When it hired the officers, Brookdale also began giving free door locks and alarms to homeowners.
-
----
-
-### f-a08-st2  (Strengthen · Causal, easy)
-
-Mayor: Two years ago, Brookdale hired twenty additional police officers. Since then, the number of burglaries in Brookdale has fallen by 30 percent. Hiring the officers clearly reduced burglaries.
-
-**Which one of the following, if true, most strengthens the argument?**
-
-(A) Most burglaries in Brookdale happen during the day.
-(B) Some residents would like the police to focus more on traffic enforcement.
-(C) Burglaries are less common than car thefts in Brookdale.
-(D) Over the same two years, burglaries fell by a similar percentage in neighboring towns that did not add any officers.
-(E) The drop in burglaries was concentrated in the neighborhoods where the new officers were assigned to patrol.
-
----
-
-### f-a08-na  (Necessary Assumption · Defender, medium)
-
-Mayor: Two years ago, Brookdale hired twenty additional police officers. Since then, the number of burglaries in Brookdale has fallen by 30 percent. Hiring the officers clearly reduced burglaries.
-
-**Which one of the following is an assumption on which the mayor’s argument relies?**
-
-(A) Without the additional officers, burglaries in Brookdale would have increased.
-(B) The new officers were trained at the state police academy.
-(C) Burglaries are less common than car thefts in Brookdale.
-(D) The decline in burglaries is not entirely the result of changes other than the hiring of the new officers.
-(E) Some residents would like the police to focus more on traffic enforcement.
 
 ---
 
@@ -798,20 +350,6 @@ Restaurant critic: I asked forty diners who were eating at Luca’s on a Saturda
 
 ---
 
-### f-a09-wk2  (Weaken · Sampling, easy)
-
-Restaurant critic: I asked forty diners who were eating at Luca’s on a Saturday night what they thought of the food, and thirty-six said it was excellent. So most people who have eaten at Luca’s think its food is excellent.
-
-**Which one of the following, if true, casts the most doubt on the restaurant critic’s conclusion?**
-
-(A) Diners who disliked their meals at Luca’s rarely come back, so few of them would be there on any given night.
-(B) The critic has reviewed restaurants for many years.
-(C) The restaurant’s dining room seats about sixty people.
-(D) Luca’s serves mostly Italian dishes.
-(E) A survey of a random sample of people who had eaten at Luca’s at least once found that about nine in ten think the food is excellent.
-
----
-
 ### f-a09-st1  (Strengthen · Sampling, easy)
 
 Restaurant critic: I asked forty diners who were eating at Luca’s on a Saturday night what they thought of the food, and thirty-six said it was excellent. So most people who have eaten at Luca’s think its food is excellent.
@@ -826,34 +364,6 @@ Restaurant critic: I asked forty diners who were eating at Luca’s on a Saturda
 
 ---
 
-### f-a09-st2  (Strengthen · Sampling, easy)
-
-Restaurant critic: I asked forty diners who were eating at Luca’s on a Saturday night what they thought of the food, and thirty-six said it was excellent. So most people who have eaten at Luca’s think its food is excellent.
-
-**Which one of the following, if true, provides the most support for the restaurant critic’s conclusion?**
-
-(A) Luca’s serves mostly Italian dishes.
-(B) The critic has reviewed restaurants for many years.
-(C) Luca’s has been open for six years.
-(D) Many of the diners at Luca’s on Saturday nights are regulars who keep coming back because they love the food.
-(E) The Saturday diners the critic spoke with were mostly first-time visitors rather than regulars.
-
----
-
-### f-a09-na  (Necessary Assumption · Defender, medium)
-
-Restaurant critic: I asked forty diners who were eating at Luca’s on a Saturday night what they thought of the food, and thirty-six said it was excellent. So most people who have eaten at Luca’s think its food is excellent.
-
-**Which one of the following is an assumption required by the argument?**
-
-(A) Every diner the critic asked answered honestly.
-(B) The diners the critic asked were not much more likely to think the food is excellent than people who have eaten at Luca’s in general.
-(C) The restaurant’s dining room seats about sixty people.
-(D) Luca’s has been open for six years.
-(E) Luca’s serves mostly Italian dishes.
-
----
-
 ### f-a09-fl  (Flaw · Sampling, easy)
 
 Restaurant critic: I asked forty diners who were eating at Luca’s on a Saturday night what they thought of the food, and thirty-six said it was excellent. So most people who have eaten at Luca’s think its food is excellent.
@@ -865,62 +375,6 @@ Restaurant critic: I asked forty diners who were eating at Luca’s on a Saturda
 (C) takes for granted that the food at Luca’s is better than at other restaurants
 (D) draws a conclusion about everyone who has eaten at Luca’s from a group that may be especially likely to enjoy its food
 (E) confuses the quality of the food with the quality of the service
-
----
-
-### f-a09-ev  (Evaluate · Sampling, easy)
-
-Restaurant critic: I asked forty diners who were eating at Luca’s on a Saturday night what they thought of the food, and thirty-six said it was excellent. So most people who have eaten at Luca’s think its food is excellent.
-
-**In order to evaluate the restaurant critic’s argument, it would be most helpful to know**
-
-(A) how long the critic has lived in town
-(B) whether the diners at Luca’s on a Saturday night differ from the restaurant’s customers overall in how much they like its food
-(C) how much a meal at Luca’s costs
-(D) whether Luca’s takes reservations
-(E) whether Luca’s plans to open a second location
-
----
-
-### f-a10-wk1  (Weaken · Sampling, easy)
-
-Mayor: When we posted a poll on the city’s website asking whether the city should build a new skate park, 72 percent of the people who responded said yes. So most city residents want a new skate park.
-
-**Which one of the following, if true, casts the most doubt on the mayor’s conclusion?**
-
-(A) Building the skate park would take about eight months.
-(B) The poll was promoted mainly on social media pages for local skateboarders.
-(C) The poll allowed only one response per household and was advertised to every neighborhood through the city’s water bills.
-(D) The city’s website was redesigned last year.
-(E) The proposed skate park would be built on land the city already owns.
-
----
-
-### f-a10-wk2  (Weaken · Sampling, easy)
-
-Mayor: When we posted a poll on the city’s website asking whether the city should build a new skate park, 72 percent of the people who responded said yes. So most city residents want a new skate park.
-
-**Which one of the following, if true, most weakens the mayor’s reasoning?**
-
-(A) People could respond to the poll as many times as they wanted, and some supporters responded dozens of times.
-(B) The city council will vote on the skate park in the spring.
-(C) The city’s website was redesigned last year.
-(D) The poll allowed only one response per household and was advertised to every neighborhood through the city’s water bills.
-(E) The proposed skate park would be built on land the city already owns.
-
----
-
-### f-a10-st1  (Strengthen · Sampling, easy)
-
-Mayor: When we posted a poll on the city’s website asking whether the city should build a new skate park, 72 percent of the people who responded said yes. So most city residents want a new skate park.
-
-**Which one of the following, if true, provides the most support for the mayor’s conclusion?**
-
-(A) The proposed skate park would be built on land the city already owns.
-(B) Building the skate park would take about eight months.
-(C) The poll was promoted mainly on social media pages for local skateboarders.
-(D) A telephone survey of randomly selected city residents found that about 70 percent support building a new skate park.
-(E) The city’s website was redesigned last year.
 
 ---
 
@@ -952,20 +406,6 @@ Mayor: When we posted a poll on the city’s website asking whether the city sho
 
 ---
 
-### f-a10-fl  (Flaw · Sampling, easy)
-
-Mayor: When we posted a poll on the city’s website asking whether the city should build a new skate park, 72 percent of the people who responded said yes. So most city residents want a new skate park.
-
-**The mayor’s argument is most vulnerable to criticism on the grounds that it**
-
-(A) draws a conclusion about all city residents from people who chose to respond to an online poll, who may not be representative of residents in general
-(B) confuses the cost of the skate park with its benefits
-(C) assumes that residents who support a skate park would use it
-(D) relies on the mayor’s personal preference for skate parks
-(E) treats the city council’s approval as necessary for building the park
-
----
-
 ### f-a10-ev  (Evaluate · Sampling, easy)
 
 Mayor: When we posted a poll on the city’s website asking whether the city should build a new skate park, 72 percent of the people who responded said yes. So most city residents want a new skate park.
@@ -977,20 +417,6 @@ Mayor: When we posted a poll on the city’s website asking whether the city sho
 (C) whether the city has other parks
 (D) whether the mayor skateboards
 (E) whether the people who responded to the poll are representative of the city’s residents
-
----
-
-### f-a11-wk1  (Weaken · Plans and predictions, easy)
-
-Transit director: Ridership on our city buses has fallen because many riders find the buses too slow. To win riders back, we will add express routes that skip most stops. Since express buses will cut travel times sharply, ridership will rise.
-
-**Which one of the following, if true, most weakens the transit director’s reasoning?**
-
-(A) Bus drivers in the city earn more than drivers in neighboring cities.
-(B) The transit agency’s headquarters is downtown.
-(C) In a survey, most former riders said they would return if travel times on their usual trips were cut sharply, and most of those trips begin and end at stops the express buses will serve.
-(D) Some riders listen to music during their commute.
-(E) Most current and former riders take the bus for short trips between stops that the express routes would skip.
 
 ---
 
@@ -1022,48 +448,6 @@ Transit director: Ridership on our city buses has fallen because many riders fin
 
 ---
 
-### f-a11-st2  (Strengthen · Plans and predictions, easy)
-
-Transit director: Ridership on our city buses has fallen because many riders find the buses too slow. To win riders back, we will add express routes that skip most stops. Since express buses will cut travel times sharply, ridership will rise.
-
-**Which one of the following, if true, most strengthens the argument?**
-
-(A) Cities that added express routes on their busiest corridors saw total bus ridership rise within a year.
-(B) Bus drivers in the city earn more than drivers in neighboring cities.
-(C) The city’s buses were painted a new color last year.
-(D) Most current and former riders take the bus for short trips between stops that the express routes would skip.
-(E) The transit agency’s headquarters is downtown.
-
----
-
-### f-a11-na  (Necessary Assumption · Supporter (bridge), medium)
-
-Transit director: Ridership on our city buses has fallen because many riders find the buses too slow. To win riders back, we will add express routes that skip most stops. Since express buses will cut travel times sharply, ridership will rise.
-
-**Which one of the following is an assumption on which the transit director’s argument relies?**
-
-(A) Bus drivers in the city earn more than drivers in neighboring cities.
-(B) A significant number of potential riders make trips that the express routes would serve.
-(C) The city’s buses were painted a new color last year.
-(D) Some riders listen to music during their commute.
-(E) Every former rider would return if the buses were faster.
-
----
-
-### f-a11-ev  (Evaluate · Plans and predictions, easy)
-
-Transit director: Ridership on our city buses has fallen because many riders find the buses too slow. To win riders back, we will add express routes that skip most stops. Since express buses will cut travel times sharply, ridership will rise.
-
-**In order to evaluate the transit director’s argument, it would be most helpful to know**
-
-(A) whether most of the trips that former riders make begin and end at stops the express routes will serve
-(B) whether the transit agency plans to move its headquarters
-(C) how much bus drivers are paid
-(D) what color the express buses will be
-(E) how many buses the city owned ten years ago
-
----
-
 ### f-a12-wk1  (Weaken · Rates vs. counts, medium)
 
 Safety officer: Last year, our factory had 40 workplace injuries, down from 60 the year before. So working conditions at the factory have become safer.
@@ -1074,34 +458,6 @@ Safety officer: Last year, our factory had 40 workplace injuries, down from 60 t
 (B) The safety officer joined the company three years ago.
 (C) Last year the factory’s workers put in only about half as many total hours as they did the year before.
 (D) The factory’s rules for reporting injuries did not change between the two years.
-(E) Injury reports at the factory are filed online.
-
----
-
-### f-a12-wk2  (Weaken · Measurement change, medium)
-
-Safety officer: Last year, our factory had 40 workplace injuries, down from 60 the year before. So working conditions at the factory have become safer.
-
-**Which one of the following, if true, most undermines the safety officer’s argument?**
-
-(A) The safety officer joined the company three years ago.
-(B) Last year the factory began using workers from a staffing agency, and injuries to those workers are reported to the agency instead of the factory.
-(C) The factory’s rules for reporting injuries did not change between the two years.
-(D) The factory’s cafeteria was renovated last year.
-(E) Injury reports at the factory are filed online.
-
----
-
-### f-a12-st1  (Strengthen · Shore up the evidence, medium)
-
-Safety officer: Last year, our factory had 40 workplace injuries, down from 60 the year before. So working conditions at the factory have become safer.
-
-**Which one of the following, if true, most strengthens the argument?**
-
-(A) The factory produces auto parts.
-(B) Last year the factory’s workers put in only about half as many total hours as they did the year before.
-(C) The safety officer joined the company three years ago.
-(D) The total number of hours worked at the factory was about the same in both years.
 (E) Injury reports at the factory are filed online.
 
 ---
@@ -1120,20 +476,6 @@ Safety officer: Last year, our factory had 40 workplace injuries, down from 60 t
 
 ---
 
-### f-a12-na  (Necessary Assumption · Defender, medium)
-
-Safety officer: Last year, our factory had 40 workplace injuries, down from 60 the year before. So working conditions at the factory have become safer.
-
-**Which one of the following is an assumption required by the argument?**
-
-(A) Injury reports at the factory are filed online.
-(B) The total number of hours worked at the factory did not fall by a third or more between the two years.
-(C) The factory’s cafeteria was renovated last year.
-(D) The safety officer joined the company three years ago.
-(E) The number of hours worked at the factory did not decrease at all.
-
----
-
 ### f-a12-fl  (Flaw · Relative vs. absolute, easy)
 
 Safety officer: Last year, our factory had 40 workplace injuries, down from 60 the year before. So working conditions at the factory have become safer.
@@ -1145,34 +487,6 @@ Safety officer: Last year, our factory had 40 workplace injuries, down from 60 t
 (C) presumes that the safety officer’s methods caused the improvement
 (D) draws a conclusion about every factory from one factory
 (E) treats a drop in the number of injuries as evidence of a lower injury rate without considering how much work was done each year
-
----
-
-### f-a12-ev  (Evaluate · Rates vs. counts, medium)
-
-Safety officer: Last year, our factory had 40 workplace injuries, down from 60 the year before. So working conditions at the factory have become safer.
-
-**Which one of the following would it be most useful to know in order to evaluate the argument?**
-
-(A) how long the safety officer has worked at the factory
-(B) what the factory produces
-(C) whether injury reports are filed online or on paper
-(D) how much the total number of hours worked at the factory changed between the two years
-(E) whether the cafeteria serves breakfast
-
----
-
-### f-a13-wk1  (Weaken · Plans and predictions, easy)
-
-Council member: Downtown traffic is congested mainly because drivers circle the blocks looking for open parking spaces. To ease congestion, the council will double downtown parking meter rates, which will leave more spaces open at any given time. With more open spaces, drivers will spend less time circling, so downtown congestion will decrease.
-
-**Which one of the following, if true, most undermines the council member’s argument?**
-
-(A) The downtown parking meters accept payment by phone.
-(B) The streetlights downtown were replaced last year.
-(C) The council last raised meter rates eight years ago.
-(D) Surveys show that most drivers who park at downtown meters would park downtown less often, or for less time, if the rates doubled.
-(E) Most drivers who park at downtown meters are reimbursed by their employers for parking, so higher meter rates will not change where or how long they park.
 
 ---
 
@@ -1204,20 +518,6 @@ Council member: Downtown traffic is congested mainly because drivers circle the 
 
 ---
 
-### f-a13-st2  (Strengthen · Plans and predictions, easy)
-
-Council member: Downtown traffic is congested mainly because drivers circle the blocks looking for open parking spaces. To ease congestion, the council will double downtown parking meter rates, which will leave more spaces open at any given time. With more open spaces, drivers will spend less time circling, so downtown congestion will decrease.
-
-**Which one of the following, if true, most strongly supports the council member’s argument?**
-
-(A) Surveys show that most drivers who park at downtown meters would park downtown less often, or for less time, if the rates doubled.
-(B) The council last raised meter rates eight years ago.
-(C) The streetlights downtown were replaced last year.
-(D) The downtown parking meters accept payment by phone.
-(E) Doubling the meter rates will push many drivers to look for free parking on downtown side streets, where they will circle even longer.
-
----
-
 ### f-a13-na  (Necessary Assumption · Supporter (bridge), medium)
 
 Council member: Downtown traffic is congested mainly because drivers circle the blocks looking for open parking spaces. To ease congestion, the council will double downtown parking meter rates, which will leave more spaces open at any given time. With more open spaces, drivers will spend less time circling, so downtown congestion will decrease.
@@ -1229,174 +529,6 @@ Council member: Downtown traffic is congested mainly because drivers circle the 
 (C) The downtown parking meters accept payment by phone.
 (D) The council last raised meter rates eight years ago.
 (E) Doubling the meter rates will eliminate traffic congestion downtown.
-
----
-
-### f-a13-ev  (Evaluate · Plans and predictions, easy)
-
-Council member: Downtown traffic is congested mainly because drivers circle the blocks looking for open parking spaces. To ease congestion, the council will double downtown parking meter rates, which will leave more spaces open at any given time. With more open spaces, drivers will spend less time circling, so downtown congestion will decrease.
-
-**In order to evaluate the council member’s argument, it would be most helpful to know**
-
-(A) whether the meters accept credit cards
-(B) how many restaurants are located downtown
-(C) when the city last repaved downtown streets
-(D) how much revenue the parking meters currently bring in
-(E) whether drivers who park at downtown meters would park at them less often or for less time if meter rates doubled
-
----
-
-### f-a14-wk1  (Weaken · Plans and predictions, easy)
-
-Superintendent: A large share of our students’ absences happen without their parents’ knowledge. Beginning this fall, the district will send parents a text message whenever their child is absent. Parents who learn of these absences will act to prevent them, so the number of student absences will decline.
-
-**Which one of the following, if true, casts the most doubt on the superintendent’s conclusion?**
-
-(A) The district’s schools begin classes at 8:00 a.m.
-(B) Many of the district’s parents do not have phones that can receive text messages, and the district has no other quick way to reach them.
-(C) The district’s school buses were replaced two years ago.
-(D) Nearly all parents in the district have phones that receive text messages and keep their contact information up to date with the schools.
-(E) Most of the district’s teachers have more than ten years of experience.
-
----
-
-### f-a14-wk2  (Weaken · Plans and predictions, easy)
-
-Superintendent: A large share of our students’ absences happen without their parents’ knowledge. Beginning this fall, the district will send parents a text message whenever their child is absent. Parents who learn of these absences will act to prevent them, so the number of student absences will decline.
-
-**Which one of the following, if true, most weakens the superintendent’s reasoning?**
-
-(A) Most students who skip school without their parents’ knowledge gave the district a friend’s phone number in place of a parent’s.
-(B) Nearly all parents in the district have phones that receive text messages and keep their contact information up to date with the schools.
-(C) The district’s schools begin classes at 8:00 a.m.
-(D) The district’s school buses were replaced two years ago.
-(E) The district plans to build a new middle school next year.
-
----
-
-### f-a14-st1  (Strengthen · Plans and predictions, easy)
-
-Superintendent: A large share of our students’ absences happen without their parents’ knowledge. Beginning this fall, the district will send parents a text message whenever their child is absent. Parents who learn of these absences will act to prevent them, so the number of student absences will decline.
-
-**Which one of the following, if true, most strongly supports the superintendent’s argument?**
-
-(A) Most students who skip school without their parents’ knowledge gave the district a friend’s phone number in place of a parent’s.
-(B) The district’s school buses were replaced two years ago.
-(C) In a pilot program at two of the district’s schools, absences fell by a fifth after parents began receiving text alerts.
-(D) The district plans to build a new middle school next year.
-(E) The district’s schools begin classes at 8:00 a.m.
-
----
-
-### f-a14-st2  (Strengthen · Plans and predictions, easy)
-
-Superintendent: A large share of our students’ absences happen without their parents’ knowledge. Beginning this fall, the district will send parents a text message whenever their child is absent. Parents who learn of these absences will act to prevent them, so the number of student absences will decline.
-
-**Which one of the following, if true, most strengthens the argument?**
-
-(A) Nearly all parents in the district have phones that receive text messages and keep their contact information up to date with the schools.
-(B) The district’s school buses were replaced two years ago.
-(C) The district plans to build a new middle school next year.
-(D) Most of the district’s teachers have more than ten years of experience.
-(E) Many of the district’s parents do not have phones that can receive text messages, and the district has no other quick way to reach them.
-
----
-
-### f-a14-na  (Necessary Assumption · Supporter (bridge), medium)
-
-Superintendent: A large share of our students’ absences happen without their parents’ knowledge. Beginning this fall, the district will send parents a text message whenever their child is absent. Parents who learn of these absences will act to prevent them, so the number of student absences will decline.
-
-**Which one of the following is an assumption on which the superintendent’s argument relies?**
-
-(A) The district plans to build a new middle school next year.
-(B) The text messages will reach at least some parents who would not otherwise have learned of their children’s absences.
-(C) Every parent who receives a text message will prevent all of their child’s future absences.
-(D) Most of the district’s teachers have more than ten years of experience.
-(E) The district’s schools begin classes at 8:00 a.m.
-
----
-
-### f-a14-ev  (Evaluate · Plans and predictions, easy)
-
-Superintendent: A large share of our students’ absences happen without their parents’ knowledge. Beginning this fall, the district will send parents a text message whenever their child is absent. Parents who learn of these absences will act to prevent them, so the number of student absences will decline.
-
-**Which one of the following would it be most useful to know in order to evaluate the argument?**
-
-(A) how many teachers the district employs
-(B) what time the district’s schools begin classes
-(C) how many students the district had ten years ago
-(D) whether the district plans to build a new school
-(E) whether the district has working text-message numbers for the parents of students who are often absent
-
----
-
-### f-a15-wk1  (Weaken · Plans and predictions, easy)
-
-Company president: Most of the employees who leave our company say they are leaving for higher pay elsewhere. So by raising all of our salaries by 10 percent, which will put our pay above that of our competitors, we will reduce the number of employees who leave.
-
-**Which one of the following, if true, most weakens the company president’s reasoning?**
-
-(A) In confidential exit interviews, most departing employees named pay as the main reason they were leaving.
-(B) The company holds its annual meeting in June.
-(C) The company’s products are sold in several countries.
-(D) In confidential interviews, most employees who left said they gave higher pay as their reason because it was easy to say, but that they actually left because of poor management.
-(E) The company was founded thirty years ago.
-
----
-
-### f-a15-wk2  (Weaken · Plans and predictions, easy)
-
-Company president: Most of the employees who leave our company say they are leaving for higher pay elsewhere. So by raising all of our salaries by 10 percent, which will put our pay above that of our competitors, we will reduce the number of employees who leave.
-
-**Which one of the following, if true, most seriously weakens the argument?**
-
-(A) In confidential exit interviews, most departing employees named pay as the main reason they were leaving.
-(B) The company’s products are sold in several countries.
-(C) The company holds its annual meeting in June.
-(D) Most of the company’s competitors plan to raise their own salaries by 15 percent within the next few months.
-(E) The company’s headquarters is located downtown.
-
----
-
-### f-a15-st1  (Strengthen · Plans and predictions, easy)
-
-Company president: Most of the employees who leave our company say they are leaving for higher pay elsewhere. So by raising all of our salaries by 10 percent, which will put our pay above that of our competitors, we will reduce the number of employees who leave.
-
-**Which one of the following, if true, most strengthens the argument?**
-
-(A) The company was founded thirty years ago.
-(B) At the company’s regional offices that raised pay above competitors’ rates last year, the number of employees who left fell by more than a third.
-(C) Most of the company’s competitors plan to raise their own salaries by 15 percent within the next few months.
-(D) The company’s headquarters is located downtown.
-(E) The company holds its annual meeting in June.
-
----
-
-### f-a15-st2  (Strengthen · Plans and predictions, easy)
-
-Company president: Most of the employees who leave our company say they are leaving for higher pay elsewhere. So by raising all of our salaries by 10 percent, which will put our pay above that of our competitors, we will reduce the number of employees who leave.
-
-**Which one of the following, if true, provides the most support for the company president’s conclusion?**
-
-(A) The company’s products are sold in several countries.
-(B) In confidential exit interviews, most departing employees named pay as the main reason they were leaving.
-(C) The company’s headquarters is located downtown.
-(D) In confidential interviews, most employees who left said they gave higher pay as their reason because it was easy to say, but that they actually left because of poor management.
-(E) The company was founded thirty years ago.
-
----
-
-### f-a15-na  (Necessary Assumption · Supporter (bridge), medium)
-
-Company president: Most of the employees who leave our company say they are leaving for higher pay elsewhere. So by raising all of our salaries by 10 percent, which will put our pay above that of our competitors, we will reduce the number of employees who leave.
-
-**Which one of the following is an assumption required by the argument?**
-
-(A) No employee would leave the company if its salaries were higher than its competitors’.
-(B) The company holds its annual meeting in June.
-(C) The company’s headquarters is located downtown.
-(D) For at least some of the employees who leave, low pay is actually a reason for leaving.
-(E) The company was founded thirty years ago.
 
 ---
 
@@ -1428,20 +560,6 @@ Analyst: Last year, 40 percent of the money Brightway Bank lent went to small bu
 
 ---
 
-### f-a16-wk2  (Weaken · Measurement change, medium)
-
-Analyst: Last year, 40 percent of the money Brightway Bank lent went to small businesses, up from 25 percent the year before. So Brightway lent more money to small businesses last year than it did the year before.
-
-**Which one of the following, if true, most undermines the analyst’s argument?**
-
-(A) Most of Brightway’s small-business customers are restaurants.
-(B) Brightway has branches in four states.
-(C) The total amount of money Brightway lent was about the same in both years.
-(D) Last year, for the first time, Brightway counted loans to franchises of large restaurant chains as loans to small businesses.
-(E) Brightway’s headquarters was renovated last year.
-
----
-
 ### f-a16-st1  (Strengthen · Shore up the evidence, medium)
 
 Analyst: Last year, 40 percent of the money Brightway Bank lent went to small businesses, up from 25 percent the year before. So Brightway lent more money to small businesses last year than it did the year before.
@@ -1453,20 +571,6 @@ Analyst: Last year, 40 percent of the money Brightway Bank lent went to small bu
 (C) The total amount of money Brightway lent was about the same in both years.
 (D) Brightway’s headquarters was renovated last year.
 (E) Last year, for the first time, Brightway counted loans to franchises of large restaurant chains as loans to small businesses.
-
----
-
-### f-a16-st2  (Strengthen · Shore up the evidence, medium)
-
-Analyst: Last year, 40 percent of the money Brightway Bank lent went to small businesses, up from 25 percent the year before. So Brightway lent more money to small businesses last year than it did the year before.
-
-**Which one of the following, if true, most strongly supports the analyst’s argument?**
-
-(A) Last year, for the first time, Brightway counted loans to franchises of large restaurant chains as loans to small businesses.
-(B) Brightway has branches in four states.
-(C) Most of Brightway’s small-business customers are restaurants.
-(D) Brightway’s headquarters was renovated last year.
-(E) Brightway used the same definition of a small business in both years, and its total lending rose last year.
 
 ---
 
@@ -1484,34 +588,6 @@ Analyst: Last year, 40 percent of the money Brightway Bank lent went to small bu
 
 ---
 
-### f-a16-fl  (Flaw · Relative vs. absolute, easy)
-
-Analyst: Last year, 40 percent of the money Brightway Bank lent went to small businesses, up from 25 percent the year before. So Brightway lent more money to small businesses last year than it did the year before.
-
-**The analyst’s argument is most vulnerable to criticism on the grounds that it**
-
-(A) treats an increase in the percentage of lending that went to small businesses as if it established an increase in the amount lent to them
-(B) confuses a cause with its effect
-(C) presumes that small businesses are better credit risks than large businesses
-(D) draws a conclusion about all banks from information about one bank
-(E) relies on a sample of loans that is too small to be meaningful
-
----
-
-### f-a16-ev  (Evaluate · Rates vs. counts, medium)
-
-Analyst: Last year, 40 percent of the money Brightway Bank lent went to small businesses, up from 25 percent the year before. So Brightway lent more money to small businesses last year than it did the year before.
-
-**Which one of the following would it be most useful to know in order to evaluate the argument?**
-
-(A) how many states Brightway operates in
-(B) how much the total amount Brightway lent changed between the two years
-(C) how long Brightway has been in business
-(D) what kinds of businesses most of Brightway’s small-business customers run
-(E) whether Brightway’s headquarters was renovated
-
----
-
 ### f-a17-wk1  (Weaken · Rates vs. counts, medium)
 
 Hospital administrator: Last year, patients at our hospital developed 18 infections after surgery, down from 30 the year before. So surgery at our hospital has become safer.
@@ -1523,20 +599,6 @@ Hospital administrator: Last year, patients at our hospital developed 18 infecti
 (C) Last year the hospital performed only about half as many surgeries as it did the year before.
 (D) Most surgeries at the hospital are scheduled in the morning.
 (E) All of the hospital’s surgeons are board certified.
-
----
-
-### f-a17-wk2  (Weaken · Measurement change, medium)
-
-Hospital administrator: Last year, patients at our hospital developed 18 infections after surgery, down from 30 the year before. So surgery at our hospital has become safer.
-
-**Which one of the following, if true, casts the most doubt on the hospital administrator’s conclusion?**
-
-(A) All of the hospital’s surgeons are board certified.
-(B) The hospital serves patients from three counties.
-(C) In both years, the hospital’s figures included infections that developed after patients went home.
-(D) Most surgeries at the hospital are scheduled in the morning.
-(E) Last year the hospital began sending most surgical patients home a day after surgery, and infections that develop after patients go home are not counted in the hospital’s figures.
 
 ---
 
@@ -1554,34 +616,6 @@ Hospital administrator: Last year, patients at our hospital developed 18 infecti
 
 ---
 
-### f-a17-st2  (Strengthen · Shore up the evidence, medium)
-
-Hospital administrator: Last year, patients at our hospital developed 18 infections after surgery, down from 30 the year before. So surgery at our hospital has become safer.
-
-**Which one of the following, if true, most strengthens the argument?**
-
-(A) Most surgeries at the hospital are scheduled in the morning.
-(B) Last year the hospital began sending most surgical patients home a day after surgery, and infections that develop after patients go home are not counted in the hospital’s figures.
-(C) The hospital’s parking garage was expanded last year.
-(D) In both years, the hospital’s figures included infections that developed after patients went home.
-(E) All of the hospital’s surgeons are board certified.
-
----
-
-### f-a17-na  (Necessary Assumption · Defender, medium)
-
-Hospital administrator: Last year, patients at our hospital developed 18 infections after surgery, down from 30 the year before. So surgery at our hospital has become safer.
-
-**Which one of the following is an assumption on which the hospital administrator’s argument relies?**
-
-(A) All of the hospital’s surgeons are board certified.
-(B) Most surgeries at the hospital are scheduled in the morning.
-(C) The number of surgeries the hospital performed did not decrease at all.
-(D) The hospital serves patients from three counties.
-(E) The number of surgeries the hospital performed did not fall by 40 percent or more.
-
----
-
 ### f-a17-fl  (Flaw · Relative vs. absolute, easy)
 
 Hospital administrator: Last year, patients at our hospital developed 18 infections after surgery, down from 30 the year before. So surgery at our hospital has become safer.
@@ -1596,62 +630,6 @@ Hospital administrator: Last year, patients at our hospital developed 18 infecti
 
 ---
 
-### f-a17-ev  (Evaluate · Rates vs. counts, medium)
-
-Hospital administrator: Last year, patients at our hospital developed 18 infections after surgery, down from 30 the year before. So surgery at our hospital has become safer.
-
-**In order to evaluate the hospital administrator’s argument, it would be most helpful to know**
-
-(A) whether most surgeries are scheduled in the morning
-(B) whether the hospital’s parking garage is full on weekdays
-(C) how many counties the hospital serves
-(D) whether the hospital plans to hire more surgeons
-(E) how much the number of surgeries the hospital performed changed between the two years
-
----
-
-### f-a18-wk1  (Weaken · Rates vs. counts, medium)
-
-Transit official: Over the past five years, the share of Lakeview’s commuters who ride the train to work has fallen from 20 percent to 15 percent. So fewer Lakeview commuters ride the train to work now than did five years ago.
-
-**Which one of the following, if true, casts the most doubt on the transit official’s conclusion?**
-
-(A) The number of commuters in Lakeview has nearly doubled over the past five years.
-(B) Lakeview’s train stations were repainted last year.
-(C) Lakeview’s trains run every fifteen minutes during rush hour.
-(D) Most train commuters in Lakeview buy monthly passes.
-(E) The number of commuters in Lakeview has stayed about the same over the past five years.
-
----
-
-### f-a18-wk2  (Weaken · Measurement change, medium)
-
-Transit official: Over the past five years, the share of Lakeview’s commuters who ride the train to work has fallen from 20 percent to 15 percent. So fewer Lakeview commuters ride the train to work now than did five years ago.
-
-**Which one of the following, if true, most weakens the transit official’s reasoning?**
-
-(A) Lakeview’s mayor rides the train to work.
-(B) Five years ago, Lakeview counted only commuters who live in the city center, but its latest count also includes suburban commuters, few of whom live near a train station.
-(C) Both counts covered the same parts of Lakeview, and the number of commuters there has not increased.
-(D) Lakeview’s trains run every fifteen minutes during rush hour.
-(E) Lakeview’s train stations were repainted last year.
-
----
-
-### f-a18-st1  (Strengthen · Shore up the evidence, medium)
-
-Transit official: Over the past five years, the share of Lakeview’s commuters who ride the train to work has fallen from 20 percent to 15 percent. So fewer Lakeview commuters ride the train to work now than did five years ago.
-
-**Which one of the following, if true, most strengthens the argument?**
-
-(A) Lakeview’s mayor rides the train to work.
-(B) Most train commuters in Lakeview buy monthly passes.
-(C) The number of commuters in Lakeview has stayed about the same over the past five years.
-(D) Lakeview’s trains run every fifteen minutes during rush hour.
-(E) The number of commuters in Lakeview has nearly doubled over the past five years.
-
----
-
 ### f-a18-st2  (Strengthen · Shore up the evidence, medium)
 
 Transit official: Over the past five years, the share of Lakeview’s commuters who ride the train to work has fallen from 20 percent to 15 percent. So fewer Lakeview commuters ride the train to work now than did five years ago.
@@ -1663,20 +641,6 @@ Transit official: Over the past five years, the share of Lakeview’s commuters 
 (C) Lakeview’s mayor rides the train to work.
 (D) Both counts covered the same parts of Lakeview, and the number of commuters there has not increased.
 (E) Five years ago, Lakeview counted only commuters who live in the city center, but its latest count also includes suburban commuters, few of whom live near a train station.
-
----
-
-### f-a18-na  (Necessary Assumption · Defender, medium)
-
-Transit official: Over the past five years, the share of Lakeview’s commuters who ride the train to work has fallen from 20 percent to 15 percent. So fewer Lakeview commuters ride the train to work now than did five years ago.
-
-**Which one of the following is an assumption required by the argument?**
-
-(A) The number of commuters in Lakeview has not grown at all.
-(B) Lakeview’s train stations were repainted last year.
-(C) The number of commuters in Lakeview has not grown by a third or more over the past five years.
-(D) Lakeview’s trains run every fifteen minutes during rush hour.
-(E) Most train commuters in Lakeview buy monthly passes.
 
 ---
 
@@ -1722,20 +686,6 @@ Product manager: In a survey of people who posted questions on our online help f
 
 ---
 
-### f-a19-wk2  (Weaken · Sampling, easy)
-
-Product manager: In a survey of people who posted questions on our online help forum last month, 80 percent said our software is difficult to use. Clearly, most of the people who use our software find it difficult to use.
-
-**Which one of the following, if true, most seriously weakens the argument?**
-
-(A) The help forum was redesigned last year.
-(B) The software is available in six languages.
-(C) Only a small fraction of the software’s users have ever visited the help forum, and the forum is used mostly by beginners.
-(D) A survey of a random sample of all registered users found that about three-quarters find the software difficult to use.
-(E) The company releases a new version of the software every spring.
-
----
-
 ### f-a19-st1  (Strengthen · Sampling, easy)
 
 Product manager: In a survey of people who posted questions on our online help forum last month, 80 percent said our software is difficult to use. Clearly, most of the people who use our software find it difficult to use.
@@ -1747,34 +697,6 @@ Product manager: In a survey of people who posted questions on our online help f
 (C) A survey of a random sample of all registered users found that about three-quarters find the software difficult to use.
 (D) The help forum was redesigned last year.
 (E) The software costs more than most competing products.
-
----
-
-### f-a19-st2  (Strengthen · Sampling, easy)
-
-Product manager: In a survey of people who posted questions on our online help forum last month, 80 percent said our software is difficult to use. Clearly, most of the people who use our software find it difficult to use.
-
-**Which one of the following, if true, most strongly supports the product manager’s argument?**
-
-(A) The software costs more than most competing products.
-(B) The software is available in six languages.
-(C) The company releases a new version of the software every spring.
-(D) Only a small fraction of the software’s users have ever visited the help forum, and the forum is used mostly by beginners.
-(E) Most of the software’s users post questions on the help forum, many of them just to ask for tips rather than because they are having trouble.
-
----
-
-### f-a19-na  (Necessary Assumption · Defender, medium)
-
-Product manager: In a survey of people who posted questions on our online help forum last month, 80 percent said our software is difficult to use. Clearly, most of the people who use our software find it difficult to use.
-
-**The product manager’s argument depends on assuming which one of the following?**
-
-(A) The help forum was redesigned last year.
-(B) The company releases a new version of the software every spring.
-(C) The software is available in six languages.
-(D) The people who posted questions on the help forum were not much more likely to find the software difficult than its users in general.
-(E) Every person who uses the software has posted a question on the help forum.
 
 ---
 
@@ -1792,62 +714,6 @@ Product manager: In a survey of people who posted questions on our online help f
 
 ---
 
-### f-a19-ev  (Evaluate · Sampling, easy)
-
-Product manager: In a survey of people who posted questions on our online help forum last month, 80 percent said our software is difficult to use. Clearly, most of the people who use our software find it difficult to use.
-
-**In order to evaluate the product manager’s argument, it would be most helpful to know**
-
-(A) whether competing products cost less
-(B) whether the people who posted questions on the help forum differ from the software’s users in general in how difficult they find it
-(C) how often the company releases new versions
-(D) how many languages the software is available in
-(E) when the help forum was last redesigned
-
----
-
-### f-a20-wk1  (Weaken · Sampling, easy)
-
-Radio host: During yesterday’s show, we asked listeners to call in with their views on the proposed teen curfew, and 90 percent of the callers opposed it. So most people in our city oppose the curfew.
-
-**Which one of the following, if true, most seriously weakens the argument?**
-
-(A) Most of the station’s listeners are teenagers and young adults.
-(B) The station’s audience closely matches the city’s population in age and in political views.
-(C) The city council will vote on the curfew next month.
-(D) The host has worked at the station for five years.
-(E) The proposed curfew would begin at 11 p.m.
-
----
-
-### f-a20-wk2  (Weaken · Sampling, easy)
-
-Radio host: During yesterday’s show, we asked listeners to call in with their views on the proposed teen curfew, and 90 percent of the callers opposed it. So most people in our city oppose the curfew.
-
-**Which one of the following, if true, most undermines the radio host’s argument?**
-
-(A) Groups opposed to the curfew urged their members on social media to call the show.
-(B) The host has worked at the station for five years.
-(C) The city council will vote on the curfew next month.
-(D) A citywide telephone survey of randomly selected residents found that most oppose the curfew.
-(E) The station has broadcast from the same building for twenty years.
-
----
-
-### f-a20-st1  (Strengthen · Sampling, easy)
-
-Radio host: During yesterday’s show, we asked listeners to call in with their views on the proposed teen curfew, and 90 percent of the callers opposed it. So most people in our city oppose the curfew.
-
-**Which one of the following, if true, most strongly supports the radio host’s argument?**
-
-(A) The host has worked at the station for five years.
-(B) The station has broadcast from the same building for twenty years.
-(C) A citywide telephone survey of randomly selected residents found that most oppose the curfew.
-(D) The city council will vote on the curfew next month.
-(E) Groups opposed to the curfew urged their members on social media to call the show.
-
----
-
 ### f-a20-st2  (Strengthen · Sampling, easy)
 
 Radio host: During yesterday’s show, we asked listeners to call in with their views on the proposed teen curfew, and 90 percent of the callers opposed it. So most people in our city oppose the curfew.
@@ -1859,20 +725,6 @@ Radio host: During yesterday’s show, we asked listeners to call in with their 
 (C) The proposed curfew would begin at 11 p.m.
 (D) Groups opposed to the curfew urged their members on social media to call the show.
 (E) The station’s audience closely matches the city’s population in age and in political views.
-
----
-
-### f-a20-na  (Necessary Assumption · Defender, medium)
-
-Radio host: During yesterday’s show, we asked listeners to call in with their views on the proposed teen curfew, and 90 percent of the callers opposed it. So most people in our city oppose the curfew.
-
-**Which one of the following is an assumption on which the radio host’s argument relies?**
-
-(A) The station has broadcast from the same building for twenty years.
-(B) The city council will vote on the curfew next month.
-(C) The proposed curfew would begin at 11 p.m.
-(D) The people who called the show were not much more likely to oppose the curfew than people in the city in general.
-(E) Every caller lives in the city.
 
 ---
 
@@ -1904,34 +756,6 @@ Radio host: During yesterday’s show, we asked listeners to call in with their 
 
 ---
 
-### f-a21-wk1  (Weaken · Reverse causation, easy)
-
-Sociologist: In a recent study, couples who shared household chores equally reported being happier in their relationships than couples who did not. So sharing chores equally makes couples happier.
-
-**Which one of the following, if true, most undermines the sociologist’s argument?**
-
-(A) Couples who began sharing chores equally reported becoming happier afterward, while similar couples who kept their old arrangements reported no change.
-(B) The study collected its data over a period of two years.
-(C) Couples in the study lived in several different cities.
-(D) Most couples in the study owned their homes.
-(E) Couples who are already happy together are more willing to cooperate on chores.
-
----
-
-### f-a21-wk2  (Weaken · Alternate explanation, easy)
-
-Sociologist: In a recent study, couples who shared household chores equally reported being happier in their relationships than couples who did not. So sharing chores equally makes couples happier.
-
-**Which one of the following, if true, casts the most doubt on the sociologist’s conclusion?**
-
-(A) The study collected its data over a period of two years.
-(B) Couples who share chores equally tend to work fewer hours outside the home, which leaves them more time together.
-(C) Most couples in the study owned their homes.
-(D) Among couples with similar work schedules and similar happiness at the start of a study, those who shared chores equally became happier over the following years.
-(E) Laundry is the chore that couples most often share.
-
----
-
 ### f-a21-st1  (Strengthen · Causal, easy)
 
 Sociologist: In a recent study, couples who shared household chores equally reported being happier in their relationships than couples who did not. So sharing chores equally makes couples happier.
@@ -1943,34 +767,6 @@ Sociologist: In a recent study, couples who shared household chores equally repo
 (C) Most couples in the study owned their homes.
 (D) Couples who began sharing chores equally reported becoming happier afterward, while similar couples who kept their old arrangements reported no change.
 (E) Couples in the study lived in several different cities.
-
----
-
-### f-a21-st2  (Strengthen · Causal, easy)
-
-Sociologist: In a recent study, couples who shared household chores equally reported being happier in their relationships than couples who did not. So sharing chores equally makes couples happier.
-
-**Which one of the following, if true, provides the most support for the sociologist’s conclusion?**
-
-(A) Most couples in the study owned their homes.
-(B) The study collected its data over a period of two years.
-(C) Among couples with similar work schedules and similar happiness at the start of a study, those who shared chores equally became happier over the following years.
-(D) Couples who are already happy together are more willing to cooperate on chores.
-(E) Couples in the study lived in several different cities.
-
----
-
-### f-a21-na  (Necessary Assumption · Defender, medium)
-
-Sociologist: In a recent study, couples who shared household chores equally reported being happier in their relationships than couples who did not. So sharing chores equally makes couples happier.
-
-**Which one of the following is an assumption required by the argument?**
-
-(A) The study collected its data over a period of two years.
-(B) Most couples in the study owned their homes.
-(C) The link between sharing chores and happiness is not entirely due to happier couples being more willing to share chores.
-(D) Laundry is the chore that couples most often share.
-(E) Sharing chores is the most important factor in a couple’s happiness.
 
 ---
 
@@ -2016,20 +812,6 @@ Business consultant: In a recent study, companies that held weekly all-staff mee
 
 ---
 
-### f-a22-wk2  (Weaken · Alternate explanation, easy)
-
-Business consultant: In a recent study, companies that held weekly all-staff meetings earned higher profits than companies that did not. So holding weekly all-staff meetings increases a company’s profits.
-
-**Which one of the following, if true, most weakens the business consultant’s reasoning?**
-
-(A) Most of the companies studied were founded after 1990.
-(B) Some companies hold their all-staff meetings by video call.
-(C) Companies that hold weekly all-staff meetings tend to be much larger than companies that do not, and larger companies tend to earn higher profits.
-(D) Among companies of similar size and similar past profits, those that hold weekly all-staff meetings still earned higher profits.
-(E) Many employees say they prefer meetings held in the morning.
-
----
-
 ### f-a22-st1  (Strengthen · Causal, easy)
 
 Business consultant: In a recent study, companies that held weekly all-staff meetings earned higher profits than companies that did not. So holding weekly all-staff meetings increases a company’s profits.
@@ -2044,20 +826,6 @@ Business consultant: In a recent study, companies that held weekly all-staff mee
 
 ---
 
-### f-a22-st2  (Strengthen · Causal, easy)
-
-Business consultant: In a recent study, companies that held weekly all-staff meetings earned higher profits than companies that did not. So holding weekly all-staff meetings increases a company’s profits.
-
-**Which one of the following, if true, most strongly supports the business consultant’s argument?**
-
-(A) Weekly all-staff meetings typically last about an hour.
-(B) Among companies of similar size and similar past profits, those that hold weekly all-staff meetings still earned higher profits.
-(C) Highly profitable companies can more easily afford to take their employees away from regular work every week.
-(D) Some companies hold their all-staff meetings by video call.
-(E) Many employees say they prefer meetings held in the morning.
-
----
-
 ### f-a22-na  (Necessary Assumption · Defender, medium)
 
 Business consultant: In a recent study, companies that held weekly all-staff meetings earned higher profits than companies that did not. So holding weekly all-staff meetings increases a company’s profits.
@@ -2069,34 +837,6 @@ Business consultant: In a recent study, companies that held weekly all-staff mee
 (C) Weekly meetings are the most important factor in a company’s profitability.
 (D) Weekly all-staff meetings typically last about an hour.
 (E) Some companies hold their all-staff meetings by video call.
-
----
-
-### f-a22-fl  (Flaw · Causal reasoning, easy)
-
-Business consultant: In a recent study, companies that held weekly all-staff meetings earned higher profits than companies that did not. So holding weekly all-staff meetings increases a company’s profits.
-
-**The business consultant’s argument is most vulnerable to criticism on the grounds that it**
-
-(A) treats a sufficient condition as if it were a necessary one
-(B) assumes that employees enjoy weekly meetings
-(C) relies on the opinions of employees who dislike meetings
-(D) draws a conclusion about every company from the experience of a single company
-(E) overlooks the possibility that higher profits make it easier for a company to hold weekly meetings
-
----
-
-### f-a22-ev  (Evaluate · Causal, easy)
-
-Business consultant: In a recent study, companies that held weekly all-staff meetings earned higher profits than companies that did not. So holding weekly all-staff meetings increases a company’s profits.
-
-**Which one of the following would it be most useful to know in order to evaluate the argument?**
-
-(A) how long the meetings typically last
-(B) whether companies’ profits tend to rise after they begin holding weekly meetings or were already high beforehand
-(C) whether employees prefer morning meetings
-(D) whether some meetings are held by video call
-(E) when most of the companies were founded
 
 ---
 
@@ -2128,48 +868,6 @@ Historian: Many people believe that the printing press quickly made books afford
 
 ---
 
-### f-s01-role2  (Role of a Statement · Role of a statement, easy)
-
-Historian: Many people believe that the printing press quickly made books affordable for ordinary people. But it did not. For decades after printing spread, a printed book cost about as much as a laborer earned in a month. Moreover, most early printers sold their books mainly to universities and wealthy collectors.
-
-**The claim that the printing press did not quickly make books affordable for ordinary people figures in the historian’s argument in which one of the following ways?**
-
-(A) It is a view that the argument opposes.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is the argument’s main conclusion.
-(D) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(E) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-
----
-
-### f-s01-role3  (Role of a Statement · Role of a statement, medium)
-
-Historian: Many people believe that the printing press quickly made books affordable for ordinary people. But it did not. For decades after printing spread, a printed book cost about as much as a laborer earned in a month. Moreover, most early printers sold their books mainly to universities and wealthy collectors.
-
-**The claim that, for decades after printing spread, a printed book cost about a month’s wages for a laborer plays which one of the following roles in the historian’s argument?**
-
-(A) It is a view that the argument opposes.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is the argument’s main conclusion.
-(D) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(E) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-
----
-
-### f-s01-role4  (Role of a Statement · Role of a statement, medium)
-
-Historian: Many people believe that the printing press quickly made books affordable for ordinary people. But it did not. For decades after printing spread, a printed book cost about as much as a laborer earned in a month. Moreover, most early printers sold their books mainly to universities and wealthy collectors.
-
-**Which one of the following most accurately describes the role played in the historian’s argument by the claim that most early printers sold their books mainly to universities and wealthy collectors?**
-
-(A) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(B) It is the argument’s main conclusion.
-(C) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(D) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(E) It is a view that the argument opposes.
-
----
-
 ### f-s02-mc  (Main Conclusion · Main conclusion, medium)
 
 Biologist: The region’s population of Dorian frogs is likely to shrink next year. Dorian frogs lay their eggs only in temporary ponds, and this year’s drought dried up nearly all of those ponds before the eggs could hatch. As a result, very few Dorian frogs will hatch this year. And nearly all of next year’s adult Dorian frogs will be frogs that hatch this year.
@@ -2198,48 +896,6 @@ Biologist: The region’s population of Dorian frogs is likely to shrink next ye
 
 ---
 
-### f-s02-role2  (Role of a Statement · Role of a statement, medium)
-
-Biologist: The region’s population of Dorian frogs is likely to shrink next year. Dorian frogs lay their eggs only in temporary ponds, and this year’s drought dried up nearly all of those ponds before the eggs could hatch. As a result, very few Dorian frogs will hatch this year. And nearly all of next year’s adult Dorian frogs will be frogs that hatch this year.
-
-**The claim that, before the eggs could hatch, this year’s drought dried up nearly all of the ponds where Dorian frogs lay their eggs plays which one of the following roles in the biologist’s argument?**
-
-(A) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(B) It is the argument’s main conclusion.
-(C) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(D) It is evidence offered in support of a view that the argument opposes.
-(E) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-
----
-
-### f-s02-role3  (Role of a Statement · Role of a statement, medium)
-
-Biologist: The region’s population of Dorian frogs is likely to shrink next year. Dorian frogs lay their eggs only in temporary ponds, and this year’s drought dried up nearly all of those ponds before the eggs could hatch. As a result, very few Dorian frogs will hatch this year. And nearly all of next year’s adult Dorian frogs will be frogs that hatch this year.
-
-**Which one of the following most accurately describes the role played in the biologist’s argument by the claim that very few Dorian frogs will hatch this year?**
-
-(A) It is the argument’s main conclusion.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(D) It is evidence offered in support of a view that the argument opposes.
-(E) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-
----
-
-### f-s02-role4  (Role of a Statement · Role of a statement, medium)
-
-Biologist: The region’s population of Dorian frogs is likely to shrink next year. Dorian frogs lay their eggs only in temporary ponds, and this year’s drought dried up nearly all of those ponds before the eggs could hatch. As a result, very few Dorian frogs will hatch this year. And nearly all of next year’s adult Dorian frogs will be frogs that hatch this year.
-
-**The claim that nearly all of next year’s adult Dorian frogs will be frogs that hatch this year figures in the biologist’s argument in which one of the following ways?**
-
-(A) It is the argument’s main conclusion.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is evidence offered in support of a view that the argument opposes.
-(D) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(E) It is a view that the argument opposes.
-
----
-
 ### f-s03-mc  (Main Conclusion · Main conclusion, easy)
 
 Editorial: Admittedly, the proposed downtown parking garage would bring in some revenue from parking fees. Still, the city should not build it. The garage would cost far more to build and maintain than it would ever collect in fees. And the land it would occupy is the only remaining downtown site large enough for a public park.
@@ -2251,48 +907,6 @@ Editorial: Admittedly, the proposed downtown parking garage would bring in some 
 (C) The garage site is the last downtown site large enough for a park.
 (D) The city should build a public park downtown.
 (E) The garage would cost more to build and maintain than it would collect.
-
----
-
-### f-s03-role1  (Role of a Statement · Role of a statement, medium)
-
-Editorial: Admittedly, the proposed downtown parking garage would bring in some revenue from parking fees. Still, the city should not build it. The garage would cost far more to build and maintain than it would ever collect in fees. And the land it would occupy is the only remaining downtown site large enough for a public park.
-
-**The claim that the proposed garage would bring in some revenue from parking fees plays which one of the following roles in the editorial’s argument?**
-
-(A) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is the argument’s main conclusion.
-(D) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(E) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-
----
-
-### f-s03-role2  (Role of a Statement · Role of a statement, easy)
-
-Editorial: Admittedly, the proposed downtown parking garage would bring in some revenue from parking fees. Still, the city should not build it. The garage would cost far more to build and maintain than it would ever collect in fees. And the land it would occupy is the only remaining downtown site large enough for a public park.
-
-**Which one of the following most accurately describes the role played in the editorial’s argument by the claim that the city should not build the proposed parking garage?**
-
-(A) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(B) It is the argument’s main conclusion.
-(C) It is a view that the argument opposes.
-(D) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(E) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-
----
-
-### f-s03-role3  (Role of a Statement · Role of a statement, medium)
-
-Editorial: Admittedly, the proposed downtown parking garage would bring in some revenue from parking fees. Still, the city should not build it. The garage would cost far more to build and maintain than it would ever collect in fees. And the land it would occupy is the only remaining downtown site large enough for a public park.
-
-**The claim that the garage would cost far more to build and maintain than it would collect in fees figures in the editorial’s argument in which one of the following ways?**
-
-(A) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(B) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(C) It is a view that the argument opposes.
-(D) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(E) It is the argument’s main conclusion.
 
 ---
 
@@ -2324,20 +938,6 @@ Columnist: Some economists argue that raising the town’s hotel tax would drive
 
 ---
 
-### f-s04-role1  (Role of a Statement · Role of a statement, medium)
-
-Columnist: Some economists argue that raising the town’s hotel tax would drive tourists away. They point out that tourists in some places have chosen cheaper destinations when hotel prices rose. But a higher hotel tax would not drive tourists away from our town. Visitors come here for the festival, which is held nowhere else. And even with the higher tax, our hotel rates would remain below those in comparable festival towns.
-
-**Which one of the following most accurately describes the role played in the columnist’s argument by the claim that raising the town’s hotel tax would drive tourists away?**
-
-(A) It is the argument’s main conclusion.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(D) It is a view that the argument opposes.
-(E) It is evidence offered in support of a view that the argument opposes.
-
----
-
 ### f-s04-role2  (Role of a Statement · Role of a statement, medium)
 
 Columnist: Some economists argue that raising the town’s hotel tax would drive tourists away. They point out that tourists in some places have chosen cheaper destinations when hotel prices rose. But a higher hotel tax would not drive tourists away from our town. Visitors come here for the festival, which is held nowhere else. And even with the higher tax, our hotel rates would remain below those in comparable festival towns.
@@ -2349,48 +949,6 @@ Columnist: Some economists argue that raising the town’s hotel tax would drive
 (C) It is a view that the argument opposes.
 (D) It is evidence offered in support of a view that the argument opposes.
 (E) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-
----
-
-### f-s04-role3  (Role of a Statement · Role of a statement, easy)
-
-Columnist: Some economists argue that raising the town’s hotel tax would drive tourists away. They point out that tourists in some places have chosen cheaper destinations when hotel prices rose. But a higher hotel tax would not drive tourists away from our town. Visitors come here for the festival, which is held nowhere else. And even with the higher tax, our hotel rates would remain below those in comparable festival towns.
-
-**The claim that a higher hotel tax would not drive tourists away from the town plays which one of the following roles in the columnist’s argument?**
-
-(A) It is evidence offered in support of a view that the argument opposes.
-(B) It is the argument’s main conclusion.
-(C) It is a view that the argument opposes.
-(D) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(E) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-
----
-
-### f-s04-role4  (Role of a Statement · Role of a statement, medium)
-
-Columnist: Some economists argue that raising the town’s hotel tax would drive tourists away. They point out that tourists in some places have chosen cheaper destinations when hotel prices rose. But a higher hotel tax would not drive tourists away from our town. Visitors come here for the festival, which is held nowhere else. And even with the higher tax, our hotel rates would remain below those in comparable festival towns.
-
-**Which one of the following most accurately describes the role played in the columnist’s argument by the claim that visitors come to the town for a festival held nowhere else?**
-
-(A) It is evidence offered in support of a view that the argument opposes.
-(B) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(C) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(D) It is a view that the argument opposes.
-(E) It is the argument’s main conclusion.
-
----
-
-### f-s04-role5  (Role of a Statement · Role of a statement, medium)
-
-Columnist: Some economists argue that raising the town’s hotel tax would drive tourists away. They point out that tourists in some places have chosen cheaper destinations when hotel prices rose. But a higher hotel tax would not drive tourists away from our town. Visitors come here for the festival, which is held nowhere else. And even with the higher tax, our hotel rates would remain below those in comparable festival towns.
-
-**The claim that, even with the higher tax, the town’s hotel rates would remain below those in comparable festival towns figures in the columnist’s argument in which one of the following ways?**
-
-(A) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(B) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(C) It is the argument’s main conclusion.
-(D) It is a view that the argument opposes.
-(E) It is evidence offered in support of a view that the argument opposes.
 
 ---
 
@@ -2422,48 +980,6 @@ Engineer: The old bridge’s steel supports have corroded much faster than its d
 
 ---
 
-### f-s05-role2  (Role of a Statement · Role of a statement, medium)
-
-Engineer: The old bridge’s steel supports have corroded much faster than its designers expected. Thus, the bridge can no longer safely carry heavy trucks. Many of the region’s farms depend on heavy trucks to carry their crops across the river to market. So the county should build a replacement bridge before next year’s harvest.
-
-**The claim that the bridge can no longer safely carry heavy trucks plays which one of the following roles in the engineer’s argument?**
-
-(A) It is the argument’s main conclusion.
-(B) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(C) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(D) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(E) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-
----
-
-### f-s05-role3  (Role of a Statement · Role of a statement, medium)
-
-Engineer: The old bridge’s steel supports have corroded much faster than its designers expected. Thus, the bridge can no longer safely carry heavy trucks. Many of the region’s farms depend on heavy trucks to carry their crops across the river to market. So the county should build a replacement bridge before next year’s harvest.
-
-**Which one of the following most accurately describes the role played in the engineer’s argument by the claim that many of the region’s farms depend on heavy trucks to carry crops across the river?**
-
-(A) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(B) It is a view that the argument opposes.
-(C) It is the argument’s main conclusion.
-(D) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(E) It is evidence offered in support of a view that the argument opposes.
-
----
-
-### f-s05-role4  (Role of a Statement · Role of a statement, easy)
-
-Engineer: The old bridge’s steel supports have corroded much faster than its designers expected. Thus, the bridge can no longer safely carry heavy trucks. Many of the region’s farms depend on heavy trucks to carry their crops across the river to market. So the county should build a replacement bridge before next year’s harvest.
-
-**The claim that the county should build a replacement bridge before next year’s harvest figures in the engineer’s argument in which one of the following ways?**
-
-(A) It is the argument’s main conclusion.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(D) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(E) It is evidence offered in support of a view that the argument opposes.
-
----
-
 ### f-s06-mc  (Main Conclusion · Main conclusion, easy)
 
 Art critic: It is often said that Mara Ellis’s later paintings show a decline in her skill. But Ellis’s later work shows no such decline. Technical analysis shows that her brushwork actually became more precise in her later paintings. And her late works required layering techniques she had never attempted before.
@@ -2492,48 +1008,6 @@ Art critic: It is often said that Mara Ellis’s later paintings show a decline 
 
 ---
 
-### f-s06-role2  (Role of a Statement · Role of a statement, easy)
-
-Art critic: It is often said that Mara Ellis’s later paintings show a decline in her skill. But Ellis’s later work shows no such decline. Technical analysis shows that her brushwork actually became more precise in her later paintings. And her late works required layering techniques she had never attempted before.
-
-**Which one of the following most accurately describes the role played in the art critic’s argument by the claim that Ellis’s later work shows no decline in her skill?**
-
-(A) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(B) It is a view that the argument opposes.
-(C) It is the argument’s main conclusion.
-(D) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(E) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-
----
-
-### f-s06-role3  (Role of a Statement · Role of a statement, medium)
-
-Art critic: It is often said that Mara Ellis’s later paintings show a decline in her skill. But Ellis’s later work shows no such decline. Technical analysis shows that her brushwork actually became more precise in her later paintings. And her late works required layering techniques she had never attempted before.
-
-**The claim that technical analysis shows that Ellis’s brushwork became more precise in her later paintings figures in the art critic’s argument in which one of the following ways?**
-
-(A) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is a view that the argument opposes.
-(D) It is the argument’s main conclusion.
-(E) It is evidence offered in support of a view that the argument opposes.
-
----
-
-### f-s06-role4  (Role of a Statement · Role of a statement, medium)
-
-Art critic: It is often said that Mara Ellis’s later paintings show a decline in her skill. But Ellis’s later work shows no such decline. Technical analysis shows that her brushwork actually became more precise in her later paintings. And her late works required layering techniques she had never attempted before.
-
-**The claim that Ellis’s late works required layering techniques she had never attempted before plays which one of the following roles in the art critic’s argument?**
-
-(A) It is a view that the argument opposes.
-(B) It is the argument’s main conclusion.
-(C) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(D) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(E) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-
----
-
 ### f-s07-mc  (Main Conclusion · Main conclusion, medium)
 
 Urban planner: It is true that the new light-rail line carried fewer riders than projected in its first year. But ridership on new transit lines typically grows for several years as people change their commuting habits. So the first year’s numbers understate how much the line will eventually be used. It would therefore be premature to judge the line a failure.
@@ -2548,34 +1022,6 @@ Urban planner: It is true that the new light-rail line carried fewer riders than
 
 ---
 
-### f-s07-role1  (Role of a Statement · Role of a statement, medium)
-
-Urban planner: It is true that the new light-rail line carried fewer riders than projected in its first year. But ridership on new transit lines typically grows for several years as people change their commuting habits. So the first year’s numbers understate how much the line will eventually be used. It would therefore be premature to judge the line a failure.
-
-**Which one of the following most accurately describes the role played in the urban planner’s argument by the claim that the light-rail line carried fewer riders than projected in its first year?**
-
-(A) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(B) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(C) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(D) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(E) It is the argument’s main conclusion.
-
----
-
-### f-s07-role2  (Role of a Statement · Role of a statement, medium)
-
-Urban planner: It is true that the new light-rail line carried fewer riders than projected in its first year. But ridership on new transit lines typically grows for several years as people change their commuting habits. So the first year’s numbers understate how much the line will eventually be used. It would therefore be premature to judge the line a failure.
-
-**The claim that ridership on new transit lines typically grows for several years as people change their commuting habits figures in the urban planner’s argument in which one of the following ways?**
-
-(A) It is a view that the argument opposes.
-(B) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(C) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(D) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(E) It is the argument’s main conclusion.
-
----
-
 ### f-s07-role3  (Role of a Statement · Role of a statement, medium)
 
 Urban planner: It is true that the new light-rail line carried fewer riders than projected in its first year. But ridership on new transit lines typically grows for several years as people change their commuting habits. So the first year’s numbers understate how much the line will eventually be used. It would therefore be premature to judge the line a failure.
@@ -2587,20 +1033,6 @@ Urban planner: It is true that the new light-rail line carried fewer riders than
 (C) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
 (D) It is the argument’s main conclusion.
 (E) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-
----
-
-### f-s07-role4  (Role of a Statement · Role of a statement, easy)
-
-Urban planner: It is true that the new light-rail line carried fewer riders than projected in its first year. But ridership on new transit lines typically grows for several years as people change their commuting habits. So the first year’s numbers understate how much the line will eventually be used. It would therefore be premature to judge the line a failure.
-
-**Which one of the following most accurately describes the role played in the urban planner’s argument by the claim that it would be premature to judge the light-rail line a failure?**
-
-(A) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(B) It is the argument’s main conclusion.
-(C) It is evidence offered in support of a view that the argument opposes.
-(D) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(E) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
 
 ---
 
@@ -2632,48 +1064,6 @@ Librarian: Our library should keep its print encyclopedias. Some board members s
 
 ---
 
-### f-s08-role2  (Role of a Statement · Role of a statement, medium)
-
-Librarian: Our library should keep its print encyclopedias. Some board members say the encyclopedias are obsolete because the same information is available online. But many of our patrons lack reliable internet access at home. And keeping the encyclopedias costs the library nothing.
-
-**The claim that the library’s print encyclopedias are obsolete plays which one of the following roles in the librarian’s argument?**
-
-(A) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(B) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(C) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(D) It is a view that the argument opposes.
-(E) It is the argument’s main conclusion.
-
----
-
-### f-s08-role3  (Role of a Statement · Role of a statement, medium)
-
-Librarian: Our library should keep its print encyclopedias. Some board members say the encyclopedias are obsolete because the same information is available online. But many of our patrons lack reliable internet access at home. And keeping the encyclopedias costs the library nothing.
-
-**Which one of the following most accurately describes the role played in the librarian’s argument by the claim that many of the library’s patrons lack reliable internet access at home?**
-
-(A) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is evidence offered in support of a view that the argument opposes.
-(D) It is the argument’s main conclusion.
-(E) It is a view that the argument opposes.
-
----
-
-### f-s08-role4  (Role of a Statement · Role of a statement, medium)
-
-Librarian: Our library should keep its print encyclopedias. Some board members say the encyclopedias are obsolete because the same information is available online. But many of our patrons lack reliable internet access at home. And keeping the encyclopedias costs the library nothing.
-
-**The claim that keeping the encyclopedias costs the library nothing figures in the librarian’s argument in which one of the following ways?**
-
-(A) It is evidence offered in support of a view that the argument opposes.
-(B) It is a view that the argument opposes.
-(C) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(D) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(E) It is the argument’s main conclusion.
-
----
-
 ### f-s09-mc  (Main Conclusion · Main conclusion, easy)
 
 Agricultural scientist: In laboratory tests, the new fertilizer increased tomato yields by 30 percent. Admittedly, laboratory conditions differ from those on real farms. But in field trials on twelve farms with different soils, the fertilizer raised yields by an average of 25 percent. So the fertilizer is likely to raise yields substantially for farmers who adopt it.
@@ -2697,48 +1087,6 @@ Agricultural scientist: In laboratory tests, the new fertilizer increased tomato
 (A) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
 (B) It is evidence offered in support of a view that the argument opposes.
 (C) It is the argument’s main conclusion.
-(D) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(E) It is a view that the argument opposes.
-
----
-
-### f-s09-role2  (Role of a Statement · Role of a statement, medium)
-
-Agricultural scientist: In laboratory tests, the new fertilizer increased tomato yields by 30 percent. Admittedly, laboratory conditions differ from those on real farms. But in field trials on twelve farms with different soils, the fertilizer raised yields by an average of 25 percent. So the fertilizer is likely to raise yields substantially for farmers who adopt it.
-
-**Which one of the following most accurately describes the role played in the agricultural scientist’s argument by the claim that laboratory conditions differ from those on real farms?**
-
-(A) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is the argument’s main conclusion.
-(D) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-(E) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-
----
-
-### f-s09-role3  (Role of a Statement · Role of a statement, medium)
-
-Agricultural scientist: In laboratory tests, the new fertilizer increased tomato yields by 30 percent. Admittedly, laboratory conditions differ from those on real farms. But in field trials on twelve farms with different soils, the fertilizer raised yields by an average of 25 percent. So the fertilizer is likely to raise yields substantially for farmers who adopt it.
-
-**The claim that, in field trials on twelve farms, the fertilizer raised yields by an average of 25 percent figures in the agricultural scientist’s argument in which one of the following ways?**
-
-(A) It is a view that the argument opposes.
-(B) It is evidence offered in support of a view that the argument opposes.
-(C) It is the argument’s main conclusion.
-(D) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(E) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-
----
-
-### f-s09-role4  (Role of a Statement · Role of a statement, easy)
-
-Agricultural scientist: In laboratory tests, the new fertilizer increased tomato yields by 30 percent. Admittedly, laboratory conditions differ from those on real farms. But in field trials on twelve farms with different soils, the fertilizer raised yields by an average of 25 percent. So the fertilizer is likely to raise yields substantially for farmers who adopt it.
-
-**The claim that the fertilizer is likely to raise yields substantially for farmers who adopt it plays which one of the following roles in the agricultural scientist’s argument?**
-
-(A) It is the argument’s main conclusion.
-(B) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(C) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
 (D) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
 (E) It is a view that the argument opposes.
 
@@ -2772,48 +1120,6 @@ Economist: The new tariff will raise the price of imported steel by 20 percent. 
 
 ---
 
-### f-s10-role2  (Role of a Statement · Role of a statement, medium)
-
-Economist: The new tariff will raise the price of imported steel by 20 percent. So local car manufacturers, who rely on imported steel, will face higher production costs. Therefore, the tariff is likely to make locally built cars more expensive for consumers. After all, manufacturers in this market have historically passed most cost increases on to buyers.
-
-**The claim that local car manufacturers will face higher production costs figures in the economist’s argument in which one of the following ways?**
-
-(A) It is the argument’s main conclusion.
-(B) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(C) It is a consideration that the argument grants even though it counts against the argument’s main conclusion.
-(D) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(E) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-
----
-
-### f-s10-role3  (Role of a Statement · Role of a statement, easy)
-
-Economist: The new tariff will raise the price of imported steel by 20 percent. So local car manufacturers, who rely on imported steel, will face higher production costs. Therefore, the tariff is likely to make locally built cars more expensive for consumers. After all, manufacturers in this market have historically passed most cost increases on to buyers.
-
-**The claim that the tariff is likely to make locally built cars more expensive for consumers plays which one of the following roles in the economist’s argument?**
-
-(A) It is the argument’s main conclusion.
-(B) It is evidence offered in support of a view that the argument opposes.
-(C) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(D) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-(E) It is offered as support for a claim that is in turn used to support the argument’s main conclusion.
-
----
-
-### f-s10-role4  (Role of a Statement · Role of a statement, medium)
-
-Economist: The new tariff will raise the price of imported steel by 20 percent. So local car manufacturers, who rely on imported steel, will face higher production costs. Therefore, the tariff is likely to make locally built cars more expensive for consumers. After all, manufacturers in this market have historically passed most cost increases on to buyers.
-
-**Which one of the following most accurately describes the role played in the economist’s argument by the claim that manufacturers in this market have historically passed most cost increases on to buyers?**
-
-(A) It is a view that the argument opposes.
-(B) It is the argument’s main conclusion.
-(C) It is a conclusion that is supported by another claim in the argument and that is used to support the argument’s main conclusion.
-(D) It is evidence offered in support of a view that the argument opposes.
-(E) It is offered as direct support for the argument’s main conclusion, and the argument offers no support for it.
-
----
-
 ### f-p01-x1  (Explain a Discrepancy · Resolve the discrepancy, medium)
 
 Over the past five years, the number of people in the city of Ardmore who commute to work by bicycle has doubled. Over the same period, however, the number of bicycle accidents reported in Ardmore each year has fallen.
@@ -2825,118 +1131,6 @@ Over the past five years, the number of people in the city of Ardmore who commut
 (C) Bicycle accidents tend to cause more serious injuries than accidents between cars do.
 (D) Most bicycle commuters in Ardmore ride only on weekdays.
 (E) The number of people who commute by bicycle has also risen in several cities near Ardmore.
-
----
-
-### f-p01-x2  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Over the past five years, the number of people in the city of Ardmore who commute to work by bicycle has doubled. Over the same period, however, the number of bicycle accidents reported in Ardmore each year has fallen.
-
-**Which one of the following, if true, contributes most to an explanation of the facts described above?**
-
-(A) The number of cars on Ardmore’s streets has also increased over the past five years.
-(B) Most bicycle commuters in Ardmore ride only on weekdays.
-(C) Five years ago, most of Ardmore’s bicycle accidents occurred on a single downtown street, and that street has since been closed to motor vehicles.
-(D) The number of people who commute by bicycle has also risen in several cities near Ardmore.
-(E) Bicycle accidents tend to cause more serious injuries than accidents between cars do.
-
----
-
-### f-p01-x3  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Over the past five years, the number of people in the city of Ardmore who commute to work by bicycle has doubled. Over the same period, however, the number of bicycle accidents reported in Ardmore each year has fallen.
-
-**Which one of the following, if true, most helps to reconcile the facts described above?**
-
-(A) Four years ago, Ardmore lowered the speed limit on all of its streets from 35 to 20 miles per hour.
-(B) Bicycle accidents tend to cause more serious injuries than accidents between cars do.
-(C) Many of the people who began commuting by bicycle in Ardmore during the past five years had little experience riding in traffic.
-(D) The number of people who commute by bicycle has also risen in several cities near Ardmore.
-(E) Most bicycle commuters in Ardmore ride only on weekdays.
-
----
-
-### f-p01-x4  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Over the past five years, the number of people in the city of Ardmore who commute to work by bicycle has doubled. Over the same period, however, the number of bicycle accidents reported in Ardmore each year has fallen.
-
-**Which one of the following, if true, most helps to resolve the apparent discrepancy described above?**
-
-(A) The number of cars on Ardmore’s streets has also increased over the past five years.
-(B) Bicycle accidents tend to cause more serious injuries than accidents between cars do.
-(C) The number of people who commute by bicycle has also risen in several cities near Ardmore.
-(D) Five years ago, most bicycle accidents in Ardmore happened after dark on unlit streets, and since then the city has installed lighting on all of those streets.
-(E) Most bicycle commuters in Ardmore ride only on weekdays.
-
----
-
-### f-p01-ex1  (Explain a Discrepancy · EXCEPT, medium)
-
-Over the past five years, the number of people in the city of Ardmore who commute to work by bicycle has doubled. Over the same period, however, the number of bicycle accidents reported in Ardmore each year has fallen.
-
-**Each of the following, if true, contributes to resolving the apparent discrepancy described above EXCEPT:**
-
-(A) Many of the people who began commuting by bicycle in Ardmore during the past five years had little experience riding in traffic.
-(B) Four years ago, Ardmore lowered the speed limit on all of its streets from 35 to 20 miles per hour.
-(C) Five years ago, most bicycle accidents in Ardmore happened after dark on unlit streets, and since then the city has installed lighting on all of those streets.
-(D) Over the past five years, Ardmore has built bicycle lanes separated from car traffic by concrete barriers along nearly all of its main commuting routes.
-(E) Five years ago, most of Ardmore’s bicycle accidents occurred on a single downtown street, and that street has since been closed to motor vehicles.
-
----
-
-### f-p01-ex2  (Explain a Discrepancy · EXCEPT, medium)
-
-Over the past five years, the number of people in the city of Ardmore who commute to work by bicycle has doubled. Over the same period, however, the number of bicycle accidents reported in Ardmore each year has fallen.
-
-**Each of the following, if true, helps to explain why the number of bicycle accidents in Ardmore fell even though the number of bicycle commuters doubled EXCEPT:**
-
-(A) Five years ago, most of Ardmore’s bicycle accidents occurred on a single downtown street, and that street has since been closed to motor vehicles.
-(B) Five years ago, most bicycle accidents in Ardmore happened after dark on unlit streets, and since then the city has installed lighting on all of those streets.
-(C) The number of people who commute by bicycle has also risen in several cities near Ardmore.
-(D) Four years ago, Ardmore lowered the speed limit on all of its streets from 35 to 20 miles per hour.
-(E) Over the past five years, Ardmore has built bicycle lanes separated from car traffic by concrete barriers along nearly all of its main commuting routes.
-
----
-
-### f-p02-x1  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Over the past decade, the average fuel efficiency of new cars sold in Rellia has risen by nearly 30 percent. Yet the total amount of gasoline that cars in Rellia use each year is greater now than it was a decade ago.
-
-**Which one of the following, if true, contributes most to an explanation of the facts described above?**
-
-(A) The number of cars on Rellia’s roads has increased by more than half over the past decade.
-(B) New cars sold in neighboring countries have also become more fuel efficient over the past decade.
-(C) Most of the gasoline sold in Rellia is refined from imported oil.
-(D) Rellia’s government has run advertising campaigns urging people to buy fuel-efficient cars.
-(E) The price of gasoline in Rellia has risen steadily over the past decade.
-
----
-
-### f-p02-x2  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Over the past decade, the average fuel efficiency of new cars sold in Rellia has risen by nearly 30 percent. Yet the total amount of gasoline that cars in Rellia use each year is greater now than it was a decade ago.
-
-**Which one of the following, if true, most helps to reconcile the facts described above?**
-
-(A) New cars sold in neighboring countries have also become more fuel efficient over the past decade.
-(B) The price of gasoline in Rellia has risen steadily over the past decade.
-(C) Over the past decade, Rellians have driven fewer miles each year, on average, than they did before.
-(D) Most of the gasoline sold in Rellia is refined from imported oil.
-(E) On average, Rellians now drive their cars far more miles each year than they did a decade ago.
-
----
-
-### f-p02-x3  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Over the past decade, the average fuel efficiency of new cars sold in Rellia has risen by nearly 30 percent. Yet the total amount of gasoline that cars in Rellia use each year is greater now than it was a decade ago.
-
-**Which one of the following, if true, most helps to resolve the apparent discrepancy described above?**
-
-(A) Over the past decade, Rellians have driven fewer miles each year, on average, than they did before.
-(B) Rellia’s government has run advertising campaigns urging people to buy fuel-efficient cars.
-(C) New cars sold in neighboring countries have also become more fuel efficient over the past decade.
-(D) As driving has become cheaper per mile, many Rellians who once took trains to work have begun commuting by car.
-(E) Most of the gasoline sold in Rellia is refined from imported oil.
 
 ---
 
@@ -2954,34 +1148,6 @@ Over the past decade, the average fuel efficiency of new cars sold in Rellia has
 
 ---
 
-### f-p02-ex1  (Explain a Discrepancy · EXCEPT, medium)
-
-Over the past decade, the average fuel efficiency of new cars sold in Rellia has risen by nearly 30 percent. Yet the total amount of gasoline that cars in Rellia use each year is greater now than it was a decade ago.
-
-**Each of the following, if true, helps to explain why total gasoline use by cars in Rellia rose even though new cars became much more fuel efficient EXCEPT:**
-
-(A) The number of cars on Rellia’s roads has increased by more than half over the past decade.
-(B) Over the past decade, many Rellians have moved from city neighborhoods, where most errands can be done on foot, to distant suburbs, where nearly every trip requires a car.
-(C) Over the past decade, Rellians have driven fewer miles each year, on average, than they did before.
-(D) As driving has become cheaper per mile, many Rellians who once took trains to work have begun commuting by car.
-(E) On average, Rellians now drive their cars far more miles each year than they did a decade ago.
-
----
-
-### f-p02-ex2  (Explain a Discrepancy · EXCEPT, medium)
-
-Over the past decade, the average fuel efficiency of new cars sold in Rellia has risen by nearly 30 percent. Yet the total amount of gasoline that cars in Rellia use each year is greater now than it was a decade ago.
-
-**Each of the following, if true, contributes to resolving the apparent discrepancy described above EXCEPT:**
-
-(A) The number of cars on Rellia’s roads has increased by more than half over the past decade.
-(B) As driving has become cheaper per mile, many Rellians who once took trains to work have begun commuting by car.
-(C) On average, Rellians now drive their cars far more miles each year than they did a decade ago.
-(D) New cars sold in neighboring countries have also become more fuel efficient over the past decade.
-(E) Over the past decade, many Rellians have moved from city neighborhoods, where most errands can be done on foot, to distant suburbs, where nearly every trip requires a car.
-
----
-
 ### f-p03-x1  (Explain a Discrepancy · Resolve the discrepancy, medium)
 
 Last year the Harlow Public Library stopped charging fines for overdue books. Library officials had expected that, without fines, patrons would keep books longer past their due dates. Instead, the number of books more than a month overdue has fallen by half.
@@ -2993,76 +1159,6 @@ Last year the Harlow Public Library stopped charging fines for overdue books. Li
 (C) Patrons who borrow children’s books have always returned them more promptly than other patrons.
 (D) Several other libraries in the region still charge fines for overdue books.
 (E) Many patrons who owed fines had stopped coming to the library altogether, keeping their overdue books rather than paying what they owed.
-
----
-
-### f-p03-x2  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Last year the Harlow Public Library stopped charging fines for overdue books. Library officials had expected that, without fines, patrons would keep books longer past their due dates. Instead, the number of books more than a month overdue has fallen by half.
-
-**Which one of the following, if true, most helps to resolve the apparent discrepancy described above?**
-
-(A) Patrons who borrow children’s books have always returned them more promptly than other patrons.
-(B) At the same time, the library began blocking patrons from borrowing anything new until they had returned all of their overdue books.
-(C) The library lends more books each year now than it did before it stopped charging fines.
-(D) Money collected from fines had been used to buy new books for the library.
-(E) Library officials based their expectation on the experience of libraries in other states.
-
----
-
-### f-p03-x3  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Last year the Harlow Public Library stopped charging fines for overdue books. Library officials had expected that, without fines, patrons would keep books longer past their due dates. Instead, the number of books more than a month overdue has fallen by half.
-
-**Which one of the following, if true, most helps to explain the situation described above?**
-
-(A) Since eliminating fines, the library has sent patrons automatic text-message reminders before and after each due date.
-(B) Patrons who borrow children’s books have always returned them more promptly than other patrons.
-(C) Several other libraries in the region still charge fines for overdue books.
-(D) Money collected from fines had been used to buy new books for the library.
-(E) Library officials based their expectation on the experience of libraries in other states.
-
----
-
-### f-p03-x4  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Last year the Harlow Public Library stopped charging fines for overdue books. Library officials had expected that, without fines, patrons would keep books longer past their due dates. Instead, the number of books more than a month overdue has fallen by half.
-
-**Which one of the following, if true, contributes most to an explanation of the facts described above?**
-
-(A) The library also extended its standard loan period from two weeks to six weeks when it eliminated fines.
-(B) Patrons who borrow children’s books have always returned them more promptly than other patrons.
-(C) The library lends more books each year now than it did before it stopped charging fines.
-(D) Several other libraries in the region still charge fines for overdue books.
-(E) Library officials based their expectation on the experience of libraries in other states.
-
----
-
-### f-p03-ex1  (Explain a Discrepancy · EXCEPT, medium)
-
-Last year the Harlow Public Library stopped charging fines for overdue books. Library officials had expected that, without fines, patrons would keep books longer past their due dates. Instead, the number of books more than a month overdue has fallen by half.
-
-**Each of the following, if true, contributes to resolving the apparent discrepancy described above EXCEPT:**
-
-(A) The library lends more books each year now than it did before it stopped charging fines.
-(B) Many patrons who owed fines had stopped coming to the library altogether, keeping their overdue books rather than paying what they owed.
-(C) At the same time, the library began blocking patrons from borrowing anything new until they had returned all of their overdue books.
-(D) The library also extended its standard loan period from two weeks to six weeks when it eliminated fines.
-(E) Since eliminating fines, the library has sent patrons automatic text-message reminders before and after each due date.
-
----
-
-### f-p03-ex2  (Explain a Discrepancy · EXCEPT, medium)
-
-Last year the Harlow Public Library stopped charging fines for overdue books. Library officials had expected that, without fines, patrons would keep books longer past their due dates. Instead, the number of books more than a month overdue has fallen by half.
-
-**Each of the following, if true, helps to explain why the number of long-overdue books fell after the library stopped charging fines EXCEPT:**
-
-(A) At the same time, the library began blocking patrons from borrowing anything new until they had returned all of their overdue books.
-(B) Library officials based their expectation on the experience of libraries in other states.
-(C) Many patrons who owed fines had stopped coming to the library altogether, keeping their overdue books rather than paying what they owed.
-(D) Since eliminating fines, the library has sent patrons automatic text-message reminders before and after each due date.
-(E) The library also extended its standard loan period from two weeks to six weeks when it eliminated fines.
 
 ---
 
@@ -3080,104 +1176,6 @@ Two years ago, Calder Elementary School added a second daily recess, which cut t
 
 ---
 
-### f-p04-x2  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Two years ago, Calder Elementary School added a second daily recess, which cut the time spent on math lessons by twenty minutes a day. Since then, Calder students’ average score on the state math test has risen.
-
-**Which one of the following, if true, most helps to explain the situation described above?**
-
-(A) Calder’s teachers were not consulted before the second recess was added.
-(B) When it added the second recess, Calder also hired math specialists who work with small groups of students during math lessons.
-(C) Math has long been the subject in which Calder students score lowest.
-(D) Class sizes at Calder have increased over the past two years.
-(E) Calder students say they enjoy recess more than any other part of the school day.
-
----
-
-### f-p04-x3  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Two years ago, Calder Elementary School added a second daily recess, which cut the time spent on math lessons by twenty minutes a day. Since then, Calder students’ average score on the state math test has risen.
-
-**Which one of the following, if true, contributes most to an explanation of the facts described above?**
-
-(A) Calder students say they enjoy recess more than any other part of the school day.
-(B) When it added the second recess, Calder also moved its math lessons from late afternoon, when students were too tired to learn much, to the morning.
-(C) Several nearby schools have also added recess time over the past two years.
-(D) Math has long been the subject in which Calder students score lowest.
-(E) Calder’s teachers were not consulted before the second recess was added.
-
----
-
-### f-p04-x4  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Two years ago, Calder Elementary School added a second daily recess, which cut the time spent on math lessons by twenty minutes a day. Since then, Calder students’ average score on the state math test has risen.
-
-**Which one of the following, if true, most helps to reconcile the facts described above?**
-
-(A) Class sizes at Calder have increased over the past two years.
-(B) Math has long been the subject in which Calder students score lowest.
-(C) Calder’s teachers were not consulted before the second recess was added.
-(D) Two years ago, the state replaced its math test with one that is much easier.
-(E) Calder students say they enjoy recess more than any other part of the school day.
-
----
-
-### f-p04-ex1  (Explain a Discrepancy · EXCEPT, medium)
-
-Two years ago, Calder Elementary School added a second daily recess, which cut the time spent on math lessons by twenty minutes a day. Since then, Calder students’ average score on the state math test has risen.
-
-**Each of the following, if true, helps to explain why Calder students’ math scores rose even though they now spend less time in math lessons EXCEPT:**
-
-(A) When it added the second recess, Calder also hired math specialists who work with small groups of students during math lessons.
-(B) Two years ago, the state replaced its math test with one that is much easier.
-(C) When it added the second recess, Calder also moved its math lessons from late afternoon, when students were too tired to learn much, to the morning.
-(D) Class sizes at Calder have increased over the past two years.
-(E) Children who have a break for physical activity during the school day pay closer attention in their lessons afterward.
-
----
-
-### f-p04-ex2  (Explain a Discrepancy · EXCEPT, medium)
-
-Two years ago, Calder Elementary School added a second daily recess, which cut the time spent on math lessons by twenty minutes a day. Since then, Calder students’ average score on the state math test has risen.
-
-**Each of the following, if true, contributes to resolving the apparent discrepancy described above EXCEPT:**
-
-(A) When it added the second recess, Calder also hired math specialists who work with small groups of students during math lessons.
-(B) Calder students say they enjoy recess more than any other part of the school day.
-(C) When it added the second recess, Calder also moved its math lessons from late afternoon, when students were too tired to learn much, to the morning.
-(D) Children who have a break for physical activity during the school day pay closer attention in their lessons afterward.
-(E) Two years ago, the state replaced its math test with one that is much easier.
-
----
-
-### f-p05-x1  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Three years ago, Westmoor began requiring all motorcyclists to wear helmets. Since then, the number of motorcyclists treated in Westmoor’s hospitals for head injuries each year has increased.
-
-**Which one of the following, if true, most helps to explain the situation described above?**
-
-(A) Several neighboring regions do not require motorcyclists to wear helmets.
-(B) Motorcycle crashes in Westmoor are more common in summer than in winter.
-(C) Westmoor has lowered the speed limits on its highways over the past three years.
-(D) Most motorcyclists in Westmoor ride mainly on weekends.
-(E) Before the requirement took effect, many motorcyclists who suffered head injuries in crashes died at the scene and were never taken to a hospital.
-
----
-
-### f-p05-x2  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Three years ago, Westmoor began requiring all motorcyclists to wear helmets. Since then, the number of motorcyclists treated in Westmoor’s hospitals for head injuries each year has increased.
-
-**Which one of the following, if true, contributes most to an explanation of the facts described above?**
-
-(A) Motorcycle crashes in Westmoor are more common in summer than in winter.
-(B) Most motorcyclists in Westmoor ride mainly on weekends.
-(C) The number of motorcyclists in Westmoor has nearly doubled over the past three years.
-(D) Several neighboring regions do not require motorcyclists to wear helmets.
-(E) Westmoor has lowered the speed limits on its highways over the past three years.
-
----
-
 ### f-p05-x3  (Explain a Discrepancy · Resolve the discrepancy, medium)
 
 Three years ago, Westmoor began requiring all motorcyclists to wear helmets. Since then, the number of motorcyclists treated in Westmoor’s hospitals for head injuries each year has increased.
@@ -3189,132 +1187,6 @@ Three years ago, Westmoor began requiring all motorcyclists to wear helmets. Sin
 (C) Several neighboring regions do not require motorcyclists to wear helmets.
 (D) Westmoor has lowered the speed limits on its highways over the past three years.
 (E) Since the requirement took effect, two new hospitals have opened in Westmoor near its busiest highways; riders injured on those highways used to be taken to hospitals outside Westmoor.
-
----
-
-### f-p05-x4  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Three years ago, Westmoor began requiring all motorcyclists to wear helmets. Since then, the number of motorcyclists treated in Westmoor’s hospitals for head injuries each year has increased.
-
-**Which one of the following, if true, most helps to resolve the apparent discrepancy described above?**
-
-(A) Several neighboring regions do not require motorcyclists to wear helmets.
-(B) Helmets sold in Westmoor must meet national safety standards.
-(C) Most motorcyclists in Westmoor ride mainly on weekends.
-(D) Motorcycle crashes in Westmoor are more common in summer than in winter.
-(E) Three years ago, a racetrack opened in Westmoor that now draws thousands of amateur motorcycle racers each year.
-
----
-
-### f-p05-ex1  (Explain a Discrepancy · EXCEPT, medium)
-
-Three years ago, Westmoor began requiring all motorcyclists to wear helmets. Since then, the number of motorcyclists treated in Westmoor’s hospitals for head injuries each year has increased.
-
-**Each of the following, if true, contributes to resolving the apparent discrepancy described above EXCEPT:**
-
-(A) Three years ago, a racetrack opened in Westmoor that now draws thousands of amateur motorcycle racers each year.
-(B) Since the requirement took effect, two new hospitals have opened in Westmoor near its busiest highways; riders injured on those highways used to be taken to hospitals outside Westmoor.
-(C) The number of motorcyclists in Westmoor has nearly doubled over the past three years.
-(D) Westmoor has lowered the speed limits on its highways over the past three years.
-(E) Before the requirement took effect, many motorcyclists who suffered head injuries in crashes died at the scene and were never taken to a hospital.
-
----
-
-### f-p05-ex2  (Explain a Discrepancy · EXCEPT, medium)
-
-Three years ago, Westmoor began requiring all motorcyclists to wear helmets. Since then, the number of motorcyclists treated in Westmoor’s hospitals for head injuries each year has increased.
-
-**Each of the following, if true, helps to explain why more motorcyclists have been treated for head injuries in Westmoor’s hospitals since the helmet requirement took effect EXCEPT:**
-
-(A) Since the requirement took effect, two new hospitals have opened in Westmoor near its busiest highways; riders injured on those highways used to be taken to hospitals outside Westmoor.
-(B) Before the requirement took effect, many motorcyclists who suffered head injuries in crashes died at the scene and were never taken to a hospital.
-(C) Helmets sold in Westmoor must meet national safety standards.
-(D) Three years ago, a racetrack opened in Westmoor that now draws thousands of amateur motorcycle racers each year.
-(E) The number of motorcyclists in Westmoor has nearly doubled over the past three years.
-
----
-
-### f-p06-x1  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Last spring the Boxwood Café raised the prices of all its lunch dishes by about 15 percent. Since then, the café has sold more lunches each week than it did before the price increase.
-
-**Which one of the following, if true, contributes most to an explanation of the facts described above?**
-
-(A) Shortly after the price increase, the only other restaurant within walking distance of the Boxwood Café closed.
-(B) Some longtime customers complained about the higher prices.
-(C) Customers at the café spend more on drinks than on food.
-(D) The café’s owner considered raising prices by 25 percent but decided that would be too much.
-(E) The cost of ingredients for restaurants in the area rose sharply last year.
-
----
-
-### f-p06-x2  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Last spring the Boxwood Café raised the prices of all its lunch dishes by about 15 percent. Since then, the café has sold more lunches each week than it did before the price increase.
-
-**Which one of the following, if true, most helps to reconcile the facts described above?**
-
-(A) Customers at the café spend more on drinks than on food.
-(B) The café’s owner considered raising prices by 25 percent but decided that would be too much.
-(C) The café’s dinner prices have not changed.
-(D) Around the time of the price increase, a large office building opened across the street from the café.
-(E) The cost of ingredients for restaurants in the area rose sharply last year.
-
----
-
-### f-p06-x3  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Last spring the Boxwood Café raised the prices of all its lunch dishes by about 15 percent. Since then, the café has sold more lunches each week than it did before the price increase.
-
-**Which one of the following, if true, most helps to resolve the apparent discrepancy described above?**
-
-(A) Along with raising its prices, the café began serving larger portions made with fresher ingredients, and a popular food blog praised the new menu.
-(B) The cost of ingredients for restaurants in the area rose sharply last year.
-(C) Some longtime customers complained about the higher prices.
-(D) Customers at the café spend more on drinks than on food.
-(E) The café’s owner considered raising prices by 25 percent but decided that would be too much.
-
----
-
-### f-p06-x4  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Last spring the Boxwood Café raised the prices of all its lunch dishes by about 15 percent. Since then, the café has sold more lunches each week than it did before the price increase.
-
-**Which one of the following, if true, most helps to explain the situation described above?**
-
-(A) The café’s owner considered raising prices by 25 percent but decided that would be too much.
-(B) Many people in the area judge a restaurant’s quality by its prices and had assumed that the Boxwood’s food was mediocre.
-(C) The cost of ingredients for restaurants in the area rose sharply last year.
-(D) The café’s dinner prices have not changed.
-(E) Customers at the café spend more on drinks than on food.
-
----
-
-### f-p06-ex1  (Explain a Discrepancy · EXCEPT, medium)
-
-Last spring the Boxwood Café raised the prices of all its lunch dishes by about 15 percent. Since then, the café has sold more lunches each week than it did before the price increase.
-
-**Each of the following, if true, helps to explain why the Boxwood Café has sold more lunches since raising its lunch prices EXCEPT:**
-
-(A) Many people in the area judge a restaurant’s quality by its prices and had assumed that the Boxwood’s food was mediocre.
-(B) Along with raising its prices, the café began serving larger portions made with fresher ingredients, and a popular food blog praised the new menu.
-(C) Around the time of the price increase, a large office building opened across the street from the café.
-(D) Shortly after the price increase, the only other restaurant within walking distance of the Boxwood Café closed.
-(E) Some longtime customers complained about the higher prices.
-
----
-
-### f-p06-ex2  (Explain a Discrepancy · EXCEPT, medium)
-
-Last spring the Boxwood Café raised the prices of all its lunch dishes by about 15 percent. Since then, the café has sold more lunches each week than it did before the price increase.
-
-**Each of the following, if true, contributes to resolving the apparent discrepancy described above EXCEPT:**
-
-(A) Around the time of the price increase, a large office building opened across the street from the café.
-(B) Along with raising its prices, the café began serving larger portions made with fresher ingredients, and a popular food blog praised the new menu.
-(C) The café’s dinner prices have not changed.
-(D) Shortly after the price increase, the only other restaurant within walking distance of the Boxwood Café closed.
-(E) Many people in the area judge a restaurant’s quality by its prices and had assumed that the Boxwood’s food was mediocre.
 
 ---
 
@@ -3332,90 +1204,6 @@ Since wolves were reintroduced to Kessel Forest five years ago, the forest’s d
 
 ---
 
-### f-p07-x2  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Since wolves were reintroduced to Kessel Forest five years ago, the forest’s deer population has stayed about the same size. Yet over the same period, the damage that deer do to young trees in the forest has declined sharply.
-
-**Which one of the following, if true, most helps to resolve the apparent discrepancy described above?**
-
-(A) Hunters have been allowed to kill fewer deer in Kessel Forest since the wolves returned.
-(B) Deer that live where wolves are present spend much more of their time watching for predators and much less of it feeding.
-(C) Wolves in Kessel Forest also hunt rabbits and other small animals.
-(D) Deer in Kessel Forest give birth mainly in late spring.
-(E) Deer populations in nearby forests without wolves have also stayed about the same.
-
----
-
-### f-p07-x3  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Since wolves were reintroduced to Kessel Forest five years ago, the forest’s deer population has stayed about the same size. Yet over the same period, the damage that deer do to young trees in the forest has declined sharply.
-
-**Which one of the following, if true, most helps to explain the situation described above?**
-
-(A) Deer populations in nearby forests without wolves have also stayed about the same.
-(B) Hunters have been allowed to kill fewer deer in Kessel Forest since the wolves returned.
-(C) Wolves in Kessel Forest also hunt rabbits and other small animals.
-(D) Five years ago, the forest service began fencing off newly planted areas of Kessel Forest to keep deer out.
-(E) Some people living near Kessel Forest opposed bringing back the wolves.
-
----
-
-### f-p07-x4  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Since wolves were reintroduced to Kessel Forest five years ago, the forest’s deer population has stayed about the same size. Yet over the same period, the damage that deer do to young trees in the forest has declined sharply.
-
-**Which one of the following, if true, contributes most to an explanation of the facts described above?**
-
-(A) A shrub that deer prefer to young trees has spread rapidly through Kessel Forest over the past five years.
-(B) Some people living near Kessel Forest opposed bringing back the wolves.
-(C) Deer populations in nearby forests without wolves have also stayed about the same.
-(D) Deer in Kessel Forest give birth mainly in late spring.
-(E) Hunters have been allowed to kill fewer deer in Kessel Forest since the wolves returned.
-
----
-
-### f-p07-ex1  (Explain a Discrepancy · EXCEPT, medium)
-
-Since wolves were reintroduced to Kessel Forest five years ago, the forest’s deer population has stayed about the same size. Yet over the same period, the damage that deer do to young trees in the forest has declined sharply.
-
-**Each of the following, if true, contributes to resolving the apparent discrepancy described above EXCEPT:**
-
-(A) Five years ago, the forest service began fencing off newly planted areas of Kessel Forest to keep deer out.
-(B) Since the wolves returned, deer in Kessel Forest have avoided the open stream valleys where wolves can most easily catch them, and most of the forest’s young trees grow in those valleys.
-(C) A shrub that deer prefer to young trees has spread rapidly through Kessel Forest over the past five years.
-(D) Hunters have been allowed to kill fewer deer in Kessel Forest since the wolves returned.
-(E) Deer that live where wolves are present spend much more of their time watching for predators and much less of it feeding.
-
----
-
-### f-p07-ex2  (Explain a Discrepancy · EXCEPT, medium)
-
-Since wolves were reintroduced to Kessel Forest five years ago, the forest’s deer population has stayed about the same size. Yet over the same period, the damage that deer do to young trees in the forest has declined sharply.
-
-**Each of the following, if true, helps to explain why deer damage to young trees declined even though the deer population stayed the same EXCEPT:**
-
-(A) Deer in Kessel Forest give birth mainly in late spring.
-(B) Since the wolves returned, deer in Kessel Forest have avoided the open stream valleys where wolves can most easily catch them, and most of the forest’s young trees grow in those valleys.
-(C) Deer that live where wolves are present spend much more of their time watching for predators and much less of it feeding.
-(D) A shrub that deer prefer to young trees has spread rapidly through Kessel Forest over the past five years.
-(E) Five years ago, the forest service began fencing off newly planted areas of Kessel Forest to keep deer out.
-
----
-
-### f-p08-x1  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Over the past decade, the number of students majoring in history at Glenwood College has fallen by about a third. Yet the number of history courses Glenwood offers each year has increased.
-
-**Which one of the following, if true, most helps to resolve the apparent discrepancy described above?**
-
-(A) Glenwood has cut the history department’s budget over the past decade.
-(B) Eight years ago, Glenwood began requiring every student, whatever his or her major, to take two history courses.
-(C) Many of Glenwood’s history professors are nearing retirement.
-(D) History majors at Glenwood have long been required to take more courses in their major than students in most other majors.
-(E) Many students who major in history at Glenwood go on to law school.
-
----
-
 ### f-p08-x2  (Explain a Discrepancy · Resolve the discrepancy, medium)
 
 Over the past decade, the number of students majoring in history at Glenwood College has fallen by about a third. Yet the number of history courses Glenwood offers each year has increased.
@@ -3427,104 +1215,6 @@ Over the past decade, the number of students majoring in history at Glenwood Col
 (C) Over the past decade, Glenwood’s history department has replaced most of its large lecture courses with small seminars.
 (D) Many students who major in history at Glenwood go on to law school.
 (E) The number of history majors has also fallen at many other colleges.
-
----
-
-### f-p08-x3  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Over the past decade, the number of students majoring in history at Glenwood College has fallen by about a third. Yet the number of history courses Glenwood offers each year has increased.
-
-**Which one of the following, if true, contributes most to an explanation of the facts described above?**
-
-(A) Many of Glenwood’s history professors are nearing retirement.
-(B) The number of history majors has also fallen at many other colleges.
-(C) History majors at Glenwood have long been required to take more courses in their major than students in most other majors.
-(D) Glenwood’s total enrollment has more than doubled over the past decade, and history courses are popular electives among students in other majors.
-(E) Many students who major in history at Glenwood go on to law school.
-
----
-
-### f-p08-x4  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Over the past decade, the number of students majoring in history at Glenwood College has fallen by about a third. Yet the number of history courses Glenwood offers each year has increased.
-
-**Which one of the following, if true, most helps to reconcile the facts described above?**
-
-(A) History majors at Glenwood have long been required to take more courses in their major than students in most other majors.
-(B) Over the past decade, Glenwood has begun offering history courses to adults in the community who are not enrolled in any degree program.
-(C) Many of Glenwood’s history professors are nearing retirement.
-(D) Many students who major in history at Glenwood go on to law school.
-(E) The number of history majors has also fallen at many other colleges.
-
----
-
-### f-p08-ex1  (Explain a Discrepancy · EXCEPT, medium)
-
-Over the past decade, the number of students majoring in history at Glenwood College has fallen by about a third. Yet the number of history courses Glenwood offers each year has increased.
-
-**Each of the following, if true, helps to explain why Glenwood offers more history courses even though it has fewer history majors EXCEPT:**
-
-(A) Eight years ago, Glenwood began requiring every student, whatever his or her major, to take two history courses.
-(B) Glenwood’s total enrollment has more than doubled over the past decade, and history courses are popular electives among students in other majors.
-(C) Over the past decade, Glenwood’s history department has replaced most of its large lecture courses with small seminars.
-(D) Over the past decade, Glenwood has begun offering history courses to adults in the community who are not enrolled in any degree program.
-(E) Glenwood has cut the history department’s budget over the past decade.
-
----
-
-### f-p08-ex2  (Explain a Discrepancy · EXCEPT, medium)
-
-Over the past decade, the number of students majoring in history at Glenwood College has fallen by about a third. Yet the number of history courses Glenwood offers each year has increased.
-
-**Each of the following, if true, contributes to resolving the apparent discrepancy described above EXCEPT:**
-
-(A) Over the past decade, Glenwood has begun offering history courses to adults in the community who are not enrolled in any degree program.
-(B) Over the past decade, Glenwood’s history department has replaced most of its large lecture courses with small seminars.
-(C) Glenwood’s total enrollment has more than doubled over the past decade, and history courses are popular electives among students in other majors.
-(D) Many students who major in history at Glenwood go on to law school.
-(E) Eight years ago, Glenwood began requiring every student, whatever his or her major, to take two history courses.
-
----
-
-### f-p09-x1  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Two years ago, the Tanner Museum began charging admission for the first time; until then, admission had always been free. Since then, the number of people visiting the museum each year has increased.
-
-**Which one of the following, if true, most helps to explain the situation described above?**
-
-(A) The museum’s board debated charging admission for several years before deciding to do so.
-(B) The museum has used its admission revenue to bring in a series of popular traveling exhibitions.
-(C) Most art museums in the country charge admission.
-(D) Some people who visited regularly when admission was free have stopped coming.
-(E) The museum’s collection consists mainly of paintings from the nineteenth century.
-
----
-
-### f-p09-x2  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Two years ago, the Tanner Museum began charging admission for the first time; until then, admission had always been free. Since then, the number of people visiting the museum each year has increased.
-
-**Which one of the following, if true, contributes most to an explanation of the facts described above?**
-
-(A) Most art museums in the country charge admission.
-(B) The museum’s collection consists mainly of paintings from the nineteenth century.
-(C) Shortly after the museum began charging admission, a new subway station opened next to it.
-(D) The museum’s board debated charging admission for several years before deciding to do so.
-(E) Some people who visited regularly when admission was free have stopped coming.
-
----
-
-### f-p09-x3  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Two years ago, the Tanner Museum began charging admission for the first time; until then, admission had always been free. Since then, the number of people visiting the museum each year has increased.
-
-**Which one of the following, if true, most helps to reconcile the facts described above?**
-
-(A) The Tanner Museum’s admission fee is lower than that of most museums in the region.
-(B) The museum’s board debated charging admission for several years before deciding to do so.
-(C) Most art museums in the country charge admission.
-(D) The museum’s collection consists mainly of paintings from the nineteenth century.
-(E) Two years ago, the museum reopened a wing that had been closed for renovation, nearly doubling its exhibition space.
 
 ---
 
@@ -3542,76 +1232,6 @@ Two years ago, the Tanner Museum began charging admission for the first time; un
 
 ---
 
-### f-p09-ex1  (Explain a Discrepancy · EXCEPT, medium)
-
-Two years ago, the Tanner Museum began charging admission for the first time; until then, admission had always been free. Since then, the number of people visiting the museum each year has increased.
-
-**Each of the following, if true, contributes to resolving the apparent discrepancy described above EXCEPT:**
-
-(A) Shortly after the museum began charging admission, a new subway station opened next to it.
-(B) The museum has used its admission revenue to bring in a series of popular traveling exhibitions.
-(C) Some people who visited regularly when admission was free have stopped coming.
-(D) Two years ago, the museum reopened a wing that had been closed for renovation, nearly doubling its exhibition space.
-(E) Over the past two years, the number of tourists visiting the museum’s city has nearly doubled.
-
----
-
-### f-p09-ex2  (Explain a Discrepancy · EXCEPT, medium)
-
-Two years ago, the Tanner Museum began charging admission for the first time; until then, admission had always been free. Since then, the number of people visiting the museum each year has increased.
-
-**Each of the following, if true, helps to explain why attendance at the Tanner Museum rose after the museum began charging admission EXCEPT:**
-
-(A) The museum’s board debated charging admission for several years before deciding to do so.
-(B) Over the past two years, the number of tourists visiting the museum’s city has nearly doubled.
-(C) Two years ago, the museum reopened a wing that had been closed for renovation, nearly doubling its exhibition space.
-(D) The museum has used its admission revenue to bring in a series of popular traveling exhibitions.
-(E) Shortly after the museum began charging admission, a new subway station opened next to it.
-
----
-
-### f-p10-x1  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Last year Pine Valley Hospital increased the number of nurses working in its emergency room by 25 percent. Yet over the same period, the average time that emergency room patients waited to be seen grew longer.
-
-**Which one of the following, if true, contributes most to an explanation of the facts described above?**
-
-(A) Pine Valley Hospital also hired additional nurses for its maternity ward last year.
-(B) Most patients come to Pine Valley’s emergency room in the evening.
-(C) Last year the only other emergency room in the Pine Valley area closed, and most of its patients now go to Pine Valley Hospital.
-(D) Many hospitals have had difficulty hiring nurses in recent years.
-(E) The number of patients visiting Pine Valley’s emergency room fell slightly last year.
-
----
-
-### f-p10-x2  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Last year Pine Valley Hospital increased the number of nurses working in its emergency room by 25 percent. Yet over the same period, the average time that emergency room patients waited to be seen grew longer.
-
-**Which one of the following, if true, most helps to reconcile the facts described above?**
-
-(A) Most patients come to Pine Valley’s emergency room in the evening.
-(B) The number of patients visiting Pine Valley’s emergency room fell slightly last year.
-(C) Pine Valley Hospital also hired additional nurses for its maternity ward last year.
-(D) Many hospitals have had difficulty hiring nurses in recent years.
-(E) The newly hired nurses were recent graduates who could not treat patients on their own, and supervising them took experienced nurses away from patients.
-
----
-
-### f-p10-x3  (Explain a Discrepancy · Resolve the discrepancy, medium)
-
-Last year Pine Valley Hospital increased the number of nurses working in its emergency room by 25 percent. Yet over the same period, the average time that emergency room patients waited to be seen grew longer.
-
-**Which one of the following, if true, most helps to resolve the apparent discrepancy described above?**
-
-(A) Many hospitals have had difficulty hiring nurses in recent years.
-(B) The number of patients visiting Pine Valley’s emergency room fell slightly last year.
-(C) Most patients come to Pine Valley’s emergency room in the evening.
-(D) Pine Valley Hospital also hired additional nurses for its maternity ward last year.
-(E) Emergency room patients at Pine Valley cannot be seen until a doctor is available, and the hospital lost several of its emergency room doctors last year.
-
----
-
 ### f-p10-x4  (Explain a Discrepancy · Resolve the discrepancy, medium)
 
 Last year Pine Valley Hospital increased the number of nurses working in its emergency room by 25 percent. Yet over the same period, the average time that emergency room patients waited to be seen grew longer.
@@ -3622,34 +1242,6 @@ Last year Pine Valley Hospital increased the number of nurses working in its eme
 (B) The number of patients visiting Pine Valley’s emergency room fell slightly last year.
 (C) Pine Valley Hospital also hired additional nurses for its maternity ward last year.
 (D) Most patients come to Pine Valley’s emergency room in the evening.
-(E) Last year the hospital began requiring every emergency room patient to complete a lengthy registration process before being seen.
-
----
-
-### f-p10-ex1  (Explain a Discrepancy · EXCEPT, medium)
-
-Last year Pine Valley Hospital increased the number of nurses working in its emergency room by 25 percent. Yet over the same period, the average time that emergency room patients waited to be seen grew longer.
-
-**Each of the following, if true, helps to explain why patients waited longer in Pine Valley’s emergency room even though more nurses were working there EXCEPT:**
-
-(A) The number of patients visiting Pine Valley’s emergency room fell slightly last year.
-(B) The newly hired nurses were recent graduates who could not treat patients on their own, and supervising them took experienced nurses away from patients.
-(C) Emergency room patients at Pine Valley cannot be seen until a doctor is available, and the hospital lost several of its emergency room doctors last year.
-(D) Last year the only other emergency room in the Pine Valley area closed, and most of its patients now go to Pine Valley Hospital.
-(E) Last year the hospital began requiring every emergency room patient to complete a lengthy registration process before being seen.
-
----
-
-### f-p10-ex2  (Explain a Discrepancy · EXCEPT, medium)
-
-Last year Pine Valley Hospital increased the number of nurses working in its emergency room by 25 percent. Yet over the same period, the average time that emergency room patients waited to be seen grew longer.
-
-**Each of the following, if true, contributes to resolving the apparent discrepancy described above EXCEPT:**
-
-(A) Emergency room patients at Pine Valley cannot be seen until a doctor is available, and the hospital lost several of its emergency room doctors last year.
-(B) Last year the only other emergency room in the Pine Valley area closed, and most of its patients now go to Pine Valley Hospital.
-(C) Pine Valley Hospital also hired additional nurses for its maternity ward last year.
-(D) The newly hired nurses were recent graduates who could not treat patients on their own, and supervising them took experienced nurses away from patients.
 (E) Last year the hospital began requiring every emergency room patient to complete a lengthy registration process before being seen.
 
 ---

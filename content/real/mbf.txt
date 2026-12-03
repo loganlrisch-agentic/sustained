@@ -1,0 +1,303 @@
+# Must Be False (CANNOT be true). Modeled on real LSAT "cannot be true" / "must be false" /
+# "could be true EXCEPT" questions: facts and rules in a real-world setting, one choice that
+# the facts rule out, four that could be true (some of them must be true).
+
+=== r-mbf-01 | mbf-cond | easy | conditional
+S: A novel can win the Harlow Prize only if it is its author's first published book and it was published within the two years before the award. This year's winner, Ines Vardy's The Salt Road, was published eighteen months ago.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A*: The Salt Road was the second book Ines Vardy published. || Correct. Winning requires being the author's first published book. The Salt Road won, so it must have been Vardy's first published book, not her second.
+B: Ines Vardy has published another book since The Salt Road appeared. || could-be-true || The rule is about books published before the winner. Nothing stops Vardy from publishing more books after her first one.
+C: Some novels published within the past two years did not qualify for the Harlow Prize. || could-be-true || Plenty of recent novels could be second or later books. Nothing rules this out.
+D: The Salt Road was the only novel that qualified for this year's Harlow Prize. || could-be-true || The passage never says how many novels qualified. One qualifying novel is possible.
+E: Last year's winner was published more than eighteen months before it won. || could-be-true || Last year's winner only had to be published within two years. Nineteen or twenty months is allowed.
+T: In a Must Be False question, start from the person or thing the facts name and push it through every rule. The answer is the choice that contradicts where you end up.
+
+=== r-mbf-02 | mbf-cond | easy | conditional
+S: Every apprentice electrician in Ravel County must complete 8,000 hours of supervised work before taking the licensing exam. No one who has failed the licensing exam three times may take it again for five years. Tomas, an apprentice electrician in Ravel County, took the licensing exam last month.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Tomas failed the licensing exam last month. || could-be-true || Taking the exam doesn't mean passing it. A failure last month fits every rule.
+B: Tomas will not be allowed to take the exam again for five years. || could-be-true || If last month was his third failure, the five-year wait applies. Nothing rules that out.
+C*: When Tomas took the exam last month, he had completed only 6,000 hours of supervised work. || Correct. An apprentice must finish 8,000 supervised hours before taking the exam. Tomas took it, so he had at least 8,000 hours, not 6,000.
+D: Some apprentices in Ravel County have completed 8,000 hours of supervised work but have never taken the exam. || could-be-true || The hours are required before the exam, but finishing them doesn't force anyone to take it.
+E: Tomas has now failed the licensing exam three times. || could-be-true || He couldn't have taken last month's exam after three earlier failures, but last month's attempt could have been his third failure.
+T: A requirement tells you what must already be true of anyone who did the thing. Check the choices against that, and watch for choices that only look like violations.
+
+=== r-mbf-03 | mbf-cond | medium | conditional
+S: Botanist: The rare Kesh orchid blooms only in years when the spring rains are heavy, and even then it blooms only if the previous winter brought at least one hard frost. This spring's rains in the Kesh Valley were the heaviest in a decade.
+Q: If the botanist's statements are true, which one of the following CANNOT be true?
+A: The Kesh orchid did not bloom in the Kesh Valley this year. || could-be-true || Heavy rain is required for blooming but doesn't guarantee it. Without a hard frost last winter, the orchid wouldn't bloom.
+B: Last winter brought several hard frosts to the Kesh Valley, yet the Kesh orchid did not bloom this year. || reversal || Heavy rain and a hard frost are both requirements, not guarantees. Meeting them doesn't force a bloom.
+C: The Kesh orchid bloomed in a year when the preceding winter was unusually mild overall. || could-be-true || A mild winter can still include one hard frost, and that is all the botanist requires.
+D*: The Kesh orchid bloomed in the Kesh Valley this year even though last winter brought no hard frost there. || Correct. Blooming requires a hard frost the previous winter. A bloom with no frost contradicts the botanist's second condition.
+E: Some plants other than the Kesh orchid bloom only after a winter with a hard frost. || out-of-scope || The botanist says nothing about other plants, so this could easily be true.
+T: "Only in years when," "only if," and "even then only if" all introduce requirements. A choice that has the result without one of its requirements is the impossible one.
+
+=== r-mbf-04 | mbf-quant | medium | quantifiers
+S: Nutritionist: Most of the breakfast cereals sold at Corley's Market are high in added sugar. None of the cereals that are high in added sugar carries the Heart Health seal.
+Q: If the nutritionist's statements are true, which one of the following must be false?
+A: Some cereals sold at Corley's Market that are low in added sugar do not carry the Heart Health seal. || could-be-true || The rules only keep high-sugar cereals from carrying the seal. A low-sugar cereal can go without it.
+B: Every cereal that carries the Heart Health seal is sold at Corley's Market. || could-be-true || The seal cereals could all be among Corley's low-sugar minority. Nothing forbids that.
+C*: More than half of the breakfast cereals sold at Corley's Market carry the Heart Health seal. || Correct. More than half of Corley's cereals are high in sugar, and none of those can carry the seal. So more than half lack the seal, and more than half can't carry it.
+D: Most cereals that carry the Heart Health seal are not sold at Corley's Market. || could-be-true || The statements say nothing about where most seal cereals are sold.
+E: Some cereals sold at Corley's Market carry the Heart Health seal. || could-be-true || The low-sugar cereals at Corley's could carry the seal. "Most" leaves room for them.
+T: Combine "most" with "none" and you get a firm limit: most of the group lacks the trait. Any choice claiming most of the group has it must be false.
+
+=== r-mbf-05 | mbf-num | medium | numbers
+S: Every parking ticket issued in the town of Elmira is paid in full within the year it is issued, and the town's parking-ticket revenue comes only from those payments. Last year, Elmira's parking-ticket revenue rose by 20 percent over the year before, even though the town issued fewer tickets. The fine for each type of parking violation did not change.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Elmira issued fewer tickets last year for its most expensive type of violation than it did the year before. || could-be-true || The average fine had to rise, but that can happen through a shift from cheap tickets to mid-priced ones, even if the priciest kind fell slightly.
+B: The number of tickets Elmira issued fell by more than 20 percent. || could-be-true || Revenue can rise while the count falls a lot, as long as the average fine rises enough.
+C: Elmira's parking-ticket revenue two years ago was higher than its revenue last year. || out-of-scope || The passage compares only last year and the year before. Two years ago could have been higher still.
+D*: The average fine per ticket issued in Elmira was lower last year than the year before. || Correct. Revenue is the number of tickets times the average fine. Revenue went up while the number went down, so the average fine must have gone up.
+E: Elmira issued more tickets last year for expired meters than it did the year before. || could-be-true || The total fell, but one category can still grow if others shrink more.
+T: When a total equals a count times an average, a rising total with a falling count means a rising average. Write the equation before you test the choices.
+
+=== r-mbf-06 | mbf-cond | medium | conditional
+S: Hospital policy: A resident physician may perform a procedure without supervision only if she has performed it under supervision at least ten times and has been certified for it by the department head. The department head may not certify any resident for any procedure until the resident has completed her first year. Dr. Okafor, a resident, performed a lumbar puncture without supervision yesterday.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Dr. Okafor was certified to perform lumbar punctures before she had performed ten of them under supervision. || could-be-true || The policy requires both things before unsupervised work, but it never says the ten supervised procedures must come before certification.
+B*: Dr. Okafor has not yet completed her first year of residency. || Correct. Working unsupervised requires certification, and certification requires a completed first year. So Okafor must have finished her first year.
+C: Dr. Okafor has performed lumbar punctures under supervision more than twenty times. || could-be-true || The policy sets a minimum of ten. Twenty or more is fine.
+D: Dr. Okafor has not been certified for any procedure other than lumbar puncture. || could-be-true || Nothing requires certification in other procedures.
+E: Some residents who have completed their first year have not been certified to perform lumbar punctures. || could-be-true || A completed first year is required for certification, not a guarantee of it.
+T: Chain the requirements: unsupervised work needs certification, and certification needs a finished first year. The answer usually denies the end of the chain.
+
+=== r-mbf-07 | mbf-quant | medium | quantifiers
+S: Survey researcher: Every respondent in our survey who owns an electric car also owns a home with a garage. Most respondents who own a home with a garage live in the suburbs. Some respondents who live in the suburbs do not own a home with a garage.
+Q: If the researcher's statements are true, which one of the following CANNOT be true?
+A: Most respondents who own an electric car do not live in the suburbs. || could-be-true || Electric-car owners are inside the garage group, but "most garage owners are suburban" says nothing about which garage owners own electric cars. They could be the non-suburban ones.
+B: No respondent who owns an electric car lives in the suburbs. || could-be-true || The same gap: every electric-car owner could be among the garage owners who live outside the suburbs.
+C*: Every respondent who lives in the suburbs owns an electric car. || Correct. If every suburban respondent owned an electric car, every suburban respondent would own a garage home. That contradicts the statement that some suburban respondents do not.
+D: Most respondents who live in the suburbs own a home with a garage. || could-be-true || The researcher says only that some suburban respondents lack a garage. Most could still have one.
+E: Some respondents who own a home with a garage do not own an electric car. || could-be-true || Owning a garage home doesn't require owning an electric car, so this is easily possible.
+T: "Most A are B" never tells you which A's are B. When a smaller group sits inside A, it can fall entirely in the non-B part.
+
+=== r-mbf-08 | mbf-num | medium | numbers
+S: In 2010, 30 percent of the residents of Port Hale were over the age of sixty. By 2020, the town's population had grown, and the share of residents over sixty had risen to 35 percent.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The number of Port Hale residents aged sixty or younger fell between 2010 and 2020. || could-be-true || That group's share fell from 70 to 65 percent. If the population grew only slightly, the group's number could have fallen.
+B: Most of Port Hale's residents in 2020 had moved there after 2010. || could-be-true || The figures say nothing about how long residents have lived there.
+C*: Fewer residents of Port Hale were over sixty in 2020 than in 2010. || Correct. A larger share of a larger population is a larger number. The over-sixty group must have grown.
+D: The average age of Port Hale's residents rose between 2010 and 2020. || could-be-true || A bigger share of older residents fits a rising average age.
+E: Port Hale's population grew by less than 5 percent between 2010 and 2020. || could-be-true || The passage says only that it grew. Any amount of growth fits.
+T: Percent times total equals number. If both the percent and the total rise, the number rises.
+
+=== r-mbf-09 | mbf-cond | easy | conditional
+S: All of the trails in Brennan State Park that are open to mountain bikes are also open to horses. None of the trails in the park that are open to horses is paved.
+Q: If the statements above are true, each of the following could be true EXCEPT:
+A: Some trails in the park that are open to horses are closed to mountain bikes. || could-be-true || Bikes require horse access, not the other way around. Horse trails can exclude bikes.
+B: Every unpaved trail in the park is open to mountain bikes. || could-be-true || All the bike trails would then be unpaved, which fits the rules exactly.
+C*: One of the paved trails in the park is open to mountain bikes. || Correct. A bike trail must be open to horses, and a horse trail can't be paved. So no bike trail is paved.
+D: None of the trails in the park is paved. || could-be-true || The rules allow every trail to be unpaved.
+E: Some paved trails in the park are open to hikers. || out-of-scope || The rules say nothing about hikers, so this can be true.
+T: In an EXCEPT version of Must Be False, four choices are possible. Link the rules into one chain and find the choice that breaks it.
+
+=== r-mbf-10 | mbf-cond | medium | conditional
+S: Under the charter of the city of Arlo, a proposed ordinance becomes law only if it is approved by a majority of the nine-member city council and either is signed by the mayor or, after a mayoral veto, is passed again by at least six council members. Last month the council approved the Riverfront Ordinance by a vote of 5 to 4, and the mayor vetoed it.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The Riverfront Ordinance became law. || could-be-true || It can still become law if six council members pass it again after the veto.
+B: At least one council member who voted against the ordinance later voted to pass it again after the veto. || could-be-true || Only five members voted yes the first time, so a second passage with six votes would need at least one switch. That's possible.
+C: The council passed the ordinance again with six votes, but it still did not become law. || reversal || The charter lists requirements for becoming law, not guarantees. Meeting them doesn't force the ordinance into law.
+D*: The Riverfront Ordinance became law even though no more than five council members ever voted for it. || Correct. After the veto, the ordinance needs at least six votes to pass again. If no more than five members ever voted for it, it couldn't have become law.
+E: The mayor of Arlo has vetoed other ordinances that the council approved. || out-of-scope || Other vetoes are never mentioned. They could have happened.
+T: Track each requirement separately. The impossible choice reaches the result while one requirement, here the six-vote override, could not have been met.
+
+=== r-mbf-11 | mbf-quant | medium | quantifiers
+S: Archaeologist: All of the pottery shards found at the Tel Barum site that bear painted decoration were made from local clay. Some of the shards made from local clay were found in the site's oldest layer. None of the shards found in the oldest layer bears painted decoration.
+Q: If the archaeologist's statements are true, which one of the following CANNOT be true?
+A: Most of the shards made from local clay were found outside the site's oldest layer. || could-be-true || The archaeologist says only that some local-clay shards were in the oldest layer. Most could be elsewhere.
+B: Some shards found in the oldest layer were made from imported clay. || could-be-true || Nothing limits the oldest layer to local clay.
+C*: Every shard made from local clay bears painted decoration. || Correct. Some local-clay shards were found in the oldest layer, and no shard there is painted. So at least some local-clay shards are unpainted.
+D: None of the painted shards was found in the site's oldest layer. || could-be-true || This must be true, since no shard in the oldest layer is painted. A must-be-true choice is not impossible.
+E: Some of the shards made from local clay bear no painted decoration. || could-be-true || This also must be true: the local-clay shards in the oldest layer are unpainted.
+T: A "some" statement anchors at least one real case. Ask what that case must look like, then find the choice that leaves no room for it.
+
+=== r-mbf-12 | mbf-num | medium | numbers
+S: The Delmar Symphony's average ticket price this season is higher than it was last season, yet the symphony's total ticket revenue this season is lower. The symphony performed the same number of concerts in both seasons.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The symphony lowered the price of its cheapest seats this season. || could-be-true || An average can rise even when some prices fall, as long as others rise more.
+B*: The symphony sold more tickets this season than it did last season. || Correct. Revenue equals tickets sold times average price. A higher average price with lower revenue means fewer tickets were sold.
+C: At least one concert this season drew a larger audience than any concert last season. || could-be-true || Fewer tickets overall still allows one unusually well-attended concert.
+D: The symphony sold fewer than half as many tickets this season as last season. || could-be-true || A steep drop in tickets fits a modest rise in average price and a fall in revenue.
+E: The symphony's total revenue from all sources was higher this season than last season. || out-of-scope || Ticket revenue fell, but donations or grants could have more than made up for it.
+T: Revenue = quantity × average price. Know which two of the three you're told about, and the third is fixed.
+
+=== r-mbf-13 | mbf-cond | medium | conditional
+S: Contest rules: An entry in the Halden Photography Contest is eligible for the grand prize only if it was taken during the contest year and has not been published elsewhere. Every entry that wins a category award is automatically considered for the grand prize, but no photographer may receive both a category award and the grand prize. Lena Ruiz's photograph Tidewater won the landscape category award.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Tidewater had been published elsewhere before it was entered in the contest. || could-be-true || Prior publication makes an entry ineligible for the grand prize, but the rules never bar it from a category award.
+B: Tidewater was taken the year before the contest year. || could-be-true || Again, that only rules Tidewater out of the grand prize, not out of a category award.
+C: The grand prize went to a photograph that did not win a category award. || could-be-true || Nothing says the grand prize must go to a category winner.
+D*: Another photograph by Lena Ruiz won the grand prize. || Correct. Ruiz received a category award for Tidewater, and no photographer may receive both a category award and the grand prize. So no entry of hers could win the grand prize.
+E: None of the entries was eligible for the grand prize. || could-be-true || The rules don't require any entry to be eligible.
+T: Notice whether a rule limits an entry or a person. Here the ban covers the photographer, so it reaches all of Ruiz's photographs.
+
+=== r-mbf-14 | mbf-quant | easy | quantifiers
+S: No member of the Alvarado String Quartet has ever performed as a soloist with the National Orchestra. Every musician who has won the Brandt Competition has performed as a soloist with the National Orchestra.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some musicians who have performed as soloists with the National Orchestra never won the Brandt Competition. || could-be-true || Winning guarantees a solo appearance, but other musicians can solo too.
+B*: A member of the Alvarado String Quartet won the Brandt Competition. || Correct. Every Brandt winner has soloed with the National Orchestra, and no quartet member has. So no quartet member is a Brandt winner.
+C: No member of the Alvarado String Quartet has ever entered the Brandt Competition. || could-be-true || Entering isn't winning. This fits the facts.
+D: Some members of the Alvarado String Quartet have performed as soloists with other orchestras. || out-of-scope || Only the National Orchestra is restricted.
+E: Every winner of the Brandt Competition has also performed chamber music. || out-of-scope || Chamber music is never mentioned, so this could be true.
+T: "No A is B" plus "all C are B" means no A is C. Find the choice that puts someone in both groups.
+
+=== r-mbf-15 | mbf-num | easy | numbers
+S: Over the past five years, the number of students enrolled at Westbrook College has stayed the same, while the number of students majoring in engineering there has doubled.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The number of Westbrook students majoring in history has fallen over the past five years. || could-be-true || With total enrollment flat and engineering growing, other majors could well have shrunk.
+B: Engineering is now the most popular major at Westbrook. || could-be-true || Doubling could make it the largest major. Nothing rules that out.
+C*: A smaller percentage of Westbrook students major in engineering now than five years ago. || Correct. Engineering doubled while the total stayed the same, so its share of students doubled too.
+D: Westbrook has hired more engineering faculty over the past five years. || out-of-scope || Faculty hiring isn't addressed, so this could be true.
+E: Some students who started as engineering majors at Westbrook switched to other majors. || could-be-true || The net number doubled, but individual students could still switch out.
+T: Same total plus a bigger part means a bigger share. Shares and counts move together only when the total holds still.
+
+=== r-mbf-16 | mbf-cond | easy | conditional
+S: Every bird species that winters in the Sarno Wetlands also breeds in the northern forests. No species that breeds in the northern forests nests on the ground. The pintail heron nests on the ground.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The pintail heron breeds in coastal marshes. || out-of-scope || Coastal marshes aren't ruled out for anything. This could be true.
+B: Some ground-nesting species winter in wetlands other than the Sarno Wetlands. || could-be-true || Only the Sarno Wetlands are restricted.
+C: Some species that breed in the northern forests do not winter in the Sarno Wetlands. || could-be-true || Wintering in Sarno requires breeding in the forests, not the reverse.
+D: Every tree-nesting species winters in the Sarno Wetlands. || could-be-true || Tree-nesters can breed in the northern forests, so they could all winter at Sarno without breaking a rule.
+E*: The pintail heron winters in the Sarno Wetlands. || Correct. The heron nests on the ground, so it doesn't breed in the northern forests, so it can't winter in the Sarno Wetlands.
+T: Run the contrapositive: not the end of the chain means not the start. A ground-nester can't breed up north, so it can't winter at Sarno.
+
+=== r-mbf-17 | mbf-quant | medium | quantifiers
+S: Most of the employees at Pell Industries who work remotely are software engineers. Most of Pell's software engineers work remotely. Every software engineer at Pell has been issued a company laptop.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some employees who have been issued a company laptop are neither software engineers nor remote workers. || could-be-true || Laptops are guaranteed for engineers, but others can have them too.
+B: Most of the employees who have been issued a company laptop do not work remotely. || could-be-true || If many office-based staff also have laptops, the laptop group could be mostly non-remote.
+C*: Most of the employees who work remotely have not been issued a company laptop. || Correct. More than half of the remote workers are software engineers, and every software engineer has a laptop. So more than half of the remote workers have laptops.
+D: Some of Pell's software engineers do not work remotely. || could-be-true || "Most work remotely" allows a few who don't.
+E: Every employee who works remotely has been issued a company laptop. || could-be-true || The facts guarantee most remote workers have laptops. All of them could.
+T: "Most A are B" plus "all B are C" gives "most A are C." The second "most" statement here is a distraction.
+
+=== r-mbf-18 | mbf-cond | medium | conditional
+S: Restaurant inspector: A restaurant in Corvale receives an A rating only if it passes every part of its annual inspection. Any restaurant that fails the food-temperature part of the inspection must be reinspected within thirty days. Café Mirabel received an A rating this year.
+Q: If the inspector's statements are true, which one of the following CANNOT be true?
+A: Café Mirabel was reinspected within thirty days of its annual inspection. || reversal || Failing the temperature check requires a reinspection, but a reinspection doesn't mean the restaurant failed. Mirabel could have been reinspected for another reason.
+B: Some restaurants in Corvale that passed every part of the inspection did not receive an A rating. || reversal || Passing every part is required for an A, not a guarantee of one.
+C: Café Mirabel received a lower rating last year. || could-be-true || Last year isn't covered by the facts.
+D*: Café Mirabel failed the food-temperature part of this year's inspection. || Correct. An A requires passing every part of the inspection. Mirabel got an A, so it passed the temperature part.
+E: Every restaurant in Corvale that was reinspected this year had failed the food-temperature part. || could-be-true || This could be true. It just isn't required.
+T: Two of these wrong answers are reversals. A rule that sends failures to reinspection says nothing about who else gets reinspected.
+
+=== r-mbf-19 | mbf-num | medium | numbers
+S: The average age of the twelve members of the Linden Book Club was 41. Then two members, ages 70 and 74, left the club, and no new members joined.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Every current member of the club is younger than 70. || could-be-true || The two oldest members may be the ones who left.
+B: At least one current member is over 60. || could-be-true || The remaining members could include someone in their sixties.
+C*: The average age of the club's current members is higher than 41. || Correct. Both departing members were older than the average of 41. Removing above-average values pulls the average down.
+D: The oldest current member is younger than the youngest member who left. || could-be-true || Everyone remaining could be under 70.
+E: Most of the current members are younger than 41. || could-be-true || An average says little about how many members fall below it.
+T: Removing values above the average lowers it, and removing values below it raises it. No arithmetic needed.
+
+=== r-mbf-20 | mbf-quant | medium | quantifiers
+S: Some of the films that won awards at the Redmond Film Festival were documentaries. Every documentary shown at the festival was made by a first-time director. No film made by a first-time director has ever been released in Redmond's theaters.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Most of the films shown at the festival were not documentaries. || could-be-true || The facts don't say how many documentaries were shown.
+B: Some films released in Redmond's theaters were shown at the festival. || could-be-true || Films by experienced directors could have been shown and later released.
+C: No documentary has ever been released in Redmond's theaters. || could-be-true || The festival's documentaries can't have been, and other documentaries might not have been either.
+D: Some films by first-time directors won awards at the festival. || could-be-true || This must be true: the award-winning documentaries were by first-time directors.
+E*: Every film that won an award at the festival has been released in Redmond's theaters. || Correct. Some award winners were documentaries, every festival documentary was by a first-time director, and no such film has been released in Redmond's theaters. So some winners were never released there.
+T: Follow the "some" through the chain. Some winners are documentaries, which are first-time films, which were never released, so not every winner was released.
+
+=== r-mbf-21 | mbf-cond | medium | conditional
+S: Ethics board guidelines: A study involving human participants may begin only after the board approves it, and the board may approve a study only if every participant will give informed consent. Any study that involves participants under eighteen also requires written permission from a parent of each such participant before the study begins. The Morrow study, whose participants are all between fourteen and sixteen years old, began in March.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: The board approved the Morrow study before it received written permission from any parent. || could-be-true || Parental permission must come before the study begins, not before approval. Approval could come first.
+B: The board rejected an earlier version of the Morrow study. || could-be-true || Earlier versions aren't covered by the guidelines.
+C*: The board approved the Morrow study even though some of its participants will not give informed consent. || Correct. The board may approve a study only if every participant will give informed consent. The Morrow study began, so it was approved, so every participant will consent.
+D: Some parents who gave written permission later withdrew it. || could-be-true || The guidelines say nothing about withdrawals after the study begins.
+E: The Morrow study was approved more than a year before it began. || could-be-true || Approval must come first, but no time limit is given.
+T: Work backward from what happened. The study began, so it was approved, so every condition for approval held.
+
+=== r-mbf-22 | mbf-num | medium | numbers
+S: Brightway Grocers sells only two kinds of apples: Galas and Fujis. This month Brightway sold more apples than it did last month, but it sold fewer Galas.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Brightway's revenue from apples was lower this month than last month. || could-be-true || The facts are about quantities, not prices. Revenue can fall if prices fell.
+B: Brightway sold more Galas than Fujis this month. || could-be-true || Fujis had to gain ground, but Galas could still be the bigger seller.
+C: The number of Fujis Brightway sold more than doubled. || could-be-true || Fuji sales had to rise. Doubling is possible.
+D*: Brightway sold fewer Fujis this month than it did last month. || Correct. With only two kinds of apples, a higher total and fewer Galas means more Fujis.
+E: Brightway sold fewer Galas this month because it raised their price. || could-be-true || The reason isn't given. This explanation fits the facts.
+T: When a whole has exactly two parts, a growing whole with one shrinking part means the other part grew.
+
+=== r-mbf-23 | mbf-cond | medium | conditional
+S: In the Cardell school district, any teacher who has taught for at least ten years may apply for a sabbatical, but no teacher who has received a sabbatical within the past seven years may apply for another. Ms. Ito, a Cardell teacher, applied for a sabbatical this year.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Ms. Ito has taught for fewer than ten years. || reversal || Ten years of teaching guarantees permission to apply, but the policy never says it's the only way. Treating it as a requirement is a reversal.
+B: Ms. Ito's application will be turned down. || could-be-true || The policy covers who may apply, not who gets a sabbatical.
+C*: Ms. Ito received a sabbatical three years ago. || Correct. A teacher who received a sabbatical in the past seven years may not apply. Ito applied, so she hasn't had one in that time.
+D: Ms. Ito received a sabbatical twelve years ago. || could-be-true || The bar covers only the past seven years.
+E: Some Cardell teachers who have taught for more than ten years have never applied for a sabbatical. || could-be-true || Being allowed to apply doesn't force anyone to apply.
+T: "Any X may do Y" gives a sufficient condition for permission, not a requirement. The firm limit here is the seven-year ban.
+
+=== r-mbf-24 | mbf-quant | easy | quantifiers
+S: All of the apartments in the Weller Building have hardwood floors. None of the apartments with hardwood floors allows dogs.
+Q: If the statements above are true, each of the following could be true EXCEPT:
+A: Some apartments that do not allow dogs are outside the Weller Building. || could-be-true || Hardwood apartments elsewhere also ban dogs, so this is easy to satisfy.
+B: Every apartment that does not allow dogs has hardwood floors. || could-be-true || This reverses the second statement, but a reversal can still happen to be true.
+C*: Some apartments in the Weller Building allow dogs. || Correct. Every Weller apartment has hardwood floors, and no hardwood apartment allows dogs. So no Weller apartment allows dogs.
+D: Some apartments outside the Weller Building have hardwood floors. || could-be-true || Hardwood isn't limited to the Weller Building.
+E: The Weller Building allows cats. || out-of-scope || Only dogs are restricted.
+T: Two "all" links make a chain. Look for the choice that puts something at the start of the chain without its end.
+
+=== r-mbf-25 | mbf-cond | medium | conditional
+S: Club treasurer: Our bylaws require the annual dues to go up in any year in which the club's expenses exceed its income, and they allow the dues to go up only in such a year. Last year the club's expenses did not exceed its income. This year, expenses are certain to exceed income.
+Q: If the treasurer's statements are true, which one of the following CANNOT be true?
+A: The dues went up two years ago. || could-be-true || Two years ago isn't described. Expenses could have exceeded income that year.
+B: This year's dues increase will be larger than any earlier increase. || could-be-true || The bylaws don't set the size of an increase.
+C: Last year the club's income was far greater than its expenses. || could-be-true || "Expenses did not exceed income" allows any margin.
+D: The club's expenses were higher last year than the year before. || could-be-true || Expenses can rise without passing income.
+E*: The annual dues went up last year. || Correct. The dues may go up only in a year when expenses exceed income. Last year they didn't, so the dues couldn't go up.
+T: "Only in such a year" sets a requirement. Combined with the "must" rule, it ties dues increases to deficits in both directions.
+
+=== r-mbf-26 | mbf-num | medium | numbers
+S: In Hollis County, the number of people employed in manufacturing fell by 10 percent between 2015 and 2020, while the total number of people employed in the county rose by 10 percent.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Manufacturing employed more Hollis County workers in 2020 than any other industry did. || could-be-true || A shrinking industry can still be the largest one.
+B: The number of people employed in service jobs in Hollis County rose between 2015 and 2020. || could-be-true || Jobs outside manufacturing had to grow overall. Service jobs could be part of that.
+C: Hollis County's population fell between 2015 and 2020. || could-be-true || Employment can rise while population falls, for example if more residents took jobs.
+D*: A larger percentage of Hollis County's workers were employed in manufacturing in 2020 than in 2015. || Correct. Manufacturing's count fell while total employment rose, so manufacturing's share of the total had to fall.
+E: Some people who lost manufacturing jobs in Hollis County found other jobs there. || could-be-true || Nothing rules this out.
+T: A part that shrinks inside a whole that grows always takes up a smaller share.
+
+=== r-mbf-27 | mbf-quant | medium | quantifiers
+S: Only students who have completed Advanced Statistics may enroll in the Data Science seminar. Every student who has completed Advanced Statistics has also completed Calculus II. Some of the students enrolled in the Data Science seminar are first-year students.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some students who have completed Calculus II have not completed Advanced Statistics. || could-be-true || Advanced Statistics requires Calculus II, not the other way around.
+B: Every student who has completed Advanced Statistics is enrolled in the Data Science seminar. || could-be-true || The rule makes Advanced Statistics required for the seminar. All such students could still enroll.
+C*: No first-year student has completed Calculus II. || Correct. Some first-year students are in the seminar, so they completed Advanced Statistics, so they completed Calculus II.
+D: Most of the students in the Data Science seminar are not first-year students. || could-be-true || "Some" first-year students allows most of the class to be older students.
+E: Some first-year students who have completed Advanced Statistics are not enrolled in the seminar. || could-be-true || Completing the course allows enrollment but doesn't require it.
+T: "Only X may do Y" means Y requires X. Push the "some" group through every requirement.
+
+=== r-mbf-28 | mbf-cond | medium | conditional
+S: Editor: Every article we publish is checked by a fact-checker, and no article is published until its author has approved every change the fact-checker made. Any article that cites an anonymous source must also be reviewed by the managing editor before it is published. Last week we published an article by Ray Collins that cites an anonymous source. The managing editor was traveling all last week and reviewed no articles.
+Q: If the editor's statements are true, which one of the following CANNOT be true?
+A: The fact-checker made no changes to Collins's article. || could-be-true || The approval rule covers whatever changes were made. There may have been none.
+B: Collins's article was drafted more than a week before it was published. || could-be-true || In fact the managing editor must have reviewed it before last week, so it existed before then.
+C: Some articles published last week did not cite anonymous sources. || could-be-true || Nothing says every article that week cited one.
+D*: The managing editor reviewed Collins's article only after it was published. || Correct. An article citing an anonymous source must be reviewed by the managing editor before publication. A review after publication would break that rule.
+E: The fact-checker who checked Collins's article also checked other articles last week. || could-be-true || Fact-checkers' workloads aren't covered.
+T: The trip makes it look as if a rule was broken. Look for the timing that keeps every rule intact: the review happened before last week.
+
+=== r-mbf-29 | mbf-num | easy | numbers
+S: Every class at Tamsin Elementary School has exactly 25 students this year, as was also true last year. The school has more classes this year than it had last year.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some classes at Tamsin have more girls than boys. || could-be-true || Class makeup isn't addressed.
+B: Tamsin hired more teachers this year than it had last year. || could-be-true || More classes could well mean more teachers.
+C: Tamsin's enrollment grew by more than 10 percent. || could-be-true || The number of added classes isn't given, so the growth could be large.
+D: Some students who attended Tamsin last year transferred to other schools. || could-be-true || Individual students can leave while total enrollment grows.
+E*: Tamsin has fewer students this year than it had last year. || Correct. Enrollment equals the number of classes times 25. More classes means more students.
+T: When every unit is the same size, more units means a bigger total.
+
+=== r-mbf-30 | mbf-cond | easy | conditional
+S: Rule at the Coastline Aquarium: No visitor may enter the shark tunnel without first watching the safety video. All visitors who watch the safety video receive a blue wristband.
+Q: If the statements above are true, which one of the following CANNOT be true?
+A: Some visitors who received blue wristbands never entered the shark tunnel. || could-be-true || The wristband comes with watching the video, which doesn't require entering the tunnel.
+B*: A visitor entered the shark tunnel without ever receiving a blue wristband. || Correct. Entering the tunnel requires watching the video, and everyone who watches it gets a wristband. So everyone who entered got a wristband.
+C: Every visitor who watched the safety video entered the shark tunnel. || could-be-true || This could happen. The rules just don't require it.
+D: Some visitors watched the safety video more than once. || could-be-true || Repeat viewings aren't ruled out.
+E: Visitors who have blue wristbands may also visit the jellyfish exhibit. || out-of-scope || The jellyfish exhibit isn't mentioned.
+T: "No one may do X without first doing Y" means X requires Y. Chain it with the next rule.

@@ -1,0 +1,284 @@
+# Principle (justify / conform). Modeled on real LSAT principle questions: facts that lead to a
+# judgment (should, wrong, justified), and one principle whose conditions those facts meet and
+# whose result is that judgment. Wrong answers point the other way, need facts we don't have,
+# reach a weaker result, or miss the issue.
+
+=== r-prj-01 | prj | easy | assumption
+S: The Fairview Library charges overdue fines to encourage patrons to return books on time. But Mr. Ochoa's book was late only because the library's own book drop was broken all week. So the library should waive his fine.
+Q: Which one of the following principles, if valid, most helps to justify the reasoning above?
+A: Libraries should waive fines for patrons who rarely return books late. || out-of-scope || We don't know Mr. Ochoa's record, so this doesn't apply.
+B: Overdue fines should be high enough to encourage patrons to return books on time. || out-of-scope || This is about the size of fines, not about waiving one.
+C*: A library should not fine a patron for a late return that the library itself caused. || Correct. The broken book drop caused the late return, so this principle says no fine. That is the conclusion.
+D: A library should waive a fine whenever a patron asks politely. || out-of-scope || Nothing says Mr. Ochoa asked, politely or otherwise.
+E: Patrons whose books are late should pay the fine whatever the reason. || opposite || This would require the fine.
+T: The right principle has a condition the facts satisfy and a result that matches the conclusion. Check both halves.
+
+=== r-prj-02 | prj | easy | assumption
+S: Editor: For her story on the new park contract, our reporter Dana Wells interviewed the mayor's brother and recorded the conversation without telling him. Even though making the recording was legal, we should not publish the quotes she got from it.
+Q: Which one of the following principles, if valid, most helps to justify the editor's reasoning?
+A: A newspaper should publish any quote that was obtained legally. || opposite || This would favor publishing.
+B: Reporters should not interview relatives of public officials. || out-of-scope || This targets the interview itself and says nothing about publishing the quotes.
+C: A newspaper should publish quotes only if they are newsworthy. || out-of-scope || We don't know whether the quotes are newsworthy, and newsworthiness isn't the editor's concern.
+D*: A newspaper should not publish quotes from an interview recorded without the speaker's knowledge, even if the recording was legal. || Correct. The quotes came from a secret but legal recording, and this principle rules out publishing exactly those.
+E: It is wrong to record a conversation illegally. || out-of-scope || The recording was legal, so this doesn't apply.
+T: Watch for "even if" in the stimulus. The right principle usually has to cover that same concession.
+
+=== r-prj-03 | prj | medium | assumption
+S: Landlords in Corvale may raise rents when they improve their buildings. Mr. Blake raised the rent on his tenants by 15 percent after installing a new security system that his tenants had not asked for and that was paid for entirely by a city grant. The increase was not justified.
+Q: Which one of the following principles, if valid, most helps to justify the conclusion above?
+A: A landlord who makes improvements that tenants ask for may raise the rent. || reversal || This says when increases are allowed. It doesn't say the increase here was unjustified.
+B*: A landlord is justified in raising rent because of an improvement only if the landlord paid for the improvement. || Correct. The city grant paid for the system, so Mr. Blake didn't pay for it, so the increase wasn't justified.
+C: Landlords should not install security systems without consulting their tenants. || out-of-scope || This concerns installing the system, not the rent.
+D: Tenants should share the cost of any improvement that benefits them. || opposite || This would support charging the tenants.
+E: A landlord may raise rent by any amount when a lease expires. || out-of-scope || Lease timing isn't part of the facts.
+T: Look for the fact the arguer stresses, here who paid. The principle should make that fact decisive.
+
+=== r-prj-04 | prj | medium | assumption
+S: Ethicist: Marisol promised to help a friend move on Saturday. On Friday her elderly neighbor fell and needed a ride to the hospital for tests on Saturday, and no one else could take her. Marisol was right to break her promise and drive her neighbor to the hospital.
+Q: Which one of the following principles, if valid, most helps to justify the ethicist's reasoning?
+A: One should never break a promise to a friend. || opposite || This condemns what Marisol did.
+B*: It is right to break a promise when keeping it would prevent one from meeting someone's serious need that no one else can meet. || Correct. The neighbor's need was serious, no one else could meet it, and keeping the promise would have prevented Marisol from helping. So breaking it was right.
+C: People should help their neighbors whenever they can do so at little cost to themselves. || out-of-scope || This never addresses breaking a promise, and the cost here wasn't small.
+D: A promise made to a friend is more binding than a promise made to a stranger. || out-of-scope || There's no promise to a stranger in the facts.
+E: One should not make promises one may be unable to keep. || out-of-scope || This concerns making promises, not whether breaking this one was right.
+T: In ethics questions, the principle must match every important fact: here a serious need and no one else to meet it.
+
+=== r-prj-05 | prj | medium | assumption
+S: Museum director: The donor who gave us the Kessler sculpture asked that it always be displayed in our main hall. But a structural engineer has found that the hall's floor cannot safely support the sculpture's weight much longer. So we are justified in moving the sculpture, even though doing so goes against the donor's wishes.
+Q: Which one of the following principles, if valid, most helps to justify the director's reasoning?
+A: An institution should honor a donor's wishes unless the donor has died. || out-of-scope || The donor's death isn't mentioned, and this principle would favor keeping the sculpture.
+B: Donors should not attach conditions to gifts to museums. || out-of-scope || This criticizes the donor but doesn't say the museum may break the condition.
+C: A museum should display its most valuable works in its main hall. || opposite || If anything, this favors keeping the sculpture where it is.
+D*: An institution may depart from a donor's wishes about a gift when following them would endanger public safety. || Correct. Keeping the sculpture on a floor that can't safely hold it endangers safety, so the museum may move it despite the donor's wishes.
+E: An institution may depart from a donor's wishes whenever doing so would attract more visitors. || out-of-scope || Attendance isn't part of the director's reasoning.
+T: When an argument overrides a normal obligation, the principle has to name the exception, here safety, that the facts fit.
+
+=== r-prj-06 | prj | easy | assumption
+S: Coach: Jalen missed three practices this week without telling anyone why. So he should not start in Saturday's game.
+Q: The coach's reasoning most closely conforms to which one of the following principles?
+A: A player who attends every practice should start the next game. || reversal || This says who should start. It doesn't say Jalen shouldn't.
+B: Players should tell the coach in advance if they will miss practice. || too-weak || This says Jalen did something wrong but doesn't connect it to starting.
+C*: A player who misses practice without giving a reason should not start the next game. || Correct. Jalen missed practice without explanation, so under this principle he shouldn't start.
+D: A player should not start if the team's other players object. || out-of-scope || We hear nothing about the other players.
+E: A player who misses more than five practices in a season should be removed from the team. || out-of-scope || Jalen missed three, and removal is a different result.
+T: "Conforms to" means the facts fit the principle's condition and the conclusion is its result.
+
+=== r-prj-07 | prj | medium | assumption
+S: Columnist: Last year our city spent $2 million on a public art program while several of its fire stations went without needed repairs. Since those repairs protect residents' safety, the city should have funded them before spending anything on art.
+Q: Which one of the following principles, if valid, most helps to justify the columnist's reasoning?
+A: Cities should keep their fire stations in good repair. || too-weak || This says the repairs matter, but not that they come before art.
+B: A city should repair its fire stations only if residents request it. || out-of-scope || No requests are mentioned, and this would restrict repairs rather than prioritize them.
+C*: A city should fully fund services that protect residents' safety before spending money on services that do not. || Correct. The repairs protect safety and the art program doesn't, so the repairs should have come first.
+D: A city's spending should reflect the preferences of most of its residents. || out-of-scope || Residents' preferences aren't in the facts.
+E: A city should spend more on art in years when its budget has a surplus. || out-of-scope || Surpluses aren't mentioned, and this doesn't rank art against repairs.
+T: When a conclusion ranks priorities ("before"), the principle has to rank them too. A principle that just values one side is too weak.
+
+=== r-prj-08 | prj | medium | assumption
+S: Critic: Paul Arno insists that his new novel, The Quiet Coast, is pure fiction. Yet its main character is clearly modeled on Arno's former business partner, and the book portrays the character as dishonest. Even though Arno never names his former partner, publishing such a portrait was wrong.
+Q: Which one of the following principles, if valid, most helps to justify the critic's reasoning?
+A: It is wrong to call a book pure fiction if it describes true events. || out-of-scope || The critic never says the book describes true events, and the complaint is about the damaging portrait.
+B*: It is wrong to publish a work that portrays a real, recognizable person in a damaging way, even if the person is not named. || Correct. The partner is recognizable, the portrayal is damaging, and the principle covers the fact that he isn't named.
+C: Authors may portray real people unfavorably as long as the portrayal is accurate. || opposite || This could excuse Arno if the portrait is accurate.
+D: A novel whose characters are dishonest should include a disclaimer. || out-of-scope || A disclaimer is a different remedy and doesn't make publishing wrong.
+E: Readers should not assume that a novel's characters are based on real people. || out-of-scope || This is advice to readers, not a judgment on Arno.
+T: The concession "even though he never names him" has to be covered. Principles that ignore the concession leave the gap open.
+
+=== r-prj-09 | prj | easy | assumption
+S: Kai borrowed his roommate's bicycle without asking and accidentally bent the front wheel. Although Kai didn't mean to damage the bike, he should pay for the repair.
+Q: Which one of the following principles, if valid, most helps to justify the reasoning above?
+A: People should pay for damage only when they cause it on purpose. || opposite || Kai's damage was accidental, so this would excuse him.
+B*: Someone who damages property they borrowed without permission should pay for the repair, even if the damage was accidental. || Correct. Kai borrowed without permission and caused accidental damage, so he should pay.
+C: Roommates should share the cost of repairing shared property. || out-of-scope || The bike belonged to the roommate. It wasn't shared.
+D: One should always ask permission before borrowing someone's property. || too-weak || This says Kai erred but not that he should pay.
+E: People who lend their property accept the risk that it may be damaged. || opposite || The roommate didn't lend the bike, and this would shift the cost away from Kai.
+T: A principle that only condemns the behavior is too weak if the conclusion is about a remedy.
+
+=== r-prj-10 | prj | medium | assumption
+S: Hiring manager: Both finalists for the analyst position are strongly qualified, but Rosa has used our accounting software for five years, while Ben has never used it. The person we hire must be able to start work immediately without training, so we should hire Rosa.
+Q: Which one of the following principles, if valid, most helps to justify the hiring manager's reasoning?
+A: A company should hire the candidate with the most years of work experience. || out-of-scope || We know only about experience with one program, not total experience.
+B: Companies should provide thorough training to every new employee. || opposite || This undercuts the reason for preferring Rosa.
+C: A company should hire whichever finalist interviews better. || out-of-scope || Interviews aren't mentioned.
+D*: When a job must be filled by someone who can start without training, a company should hire the qualified candidate who needs the least training. || Correct. The job requires starting without training, both are qualified, and Rosa needs the least training.
+E: A company should favor candidates who show a willingness to learn new software. || opposite || If anything, this points toward Ben.
+T: Match the principle to the deciding fact, here the no-training requirement, not to the topic in general.
+
+=== r-prj-11 | prj | medium | causal
+S: Environmental official: The wastewater the Varga Chemical plant releases into the Tolan River meets every legal limit. But fish populations in the river have dropped sharply since the plant opened, and studies show that the mix of chemicals in the wastewater harms fish even though no single chemical exceeds its limit. So the plant should be required to treat its wastewater further.
+Q: Which one of the following principles, if valid, most helps to justify the official's reasoning?
+A: A company whose discharges meet every legal limit should not be required to do more. || opposite || This would protect the plant.
+B: Legal limits on discharges should cover combinations of chemicals, not just single chemicals. || too-weak || This calls for changing the rules, not for requiring this plant to act now.
+C*: A company should be required to reduce a discharge that causes environmental harm, even if the discharge meets every legal limit. || Correct. The wastewater harms fish while meeting every limit, so the plant should be required to reduce it.
+D: Companies whose discharges harm wildlife should pay to restock the affected species. || out-of-scope || A different remedy from further treatment.
+E: No plant should be built on a river that supports fish. || out-of-scope || The plant already exists. This doesn't say what it must do now.
+T: Rule-change principles are tempting but justify a different conclusion. The official wants action from this plant under the current facts.
+
+=== r-prj-12 | prj | medium | assumption
+S: Teacher: Two students turned in nearly identical essays. One admitted copying from the other, who says he had no idea his essay had been copied. Since there is no evidence that the second student knew, only the student who copied should be penalized.
+Q: Which one of the following principles, if valid, most helps to justify the teacher's reasoning?
+A: Any student whose work is copied should be penalized along with the copier. || opposite || This would penalize both students.
+B: A student who admits to copying should get a lighter penalty than one who denies it. || out-of-scope || The size of the penalty isn't at issue.
+C*: A student should be penalized for another student's copying only if there is evidence that he knowingly allowed it. || Correct. There's no evidence the second student knew, so under this principle he shouldn't be penalized.
+D: Students should be penalized for copying only if their essays are nearly identical. || out-of-scope || This doesn't separate the two students.
+E: A teacher should not accuse a student of cheating without first contacting the student's parents. || out-of-scope || Parents aren't part of the teacher's reasoning.
+T: When the conclusion says someone should not be penalized, look for a requirement ("only if") that the facts fail to meet.
+
+=== r-prj-13 | prj | easy | assumption
+S: Town council member: The equipment at the Elm Street playground is so old that several pieces have broken in the past year, and two children were hurt. The playground should be closed until the equipment is replaced.
+Q: Which one of the following principles, if valid, most helps to justify the council member's reasoning?
+A: Old playground equipment should be replaced within a year. || too-weak || This calls for replacement but not for closing the playground in the meantime.
+B: A playground should stay open as long as most children enjoy using it. || opposite || This favors keeping it open.
+C: Parents are responsible for supervising their children at playgrounds. || out-of-scope || This shifts responsibility and says nothing about closing.
+D*: A public playground should be closed until it is fixed if its equipment has become a danger to children. || Correct. Broken equipment has already hurt children, so it is a danger, and the principle calls for closing until it's fixed.
+E: Towns should build playgrounds in neighborhoods that have none. || out-of-scope || New playgrounds aren't the issue.
+T: The right principle reaches the same action the conclusion recommends, here closing now, not just fixing eventually.
+
+=== r-prj-14 | prj | medium | assumption
+S: Lawyer: My client signed a contract agreeing to pay for repairs to the roof of the house she was buying. But the seller knew the roof also had serious water damage and hid it from her, and the repairs ended up costing three times the estimate. So my client should not be required to pay for the repairs.
+Q: Which one of the following principles, if valid, most helps to justify the lawyer's reasoning?
+A: A buyer should have a house inspected before agreeing to pay for repairs. || opposite || This puts the burden on the buyer.
+B: A contract should be enforced whenever both parties signed it voluntarily. || opposite || Both signed, so this would enforce the contract.
+C*: A party should not be held to an agreement if the other party hid information that would have significantly affected the decision to agree. || Correct. The seller hid serious water damage, which would have mattered to the buyer's decision, so she shouldn't be held to her agreement to pay.
+D: Repair estimates should always be given in writing. || out-of-scope || The form of the estimate isn't the problem.
+E: A party who breaks a contract should pay damages to the other party. || opposite || This would count against the client if she refuses to pay.
+T: Find the fact the lawyer leans on, here concealment, and the principle that makes it release the client.
+
+=== r-prj-15 | prj | medium | assumption
+S: Sports commentator: The league suspended Darius Kent for five games for elbowing an opponent. But last season the league suspended another player for only one game for a nearly identical foul. So Kent's suspension is unfair.
+Q: Which one of the following principles, if valid, most helps to justify the commentator's reasoning?
+A: Penalties for fouls should be harsh enough to discourage future fouls. || opposite || This could support a long suspension.
+B: A player's past record should be considered when deciding a penalty. || out-of-scope || No records are mentioned, and this could cut either way.
+C*: Players who commit similar fouls should receive similar penalties. || Correct. The fouls were nearly identical but the penalties weren't, so Kent's penalty is unfair under this principle.
+D: Players should not be suspended for fouls that do not injure an opponent. || out-of-scope || We don't know whether anyone was injured.
+E: The league should publish its rules for suspensions. || out-of-scope || This doesn't make Kent's suspension unfair.
+T: Comparison arguments need a consistency principle: like cases should be treated alike.
+
+=== r-prj-16 | prj | medium | assumption
+S: Gardener: I could plant Moonbeam roses, which bloom beautifully but must be watered daily, or Ardent roses, which bloom less impressively but need water only once a week. Since I travel often and can't water daily, I'll plant the Ardent roses.
+Q: The gardener's reasoning most closely conforms to which one of the following principles?
+A: Beauty should be the main factor in deciding which flowers to plant. || opposite || This would favor the Moonbeams.
+B*: One should not choose an option that requires care one cannot provide, even if it is otherwise more appealing. || Correct. The Moonbeams are more appealing but need daily care the gardener can't give, so they are ruled out.
+C: One should plant the flowers that bloom for the longest season. || out-of-scope || Blooming seasons aren't mentioned.
+D: People who travel often should not keep gardens. || out-of-scope || This wouldn't lead to choosing the Ardent roses.
+E: When two options are equally good, one should choose the cheaper one. || out-of-scope || The options aren't equal, and prices aren't given.
+T: In "conforms to" questions, match the reason the arguer actually gives, not just the choice they make.
+
+=== r-prj-17 | prj | easy | assumption
+S: Restaurant owner: A customer found a hair in her soup. Even though our kitchen follows every health rule, we should not charge her for the meal.
+Q: Which one of the following principles, if valid, most helps to justify the owner's reasoning?
+A: Restaurants that follow every health rule need not compensate customers for problems with their food. || opposite || This would let the restaurant charge her.
+B: Customers should report problems with their food immediately. || out-of-scope || This doesn't address charging.
+C: Kitchen staff should wear hairnets at all times. || out-of-scope || A kitchen practice, not a rule about charging.
+D: A restaurant should offer free meals to its regular customers. || out-of-scope || We don't know she's a regular.
+E*: A restaurant should not charge for a meal that was served with a defect, even if the restaurant was not careless. || Correct. The soup had a defect, and the principle covers the owner's point that the kitchen wasn't careless.
+T: "Even though" signals the concession the principle must cover. Here, no carelessness still means no charge.
+
+=== r-prj-18 | prj | medium | assumption
+S: Ethicist: Dr. Hale told her patient that a new treatment has a 90 percent success rate, which is true, but she did not mention that its side effects are severe for one patient in four. Although everything Dr. Hale said was accurate, she acted wrongly.
+Q: Which one of the following principles, if valid, most helps to justify the ethicist's reasoning?
+A: A doctor acts wrongly only if she tells a patient something false. || opposite || Everything Hale said was true, so this would clear her.
+B*: A doctor acts wrongly if she leaves out information about serious risks that a patient would want to know when deciding on a treatment. || Correct. Hale left out a serious risk a patient would want to know, so she acted wrongly, even though what she said was true.
+C: Doctors should recommend the treatment with the highest success rate. || out-of-scope || Other treatments aren't discussed.
+D: Patients should research treatments on their own before agreeing to them. || opposite || This shifts responsibility to the patient.
+E: Doctors should explain how success rates are calculated. || too-weak || This misses the omitted risk, which is the ethicist's point.
+T: When the conclusion says "wrong despite being accurate," the principle must make omission, not falsehood, the problem.
+
+=== r-prj-19 | prj | medium | assumption
+S: Historian: Some critics argue that the 1890 Harrow Bridge should be torn down because it no longer meets modern traffic needs. But the bridge is the last surviving example of its engineering design, and a new bridge could be built a short distance downstream without removing it. So the Harrow Bridge should be preserved.
+Q: Which one of the following principles, if valid, most helps to justify the historian's reasoning?
+A: A structure should be preserved if most residents want it preserved. || out-of-scope || Residents' wishes aren't in the facts.
+B: Bridges that no longer meet traffic needs should be replaced. || opposite || This supports the critics.
+C: A new bridge should be built only if it costs less than repairing the old one. || out-of-scope || Costs aren't given.
+D*: A historically unique structure should be preserved if the needs it no longer meets can be met without destroying it. || Correct. The bridge is unique, and a downstream bridge can meet traffic needs without removing it, so it should be preserved.
+E: Historic structures should be preserved only if they are still useful. || opposite || The critics say it no longer meets current needs, so this would cut against preservation.
+T: Strong principle answers mirror the structure of the reasoning: unique, and the need can be met another way.
+
+=== r-prj-20 | prj | easy | assumption
+S: Mayor: A business owner has asked the city to close Pine Street for a day so that she can hold a sidewalk sale. The closure would block the only route ambulances can take to the east side of town. So the city should deny her request.
+Q: Which one of the following principles, if valid, most helps to justify the mayor's reasoning?
+A: A city should approve any request from a business owner that would bring customers downtown. || opposite || This favors approving the closure.
+B: Sidewalk sales should be held only on weekends. || out-of-scope || The day of the week isn't mentioned.
+C*: A city should not close a street for a private event if the closure would interfere with emergency services. || Correct. The closure would block ambulances, so under this principle the city should deny it.
+D: The city should build a second route for ambulances to the east side. || out-of-scope || A separate project, not a reason to deny this request.
+E: Street closures should be approved only if neighboring businesses agree. || out-of-scope || Neighbors' views aren't in the facts.
+T: The deciding fact is the ambulance route. The principle has to turn that fact into a "deny."
+
+=== r-prj-21 | prj | medium | assumption
+S: Editorial: The Harwood school board voted to ban cell phones in classrooms after a single parent complained. The board heard no evidence about whether phones actually harm learning, and it did not ask teachers or students for their views. Whatever the merits of a ban, the board's decision was improper.
+Q: Which one of the following principles, if valid, most helps to justify the editorial's reasoning?
+A: Cell phones should not be banned in classrooms. || out-of-scope || The editorial sets aside the merits of a ban and criticizes only how the decision was made.
+B*: A public body acts improperly when it adopts a policy without considering evidence about its effects or the views of the people most affected. || Correct. The board ignored both the evidence and the views of teachers and students, so its decision was improper.
+C: A school board should act quickly on any complaint from a parent. || opposite || This would praise the board.
+D: Teachers should be allowed to set their own classroom rules. || out-of-scope || This is about who decides, not whether this decision was made properly.
+E: Policies affecting students should be approved by a majority of students. || out-of-scope || No vote was required by the facts, and the editorial's complaint is broader.
+T: "Whatever the merits" means the principle must be about process, not about whether the policy is good.
+
+=== r-prj-22 | prj | easy | assumption
+S: Store manager: A customer returned a blender after using it for two weeks, saying she simply didn't like it. Our return policy allows returns within thirty days for any reason. So we should give her a full refund.
+Q: Which one of the following principles, if valid, most helps to justify the manager's reasoning?
+A: A store should give a refund only if a product is defective. || opposite || The blender isn't defective, so this would deny the refund.
+B: Customers should not return products they have already used. || opposite || This counts against the customer.
+C*: A store should give a refund whenever a return meets the terms of its stated return policy. || Correct. The return came within thirty days, and the policy allows any reason, so the store should refund her.
+D: A store should refund unhappy customers even after the return period ends. || out-of-scope || The return was within the period, so this doesn't apply.
+E: Stores should extend their return periods during the holidays. || out-of-scope || Holidays aren't relevant.
+T: Even easy principle questions reward checking that the facts meet the condition exactly.
+
+=== r-prj-23 | prj | medium | assumption
+S: Author: My publisher wants me to change the ending of my novel because readers in a focus group found it too sad. But the sad ending is the only one that is true to the characters as I've written them. So I should refuse the change.
+Q: Which one of the following principles, if valid, most helps to justify the author's reasoning?
+A: A writer should accept her publisher's suggestions when they are based on readers' reactions. || opposite || This favors making the change.
+B*: A writer should not change her work in a way that makes it less true to its characters, even to please readers. || Correct. A happier ending would be less true to the characters, so she shouldn't make the change despite the focus group.
+C: Focus groups for novels should include readers of many ages. || out-of-scope || The makeup of the focus group isn't the issue.
+D: Publishers should not hold focus groups for literary novels. || out-of-scope || This criticizes the publisher but doesn't settle what the author should do.
+E: Novels with happy endings sell better than novels with sad ones. || out-of-scope || This is a claim about sales, not a principle, and it points the other way.
+T: The principle must explain why the author's reason (truth to the characters) beats the publisher's reason (readers' preference).
+
+=== r-prj-24 | prj | medium | assumption
+S: Philosopher: Some say that Elena did wrong because she benefited from stolen money that her brother gave her as a gift. But Elena had no reason to suspect where the money came from, and once she learned, she returned every dollar of it. She has done nothing wrong.
+Q: Which one of the following principles, if valid, most helps to justify the philosopher's reasoning?
+A: Anyone who benefits from a crime shares responsibility for it. || opposite || This would blame Elena.
+B: People should not accept large gifts from relatives. || out-of-scope || This would fault Elena for accepting, the opposite of the conclusion.
+C: Someone who steals money should be punished more severely if he gives it away. || out-of-scope || This is about the brother's punishment.
+D: Returning stolen property makes up for the wrong of stealing it. || out-of-scope || This is about the thief, and it doesn't address Elena's lack of knowledge.
+E*: A person who unknowingly receives stolen property does nothing wrong, as long as she returns it once she learns where it came from. || Correct. Elena didn't know, and she returned the money once she learned, so she did nothing wrong.
+T: Strong answers cover each fact the arguer relies on, here not knowing and returning it.
+
+=== r-prj-25 | prj | medium | assumption
+S: Club treasurer: A local charity has asked the Harbor Sailing Club to sponsor its fundraising race. Although the charity's cause is worthy, sponsoring the race would do nothing for the club's members, whose dues fund the club. So the club should decline.
+Q: Which one of the following principles, if valid, most helps to justify the treasurer's reasoning?
+A: Organizations should support worthy local charities whenever they can afford to. || opposite || This favors sponsoring.
+B: A club should sponsor events that raise its profile in the community. || opposite || This could favor sponsoring too.
+C*: An organization funded by its members' dues should spend money only on things that benefit those members. || Correct. The sponsorship wouldn't benefit members, so a dues-funded club shouldn't spend on it.
+D: Charities should seek sponsorships from individuals rather than organizations. || out-of-scope || This criticizes the charity but doesn't tell the club what to do.
+E: A club's members should vote on every expense. || out-of-scope || This is about procedure. It doesn't say to decline.
+T: The arguer's key fact here is who funds the club. The principle should tie that to the decision.
+
+=== r-prj-26 | prj | medium | assumption
+S: Councilor: A developer wants to build apartments on the vacant lot at Fifth and Main. Neighbors object that the building would block their views of the harbor. But the lot is zoned for apartments, the neighbors never had any right to those views, and the city badly needs housing. The council should approve the project.
+Q: Which one of the following principles, if valid, most helps to justify the councilor's reasoning?
+A: A project should be approved only if no neighbors object. || opposite || Neighbors object, so this would block the project.
+B: Neighbors' views should be protected whenever a new building would block them. || opposite || This supports the neighbors.
+C*: A project that complies with zoning and meets a pressing public need should be approved over objections based on interests the objectors have no right to. || Correct. Every element fits: the zoning allows it, housing is a pressing need, and the objection rests on views the neighbors had no right to.
+D: Developers should be required to include public parks in new buildings. || out-of-scope || Parks aren't in the facts.
+E: Zoning rules should be changed whenever a city needs more housing. || out-of-scope || The lot is already zoned for apartments, so no change is needed.
+T: Long principles can be right. Check each clause against the facts.
+
+=== r-prj-27 | prj | easy | assumption
+S: Principal: Maya was caught running in the hallway. Since it was her first offense and no one was hurt, she should get a warning rather than detention.
+Q: Which one of the following principles, if valid, most helps to justify the principal's reasoning?
+A: Students who break school rules should always receive detention. || opposite || This would require detention.
+B: Running in the hallway should be allowed when the hallways are empty. || out-of-scope || We don't know whether the hallway was empty, and the principal treats running as an offense.
+C*: A student's first minor offense that harms no one should be met with a warning rather than a punishment. || Correct. It was Maya's first offense and no one was hurt, so a warning fits.
+D: A student who is caught breaking the same rule twice should be suspended. || out-of-scope || This is Maya's first offense.
+E: Teachers should explain school rules on the first day of class. || out-of-scope || This doesn't address Maya's penalty.
+T: Match each fact the arguer cites, here a first offense and no harm, to a condition in the principle.
+
+=== r-prj-28 | prj | medium | assumption
+S: Critic: The film Northern Light won the festival's top prize, but its director used footage from a documentary without crediting the documentary's makers. However good the film is, it should not have won.
+Q: Which one of the following principles, if valid, most helps to justify the critic's reasoning?
+A: Awards should go to the best work entered, regardless of how it was made. || opposite || This would support the award.
+B: Documentary makers should let others use their footage. || out-of-scope || This is about the documentary's makers, not the award.
+C: A director should credit everyone who worked on a film. || too-weak || This says the director erred but doesn't connect the error to the prize.
+D*: A work that uses others' work without credit should not receive an award, however good it is. || Correct. The film used uncredited footage, so under this principle it shouldn't have won, regardless of quality.
+E: Festivals should not give prizes to films that have already been released. || out-of-scope || Release dates aren't mentioned.
+T: The principle must reach the conclusion's result (no award), not just condemn the conduct.
