@@ -1,6 +1,6 @@
 # App Store launch plan
 
-App Store name: **SustainedPrep: For the LSAT®** (28 of 30 characters). The label under the icon stays "Sustained" so it doesn't get cut off. Bundle ID: `com.loganrisch.sustained`.
+App Store name: **SustainedPrep: LR Practice** (26 of 30 characters). Subtitle: **Daily practice for the LSAT®** (28 of 30), which keeps the app in "LSAT" searches without the trademark in the name. The label under the icon stays "Sustained" so it doesn't get cut off. Bundle ID: `com.loganrisch.sustained`.
 
 Keep "LSAT® Prep" out of every title: LSAT Prep® is its own LSAC registered trademark. LSAC's guidelines want the mark kept separate from the brand, the ® on it, the non-affiliation disclaimer in the store description, and LSAT® set smaller and in a different color than the brand in screenshots and ads.
 
@@ -11,7 +11,7 @@ Keep "LSAT® Prep" out of every title: LSAT Prep® is its own LSAC registered tr
 3. **In App Store Connect, accept the Paid Apps Agreement** (Business) and add the W-9 tax form and your bank account. Subscriptions can't be sold, or tested in TestFlight, until the agreement shows **Active**, which can take a day or two, so do this first.
    - On the same Business page, answer the **Digital Services Act** trader question. Selling subscriptions makes you a trader, and Apple then shows your address, phone and email on EU storefronts. If you'd rather not publish those yet, untick the EU countries under Pricing and Availability and add them later.
 4. **Register the bundle ID** at developer.apple.com/account, under Identifiers. Choose App IDs, then App, and enter `com.loganrisch.sustained`. Under Capabilities, check **Sign in with Apple**.
-5. **Create the app** in App Store Connect: Apps, +, New App, with the name above, bundle ID `com.loganrisch.sustained`, and SKU `sustainedprep`.
+5. **Create the app** in App Store Connect: Apps, +, New App, with the name above (done: SustainedPrep: LR Practice), bundle ID `com.loganrisch.sustained`, and SKU `sustainedprep`.
 6. **Create the subscriptions.** In the app's page, go to Subscriptions, make a group named "Sustained Pro", and add two auto-renewable subscriptions:
    - `sustained.pro.monthly`, 1 month, $19.99, with a **1-week free trial**
    - `sustained.pro.yearly`, 1 year, $119.99
@@ -50,9 +50,9 @@ No one can promise approval, since a person reviews every app and Apple's own ch
 | Sign in with Apple (4.8) | Offered first, styled the way Apple requires, and limited to name and email. | Turn on the capability (step 4). |
 | Minimum functionality, "just a website" (4.2) | All content works offline. Native purchases, Sign in with Apple, haptics, and reminders. Pinch-zoom and text-selection callouts are off, so it doesn't feel like a web page. | Nothing |
 | Screenshots (2.3.3) | | Show the app in use: the climb, a question with its explanations, the projected score, and the Drill tab. Don't show only the sign-in screen. The app runs on iPhone and iPad, in portrait and landscape, so upload both iPhone 6.9" screenshots (1320 × 2868) and 13" iPad screenshots (2064 × 2752). `python3 tools/store_shots.py` makes both sets from the real app. |
-| Name and keywords (2.3.7) | "SustainedPrep: For the LSAT®" is 28 characters. | Keep prices, "free," and other apps' names out of the name, subtitle, and keywords. |
+| Name and keywords (2.3.7) | "SustainedPrep: LR Practice" is 26 characters, with LSAT® only in the subtitle. | Keep prices, "free," and other apps' names out of the name, subtitle, and keywords. |
 | Accuracy of claims (2.3.1) | The app says the questions are original and not official LSAT questions, and that the projected score is an estimate. | Don't claim "official" questions or guaranteed score gains in the listing. |
-| Trademark (5.2) | LSAT® is used only to say what the app prepares for, with LSAC's disclaimer in the app and on the web pages. | Put the disclaimer in the description. If Apple objects, fall back to "SustainedPrep" as the name with LSAT® in the subtitle. |
+| Trademark (5.2) | LSAT® is used only to say what the app prepares for, with LSAC's disclaimer in the app and on the web pages. | Put the disclaimer in the description. LSAT® is already kept out of the name. |
 | Backend down during review (2.1) | | Keep Supabase and the Vercel site live until approval. |
 | Export compliance | The app declares standard encryption only (HTTPS), so builds skip the export questions. | Nothing |
 | Age rating | No objectionable content. | Answer "None" throughout for a 4+ rating. |
