@@ -40,7 +40,7 @@ async def main():
         # logic drill
         await pg.click("[data-act=tab][data-go=home] >> nth=0") if await pg.query_selector(".resh [data-act=tab]") else None
         await pg.goto("http://127.0.0.1:8765/index.html"); await pg.wait_for_selector(".hero")
-        await pg.click("#tabs [data-go=learn]"); await pg.wait_for_selector(".drrep")
+        await pg.click("#tabs [data-go=learn]"); await pg.wait_for_selector(".icard")
         await pg.click("[data-act=drill][data-d=translate]"); await pg.wait_for_selector(".drill")
         await pg.screenshot(path=f"{OUT}/05-drill.png")
         await pg.click(".ch >> nth=0"); await pg.wait_for_timeout(500)
@@ -54,10 +54,10 @@ async def main():
         await pg.click("[data-act=quit] >> nth=0"); await pg.wait_for_timeout(800)
         await pg.screenshot(path=f"{OUT}/08-blitz-results.png", full_page=True)
         # drill tab
-        await pg.goto("http://127.0.0.1:8765/index.html"); await pg.wait_for_selector(".hero"); await pg.click("[data-go=drill]"); await pg.wait_for_selector(".drtype")
+        await pg.goto("http://127.0.0.1:8765/index.html"); await pg.wait_for_selector(".hero"); await pg.click("[data-go=drill]"); await pg.wait_for_selector(".plt")
         await pg.click("[data-act=type][data-t=flaw]"); await pg.wait_for_timeout(200)
         await pg.screenshot(path=f"{OUT}/09-drilltab.png", full_page=True)
-        await pg.click("[data-go=learn]"); await pg.wait_for_selector(".lrow")
+        await pg.click("[data-go=learn]"); await pg.wait_for_selector("[data-act=lesson]")
         await pg.click("[data-act=lesson][data-l=conditional]"); await pg.wait_for_selector(".lesson")
         await pg.screenshot(path=f"{OUT}/10-lesson.png", full_page=True)
         await pg.click("[data-go=stats]"); await pg.wait_for_selector(".trophies")
@@ -72,11 +72,11 @@ async def main():
         # new question families: open Drill tab types and run one question from several sub-types
         await pg.goto("http://127.0.0.1:8765/index.html"); await pg.wait_for_selector(".hero")
         await pg.wait_for_timeout(1500)
-        await pg.click("[data-go=drill]"); await pg.wait_for_selector(".drtype")
+        await pg.click("[data-go=drill]"); await pg.wait_for_selector(".plt")
         await pg.screenshot(path=f"{OUT}/14-drilltab-all.png", full_page=True)
         for i, sub in enumerate(["exp-except", "method-reply", "agr", "mbf-cond", "prc-nec", "wkn-measure", "mss"]):
             await pg.goto("http://127.0.0.1:8765/index.html"); await pg.wait_for_selector(".hero"); await pg.wait_for_timeout(1200)
-            await pg.click("[data-go=drill]"); await pg.wait_for_selector(".drtype")
+            await pg.click("[data-go=drill]"); await pg.wait_for_selector(".plt")
             t = {"exp-except": "par", "method-reply": "method", "agr": "agr", "mbf-cond": "mbf", "prc-nec": "prc", "wkn-measure": "wkn", "mss": "mss"}[sub]
             await pg.click(f"[data-act=type][data-t={t}]"); await pg.wait_for_timeout(200)
             btn = await pg.query_selector(f"[data-act=drill-sub][data-s='{sub}']")

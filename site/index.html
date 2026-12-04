@@ -671,14 +671,34 @@ button.dgsp:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}.dgsp
 .drsub.all{border-color:var(--fc);border-width:2px}.drgo{font:700 13px/1 var(--sans);font-style:normal;padding:8px 12px;border-radius:999px;background:var(--fc);color:#fff;flex:none}
 @media (min-width:720px){.drgames{grid-template-columns:repeat(4,1fr)}}
 .drtop{display:flex;align-items:baseline;justify-content:space-between;gap:10px}.drtop .drh-stats{color:var(--muted)}.drtop .drh-stats b{color:var(--ink)}
-.drmain{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
-.drm{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:178px;padding:14px 13px 15px;border:2px solid #141A33;border-radius:18px;color:#fff;text-align:left;font:inherit;box-shadow:0 5px 0 #141A33;cursor:pointer}
-.drm:active{transform:translateY(2px);box-shadow:0 3px 0 #141A33}.drm>svg{width:30px;height:30px}.m-drill>svg{color:#FDE776}
-.drm::before,.drm::after{content:'';position:absolute;border-radius:50%;border:11px solid rgba(255,255,255,.08);pointer-events:none}.drm::before{right:-46px;bottom:-46px;width:130px;height:130px}.drm::after{right:-8px;bottom:-8px;width:54px;height:54px}
-.drm-t{font:700 26px/1 var(--cond);margin:8px 0 auto}.drm-k{font:700 11px/1.2 var(--sans);letter-spacing:1px;text-transform:uppercase;opacity:.75;margin-top:12px}
-.drm-v{font:700 19px/1.1 var(--cond)}.drm small:last-child{font-size:12.5px;line-height:1.3;opacity:.85}
-.m-drill{background:var(--dr-hero)}.m-sec{background:#2A52EC}
-.drfam .drrow>svg{width:22px;height:22px;color:var(--ink);flex:none}
+.hero.drill{--sky:#2A52EC;--ink:#F6F1DE;--btn:#FDE776;--btnInk:#141A33;margin-top:10px}
+.dk{font:600 17px/1.1 var(--cond);color:var(--ink);opacity:.9}.dk.dim{opacity:.7;font-size:15px}
+.drill+.btn.alt.big{margin-bottom:6px}
+.plh{font:700 19px/1.1 var(--cond);margin:22px 0 4px;color:var(--ink)}
+.pl{border-top:1.5px solid var(--rule)}
+.plt{border-bottom:1.5px solid var(--rule)}
+.plr{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:9px 2px;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.plr:active{background:rgba(42,82,236,.07)}
+.pln{flex:1;display:flex;flex-direction:column;min-width:0}.pln b{font:700 17px/1.25 var(--sans)}.pln small{font-size:14px;line-height:1.3;color:var(--muted);margin-top:2px}
+.plp{position:relative;flex:none;min-width:44px;text-align:right;font:700 23px/1 var(--cond);color:var(--ink);padding:4px 0}
+.plp.lo{color:var(--red)}.plp .pen{position:absolute;left:-8px;right:-10px;top:-6px;bottom:-6px;width:calc(100% + 18px);height:calc(100% + 12px);transform:rotate(-5deg)}
+.pen path{fill:none;stroke:var(--red);stroke-width:2.2;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.plc{flex:none;width:9px;height:9px;border-right:2.5px solid var(--muted);border-bottom:2.5px solid var(--muted);transform:rotate(-45deg);margin:0 6px 0 2px;transition:transform .15s}
+.plt.open .plc{transform:rotate(45deg)}
+.pls{display:grid;margin:0 0 10px 12px;border-left:2.5px solid var(--ink);padding-left:12px}
+.plsr{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 0;border:0;border-bottom:1px dashed var(--rule);background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}.plsr:last-child{border-bottom:0}
+.plsr .pln b{font-size:15.5px}.plsr .pln small{font-size:13px}.plsr .plp{font-size:19px;min-width:38px}
+.plgo{flex:none;font:700 17px/1 var(--cond);font-style:normal;color:var(--blue);padding:6px 2px}
+.statline{font:700 30px/1.08 var(--cond);margin:6px 0 4px;text-wrap:balance}
+.plr.static{cursor:default}.plr.static:active{background:none}
+.plp.done{color:var(--blue)}.plp.done svg{width:22px;height:22px;vertical-align:-4px}
+.plmore{margin-top:12px}.plmore summary{font:700 17px/1.3 var(--sans);color:var(--blue);cursor:pointer;padding:8px 0;list-style-position:inside}.plmore[open] summary{margin-bottom:6px}
+.icards{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px;margin:4px -2px 0;scrollbar-width:none}.icards::-webkit-scrollbar{display:none}
+.icard{position:relative;flex:0 0 156px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;min-height:150px;padding:10px 12px 12px;border:1.5px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink);font:inherit;text-align:left;box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.icard:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.ihead{display:flex;justify-content:space-between;align-items:flex-start;gap:6px;padding-bottom:7px;margin:0 -12px 4px;padding-left:12px;padding-right:12px;border-bottom:1.5px solid var(--red)}
+.ihead b{font:700 20px/1.05 var(--cond)}.ig{font:700 24px/1 var(--cond);color:var(--blue)}
+.icard small{font-size:13.5px;line-height:1.3;color:var(--muted)}.icard em{margin-top:auto;font:700 16px/1 var(--cond);font-style:normal;color:var(--ink)}.icard em.lo{color:var(--red)}
 .probar{display:grid;gap:2px;width:100%;text-align:left;margin:8px 0 4px;padding:12px 14px;border-radius:12px;border:2px solid var(--blue-d);background:var(--blue-soft);color:var(--ink);cursor:pointer}
 .probar b{font:700 19px var(--cond);color:var(--blue)}.probar span{font-size:14px;color:var(--muted)}
 .auth .linkbtn.skip{justify-self:center;font-size:16px}.csign{width:auto;margin-top:10px;padding:6px 16px;min-height:40px;font-size:17px}
@@ -3610,29 +3630,55 @@ const DR_FAM=[{n:'Read the argument',d:'Conclusions, roles and how arguments wor
 const DR_GLYPH={translate:'→',infer:'∴',quant:'∀',negate:'¬',stem:'?',mixed:'✱'};
 function drRing(x){if(!x||!x.n)return '<span class="drring new">New</span>';const p=x.c/x.n,r=14,C=2*Math.PI*r,col=p>=.8?'var(--dr-good)':p>=.6?'var(--blue)':'var(--red)';
  return `<span class="drring" style="--rc:${col}" aria-label="${Math.round(p*100)}% right"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="${r}" class="bg"/><circle cx="18" cy="18" r="${r}" class="fg" stroke-dasharray="${(p*C).toFixed(1)} ${C.toFixed(1)}"/></svg><b>${Math.round(p*100)}</b></span>`;}
+/* shared legal-pad list: ruled rows, red-pen circle on weak numbers */
+const PEN='<svg class="pen" viewBox="0 0 64 36" preserveAspectRatio="none" aria-hidden="true"><path d="M9 21C6 10 29 3 49 6c13 2 13 19-4 24-17 5-39 1-40-10-1-6 7-11 17-13"/></svg>';
+function plPct(c,n,lo=.6){if(!n)return '<span class="plp"></span>';const p=pct(c,n),w=c/n<lo;return `<span class="plp${w?' lo':''}">${p}%${w?PEN:''}</span>`;}
+function plRow(attrs,name,sub,right,chev=true){return `<button class="plr" ${attrs}><span class="pln"><b>${esc(name)}</b>${sub?`<small>${sub}</small>`:''}</span>${right||''}${chev?'<i class="plc" aria-hidden="true"></i>':''}</button>`;}
+/* the Drill hero: a target on a practice range; each arrow is one recent answer on your weakest type */
+function rangeSVG(shots,label){const L=[];const r=seeded('range:'+shots.map(s=>s.id).join(','));const cx=236,cy=104;
+ let g=`<rect width="360" height="220" fill="#2A52EC"/><circle cx="62" cy="50" r="27" fill="#FDE776" opacity=".16"/><circle cx="62" cy="50" r="16" fill="#FDE776"/>`;
+ g+=[[118,40,1],[300,26,.7]].map(([x,y,k],i)=>`<g class="cloud" style="animation-delay:${-i*30-8}s"><g transform="translate(${x} ${y}) scale(${k})" opacity=".9"><rect x="-22" y="-6" width="44" height="12" rx="6" fill="#fff"/><circle cx="-6" cy="-7" r="8" fill="#fff"/><circle cx="7" cy="-4" r="6" fill="#fff"/></g></g>`).join('');
+ g+=`<path d="M0 140 L40 116 L78 130 L124 102 L170 128 L214 110 L262 134 L310 112 L360 128 L360 220 L0 220Z" fill="#2141BD"/><path d="M0 168 L54 148 L112 162 L176 144 L250 160 L312 146 L360 156 L360 220 L0 220Z" fill="#1B3296"/>`;
+ g+=`<path d="M0 176 L360 170 L360 220 L0 220Z" fill="#17287A"/><path d="M28 220 L196 174 M142 220 L228 174 M262 220 L262 174" stroke="#F6F1DE" stroke-width="1.5" opacity=".18"/>`;
+ g+=`<ellipse cx="${cx}" cy="192" rx="64" ry="7" fill="#0F1A55" opacity=".7"/><path d="M${cx-40} 194 L${cx-10} 120 M${cx+40} 194 L${cx+10} 120" stroke="#8A5A32" stroke-width="8" stroke-linecap="round"/><path d="M${cx} 120 L${cx+7} 190" stroke="#6B4424" stroke-width="6" stroke-linecap="round"/>`;
+ g+=[[72,'#FFF7E8'],[58,'#E0442F'],[44,'#FFF7E8'],[29,'#E0442F'],[15,'#FDE776']].map(([rr,c])=>`<circle cx="${cx}" cy="${cy}" r="${rr}" fill="${c}"/>`).join('')+`<circle cx="${cx}" cy="${cy}" r="72" fill="none" stroke="#141A33" stroke-width="3"/>`;
+ const arrow=(x,y,dx,dy)=>{const len=Math.hypot(dx,dy),ux=dx/len,uy=dy/len,tx=x+dx,ty=y+dy,px=-uy*5,py=ux*5,fx=x+dx*.66,fy=y+dy*.66;
+  return `<g><path d="M${x.toFixed(1)} ${y.toFixed(1)}L${tx.toFixed(1)} ${ty.toFixed(1)}" stroke="#141A33" stroke-width="4.5" stroke-linecap="round"/><path d="M${x.toFixed(1)} ${y.toFixed(1)}L${tx.toFixed(1)} ${ty.toFixed(1)}" stroke="#FFF7E8" stroke-width="2" stroke-linecap="round"/><path d="M${fx.toFixed(1)} ${fy.toFixed(1)}l${(px+ux*9).toFixed(1)} ${(py+uy*9).toFixed(1)}l${(ux*4).toFixed(1)} ${(uy*4).toFixed(1)}Z M${fx.toFixed(1)} ${fy.toFixed(1)}l${(-px+ux*9).toFixed(1)} ${(-py+uy*9).toFixed(1)}l${(ux*4).toFixed(1)} ${(uy*4).toFixed(1)}Z" fill="#FDE776" stroke="#141A33" stroke-width="1.2" stroke-linejoin="round"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2.2" fill="#141A33"/></g>`;};
+ let hitG='',grd='';shots.forEach(s=>{const a=r()*Math.PI*2;
+  if(s.ok){const d=r()*26;hitG+=arrow(cx+Math.cos(a)*d,cy+Math.sin(a)*d,-29,15);}
+  else if(r()<.6){const d=46+r()*23;hitG+=arrow(cx+Math.cos(a)*d,cy+Math.sin(a)*d,-29,15);}
+  else{grd+=arrow(150+r()*170,199+r()*14,-14,-23);}});
+ return `<svg class="scene range" viewBox="0 0 360 220" role="img" aria-label="${esc(label)}">${g}${hitG}${grd}</svg>`;}
 function renderDrill(){const st=subStats(),order=BANK.typeOrder,y=window.scrollY,subsOf=t=>Object.entries(SUBS).filter(([id,s])=>s[0]===t);const cnt={};for(const q of Object.values(Q))if(q.sub)cnt[q.sub]=(cnt[q.sub]||0)+1;const count=id=>cnt[id]||0;
- const due=reviewDue().length,atts=lrAtts(state),tot=atts.length,right=atts.filter(a=>a[3]).length;
+ const atts=lrAtts(state),tot=atts.length,right=atts.filter(a=>a[3]).length;
  const live=order.filter(t=>subsOf(t).some(([id])=>count(id)>=3)),seen=live.filter(t=>st['t:'+t]&&st['t:'+t].n>=5).sort((a,b)=>st['t:'+a].c/st['t:'+a].n-st['t:'+b].c/st['t:'+b].n),weak=seen[0];
-
  const typeRow=t=>{const subs=subsOf(t).filter(([id])=>count(id)>=3);if(!subs.length)return '';const ts=st['t:'+t],open=openType===t;
-  return `<div class="drtype${open?' open':''}"><button class="drrow" data-act="type" data-t="${t}" aria-expanded="${open}"><span class="drnm"><b>${esc(TYPES[t].name)}</b><small>${ts&&ts.n?`${ts.n} done`:'Not started'}${subs.length>1?` · ${subs.length} sub-types`:''}</small></span>${drRing(ts)}<i class="drchev" aria-hidden="true"></i></button>
-   ${open?`<div class="drsubs">${subs.length>1?`<button class="drsub all" data-act="drill-type" data-t="${t}"><span><b>All ${esc(TYPES[t].name)}</b><small>Every sub-type, mixed</small></span><i class="drgo">Start</i></button>`:''}${subs.map(([id,sb])=>{const x=st[id];return `<button class="drsub" data-act="drill-sub" data-s="${id}"><span><b>${esc(sb[1])}</b><small>${esc(sb[2])}</small></span>${x&&x.n?`<em class="${x.c/x.n<.6?'lo':''}">${pct(x.c,x.n)}%</em>`:''}<i class="drgo">Start</i></button>`;}).join('')}</div>`:''}</div>`;};
- const fams=DR_FAM.map(f=>{const rows=f.t.filter(t=>live.includes(t)).map(typeRow).join('');return rows?`<section class="drfam" style="--fc:${f.c}"><header><i aria-hidden="true"></i><span><b>${f.n}</b><small>${f.d}</small></span></header><div class="drlist">${rows}</div></section>`:'';}).join('');
+  return `<div class="plt${open?' open':''}">${plRow(`data-act="type" data-t="${t}" aria-expanded="${open}"`,TYPES[t].name,ts&&ts.n?`${ts.n} answered`:'Not tried yet',ts?plPct(ts.c,ts.n):'<span class="plp"></span>')}
+   ${open?`<div class="pls">${subs.length>1?`<button class="plsr" data-act="drill-type" data-t="${t}"><span class="pln"><b>All ${esc(TYPES[t].name)}</b><small>Every kind, mixed together</small></span><i class="plgo">Start</i></button>`:''}${subs.map(([id,sb])=>{const x=st[id];return `<button class="plsr" data-act="drill-sub" data-s="${id}"><span class="pln"><b>${esc(sb[1])}</b><small>${esc(sb[2])}</small></span>${x&&x.n?plPct(x.c,x.n):''}<i class="plgo">Start</i></button>`;}).join('')}</div>`:''}</div>`;};
+ const fams=DR_FAM.map(f=>{const rows=f.t.filter(t=>live.includes(t)).map(typeRow).join('');return rows?`<h4 class="plh">${f.n}</h4><div class="pl">${rows}</div>`:'';}).join('');
  const extra=live.filter(t=>!DR_FAM.some(f=>f.t.includes(t)));
- const wk=weak?`<small class="drm-k">Your weak spot</small><b class="drm-v">${esc(TYPES[weak].name)}</b><small>${pct(st['t:'+weak].c,st['t:'+weak].n)}% right · tap to drill it</small>`:`<small class="drm-k">Mixed practice</small><b class="drm-v">Find your weak spots</b><small>Your weakest type shows up here after a few questions.</small>`;
- app.innerHTML=`<div class="drtop"><h1 class="title">Drill</h1>${tot?`<span class="drh-stats"><b>${tot}</b> answered · <b>${pct(right,tot)}%</b> right</span>`:''}</div>
+ let hero;
+ if(weak){const W=TYPES[weak].name,s=st['t:'+weak],shots=atts.filter(a=>Q[a[2]]&&Q[a[2]].type===weak).slice(-10).map(a=>({id:a[2],ok:!!a[3]})),hits=shots.filter(x=>x.ok).length;
+  hero=`<section class="hero drill"><div class="htop"><span class="dk">Your weakest type</span><span class="dk dim">Arrows: your last ${shots.length}</span></div>
+  <h1 class="htitle">${esc(W)} is costing you the most. <br>You get ${pct(s.c,s.n)}% right. Aim here.</h1>${rangeSVG(shots,`Target with ${shots.length} arrows. ${hits} of your last ${shots.length} ${W} answers hit.`)}
+  <button class="btn big go" data-act="drill-type" data-t="${weak}">${ICON.target}<span>Drill ${esc(W)}</span></button></section>`;}
+ else hero=`<section class="hero drill"><div class="htop"><span class="dk">Drill</span></div>
+  <h1 class="htitle">Answer a few of each type. <br>Drill finds your weak spot and aims there.</h1>${rangeSVG([],'An empty target on a practice range.')}
+  <button class="btn big go" data-act="start-lr">${ICON.target}<span>Start a mixed drill</span></button></section>`;
+ app.innerHTML=`<div class="drtop"><h1 class="title">Drill</h1>${tot?`<span class="drh-stats"><b>${tot}</b> answered, <b>${pct(right,tot)}%</b> right</span>`:''}</div>
+ ${hero}
+ <button class="btn alt big" data-act="section">${ICON.timer}<span>Timed section<small>25 questions in 35 minutes, scored at the end</small></span></button>
  ${isPro()?'':`<button class="probar drpro" data-act="see-plans"><b>Go unlimited</b><span>Sub-type drills, timed sections and the Hard set come with Pro.</span></button>`}
- <div class="drmain"><button class="drm m-drill" ${weak?`data-act="drill-type" data-t="${weak}"`:'data-act="start-lr"'}>${ICON.target}<b class="drm-t">Drill</b>${wk}</button>
-  <button class="drm m-sec" data-act="section">${ICON.timer}<b class="drm-t">Timed section</b><small class="drm-k">25 questions</small><b class="drm-v">35 minutes</b><small>Mixed like the real LSAT, scored at the end</small></button></div>
- <h3 class="sect drsect">By question type</h3>${fams}${extra.length?`<section class="drfam" style="--fc:#5B6178"><header><i aria-hidden="true"></i><span><b>More types</b></span></header><div class="drlist">${extra.map(typeRow).join('')}</div></section>`:''}
- <section class="drfam" style="--fc:#141A33"><header><i aria-hidden="true"></i><span><b>Challenge</b><small>Only the hardest questions</small></span></header><div class="drlist"><div class="drtype"><button class="drrow" data-act="hard-set"><span class="drnm"><b>Hard set</b><small>5 hard-level questions · +18 XP each</small></span>${ICON.bolt}<i class="drchev" aria-hidden="true"></i></button></div></div></section>`;
+ <h3 class="sect">Pick a question type</h3>${fams}${extra.length?`<h4 class="plh">More types</h4><div class="pl">${extra.map(typeRow).join('')}</div>`:''}
+ <h4 class="plh">Challenge</h4><div class="pl"><div class="plt">${plRow('data-act="hard-set"','Hard set','5 of the hardest questions, +18 XP each')}</div></div>`;
  if(y)window.scrollTo(0,y);}
 function lessonStats(){const by={};for(const a of lrAtts(state)){const q=Q[a[2]];if(!q)continue;const keys=new Set([...q.concepts,BANK.typeLesson[q.type]]);if(q.concepts.includes('conditional'))keys.add('cond-words');for(const k of keys)(by[k]=by[k]||[]).push(a[3]);}
  const o={};for(const[k,arr]of Object.entries(by)){const l=arr.slice(-20);o[k]={n:arr.length,c:arr.filter(Boolean).length,acc:l.reduce((s,x)=>s+x,0)/l.length};}return o;}
-function renderLearn(){const cs=lessonStats();const row=l=>{const s=cs[l.id],weak=s&&s.n>=3&&s.acc<.7;return `<button class="lrow" data-act="lesson" data-l="${l.id}"><span><b>${esc(l.title)}</b><small>${esc(l.short)}</small></span>${s&&s.n?`<em class="${weak?'weak':''}">${Math.round(s.acc*100)}%</em>`:(state.read[l.id]?ICON.check:`<em>+15 XP</em>`)}</button>`;};
- app.innerHTML=`<h1 class="title">Learn</h1><p class="lead">Short, precise lessons. Finish one for +15 XP. Red numbers mark concepts where you’re under 70%.</p>
- <h3 class="sect drsect">Logic reps <small>10 quick ones · combos stack XP</small></h3><div class="drreps">${Object.entries(DRILLS).map(([k,d])=>{const s=state.drill[k],p=s&&s.n?pct(s.c,s.n):null;return `<button class="drrep" data-act="drill" data-d="${k}"><span class="g" aria-hidden="true">${DR_GLYPH[k]||'•'}</span><b>${d.name}</b><small>${d.sub}</small>${p!=null?`<i class="bar" aria-label="${p}% right"><i style="width:${p}%"></i></i>`:'<i class="bar new"></i>'}</button>`;}).join('')}</div>
- <h3 class="sect">Core concepts</h3><div class="card">${BANK.lessons.filter(l=>l.group==='core').map(row).join('')}</div><h3 class="sect">Question types</h3><div class="card">${BANK.lessons.filter(l=>l.group==='types').map(row).join('')}</div>`;}
+function renderLearn(){const cs=lessonStats();const row=l=>{const x=cs[l.id];return plRow(`data-act="lesson" data-l="${l.id}"`,l.title,esc(l.short),x&&x.n?plPct(Math.round(x.acc*100),100):(state.read[l.id]?`<span class="plp done">${ICON.check}</span>`:'<span class="plp"></span>'));};
+ const wrap=ls=>`<div class="pl">${ls.map(l=>`<div class="plt">${row(l)}</div>`).join('')}</div>`;
+ app.innerHTML=`<h1 class="title">Learn</h1><p class="lead">Short lessons, each with a worked example. Finish one for +15 XP.</p>
+ <h3 class="sect">Logic reps</h3><p class="lead">Ten quick questions. Get several right in a row and the XP stacks.</p><div class="icards">${Object.entries(DRILLS).map(([k,d])=>{const x=state.drill[k];return `<button class="icard" data-act="drill" data-d="${k}"><span class="ihead"><b>${esc(d.name)}</b><span class="ig" aria-hidden="true">${DR_GLYPH[k]||''}</span></span><small>${esc(d.sub)}</small><em class="${x&&x.n&&x.c/x.n<.6?'lo':''}">${x&&x.n?`${pct(x.c,x.n)}% right`:'Not tried yet'}</em></button>`;}).join('')}</div>
+ <h3 class="sect">Core concepts</h3>${wrap(BANK.lessons.filter(l=>l.group==='core'))}<h3 class="sect">Question types</h3>${wrap(BANK.lessons.filter(l=>l.group==='types'))}`;}
 function lessonQs(id){return Object.values(Q).filter(q=>q.concepts.includes(id)||BANK.typeLesson[q.type]===id||(id==='cond-words'&&q.concepts.includes('conditional'))).map(q=>q.id);}
 const TASK={mc:'Find the claim everything else in the argument supports.',role:'Say what job the quoted claim does in the argument.',method:'Describe how the argument makes its case, in general terms.',flaw:'Name the gap: why the support doesn’t prove the conclusion.',na:'Find a claim the argument needs. If it were false, the argument would fall apart.',sa:'Find a claim that, added to the premises, makes the conclusion certain.',str:'Find the new fact that most helps the argument.',wkn:'Find the new fact that most hurts the argument.',mbt:'Find the answer the facts prove.',mss:'Find the answer the facts most strongly back up.',mbf:'Find the answer the facts rule out.',par:'Find the fact that lets both surprising statements be true.',prj:'Match the principle and the case, condition by condition.',prc:'Find the rule that would justify the argument’s conclusion.',parallel:'Find the argument with the same logical shape.',pflaw:'Find the argument that makes the same mistake.',dis:'Find the point the two speakers take opposite sides on.',agr:'Find the point both speakers accept.',eval:'Find the question whose answer would make the argument stronger or weaker.'};
 const PRED={mc:'It restates the main point without adding or dropping anything.',role:'It names the claim’s job: conclusion, support, intermediate step, concession, or the other side’s view.',method:'It describes the argument’s moves in general words that fit this argument exactly.',flaw:'It describes the gap you named, often in abstract words.',na:'It closes the gap minimally. Negate it and the argument breaks.',sa:'It links the premise’s new idea to the conclusion’s new idea so the conclusion must follow.',str:'It closes the gap or rules out the obvious alternative.',wkn:'It opens the gap: another cause, a bad comparison, or a missing step.',mbt:'It follows from the facts with no extra assumptions.',mss:'It’s a modest claim the facts clearly point to.',mbf:'It contradicts something the facts establish.',par:'It shows how both facts can be true at once.',prj:'It meets every condition of the principle, exceptions included.',prc:'It’s a rule whose conditions the case meets and whose result is the conclusion.',parallel:'It matches the original step for step, quantifiers and conclusion type included.',pflaw:'It makes the same error in the same place.',dis:'Both speakers clearly commit to opposite answers on it.',agr:'Both speakers clearly commit to it, even if only one says it outright.',eval:'One answer to it would help the argument and the other would hurt it.'};
@@ -3675,19 +3721,23 @@ function renderStats(){const lr=lrAtts(state),n=lr.length,c=lr.filter(a=>a[3]).l
  const concepts=Object.keys(BANK.concepts).map(id=>[id,BANK.concepts[id],cs[id]]).filter(x=>x[2]&&x[2].n).sort((a,b)=>a[2].acc-b[2].acc);
  const subs=Object.entries(SUBS).map(([id,s])=>[id,s,st[id]]).filter(x=>x[2]).sort((a,b)=>a[2].c/a[2].n-b[2].c/b[2].n);
  const traps=Object.entries(state.traps).sort((a,b)=>b[1]-a[1]),reasons=REASONS.map(([k,t])=>[t,state.reasons[k]||0]).filter(x=>x[1]);
- const bar=(label,cc,nn,act)=>{const p=pct(cc,nn);return `<button class="barrow" ${act||''}><span>${esc(label)}</span><b>${p}% <small>${cc}/${nn}</small></b><span class="meter"><i class="${p<70?'low':''}" style="width:${p}%"></i></span></button>`;};
- const T=myTest(),days=T?Math.max(0,Math.ceil((T.d-sod(new Date()))/DAY)):0,practiced=Object.keys(state.days).length,now=sod(new Date()),next=(T?T.dates:[]).find(d=>d[0]>=now),phase2=now>=new Date(2027,0,1);
+ const row=(label,cc,nn,act)=>`<div class="plt">${plRow(act,label,`${cc} of ${nn} right`,plPct(cc,nn))}</div>`;
+ const subName=([id,sb])=>sb[1].toLowerCase()===TYPES[sb[0]].name.toLowerCase()?sb[1]:TYPES[sb[0]].name+': '+sb[1];
+ const subRow=([id,sb,x])=>row(subName([id,sb]),x.c,x.n,`data-act="drill-sub" data-s="${id}"`),firm=subs.filter(x=>x[2].n>=3).slice(0,6);
+ const kvRow=(t,v)=>`<div class="plt"><div class="plr static"><span class="pln"><b>${esc(t)}</b></span><span class="plp">${v}</span></div></div>`;
+ const reps=Object.entries(DRILLS).filter(([k])=>k!=='mixed'&&state.drill[k]&&state.drill[k].n);
+ const T=myTest(),days=T?Math.max(0,Math.ceil((T.d-sod(new Date()))/DAY)):0,practiced=Object.keys(state.days).length,now=sod(new Date()),next=(T?T.dates:[]).find(d=>d[0]>=now),phase2=now>=new Date(2027,0,1),sk=streak(state);
  app.innerHTML=`${statSeg('stats')}<h1 class="title">Stats</h1>
+ <p class="statline">${n?`${n} ${n===1?'question':'questions'} answered. <br>${pct(c,n)}% right, ${mmss(avg)} a question.${sk>1?` <br>${sk} days in a row.`:''}`:'No questions answered yet. <br>Your numbers start here.'}</p>
  <section class="card">${T?`<div class="cd"><b>${days}</b><span>days to ${testName(T)}</span></div>`:`<div class="cd"><span>No test date yet.</span> <button class="btn sm alt" data-act="settings">Pick your LSAT</button></div>`}<p class="hand">${practiced?`${practiced} practice ${practiced===1?'day':'days'} so far. Keep the tally going.`:'Every day you practice gets a tally mark.'}</p><svg class="tally" id="tally" role="img" aria-label="${practiced} days practiced, ${days} days left"></svg></section>
+ <section class="card" style="display:flex;gap:14px;align-items:center">${seal(lv+1,72)}<div><b class="rank">${esc(rankOf(lv))}</b><p class="muted" style="margin:2px 0 0">${state.xp} XP so far. Best combo ${state.best.combo}, Blitz best ${state.best.blitz}.</p></div></section>
  <section class="card plan"><h2>${phase2?'January to April: game time':'Now through December: accuracy first'}</h2><ul>${phase2?'<li>Turn on Standard pace in Settings.</li><li>Warm up with a Blitz before each official section.</li><li>Clear Review every week.</li>':'<li>Leave the timer off. Accuracy before speed.</li><li>Read the explanation for every choice, not just the one you picked.</li><li>Tag why you missed. Your patterns show up below.</li>'}</ul>${next?`<p class="muted" style="font-size:15px"><b>${next[0].toLocaleDateString(undefined,{month:'short',day:'numeric'})}:</b> ${esc(next[1])}</p>`:''}</section>
- <section class="card" style="display:flex;gap:14px;align-items:center">${seal(lv+1,72)}<div><b class="rank">${esc(rankOf(lv))}</b><p class="muted" style="margin:2px 0 0">${state.xp} XP total · best combo ${state.best.combo} · Blitz best ${state.best.blitz}</p></div></section>
- <div class="figs" style="margin-top:16px"><div class="fig"><b>${n?pct(c,n)+'%':'—'}</b><span>LR accuracy</span></div><div class="fig"><b>${n}</b><span>LR questions answered</span></div><div class="fig"><b>${n?mmss(avg):'—'}</b><span>Average time</span></div><div class="fig"><b>${streak(state)}</b><span>Day streak</span></div></div>
  <h3 class="sect">Trophy case <small>${Object.keys(state.ach).length} of ${ACH.length}</small></h3><section class="card"><div class="trophies">${ACH.map(a=>{const got=!!state.ach[a[0]];return `<div class="trophy ${got?'':'locked'}">${seal(a[1],60,got?'var(--blue)':'var(--muted)')}<b>${esc(a[2])}</b><span>${esc(a[3])}</span></div>`;}).join('')}</div></section>
- ${concepts.length?`<h3 class="sect">Concepts, weakest first</h3><section class="card">${concepts.map(([id,t,s])=>bar(t,s.c,s.n,`data-act="lesson" data-l="${id}"`)).join('')}</section>`:'<p class="lead" style="margin-top:18px">Answer a few questions and your weak spots show up here.</p>'}
- ${subs.length?`<h3 class="sect">Sub-types, weakest first</h3><section class="card">${subs.map(([id,s,x])=>bar(s[1].toLowerCase()===TYPES[s[0]].name.toLowerCase()?s[1]:TYPES[s[0]].name+' · '+s[1],x.c,x.n,`data-act="drill-sub" data-s="${id}"`)).join('')}</section>`:''}
- ${traps.length?`<h3 class="sect">Traps you fall for</h3><section class="card">${traps.map(([k,v])=>`<div class="kv"><span>${esc(BANK.traps[k]||k)}</span><b>${v}</b></div>`).join('')}<button class="link" data-act="lesson" data-l="traps">What each trap means</button></section>`:''}
- ${reasons.length?`<h3 class="sect">Why you missed</h3><section class="card">${reasons.map(([t,v])=>`<div class="kv"><span>${esc(t)}</span><b>${v}</b></div>`).join('')}</section>`:''}
- <h3 class="sect">Logic reps</h3><section class="card">${Object.entries(DRILLS).filter(([k])=>k!=='mixed').map(([k,d])=>{const s=state.drill[k];return s&&s.n?bar(d.name+' · avg '+(s.ms/s.n/1000).toFixed(1)+'s',s.c,s.n,`data-act="drill" data-d="${k}"`):`<div class="kv"><span>${esc(d.name)}</span><span class="muted">not started</span></div>`;}).join('')}</section>
+ ${concepts.length?`<h3 class="sect">Concepts, weakest first</h3><div class="pl">${concepts.map(([id,t,s])=>row(t,s.c,s.n,`data-act="lesson" data-l="${id}"`)).join('')}</div>`:'<p class="lead" style="margin-top:18px">Answer a few questions and your weak spots show up here.</p>'}
+ ${firm.length?`<h3 class="sect">Weakest sub-types</h3><div class="pl">${firm.map(subRow).join('')}</div>`:''}${subs.length>firm.length?`<details class="plmore"><summary>Every sub-type you’ve tried</summary><div class="pl">${subs.map(subRow).join('')}</div></details>`:''}
+ ${traps.length?`<h3 class="sect">Traps you fall for</h3><div class="pl">${traps.map(([k,v])=>kvRow(BANK.traps[k]||k,v)).join('')}</div><button class="link" data-act="lesson" data-l="traps">What each trap means</button>`:''}
+ ${reasons.length?`<h3 class="sect">Why you missed</h3><div class="pl">${reasons.map(([t,v])=>kvRow(t,v)).join('')}</div>`:''}
+ ${reps.length?`<h3 class="sect">Logic reps</h3><div class="pl">${reps.map(([k,d])=>{const x=state.drill[k];return `<div class="plt">${plRow(`data-act="drill" data-d="${k}"`,d.name,`${(x.ms/x.n/1000).toFixed(1)} seconds each`,plPct(x.c,x.n))}</div>`;}).join('')}</div>`:''}
  <p class="muted" id="sync" style="font-size:14px;margin-top:18px"></p><button class="btn alt sm" data-act="settings">${ICON.gear} Settings</button>`;paintSync();}
 
 const INTV=[1,3,7,14,30];
