@@ -40,14 +40,13 @@ async def main():
         # logic drill
         await pg.click("[data-act=tab][data-go=home] >> nth=0") if await pg.query_selector(".resh [data-act=tab]") else None
         await pg.goto("http://127.0.0.1:8765/index.html"); await pg.wait_for_selector(".hero")
-        await pg.click("#tabs [data-go=drill]"); await pg.wait_for_selector(".drtype")
+        await pg.click("#tabs [data-go=learn]"); await pg.wait_for_selector(".drrep")
         await pg.click("[data-act=drill][data-d=translate]"); await pg.wait_for_selector(".drill")
         await pg.screenshot(path=f"{OUT}/05-drill.png")
         await pg.click(".ch >> nth=0"); await pg.wait_for_timeout(500)
         await pg.screenshot(path=f"{OUT}/06-drill-checked.png")
         # blitz
         await pg.goto("http://127.0.0.1:8765/index.html"); await pg.wait_for_selector(".hero")
-        await pg.click("#tabs [data-go=drill]"); await pg.wait_for_selector(".drtype")
         await pg.click("[data-act=blitz]"); await pg.wait_for_selector(".bhead")
         for i in range(4):
             await pg.click(".ch >> nth=0"); await pg.wait_for_timeout(950)
