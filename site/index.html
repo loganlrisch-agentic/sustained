@@ -631,6 +631,45 @@ button.dgsp:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}.dgsp
 .legal{font-size:12px;line-height:1.45;color:var(--muted);margin:0}.pwlinks{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px}.pwlinks a{color:var(--blue)}.pwprev{margin:-4px 0 0;font-size:13px;text-align:center}
 .setacct{display:grid;gap:6px;margin:6px 0 14px;padding:12px;border:2px solid var(--line);border-radius:12px}
 .setrow{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px}.setrow .btn{width:auto;min-height:40px;padding:6px 14px;font-size:17px}
+:root{--dr-good:#1E7F4F;--dr-hero:#141A33;--dr-hard:#141A33}:root[data-theme=dark]{--dr-good:#5CD69A;--dr-hero:#232B4E;--dr-hard:#2B3460}@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--dr-good:#5CD69A;--dr-hero:#232B4E;--dr-hard:#2B3460}}
+.drhero{position:relative;overflow:hidden;background:var(--dr-hero);color:#F4F1E4;border:2px solid var(--dr-hero);border-radius:18px;padding:16px 16px 18px;margin:4px 0 14px;box-shadow:0 5px 0 rgba(20,26,51,.35)}
+.drhero::before,.drhero::after{content:'';position:absolute;border-radius:50%;border:13px solid rgba(253,231,118,.09);pointer-events:none}.drhero::before{right:-62px;top:-62px;width:190px;height:190px}.drhero::after{right:-14px;top:-14px;width:94px;height:94px}
+.drh-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}.drh-top h1{font:700 40px/1 var(--cond);margin:0;color:#FDE776;letter-spacing:.5px}
+.drh-stats{font-size:13px;color:#C9CCDA;white-space:nowrap}.drh-stats b{color:#fff;font:700 16px/1 var(--cond)}
+.drh-weak{position:relative;z-index:1;margin-top:14px;display:flex;flex-direction:column;align-items:flex-start;gap:3px}.drh-weak .kick{font:700 12px/1 var(--sans);letter-spacing:1.2px;text-transform:uppercase;color:#FDE776}
+.drh-name{font:700 30px/1.05 var(--cond)}.drh-weak small{font-size:14px;color:#C9CCDA}
+.drh-go{margin-top:12px;display:inline-flex;align-items:center;gap:8px;background:#FDE776;color:#141A33;border-color:#FDE776;box-shadow:0 4px 0 #B9A23A}.drh-go svg{width:20px;height:20px}
+.drpro{margin:0 0 14px}
+.drgames{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.drg{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:104px;padding:12px 12px 14px;border:2px solid #141A33;border-radius:16px;color:#fff;text-align:left;font:inherit;box-shadow:0 4px 0 #141A33;cursor:pointer;overflow:hidden}
+.drg:active{transform:translateY(2px);box-shadow:0 2px 0 #141A33}.drg svg{width:28px;height:28px;margin-bottom:auto;opacity:.95}
+.drg b{font:700 21px/1.05 var(--cond);margin-top:10px}.drg small{font-size:13px;opacity:.88}
+.drg::after{content:'';position:absolute;right:-18px;bottom:-18px;width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.12)}
+.g-sec{background:#2A52EC}.g-blitz{background:#E0442F}.g-hard{background:var(--dr-hard)}.g-hard svg{color:#FDE776}.g-rev{background:#1E8A57}
+.g-rev:disabled{background:var(--paper);color:var(--muted);cursor:default}.g-rev:disabled::after{display:none}
+.drsect{margin-top:22px}
+.drreps{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 8px;margin:0 -2px;scrollbar-width:none}.drreps::-webkit-scrollbar{display:none}
+.drrep{flex:0 0 138px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:12px;border:2px solid var(--ink);border-radius:16px;background:var(--paper);color:var(--ink);font:inherit;text-align:left;box-shadow:0 4px 0 var(--ink);cursor:pointer}
+.drrep:active{transform:translateY(2px);box-shadow:0 2px 0 var(--ink)}
+.drrep .g{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#141A33;color:#FDE776;font:700 22px/1 var(--cond);margin-bottom:6px}
+.drrep b{font:700 18px/1.1 var(--cond)}.drrep small{font-size:12.5px;line-height:1.3;color:var(--muted);flex:1}
+.drrep .bar{display:block;width:100%;height:6px;border-radius:3px;background:var(--line,#E3DFCF);margin-top:8px;overflow:hidden}.drrep .bar i{display:block;height:100%;background:var(--blue)}.drrep .bar.new{opacity:.5}
+.drfam{margin-top:12px}.drfam header{display:flex;align-items:center;gap:10px;margin:0 2px 8px}.drfam header i{width:10px;height:28px;border-radius:5px;background:var(--fc);flex:none}
+.drfam header b{display:block;font:700 19px/1.1 var(--cond)}.drfam header small{display:block;font-size:13px;color:var(--muted)}
+.drlist{background:var(--paper);border:2px solid var(--ink);border-radius:16px;box-shadow:0 4px 0 var(--ink);overflow:hidden}
+.drtype+.drtype{border-top:1.5px solid var(--line,#E3DFCF)}.drtype.open{background:color-mix(in srgb,var(--fc) 7%,var(--paper))}
+.drrow{display:flex;align-items:center;gap:12px;width:100%;padding:11px 12px 11px 14px;background:none;border:0;color:var(--ink);font:inherit;text-align:left;cursor:pointer;min-height:58px}
+.drnm{flex:1;min-width:0}.drnm b{display:block;font:700 18px/1.15 var(--cond)}.drnm small{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
+.drchev{width:9px;height:9px;border-right:2.5px solid var(--muted);border-bottom:2.5px solid var(--muted);transform:rotate(-45deg);margin-right:4px;transition:transform .2s;flex:none}.drtype.open .drchev{transform:rotate(45deg)}
+.drring{position:relative;width:38px;height:38px;flex:none;display:grid;place-items:center}.drring svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.drring circle{fill:none;stroke-width:4}.drring .bg{stroke:var(--line,#E3DFCF)}.drring .fg{stroke:var(--rc);stroke-linecap:round}.drring b{position:relative;font:700 13px/1 var(--cond);color:var(--ink)}
+.drring.new{font:700 11px/1 var(--sans);color:var(--muted);border:2px dashed var(--line,#D9D4C2);border-radius:50%;text-transform:uppercase;letter-spacing:.3px;font-size:9.5px}
+.drsubs{padding:0 10px 10px;display:grid;gap:6px}
+.drsub{display:flex;align-items:center;gap:10px;width:100%;padding:9px 10px 9px 12px;border:1.5px solid var(--line,#E3DFCF);border-radius:12px;background:var(--paper);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.drsub span{flex:1;min-width:0}.drsub b{display:block;font-weight:700;font-size:15px}.drsub small{display:block;font-size:12.5px;color:var(--muted);line-height:1.3}
+.drsub em{font:700 15px/1 var(--cond);font-style:normal;color:var(--dr-good)}.drsub em.lo{color:var(--red)}
+.drsub.all{border-color:var(--fc);border-width:2px}.drgo{font:700 13px/1 var(--sans);font-style:normal;padding:8px 12px;border-radius:999px;background:var(--fc);color:#fff;flex:none}
+@media (min-width:720px){.drgames{grid-template-columns:repeat(4,1fr)}}
 .probar{display:grid;gap:2px;width:100%;text-align:left;margin:8px 0 4px;padding:12px 14px;border-radius:12px;border:2px solid var(--blue-d);background:var(--blue-soft);color:var(--ink);cursor:pointer}
 .probar b{font:700 19px var(--cond);color:var(--blue)}.probar span{font-size:14px;color:var(--muted)}
 .auth .linkbtn.skip{justify-self:center;font-size:16px}.csign{width:auto;margin-top:10px;padding:6px 16px;min-height:40px;font-size:17px}
@@ -3555,19 +3594,29 @@ function drawTally(){const s=$('#tally');if(!s)return;const draw=()=>{if(!s.isCo
  if(lx+60<W)o+=`<text x="${lx+12}" y="${ly+h*.75}">Apr 8</text>`;s.innerHTML=o;};draw();try{new ResizeObserver(draw).observe(s);}catch(e){}}
 
 function subStats(){const by={};for(const a of lrAtts(state)){const q=Q[a[2]];if(!q)continue;for(const k of[q.sub,'t:'+q.type]){const b=by[k]||(by[k]={n:0,c:0});b.n++;if(a[3])b.c++;}}return by;}
-function renderDrill(){const st=subStats(),order=BANK.typeOrder;const subsOf=t=>Object.entries(SUBS).filter(([id,s])=>s[0]===t);const count=id=>Object.values(Q).filter(q=>q.sub===id).length;
- const due=reviewDue().length;
- app.innerHTML=`<h1 class="title">Drill</h1>
- ${isPro()?'':`<button class="probar" data-act="see-plans"><b>Go unlimited</b><span>Sub-type drills, the Hard set and Blitz come with Pro.</span></button>`}
- <h3 class="sect">Quick games</h3><div class="duo"><button class="btn alt" data-act="blitz">${ICON.timer}<span>Blitz<small>60 sec · best ${state.best.blitz}</small></span></button><button class="btn alt" data-act="review" ${due?'':'disabled'}>${ICON.redo}<span>Review<small>${due?due+' due now':'nothing due'}</small></span></button></div>
- <button class="card tsec" data-act="section"><span><b>Timed section</b><small>25 questions · 35 minutes · mixed like the real LSAT, scored at the end</small></span>${ICON.timer}</button><button class="btn alt hardset" data-act="hard-set">${ICON.bolt}<span>Hard set<small>5 hard-level questions · +18 XP each</small></span></button>
- <h3 class="sect">Logic reps <small>10 quick ones · combos stack XP</small></h3>
- <div class="tiles">${Object.entries(DRILLS).map(([k,d])=>{const s=state.drill[k];return `<button class="tile" data-act="drill" data-d="${k}"><b>${d.name}</b><span>${d.sub}</span>${s&&s.n?`<em>${pct(s.c,s.n)}% · ${s.n} reps</em>`:''}</button>`;}).join('')}</div>
- <h3 class="sect">By question type</h3><p class="lead">Pick a type, then drill one sub-type at a time. The sub-types follow the categories LSAT prep courses use.</p>
- <div class="typegrid">${order.map(t=>{const subs=subsOf(t).filter(([id])=>count(id)>=3);if(!subs.length)return'';const tot=subs.reduce((s,[id])=>s+count(id),0),ts=st['t:'+t],open=openType===t;
-  return `<section class="card typecard"><button data-act="type" data-t="${t}" aria-expanded="${open}"><span><b>${esc(TYPES[t].name)}</b><small>${subs.length>1?`${subs.length} sub-types`:esc(TYPES[t].short||'')}</small></span>${ts?`<em class="${ts.c/ts.n<.7?'weak':''}" style="font-style:normal;font-weight:700;color:${ts.c/ts.n<.7?'var(--red)':'var(--blue)'}">${pct(ts.c,ts.n)}%</em>`:''}</button>
-  ${open?`<div class="subs">${subs.length>1?`<div class="subrow"><span><b>All ${esc(TYPES[t].name)}</b><small>Mixed sub-types</small></span><button class="btn sm" data-act="drill-type" data-t="${t}">Start</button></div>`:''}${subs.map(([id,s])=>{const n=count(id),x=st[id];return `<div class="subrow"><span><b>${esc(s[1])}</b><small>${esc(s[2])}</small><span class="cnt">${x?`${pct(x.c,x.n)}% right`:''}</span></span><button class="btn sm ${n?'':'alt'}" data-act="drill-sub" data-s="${id}" ${n?'':'disabled'}>Start</button></div>`;}).join('')}</div>`:''}</section>`;}).join('')}</div>`;}
-
+const DR_FAM=[{n:'Read the argument',d:'Conclusions, roles and how arguments work',c:'#2A52EC',t:['mc','role','method','dis','agr']},{n:'Find the gap',d:'Assumptions, flaws and what helps or hurts',c:'#E0442F',t:['flaw','na','sa','str','wkn','eval','prj']},
+ {n:'Draw the inference',d:'What must be true and what the facts support',c:'#1E8A57',t:['mbt','mss','mbf','prc']},{n:'Match and explain',d:'Parallels and paradoxes',c:'#8A4FD8',t:['parallel','pflaw','par']}];
+const DR_GLYPH={translate:'→',infer:'∴',quant:'∀',negate:'¬',stem:'?',mixed:'✱'};
+function drRing(x){if(!x||!x.n)return '<span class="drring new">New</span>';const p=x.c/x.n,r=14,C=2*Math.PI*r,col=p>=.8?'var(--dr-good)':p>=.6?'var(--blue)':'var(--red)';
+ return `<span class="drring" style="--rc:${col}" aria-label="${Math.round(p*100)}% right"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="${r}" class="bg"/><circle cx="18" cy="18" r="${r}" class="fg" stroke-dasharray="${(p*C).toFixed(1)} ${C.toFixed(1)}"/></svg><b>${Math.round(p*100)}</b></span>`;}
+function renderDrill(){const st=subStats(),order=BANK.typeOrder,y=window.scrollY,subsOf=t=>Object.entries(SUBS).filter(([id,s])=>s[0]===t);const cnt={};for(const q of Object.values(Q))if(q.sub)cnt[q.sub]=(cnt[q.sub]||0)+1;const count=id=>cnt[id]||0;
+ const due=reviewDue().length,atts=lrAtts(state),tot=atts.length,right=atts.filter(a=>a[3]).length;
+ const live=order.filter(t=>subsOf(t).some(([id])=>count(id)>=3)),seen=live.filter(t=>st['t:'+t]&&st['t:'+t].n>=5).sort((a,b)=>st['t:'+a].c/st['t:'+a].n-st['t:'+b].c/st['t:'+b].n),weak=seen[0];
+ const hero=weak?`<span class="kick">Your weak spot</span><b class="drh-name">${esc(TYPES[weak].name)}</b><small>${pct(st['t:'+weak].c,st['t:'+weak].n)}% right over ${st['t:'+weak].n} questions</small><button class="btn drh-go" data-act="drill-type" data-t="${weak}">${ICON.target}<span>Drill it</span></button>`
+  :`<span class="kick">Find your weak spots</span><b class="drh-name">Answer a few of each type</b><small>Once you’ve done 5 of a type, your weakest one shows up here.</small><button class="btn drh-go" data-act="start-lr">${ICON.bolt}<span>Mixed practice</span></button>`;
+ const typeRow=t=>{const subs=subsOf(t).filter(([id])=>count(id)>=3);if(!subs.length)return '';const n=subs.reduce((a,[id])=>a+count(id),0),ts=st['t:'+t],open=openType===t;
+  return `<div class="drtype${open?' open':''}"><button class="drrow" data-act="type" data-t="${t}" aria-expanded="${open}"><span class="drnm"><b>${esc(TYPES[t].name)}</b><small>${n} questions${subs.length>1?` · ${subs.length} sub-types`:''}</small></span>${drRing(ts)}<i class="drchev" aria-hidden="true"></i></button>
+   ${open?`<div class="drsubs">${subs.length>1?`<button class="drsub all" data-act="drill-type" data-t="${t}"><span><b>All ${esc(TYPES[t].name)}</b><small>Every sub-type, mixed</small></span><i class="drgo">Start</i></button>`:''}${subs.map(([id,sb])=>{const x=st[id];return `<button class="drsub" data-act="drill-sub" data-s="${id}"><span><b>${esc(sb[1])}</b><small>${esc(sb[2])}</small></span>${x&&x.n?`<em class="${x.c/x.n<.6?'lo':''}">${pct(x.c,x.n)}%</em>`:''}<i class="drgo">Start</i></button>`;}).join('')}</div>`:''}</div>`;};
+ const fams=DR_FAM.map(f=>{const rows=f.t.filter(t=>live.includes(t)).map(typeRow).join('');return rows?`<section class="drfam" style="--fc:${f.c}"><header><i aria-hidden="true"></i><span><b>${f.n}</b><small>${f.d}</small></span></header><div class="drlist">${rows}</div></section>`:'';}).join('');
+ const extra=live.filter(t=>!DR_FAM.some(f=>f.t.includes(t)));
+ app.innerHTML=`<section class="drhero"><div class="drh-top"><h1>Drill</h1>${tot?`<span class="drh-stats"><b>${tot}</b> answered · <b>${pct(right,tot)}%</b> right</span>`:''}</div><div class="drh-weak">${hero}</div></section>
+ ${isPro()?'':`<button class="probar drpro" data-act="see-plans"><b>Go unlimited</b><span>Sub-type drills, the Hard set, timed sections and Blitz come with Pro.</span></button>`}
+ <div class="drgames"><button class="drg g-sec" data-act="section">${ICON.timer}<b>Timed section</b><small>25 questions · 35 min</small></button><button class="drg g-blitz" data-act="blitz">${ICON.flame}<b>Blitz</b><small>60 seconds · best ${state.best.blitz||0}</small></button>
+  <button class="drg g-hard" data-act="hard-set">${ICON.bolt}<b>Hard set</b><small>5 hard · +18 XP each</small></button><button class="drg g-rev" data-act="review" ${due?'':'disabled'}>${ICON.redo}<b>Review</b><small>${due?`${due} due now`:'All caught up'}</small></button></div>
+ <h3 class="sect drsect">Logic reps <small>10 quick ones · combos stack XP</small></h3>
+ <div class="drreps">${Object.entries(DRILLS).map(([k,d])=>{const s=state.drill[k],p=s&&s.n?pct(s.c,s.n):null;return `<button class="drrep" data-act="drill" data-d="${k}"><span class="g" aria-hidden="true">${DR_GLYPH[k]||'•'}</span><b>${d.name}</b><small>${d.sub}</small>${p!=null?`<i class="bar" aria-label="${p}% right"><i style="width:${p}%"></i></i>`:'<i class="bar new"></i>'}</button>`;}).join('')}</div>
+ <h3 class="sect drsect">By question type</h3>${fams}${extra.length?`<section class="drfam" style="--fc:#5B6178"><header><i aria-hidden="true"></i><span><b>More types</b></span></header><div class="drlist">${extra.map(typeRow).join('')}</div></section>`:''}`;
+ if(y)window.scrollTo(0,y);}
 function lessonStats(){const by={};for(const a of lrAtts(state)){const q=Q[a[2]];if(!q)continue;const keys=new Set([...q.concepts,BANK.typeLesson[q.type]]);if(q.concepts.includes('conditional'))keys.add('cond-words');for(const k of keys)(by[k]=by[k]||[]).push(a[3]);}
  const o={};for(const[k,arr]of Object.entries(by)){const l=arr.slice(-20);o[k]={n:arr.length,c:arr.filter(Boolean).length,acc:l.reduce((s,x)=>s+x,0)/l.length};}return o;}
 function renderLearn(){const cs=lessonStats();const row=l=>{const s=cs[l.id],weak=s&&s.n>=3&&s.acc<.7;return `<button class="lrow" data-act="lesson" data-l="${l.id}"><span><b>${esc(l.title)}</b><small>${esc(l.short)}</small></span>${s&&s.n?`<em class="${weak?'weak':''}">${Math.round(s.acc*100)}%</em>`:(state.read[l.id]?ICON.check:`<em>+15 XP</em>`)}</button>`;};
