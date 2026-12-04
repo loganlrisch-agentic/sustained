@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
@@ -811,7 +811,10 @@ const LSATS=[
  {k:'2027-06',name:'June',d:new Date(2027,5,9),dates:[[new Date(2027,3,29),'Registration deadline for the June LSAT.'],[new Date(2027,4,25),'Test-day scheduling opens.'],[new Date(2027,5,9),'June LSAT, June 9–12.'],[new Date(2027,5,30),'June scores released.']]}];
 function myTest(){const s=state.settings;if(s.test==='custom'&&s.testDate){const d=new Date(s.testDate+'T00:00:00');if(!isNaN(d))return{k:'custom',name:'',d,dates:[[d,'Your LSAT.']]};}return LSATS.find(t=>t.k===s.test)||null;}
 function testName(t){return t.k==='custom'?'your LSAT':'the '+t.name+' LSAT';}
-const TS={s:.92,m:1,l:1.12,xl:1.25};function applyTextSize(){document.documentElement.style.setProperty('--ts',TS[state.settings.textSize]||1);}
+const TS={s:.92,m:1,l:1.12,xl:1.25};function applyTextSize(){document.documentElement.style.setProperty('--ts',TS[state.settings.textSize]||1);applyTheme();}
+const DARKQ=matchMedia('(prefers-color-scheme: dark)');
+function applyTheme(){const t=state.settings.theme||'dark',el=document.documentElement;if(t==='system')el.removeAttribute('data-theme');else if(el.dataset.theme!==t)el.dataset.theme=t;const dark=t==='dark'||(t==='system'&&DARKQ.matches);try{if(StatusBar)StatusBar.setStyle({style:dark?'DARK':'LIGHT'});}catch(e){}}
+try{DARKQ.addEventListener('change',()=>{if(state.settings.theme==='system')applyTheme();});}catch(e){}
 const PACE={off:0,std:84,x15:126};
 const REASONS=[['misread','Misread it'],['concept','Didn’t know the concept'],['trap','Fell for a trap'],['two','Down to two'],['rushed','Rushed']];
 const DRILLS={translate:{name:'If–then',sub:'Translate the rule into an arrow'},infer:{name:'What follows?',sub:'Valid move or classic error'},quant:{name:'Some · most · all',sub:'Quantifier inferences'},negate:{name:'Negate it',sub:'The negation test'},stem:{name:'Name the stem',sub:'Spot the question type'},mixed:{name:'Mixed',sub:'All five, shuffled'}};
@@ -853,14 +856,14 @@ const subName=q=>{const x=SUBS[q.sub];if(!x)return'';const n=TYPES[q.type]?TYPES
 const typeSub=q=>{const sn=subName(q);return TYPES[q.type].name+(sn?' · '+sn:'');};
 
 /* ---------------- state ---------------- */
-function fresh(){return{v:2,created:Date.now(),updatedAt:0,settings:{pace:'off',setLen:5,focus:'cc',notation:'slash',autoNext:true,sound:true,goal:60,remind:'off',allexp:false,expTap:1,test:'',testDate:'',textSize:'m',fbLen:15,fbDiff:'dynamic',tdLen:8,tdMusic:true},lrSec:[],projHist:[],projSeen:0,climb:null,climbHist:[],climbX:null,gym:null,fb:null,td:null,device:'',
+function fresh(){return{v:2,created:Date.now(),updatedAt:0,settings:{pace:'off',setLen:5,focus:'cc',notation:'slash',autoNext:true,sound:true,goal:60,remind:'off',allexp:false,expTap:1,test:'',testDate:'',textSize:'m',theme:'dark',fbLen:15,fbDiff:'dynamic',tdLen:8,tdMusic:true},lrSec:[],projHist:[],projSeen:0,climb:null,climbHist:[],climbX:null,gym:null,fb:null,td:null,device:'',
  xp:0,xpDays:{},goalDays:{},q:{},att:[],days:{},drill:{},reasons:{},traps:{},log:[],read:{},best:{blitz:0,combo:0},ach:{},stats:{sets:0,perfect:0,whys:0,redos:0}};}
 function normalize(s){const f=fresh();if(!s||typeof s!=='object')return f;const o=Object.assign(f,s);o.settings=Object.assign(fresh().settings,s.settings||{});if(!(s.settings&&s.settings.expTap)){o.settings.allexp=false;o.settings.expTap=1;}
  for(const k of['xpDays','goalDays','q','days','drill','reasons','traps','read','ach'])if(!o[k]||typeof o[k]!=='object'||Array.isArray(o[k]))o[k]={};
  for(const k of['att','log'])if(!Array.isArray(o[k]))o[k]=[];
  o.best=Object.assign({blitz:0,combo:0},s.best||{});o.stats=Object.assign({sets:0,perfect:0,whys:0,redos:0},s.stats||{});o.xp=+o.xp||0;return o;}
 const LS='lsat-reps-v2';
-function loadLocal(){try{const t=localStorage.getItem(LS);if(t)state=normalize(JSON.parse(t));}catch(e){}}
+function loadLocal(){try{const t=localStorage.getItem(LS);if(t)state=normalize(JSON.parse(t));}catch(e){}try{applyTheme();}catch(e){}}
 function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(state));}catch(e){}}
 function save(){state.updatedAt=Date.now();if(state.att.length>900)state.att=state.att.slice(-900);saveLocal();if(docRef){clearTimeout(wTimer);wTimer=setTimeout(flush,1800);}if(typeof scheduleSync==='function')scheduleSync();}
 async function flush(){clearTimeout(wTimer);if(!docRef)return;if(writing){dirty=true;return;}writing=true;
@@ -3773,7 +3776,7 @@ function logMiss(id){const e=state.log.find(x=>x.id===id);if(!e)return;e.reps++;
 function modal(html){$('#panel').innerHTML=html;$('#modal').hidden=false;}
 function closeModal(){$('#modal').hidden=true;$('#panel').innerHTML='';}
 function radio(name,label,opts){return `<h3>${esc(label)}</h3>${opts.map(([v,t])=>`<label class="opt"><input type="radio" name="${name}" value="${v}" data-set="1" ${String(state.settings[name])===String(v)?'checked':''}>${esc(t)}</label>`).join('')}`;}
-function openSettings(){const today=sod(new Date());modal(`<h2>Settings</h2>${accountBlock()}${radio('test','Your LSAT',[...LSATS.filter(t=>t.d>=today).map(t=>[t.k,t.name+' '+t.d.getFullYear()+' · starts '+t.d.toLocaleDateString(undefined,{month:'short',day:'numeric'})]),['none','Not sure yet'],['custom','Another date']])}<p class="muted dateRow" ${state.settings.test==='custom'?'':'hidden'}><input type="date" id="tdate" value="${esc(state.settings.testDate||'')}" aria-label="Your test date"></p>${radio('textSize','Text size',[['s','Small'],['m','Default'],['l','Large'],['xl','Extra large']])}${radio('pace','Timer for LR questions',[['off','Off (shows elapsed time only)'],['std','Standard pace · about 1:24 per question'],['x15','1.5× pace · about 2:06 per question']])}
+function openSettings(){const today=sod(new Date());modal(`<h2>Settings</h2>${accountBlock()}${radio('test','Your LSAT',[...LSATS.filter(t=>t.d>=today).map(t=>[t.k,t.name+' '+t.d.getFullYear()+' · starts '+t.d.toLocaleDateString(undefined,{month:'short',day:'numeric'})]),['none','Not sure yet'],['custom','Another date']])}<p class="muted dateRow" ${state.settings.test==='custom'?'':'hidden'}><input type="date" id="tdate" value="${esc(state.settings.testDate||'')}" aria-label="Your test date"></p>${radio('theme','Appearance',[['dark','Dark'],['light','Light'],['system','Match my phone']])}${radio('textSize','Text size',[['s','Small'],['m','Default'],['l','Large'],['xl','Extra large']])}${radio('pace','Timer for LR questions',[['off','Off (shows elapsed time only)'],['std','Standard pace · about 1:24 per question'],['x15','1.5× pace · about 2:06 per question']])}
  ${radio('setLen','Questions per rapid-fire set',[[5,'5'],[10,'10']])}${radio('fbLen','Football game length',[[8,'8 plays'],[15,'15 plays'],[25,'25 plays']])}${radio('focus','What to serve first',[['cc','Conditional and causal reasoning'],['auto','My weakest concepts'],['all','Everything evenly']])}
  ${radio('goal','Daily XP goal',[[40,'40 XP'],[60,'60 XP'],[100,'100 XP']])}${radio('sound','Sound effects',[[true,'On'],[false,'Off']])}${radio('autoNext','Logic reps: jump to the next one after a right answer',[[true,'On'],[false,'Off']])}
  ${radio('allexp','After you answer',[[false,'Explain only my pick, tap others for why'],[true,'Explain every choice at once']])}
@@ -3804,7 +3807,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(
  case 'log-ok':logOK(b.dataset.id);break;case 'log-miss':logMiss(b.dataset.id);break;
  case 'log-del':if(b.dataset.armed){state.log=state.log.filter(x=>x.id!==b.dataset.id);save();renderLog();}else{b.dataset.armed='1';b.textContent='Tap again to delete';}break;
  }});
-document.addEventListener('change',e=>{const t=e.target;if(!t.dataset||!t.dataset.set)return;let v=t.value;if(v==='true')v=true;else if(v==='false')v=false;else if(/^\d+$/.test(v))v=+v;state.settings[t.name]=v;save();if(t.name==='remind')applyReminder();if(t.name==='textSize')applyTextSize();if(t.name==='test'){const r=$('.dateRow');if(r)r.hidden=v!=='custom';}});
+document.addEventListener('change',e=>{const t=e.target;if(!t.dataset||!t.dataset.set)return;let v=t.value;if(v==='true')v=true;else if(v==='false')v=false;else if(/^\d+$/.test(v))v=+v;state.settings[t.name]=v;save();if(t.name==='remind')applyReminder();if(t.name==='textSize')applyTextSize();if(t.name==='theme')applyTheme();if(t.name==='test'){const r=$('.dateRow');if(r)r.hidden=v!=='custom';}});
 addEventListener('change',e=>{const t=e.target;if(t.id!=='tdate')return;state.settings.testDate=t.value;state.settings.test='custom';save();});
 async function applyReminder(){if(!Notes)return;try{await Notes.cancel({notifications:[{id:1}]});const h=state.settings.remind;if(h==='off'||h==null)return;const p=await Notes.requestPermissions();if(!p||p.display!=='granted'){toast('Turn on notifications for this app in iOS Settings to get reminders.');return;}await Notes.schedule({notifications:[{id:1,title:'Time for your reps',body:'One quick set keeps your streak alive.',schedule:{on:{hour:+h,minute:0},allowWhileIdle:true}}]});toast('Daily reminder set.');}catch(e){}}
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal'){closeModal();if(view==='home'||view==='stats')render();}});
@@ -3828,7 +3831,7 @@ async function boot(hot){loadLocal();
  if(hot&&hot.view){view=hot.view;sess=hot.sess||null;lessonId=hot.lessonId||null;openType=hot.openType||null;if((view==='session'||view==='results')&&!sess)view='home';if(sess&&sess.kind==='blitz'&&view==='session'){sess=null;view='home';}}
  render();Promise.all((BANK.files||[]).map(loadFile)).then(()=>{bankReady=true;if(view==='home')renderHome();});initDb();checkAch();if(AUTH_ON&&auth){freshToken().then(()=>pullProgress()).then(()=>{if(view!=='session')render();});}if(PRO_ON){Native.addListener('entitlements',r=>{setPro(r.active);render();});refreshPro();}
  try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>JSON.parse(JSON.stringify({view,lessonId,openType,sess},(k,v)=>k==='autoT'?undefined:v)));}catch(e){}}
-if(StatusBar){try{StatusBar.setStyle({style:matchMedia('(prefers-color-scheme: dark)').matches?'DARK':'LIGHT'});}catch(e){}}
+applyTheme();
 const hot=window.claude&&window.claude.hot;
 if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},get td(){return sess&&sess.td},get is(){return state.island},get dg(){return sess&&sess.dg},dgEng:{DG_SP,DG_EN,DG_TH,DG_ORDER,DG_FX,dgNew,dgOffers,dgHit,dgEnemyTurn,dgFail,dgEst,dgMult,dgRec,dgEnemy,dgRooms,get demo(){return dgDemo}},set isHour(v){isHourDbg=v},isEng:{isState,isSim,isWorld,isCanPlace,isAssign,isRankOf,isPts,isCap,isHappy,isRun,isDirty,IS_CAT,IS_PLOTS,get cam(){return isCam},get ui(){return isUI},get ft(){return isFT}},get tdMusic(){return TDM.on},set tdSpeed(v){tdSpeedDbg=v},tdEng:{tdSpawn,tdStartWave,tdWave,tdRun,tdBuild,tdUpgrade,tdPower,tdReady,tdCanBuild,tdStats,TD_TW,TD_EN,TD_PATH,get tune(){return TD_TUNE},set tune(v){TD_TUNE=v}},tdShotT:(t,now)=>{tdFx(t,true);tdDraw(t,now||1,.016,null);},fbDyn:r=>fbDynLevel(r),fbOut:(ok,L)=>fbOutcome(ok,L),fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);const T0=S.T,ban=S.ev.filter(e=>e.k==='ban').map(e=>[+e.t.toFixed(2),e.txt]);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return{T:+T0.toFixed(2),ban};}};
 if(hot&&typeof hot.ready==='function')hot.ready(d=>boot(d||{}));else boot((hot&&hot.data)||{});
