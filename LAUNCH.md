@@ -30,7 +30,7 @@ Keep "LSAT® Prep" out of every title: LSAT Prep® is its own LSAC registered tr
    6. **Revoking Sign in with Apple on account deletion** (Apple technote TN3194). At developer.apple.com, open Keys, add a key with **Sign in with Apple** enabled, link it to the app's ID, and download the `.p8`. In Supabase, open Edge Functions and deploy `supabase/functions/apple-token` and `supabase/functions/delete-account` by pasting each `index.ts` into the dashboard editor. Then add the secrets `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (the `.p8` text), and `APPLE_CLIENT_ID` = `com.loganrisch.sustained`.
    7. Keep the project awake. Supabase has paused free projects after about a week without activity, so check its current policy, and keep the project active or on a paid plan while Apple reviews the app.
 10. **Host the legal pages (Vercel, free).** Import the repo as a new project with Root Directory set to `web` and deploy. Add the address it gives you as the GitHub variable `SITE_URL`. Use `SITE_URL/privacy.html` as the Privacy Policy URL and `SITE_URL` as the Support URL in App Store Connect.
-11. **Build.** In GitHub, open Actions, then iOS build, then Run workflow. About 15 minutes later the build appears in TestFlight. Install it from the TestFlight app on your iPhone.
+11. **Build.** In GitHub, open Actions, then iOS build, then Run workflow. About 15 minutes later the build appears in TestFlight. Install it from the TestFlight app on your iPhone. No Mac or registered iPhone is needed: each run makes a temporary App Store signing certificate with the API key and revokes it afterward (`tools/ci_signing.py`). The first upload went through on Dec 4 (build 7).
 
 ## Before you submit: the common rejection reasons, checked
 
