@@ -628,6 +628,7 @@ button.dgsp:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}.dgsp
 .plan b{font:700 18px var(--cond);letter-spacing:.02em}.plan .pp{font:800 28px/1.1 var(--cond)}.plan .pp small{font:600 15px var(--sans);color:var(--muted)}.plan .pp s{font-weight:600;color:var(--muted);font-size:20px;margin-right:4px}
 .plan .psub{font-size:14px;color:var(--muted)}.plan em{font-style:normal;font-weight:700;color:var(--blue);font-size:14px}
 .plan .badge{position:absolute;top:-11px;right:12px;background:#E0392F;color:#fff;font:800 13px var(--cond);letter-spacing:.06em;padding:4px 8px;border-radius:7px;text-transform:uppercase}
+.pwnote{font-size:14px;line-height:1.4;text-align:center;margin:8px 4px 0;color:var(--ink)}
 .legal{font-size:12px;line-height:1.45;color:var(--muted);margin:0}.pwlinks{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px}.pwlinks a{color:var(--blue)}.pwprev{margin:-4px 0 0;font-size:13px;text-align:center}
 .setacct{display:grid;gap:6px;margin:6px 0 14px;padding:12px;border:2px solid var(--line);border-radius:12px}
 .setrow{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px}.setrow .btn{width:auto;min-height:40px;padding:6px 14px;font-size:17px}
@@ -968,7 +969,7 @@ document.addEventListener('submit',e=>{if(e.target&&e.target.id==='authform'){e.
  Prices come from the App Store, so they're set in App Store Connect, not here. The yearly plan shows its real saving
  against paying monthly. A crossed-out price appears only when the App Store reports a real introductory offer. */
 const Native=NP('Sustained'),PRO_ON=NATIVE&&!!Native,PRO_IDS=['sustained.pro.yearly','sustained.pro.monthly'],FREE_DAILY=5;
-const PREVIEW_PLANS=[{id:'sustained.pro.yearly',price:'$39.99',priceValue:39.99,currency:'USD',period:{unit:'year',value:1}},{id:'sustained.pro.monthly',price:'$14.99',priceValue:14.99,currency:'USD',period:{unit:'month',value:1}}];
+const PREVIEW_PLANS=[{id:'sustained.pro.yearly',price:'$79.99',priceValue:79.99,currency:'USD',period:{unit:'year',value:1}},{id:'sustained.pro.monthly',price:'$19.99',priceValue:19.99,currency:'USD',period:{unit:'month',value:1},intro:{mode:'freeTrial',price:'$0.00',priceValue:0,unit:'week',value:1,periods:1,eligible:true}}];
 let pro=null;try{pro=JSON.parse(localStorage.getItem('sustained-pro')||'null');}catch(e){}
 function setPro(active){const mine=(active||[]).filter(e=>PRO_IDS.includes(e.id));pro=mine.length?{until:Math.max(...mine.map(e=>e.expires||Date.now()+400*DAY)),id:mine[0].id}:null;try{localStorage.setItem('sustained-pro',JSON.stringify(pro));}catch(e){}}
 let dbgFree=false;/* set only from the ?debug test hook, to preview the free plan */
@@ -976,23 +977,24 @@ function isPro(){return !dbgFree&&(!PRO_ON||!!(pro&&pro.until+3*DAY>Date.now()))
 function freeLeft(){const f=state.free||{};return Math.max(0,FREE_DAILY-(f.d===dk()?f.n:0));}
 function useFree(){if(isPro())return;const f=state.free&&state.free.d===dk()?state.free:{d:dk(),n:0};f.n++;state.free=f;}
 async function refreshPro(){if(!PRO_ON)return;try{const r=await Native.entitlements();setPro(r.active);}catch(e){}if(['home','drill'].includes(view))render();}
-let plans=null,planPick='sustained.pro.yearly';
+let plans=null,planPick=null;
 const LEGAL='Payment is charged to your Apple Account when you confirm. Your subscription renews automatically unless you cancel at least 24 hours before the end of the current period. A free trial or introductory price renews at the regular price when it ends. Manage or cancel anytime in your App Store account settings.';
 function money(v,p){try{return new Intl.NumberFormat(undefined,{style:'currency',currency:p.currency||'USD'}).format(Math.floor(v*100)/100);}catch(e){return '$'+(Math.floor(v*100)/100).toFixed(2);}}
 async function openPaywall(reason){const head={limit:`You’ve used today’s ${FREE_DAILY} free questions.`,drills:'Sub-type drills and the Hard set are part of Pro.',section:'Timed sections are part of Pro.',climb:'Climbing again is part of Pro.',gym:'The Dynamic Gym is part of Pro.',football:'Football is part of Pro.',td:'Tower Defense is part of Pro.',dg:'The Wizard’s Dungeon is part of Pro.',blitz:'Blitz is part of Pro.'}[reason]||'Go unlimited.';
  modal(`<div class="pw"><span class="pwkick">Sustained Pro</span><h2>${head}</h2><ul class="pwl"><li>Unlimited LR questions, every day</li><li>Every sub-type drill and the Hard set</li><li>Timed sections</li><li>Games: Football, Tower Defense, the Wizard’s Dungeon, the Dynamic Gym and Blitz</li><li>Replay the Daily Climb with ten new questions</li></ul><div id="plans" class="plans"><p class="muted">Loading plans…</p></div>
-  <button class="btn big" id="buybtn" data-act="buy" disabled>Continue</button>${PRO_ON?'':'<p class="muted pwprev">Preview. Purchases work in the iPhone app.</p>'}<p class="legal">${LEGAL}</p>
+  <button class="btn big" id="buybtn" data-act="buy" disabled>Continue</button><p class="pwnote" id="pwnote" hidden></p>${PRO_ON?'':'<p class="muted pwprev">Preview. Purchases work in the iPhone app.</p>'}<p class="legal">${LEGAL}</p>
   <div class="pwlinks"><button class="linkbtn" data-act="restore">Restore purchases</button><a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?`<a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}</div><button class="linkbtn dim" data-act="close">Not now</button></div>`);
  if(!plans){try{plans=PRO_ON?(await Native.getProducts({ids:PRO_IDS})).products:PREVIEW_PLANS;}catch(e){plans=null;}}paintPlans();}
 function paintPlans(){const el=$('#plans');if(!el)return;if(!plans||!plans.length){el.innerHTML='<p class="muted">Plans aren’t available right now. Check your connection and try again.</p>';return;}
  const mo=plans.find(p=>p.period&&p.period.unit==='month'),yr=plans.find(p=>p.period&&p.period.unit==='year'),save=mo&&yr?Math.round((1-yr.priceValue/(mo.priceValue*12))*100):0;
- if(!plans.some(p=>p.id===planPick))planPick=(yr||mo).id;
+ const tp=plans.find(p=>p.intro&&p.intro.eligible&&p.intro.mode==='freeTrial');if(!plans.some(p=>p.id===planPick))planPick=(tp||yr||mo).id;
  el.innerHTML=[yr,mo].filter(Boolean).map(p=>{const y=p===yr,io=p.intro&&p.intro.eligible?p.intro:null,deal=io&&io.mode!=='freeTrial'?io:null,trial=io&&io.mode==='freeTrial'?io:null;
   const first=deal?`Launch offer: ${deal.price} for your first ${deal.periods>1?deal.periods+' '+deal.unit+'s':deal.unit}`:'';
   const sub=y?`${money(p.priceValue/12,p)} a month, billed yearly`:'Billed monthly';
   const name=p.title||`Sustained Pro ${y?'Yearly':'Monthly'}`;
-  return `<button class="plan${planPick===p.id?' on':''}" data-act="plan" data-id="${p.id}" aria-pressed="${planPick===p.id}">${y&&save>0?`<span class="badge">Save ${save}%</span>`:''}<b>${esc(name)}</b><span class="pp">${p.price}<small> / ${p.period.unit}</small></span><small class="psub">${sub}</small>${first?`<em>${first}, then ${p.price} a ${p.period.unit}</em>`:''}${trial?`<em>${trial.value}-${trial.unit} free trial, then ${p.price} a ${p.period.unit}</em>`:''}</button>`;}).join('');
- const b=$('#buybtn'),pick=plans.find(p=>p.id===planPick);if(b){b.disabled=false;b.textContent=pick&&pick.intro&&pick.intro.eligible&&pick.intro.mode==='freeTrial'?'Start free trial':'Continue';}}
+  return `<button class="plan${planPick===p.id?' on':''}" data-act="plan" data-id="${p.id}" aria-pressed="${planPick===p.id}">${y&&save>0?`<span class="badge">Save ${save}%</span>`:''}${trial?`<span class="badge">${trial.value} ${trial.unit}${trial.value>1?'s':''} free</span>`:''}<b>${esc(name)}</b><span class="pp">${p.price}<small> / ${p.period.unit}</small></span><small class="psub">${sub}</small>${first?`<em>${first}, then ${p.price} a ${p.period.unit}</em>`:''}${trial?`<em>${trial.value}-${trial.unit} free trial, then ${p.price} a ${p.period.unit}</em>`:''}</button>`;}).join('');
+ const b=$('#buybtn'),pick=plans.find(p=>p.id===planPick),ft=pick&&pick.intro&&pick.intro.eligible&&pick.intro.mode==='freeTrial'?pick.intro:null,n=$('#pwnote');if(b){b.disabled=false;b.textContent=ft?'Start free trial':'Continue';}
+ if(n){n.hidden=!ft;n.textContent=ft?`Free for ${ft.value} ${ft.unit}${ft.value>1?'s':''}, then ${pick.price} a ${pick.period.unit} until you cancel. Cancel at least 24 hours before the trial ends and you won’t be charged.`:'';}}
 async function buy(){if(!PRO_ON){toast('Purchases work in the iPhone app.');return;}const b=$('#buybtn');if(b){b.disabled=true;b.textContent='Opening the App Store…';}
  try{const r=await Native.purchase({id:planPick});if(r.status==='purchased'){setPro(r.active);closeModal();confetti(160);toast('Welcome to Sustained Pro');render();return;}if(r.status==='pending')toast('Your purchase is waiting for approval.');}
  catch(e){toast('The purchase didn’t go through.');}paintPlans();}
@@ -2780,11 +2782,12 @@ function isWishText(I,w){if(!w)return '';const C=IS_CAT[w.k];return w.type==='ho
 function isWishDone(I,v){const w=v.wish;if(!w)return false;const h=isObj(I,v.home);if(w.type==='home')return h&&h.lv>=w.lv;if(w.type==='job')return !!(v.job&&isObj(I,v.job));
  if(w.type==='near')return !!h&&I.objs.some(o=>o.k===w.k&&Math.hypot(o.x-h.x,o.y-h.y)<=9);return I.objs.some(o=>o.k===w.k);}
 function isWishes(I){const now=Date.now(),rank=isRankOf(I),cap=Math.min(6,2+Math.floor(I.vill.length/6));let act=I.vill.filter(v=>v.wish).length;
- for(const v of I.vill){if(v.wish&&isWishDone(I,v)){act--;const g=IS_GIFTS[Math.floor(Math.random()*IS_GIFTS.length)];I.inv[g]=(I.inv[g]||0)+1;I.wishes++;v.joy=now;v.fr=Math.min(100,(v.fr||0)+10);const txt=isWishText(I,v.wish);v.wish=null;v.wt=now;
+ for(const v of I.vill){if(v.wish&&v.wish.type!=='home'&&v.wish.type!=='job'&&IS_CAT[v.wish.k]&&IS_CAT[v.wish.k].r>rank){v.wish=null;v.wt=0;act--;}
+  if(v.wish&&isWishDone(I,v)){act--;const g=IS_GIFTS[Math.floor(Math.random()*IS_GIFTS.length)];I.inv[g]=(I.inv[g]||0)+1;I.wishes++;v.joy=now;v.fr=Math.min(100,(v.fr||0)+10);const txt=isWishText(I,v.wish);v.wish=null;v.wt=now;
    const r=isRun(v);r.b='heart';r.bt=4;isHearts.push({id:v.id,t:0});isToast(`${esc(v.n)} loves ${esc(txt)}. Gift: ${IS_CAT[g].n}`,v);save();if(isUI.open==='wishes')isSheet('wishes');continue;}
   if(v.wish||act>=cap||now-(v.wt||0)<20*6e4)continue;const h=isObj(I,v.home),C=h&&IS_CAT[h.k];
   if(h&&h.lv<(C.lv||1)&&Math.random()<.22){v.wish={type:'home',lv:h.lv+1,k:h.k,t:now};act++;continue;}if(!v.job&&Math.random()<.2&&I.vill.length>2){v.wish={type:'job',k:'cafe',t:now};act++;continue;}
-  const pool=Object.keys(IS_CAT).filter(k=>{const c=IS_CAT[k];return !c.path&&!c.gift&&!c.season&&!c.uniq&&c.r<=rank+1&&c.cat!=='homes';}),fav=pool.filter(k=>IS_PER[v.per].fav.includes(k)&&!I.objs.some(o=>o.k===k));
+  const pool=Object.keys(IS_CAT).filter(k=>{const c=IS_CAT[k];return !c.path&&!c.gift&&!c.season&&!c.uniq&&c.r<=rank&&c.cat!=='homes';}),fav=pool.filter(k=>IS_PER[v.per].fav.includes(k)&&!I.objs.some(o=>o.k===k));
   const src=fav.length&&Math.random()<.6?fav:pool,k=src[Math.floor(Math.random()*src.length)];if(!k)continue;const c=IS_CAT[k];
   v.wish={type:c.water||c.w*c.h>=6||(['town','shops'].includes(c.cat)&&c.w*c.h>=4)?'any':'near',k,t:now};if(isWishDone(I,v))v.wish=null;else act++;}}
 let isHearts=[];

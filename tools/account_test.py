@@ -7,8 +7,8 @@ INTRO = "--intro" in sys.argv
 FAKE = """
 window.APP_CONFIG={native:true,supabaseUrl:'https://sb.example',supabaseKey:'anon-key',siteUrl:'https://sustained.example'};
 window.__calls=[];
-const products=[{id:'sustained.pro.monthly',title:'Monthly',price:'$14.99',priceValue:14.99,currency:'USD',period:{unit:'month',value:1}},
- {id:'sustained.pro.yearly',title:'Yearly',price:'$39.99',priceValue:39.99,currency:'USD',period:{unit:'year',value:1}%INTRO%}];
+const products=[{id:'sustained.pro.monthly',title:'Monthly',price:'$19.99',priceValue:19.99,currency:'USD',period:{unit:'month',value:1},intro:{mode:'freeTrial',price:'$0.00',priceValue:0,unit:'week',value:1,periods:1,eligible:true}},
+ {id:'sustained.pro.yearly',title:'Yearly',price:'$79.99',priceValue:79.99,currency:'USD',period:{unit:'year',value:1}%INTRO%}];
 const impl={Sustained:{getProducts:async()=>({products}),purchase:async a=>({status:'purchased',active:[{id:a.id,expires:Date.now()+30*864e5}]}),
  entitlements:async()=>({active:[]}),restore:async()=>({active:[]}),signInWithApple:async a=>({identityToken:'apple-token',nonce:a.nonce}),manageSubscriptions:async()=>({}),addListener:async()=>({remove(){}})}};
 window.Capacitor={isNativePlatform:()=>true,registerPlugin:(n)=>new Proxy({}, {get:(t,m)=>async(...a)=>{window.__calls.push([n,m,a]);const f=impl[n]&&impl[n][m];return f?f(...a):(m==='requestPermissions'?{display:'granted'}:{});}})};
