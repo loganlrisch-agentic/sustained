@@ -503,6 +503,8 @@ button.dgsp:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}.dgsp
 .tdguide li img{height:36px;width:auto;image-rendering:pixelated;flex:none}.tdguide li em{display:block;font-style:normal;font-size:13px;color:var(--mute,#6B7080);margin-top:2px}
 .timer.low{color:#E0392F;font-weight:800}
 @media (min-width:700px){.dgspells:not(.one){grid-template-columns:repeat(3,1fr)}.dgbook .dgspells{grid-template-columns:repeat(2,1fr)}}
+.dgtier{font-style:normal;font-size:11px;letter-spacing:-1px;color:#E0A81E;white-space:nowrap}.dgtier s{text-decoration:none;color:#D8D2C2}.dgtier.t5{color:#C8352E}
+.dgfloor small{display:block;font:600 13px/1.2 var(--sans);color:var(--mute,#6B7080);margin-top:2px}.dgsub{text-align:center;margin:6px 0 0;color:var(--mute,#6B7080)}
 
 
 .fbbox{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 18px;margin:12px 0 0}
@@ -2029,113 +2031,124 @@ function renderTdResults(){const D=sess.td,T=D.T,r=sess.res,ok=r.filter(x=>x.ok)
  <div class="row2 wide"><button class="btn" data-act="td-again">${ICON.redo} Play again</button><button class="btn alt" data-act="tab" data-go="home">Done</button></div>`;
  if(xp)countUp(xp);tdMount();}
 /* ================= Wizard's Dungeon ================= */
+/*DG-ENGINE-START*/
 const DGW=256,DGH=144;
 const DG_EL={fire:{n:'Fire',c:['#C8351E','#FF8A2E','#FFE07A']},ice:{n:'Ice',c:['#2E7BC8','#8FD3F5','#F0FCFF']},storm:{n:'Storm',c:['#5B4FD0','#B8A8FF','#FFFFFF']},arcane:{n:'Arcane',c:['#9A2EC8','#E07CFF','#FFE0FF']},
  nature:{n:'Nature',c:['#2E8A3A','#7CD65A','#DFFFB0']},light:{n:'Light',c:['#D49A1E','#FFE07A','#FFFFFF']},shadow:{n:'Shadow',c:['#2A1E46','#7A56B8','#D0B8FF']}};
-/* spells: q questions at level L (0 super easy to 4 super hard), t seconds for each, pow damage, fx effect */
+/* thirty spells, cheapest first. No two cost the same (questions × difficulty × seconds), and every step up hits about 15% harder */
 const DG_SP={
- spark:{n:'Spark',el:'storm',q:1,L:0,t:60,pow:14,d:'A quick crackle of static.'},
- ember:{n:'Ember',el:'fire',q:1,L:0,t:60,pow:11,fx:'burn',fv:5,d:'Sets the enemy smoldering for two turns.'},
- frostbite:{n:'Frost Bite',el:'ice',q:1,L:1,t:75,pow:15,fx:'chill',d:'Might freeze the enemy for a turn.'},
- leafblade:{n:'Leaf Blade',el:'nature',q:1,L:1,t:75,pow:19,d:'A whirl of razor-sharp leaves.'},
- glimmer:{n:'Glimmer',el:'light',q:1,L:0,t:60,pow:9,fx:'heal',fv:10,d:'A soft light that also heals you a little.'},
- hex:{n:'Minor Hex',el:'shadow',q:1,L:1,t:75,pow:12,fx:'weaken',d:'The enemy hits half as hard for the rest of the fight.'},
- fireball:{n:'Fireball',el:'fire',q:1,L:2,t:75,pow:28,fx:'burn',fv:6,d:'The classic. Leaves the enemy burning.'},
- icelance:{n:'Ice Lance',el:'ice',q:1,L:2,t:75,pow:28,fx:'pierce',d:'Punches straight through armor.'},
- chainzap:{n:'Chain Zap',el:'storm',q:2,L:1,t:70,pow:32,d:'Two quick bolts back to back.'},
- thorns:{n:'Thorn Snare',el:'nature',q:1,L:2,t:75,pow:22,fx:'freeze',d:'Roots the enemy so it can’t strike back.'},
- ward:{n:'Arcane Ward',el:'arcane',q:1,L:2,t:75,pow:20,fx:'shield',d:'Leaves a shield that blocks the next hit.'},
- drain:{n:'Life Drain',el:'shadow',q:2,L:1,t:70,pow:26,fx:'drain',d:'Heals you for half the damage it deals.'},
- lightning:{n:'Lightning Bolt',el:'storm',q:2,L:2,t:80,pow:46,fx:'crit',d:'One in four bolts hits twice as hard.'},
- blizzard:{n:'Blizzard',el:'ice',q:2,L:2,t:80,pow:42,fx:'freeze',d:'Freezes the enemy for a turn.'},
- holy:{n:'Holy Light',el:'light',q:2,L:2,t:80,pow:40,fx:'heal',fv:15,d:'Smites the enemy and heals you.'},
- missiles:{n:'Arcane Missiles',el:'arcane',q:1,L:3,t:90,pow:46,fx:'pierce',d:'Seeking bolts that ignore armor.'},
- vines:{n:'Strangling Vines',el:'nature',q:2,L:2,t:80,pow:36,fx:'poison',fv:9,d:'Poisons the enemy for two more turns.'},
- shadowbolt:{n:'Shadow Bolt',el:'shadow',q:1,L:3,t:90,pow:50,d:'A bolt of pure darkness.'},
- flamewall:{n:'Wall of Flame',el:'fire',q:2,L:2,t:80,pow:38,fx:'shield',d:'Burns the enemy and blocks the next hit.'},
- inferno:{n:'Inferno',el:'fire',q:2,L:3,t:90,pow:66,fx:'burn',fv:10,d:'A firestorm that keeps burning.'},
- glacier:{n:'Glacial Spike',el:'ice',q:2,L:3,t:90,pow:62,fx:'freeze',d:'Freezes the enemy solid for a turn.'},
- thunder:{n:'Thunderstorm',el:'storm',q:3,L:3,t:90,pow:86,fx:'crit',d:'Calls down the sky. Sometimes twice.'},
- radiance:{n:'Radiance',el:'light',q:2,L:3,t:90,pow:58,fx:'heal',fv:25,d:'Blinding light that heals you a lot.'},
- soulrend:{n:'Soul Rend',el:'shadow',q:3,L:3,t:90,pow:80,fx:'drain',d:'Tears at the enemy and heals you for half.'},
- quake:{n:'Earthquake',el:'nature',q:3,L:3,t:90,pow:84,fx:'pierce',d:'The floor itself attacks. Ignores armor.'},
- meteor:{n:'Meteor',el:'fire',q:3,L:4,t:90,pow:115,fx:'burn',fv:12,d:'A falling star. Few things survive it.'},
- timestop:{n:'Time Stop',el:'arcane',q:3,L:4,t:90,pow:96,fx:'freeze2',d:'Freezes the enemy for two turns.'},
- tempest:{n:'Tempest',el:'storm',q:4,L:4,t:90,pow:150,fx:'crit',d:'The strongest storm there is.'},
- judgment:{n:'Judgment',el:'light',q:4,L:4,t:90,pow:140,fx:'heal',fv:40,d:'Heavenly fire that heals you too.'},
- oblivion:{n:'Oblivion',el:'shadow',q:4,L:4,t:90,pow:120,fx:'execute',d:'Erases any enemy that isn’t a boss.'}};
-const DG_START=['spark','ember','frostbite','glimmer','fireball','icelance','ward','lightning','blizzard','holy','inferno','meteor'];
+ spark:{n:'Spark',el:'storm',q:1,L:0,t:90,d:'A quick crackle of static.'},
+ ember:{n:'Ember',el:'fire',q:1,L:0,t:60,fx:'burn',d:'Little embers that keep smoldering.'},
+ glimmer:{n:'Glimmer',el:'light',q:1,L:1,t:90,fx:'heal',d:'A twinkling star that heals you a little.'},
+ frostbite:{n:'Frost Bite',el:'ice',q:1,L:1,t:70,fx:'chill',d:'Jaws of ice. Might freeze the enemy for a turn.'},
+ leafblade:{n:'Leaf Blade',el:'nature',q:2,L:0,t:75,d:'Razor leaves that whirl out and back.'},
+ hex:{n:'Minor Hex',el:'shadow',q:1,L:2,t:100,fx:'weaken',d:'A curse that halves the enemy’s attacks for the fight.'},
+ fireball:{n:'Fireball',el:'fire',q:1,L:2,t:75,fx:'burn',d:'The classic. Explodes and leaves the enemy burning.'},
+ icelance:{n:'Ice Lance',el:'ice',q:2,L:1,t:80,fx:'pierce',d:'A spear of ice that punches through armor.'},
+ chainzap:{n:'Chain Zap',el:'storm',q:1,L:2,t:55,d:'Bounces off the ceiling and comes down hard.'},
+ thorns:{n:'Thorn Snare',el:'nature',q:1,L:3,t:110,fx:'freeze',d:'Brambles burst up and pin the enemy for a turn.'},
+ ward:{n:'Arcane Ward',el:'arcane',q:2,L:1,t:60,fx:'shield',d:'A shockwave, plus a shield that blocks the next hit.'},
+ drain:{n:'Life Drain',el:'shadow',q:1,L:3,t:85,fx:'drain',d:'Pulls the life out of the enemy and into you.'},
+ lightning:{n:'Lightning Bolt',el:'storm',q:2,L:2,t:90,fx:'crit',d:'A bolt from the sky. One in four hits double.'},
+ blizzard:{n:'Blizzard',el:'ice',q:1,L:3,t:65,fx:'freeze',d:'A snowstorm that freezes the enemy for a turn.'},
+ holy:{n:'Holy Light',el:'light',q:3,L:1,t:70,fx:'heal',d:'A pillar of light that smites and heals.'},
+ vines:{n:'Strangling Vines',el:'nature',q:2,L:2,t:70,fx:'poison',d:'Vines coil up and poison the enemy.'},
+ missiles:{n:'Arcane Missiles',el:'arcane',q:1,L:4,t:120,fx:'pierce',d:'Five seeking bolts that ignore armor.'},
+ shadowbolt:{n:'Shadow Bolt',el:'shadow',q:1,L:4,t:90,d:'A spear of pure darkness.'},
+ flamewall:{n:'Wall of Flame',el:'fire',q:2,L:3,t:100,fx:'shield',d:'A rolling wall of fire that also blocks the next hit.'},
+ glacier:{n:'Glacial Spike',el:'ice',q:3,L:2,t:80,fx:'freeze',d:'A spike of ice erupts from the floor and freezes the enemy.'},
+ inferno:{n:'Inferno',el:'fire',q:2,L:3,t:80,fx:'burn',d:'Columns of fire march across the floor.'},
+ radiance:{n:'Radiance',el:'light',q:1,L:4,t:60,fx:'heal',d:'Blinding light that heals you a lot.'},
+ quake:{n:'Earthquake',el:'nature',q:3,L:2,t:60,fx:'pierce',d:'The floor erupts. Ignores armor.'},
+ thunder:{n:'Thunderstorm',el:'storm',q:2,L:4,t:110,fx:'crit',d:'Storm clouds and three lightning strikes.'},
+ soulrend:{n:'Soul Rend',el:'shadow',q:3,L:3,t:90,fx:'drain',d:'A ghostly skull tears out the enemy’s life for you.'},
+ meteor:{n:'Meteor',el:'fire',q:2,L:4,t:85,fx:'burn',d:'A falling star. Few things survive it.'},
+ timestop:{n:'Time Stop',el:'arcane',q:3,L:3,t:70,fx:'freeze2',d:'Stops time, then shatters it. The enemy loses two turns.'},
+ judgment:{n:'Judgment',el:'light',q:3,L:4,t:100,fx:'heal',d:'A giant sword of light falls from the heavens.'},
+ tempest:{n:'Tempest',el:'storm',q:4,L:3,t:75,fx:'crit',d:'A tornado full of lightning.'},
+ oblivion:{n:'Oblivion',el:'shadow',q:4,L:4,t:90,fx:'execute',d:'Opens a black hole. Erases anything that isn’t a boss.'}};
+const DG_ORDER=Object.keys(DG_SP);DG_ORDER.forEach((k,i)=>{const s=DG_SP[k];s.rank=i+1;s.pow=Math.round(10*Math.pow(1.15,i));});
+const DG_START=['spark','ember','glimmer','frostbite','fireball','icelance','ward','lightning','blizzard','holy','inferno','meteor'];
 const DG_EN={
- slime:{n:'Green Slime',hp:24,atk:7,weak:'fire',d:'Wobbly, sticky, and surprisingly rude.'},
- rat:{n:'Giant Rat',hp:20,atk:8,d:'The size of a dog. Very bitey.'},
- bat:{n:'Cave Bat',hp:16,atk:7,weak:'storm',d:'Swoops out of the dark.'},
- skeleton:{n:'Skeleton',hp:26,atk:8,weak:'light',res:'shadow',d:'Rattles when it walks.'},
- goblin:{n:'Goblin Thief',hp:24,atk:9,weak:'ice',steal:6,d:'Grabs a few coins every time it hits you.'},
- mushroom:{n:'Spore Cap',hp:28,atk:7,weak:'fire',res:'nature',d:'A mushroom that walks. And sneezes.'},
- spider:{n:'Tomb Spider',hp:26,atk:9,weak:'fire',d:'Eight legs, eight eyes, no manners.'},
- ghost:{n:'Wailing Ghost',hp:24,atk:10,weak:'light',res:'nature',d:'Vines pass right through it.'},
- imp:{n:'Fire Imp',hp:26,atk:10,weak:'ice',res:'fire',d:'Fire only tickles it.'},
- golem:{n:'Stone Golem',hp:40,atk:9,weak:'storm',armor:1,d:'Armored. Spells that pierce do full damage.'},
- mimic:{n:'Mimic',hp:32,atk:11,weak:'arcane',g:30,d:'That was not a chest.'},
- wraith:{n:'Wraith',hp:32,atk:11,weak:'light',res:'ice',d:'A cold shadow with a colder grip.'},
- troll:{n:'Cave Troll',hp:44,atk:12,weak:'fire',regen:6,d:'Heals a little every turn.'},
- icegolem:{n:'Frost Golem',hp:42,atk:11,weak:'fire',res:'ice',armor:1,d:'Armored, and ice barely scratches it.'},
- knight:{n:'Shadow Knight',hp:46,atk:13,weak:'light',res:'shadow',armor:1,d:'Heavy armor and a heavier sword.'},
- basilisk:{n:'Basilisk',hp:42,atk:13,weak:'ice',res:'nature',d:'Don’t look it in the eye.'},
- eye:{n:'Watcher Eye',hp:38,atk:14,weak:'shadow',res:'arcane',d:'It sees every spell coming.'},
- ogre:{n:'Ogre Brute',hp:110,atk:14,weak:'storm',boss:1,d:'Guards the stairs out of the first floor.'},
- lich:{n:'Lich King',hp:160,atk:17,weak:'light',res:'shadow',boss:1,d:'An ancient wizard who never stopped.'},
- dragon:{n:'Ember Dragon',hp:220,atk:21,weak:'ice',res:'fire',boss:1,d:'The heart of the dungeon. Breathes fire.'}};
-const DG_FL=[{n:'The Mossy Halls',pool:['slime','rat','bat','skeleton','goblin','mushroom'],boss:'ogre'},
- {n:'The Bone Crypt',pool:['skeleton','spider','ghost','imp','golem','wraith','goblin'],boss:'lich'},
- {n:'The Ember Depths',pool:['imp','troll','icegolem','knight','basilisk','eye','wraith'],boss:'dragon'}];
-const DG_ROOMS=5;
-const dgCost=s=>s.q*(s.L+1),dgBand=k=>{const c=dgCost(DG_SP[k]);return c<=2?0:c<=6?1:2;};
-function dgLen(){const n=+state.settings.dgLen;return[1,2,3].includes(n)?n:2;}
-function dgRec(){const R=state.dg||(state.dg={g:0,w:0,best:0,bestN:0,gold:0,book:DG_START.slice()});if(!Array.isArray(R.book)||!R.book.length)R.book=DG_START.slice();return R;}
+ slime:{n:'Green Slime',hp:22,atk:7,weak:'fire',d:'Wobbly, sticky, and surprisingly rude.'},
+ rat:{n:'Giant Rat',hp:18,atk:8,d:'The size of a dog. Very bitey.'},
+ bat:{n:'Cave Bat',hp:15,atk:7,weak:'storm',d:'Swoops out of the dark.'},
+ skeleton:{n:'Skeleton',hp:24,atk:8,weak:'light',res:'shadow',d:'Rattles when it walks.'},
+ goblin:{n:'Goblin Thief',hp:22,atk:9,weak:'ice',steal:6,d:'Grabs a few coins every time it hits you.'},
+ mushroom:{n:'Spore Cap',hp:26,atk:7,weak:'fire',res:'nature',d:'A mushroom that walks. And sneezes.'},
+ spider:{n:'Tomb Spider',hp:24,atk:9,weak:'fire',d:'Eight legs, eight eyes, no manners.'},
+ ghost:{n:'Wailing Ghost',hp:22,atk:10,weak:'light',res:'nature',d:'Vines pass right through it.'},
+ imp:{n:'Fire Imp',hp:24,atk:10,weak:'ice',res:'fire',d:'Fire only tickles it.'},
+ golem:{n:'Stone Golem',hp:36,atk:9,weak:'storm',armor:1,d:'Armored. Spells that pierce do full damage.'},
+ mimic:{n:'Mimic',hp:30,atk:10,weak:'arcane',d:'That was not a chest.'},
+ wraith:{n:'Wraith',hp:30,atk:11,weak:'light',res:'ice',d:'A cold shadow with a colder grip.'},
+ troll:{n:'Cave Troll',hp:40,atk:11,weak:'fire',regen:.06,d:'Heals a little every turn.'},
+ icegolem:{n:'Frost Golem',hp:38,atk:10,weak:'fire',res:'ice',armor:1,d:'Armored, and ice barely scratches it.'},
+ knight:{n:'Shadow Knight',hp:42,atk:12,weak:'light',res:'shadow',armor:1,d:'Heavy armor and a heavier sword.'},
+ basilisk:{n:'Basilisk',hp:38,atk:12,weak:'ice',res:'nature',d:'Don’t look it in the eye.'},
+ eye:{n:'Watcher Eye',hp:34,atk:13,weak:'shadow',res:'arcane',d:'It sees every spell coming.'},
+ ogre:{n:'Ogre Brute',hp:100,atk:12,weak:'storm',boss:1,d:'Guards the stairs. Hits like a falling tree.'},
+ lich:{n:'Lich King',hp:110,atk:13,weak:'light',res:'shadow',boss:1,d:'An ancient wizard who never stopped.'},
+ dragon:{n:'Ember Dragon',hp:120,atk:14,weak:'ice',res:'fire',boss:1,d:'Breathes fire. Hoards gold. Hates wizards.'}};
+const DG_TH=[{n:'The Mossy Halls',pool:['slime','rat','bat','skeleton','goblin','mushroom']},{n:'The Bone Crypt',pool:['skeleton','spider','ghost','imp','golem','wraith','goblin']},
+ {n:'The Ember Depths',pool:['imp','troll','icegolem','knight','basilisk','eye','wraith']},{n:'The Frozen Vault',pool:['icegolem','wraith','ghost','golem','knight','basilisk','spider']},
+ {n:'The Shadow Abyss',pool:['wraith','eye','knight','ghost','imp','troll','basilisk']}];
+const DG_BOSS=['ogre','lich','dragon'],DG_ROOMS=5,DG_HPX=1.5,DG_ATX=1.34;
+const dgFloorName=f=>f<DG_TH.length?DG_TH[f].n:'The Endless Deep',dgBand=k=>Math.min(2,Math.floor((DG_SP[k].rank-1)/10));
+function dgName(k,f){const B=DG_EN[k];return (B.boss?(f>=9?'Eternal ':f>=6?'Ancient ':f>=3?'Elder ':''):(f>=6?'Abyssal ':f>=3?'Dire ':''))+B.n;}
+function dgRec(){const R=state.dg||(state.dg={g:0,deep:0,gold:0,kills:0,book:DG_START.slice()});if(!Array.isArray(R.book)||!R.book.length)R.book=DG_START.slice();if(R.deep==null)R.deep=0;return R;}
 function dgBook(){return dgRec().book;}
-function dgRooms(R,fl){const out=[];for(let i=0;i<DG_ROOMS-1;i++){const x=R();out.push(x<.6?'fight':x<.86?'chest':'fountain');}
- if(fl===0)out[0]='fight';if(out.filter(k=>k==='fight').length<2)out[2]='fight';const f=out.indexOf('fountain');if(f>=0&&out.lastIndexOf('fountain')!==f)out[out.lastIndexOf('fountain')]='chest';out.push('boss');return out;}
-function dgNew(N,seed){const R=tdRng(seed),D={N,R,fl:0,ri:-1,hp:100,max:100,gold:0,kills:0,fled:0,casts:0,fails:0,found:[],potions:0,bosses:0,phase:'map',rooms:null,E:null,offers:[],cast:null,shield:false,msg:'',log:[],over:false,won:false,anim:null,dmg:0,deep:0};
- D.rooms=dgRooms(R,0);return D;}
-function dgEnemy(D,k){const B=DG_EN[k],m=B.boss?1:1+.35*D.fl,a=B.boss?1:1+.3*D.fl,hp=Math.round(B.hp*m);return{k,hp,max:hp,atk:Math.round(B.atk*a),burn:null,frozen:0,weak:false,t0:performance.now()/1000};}
+function dgRooms(R,f){const fp=f<4?.14:f<7?.07:0,out=[];for(let i=0;i<DG_ROOMS-1;i++){const x=R();out.push(x<fp?'fountain':x<fp+.26?'chest':'fight');}
+ if(f===0)out[0]='fight';if(out.filter(k=>k==='fight').length<2)out[2]='fight';const a=out.indexOf('fountain');if(a>=0&&out.lastIndexOf('fountain')!==a)out[out.lastIndexOf('fountain')]='chest';out.push('boss');return out;}
+function dgNew(seed){const R=tdRng(seed),D={R,fl:0,ri:-1,hp:100,max:100,gold:0,kills:0,fled:0,casts:0,fails:0,found:[],potions:0,bosses:0,phase:'map',rooms:null,E:null,offers:[],cast:null,shield:false,msg:'',log:[],over:false,anim:null,dmg:0,deep:0,best:0};D.rooms=dgRooms(R,0);return D;}
+function dgEnemy(D,k){const B=DG_EN[k],f=D.fl,hp=Math.round(B.hp*Math.pow(DG_HPX,f));return{k,hp,max:hp,atk:Math.round(B.atk*Math.pow(DG_ATX,f)),burn:null,frozen:0,weak:false,name:dgName(k,f)};}
+function dgPickEnemy(D){const f=D.fl,pool=f<DG_TH.length?DG_TH[f].pool:Object.keys(DG_EN).filter(k=>!DG_EN[k].boss&&k!=='mimic');return pool[Math.floor(D.R()*pool.length)];}
 function dgOffers(D){const book=dgBook(),R=D.R,by=[[],[],[]];for(const k of book)by[dgBand(k)].push(k);const out=[];
- for(let b=0;b<3;b++){let pool=by[b].filter(k=>!out.includes(k));if(!pool.length)pool=book.filter(k=>!out.includes(k));if(pool.length)out.push(pool[Math.floor(R()*pool.length)]);}return out;}
+ for(let b=0;b<3;b++){let pool=by[b].filter(k=>!out.includes(k));if(!pool.length)pool=book.filter(k=>!out.includes(k));if(pool.length)out.push(pool[Math.floor(R()*pool.length)]);}return out.sort((a,b)=>DG_SP[a].rank-DG_SP[b].rank);}
 function dgMult(sp,E){const B=DG_EN[E.k];let m=1;if(B.weak===sp.el)m*=1.5;if(B.res===sp.el)m*=.5;if(B.armor&&sp.fx!=='pierce')m*=.6;return m;}
 function dgEst(k,E){const sp=DG_SP[k];if(sp.fx==='execute'&&!DG_EN[E.k].boss)return E.hp;return Math.max(1,Math.round(sp.pow*dgMult(sp,E)));}
+function dgFreezes(D){const f=D.fl,p=f<5?1:Math.max(.25,1-.15*(f-4));return D.R()<(DG_EN[D.E.k].boss?Math.min(1,p*.6+(f<5?.4:0)):p);}
+function dgCapHeal(D,h){return Math.max(0,Math.min(D.max-D.hp,Math.min(h,Math.round(D.max*.3))));}
 /* a cast that worked */
-function dgHit(D,k){const sp=DG_SP[k],E=D.E,B=DG_EN[E.k],ev={k,el:sp.el,crit:false,dmg:0,heal:0,kill:false,exec:false,chill:false};
+function dgHit(D,k){const sp=DG_SP[k],E=D.E,B=DG_EN[E.k],ev={k,el:sp.el,crit:false,dmg:0,heal:0,kill:false,exec:false,chill:false,shrug:false};
  let dmg=sp.pow*dgMult(sp,E);if(sp.fx==='crit'&&D.R()<.25){dmg*=2;ev.crit=true;}dmg=Math.max(1,Math.round(dmg));if(sp.fx==='execute'&&!B.boss){dmg=E.hp;ev.exec=true;}
  E.hp=Math.max(0,E.hp-dmg);ev.dmg=dmg;D.dmg+=dmg;D.casts++;
- if(sp.fx==='heal')ev.heal=sp.fv;if(sp.fx==='drain')ev.heal=Math.round(dmg/2);if(ev.heal){const h=Math.min(D.max-D.hp,ev.heal);D.hp+=h;ev.heal=h;}
- if(sp.fx==='burn'||sp.fx==='poison')E.burn={n:2,d:sp.fv};if(sp.fx==='freeze')E.frozen=Math.max(E.frozen,1);if(sp.fx==='freeze2')E.frozen=2;if(sp.fx==='chill'&&D.R()<.4){E.frozen=Math.max(E.frozen,1);ev.chill=true;}
+ if(sp.fx==='heal')ev.heal=dgCapHeal(D,Math.round(sp.pow*.15));if(sp.fx==='drain')ev.heal=dgCapHeal(D,Math.round(dmg*.4));D.hp+=ev.heal;
+ if(sp.fx==='burn'||sp.fx==='poison')E.burn={n:2,d:Math.max(2,Math.round(sp.pow*.2))};
+ if(E.hp>0&&(sp.fx==='freeze'||sp.fx==='freeze2'||(sp.fx==='chill'&&D.R()<.4))){if(dgFreezes(D)){E.frozen=Math.max(E.frozen,sp.fx==='freeze2'?2:1);ev.chill=true;}else ev.shrug=true;}
  if(sp.fx==='weaken')E.weak=true;if(sp.fx==='shield')D.shield=true;ev.kill=E.hp<=0;return ev;}
 /* the enemy's turn after a cast it survived */
-function dgEnemyTurn(D){const E=D.E,B=DG_EN[E.k],ev={burn:0,regen:0,frozen:false,dmg:0,blocked:false,stole:0,kill:false};
+function dgEnemyTurn(D){const E=D.E,B=DG_EN[E.k],ev={burn:0,regen:0,frozen:false,dmg:0,blocked:false,half:false,stole:0,kill:false};
  if(E.burn){ev.burn=Math.min(E.hp,E.burn.d);E.hp-=ev.burn;D.dmg+=ev.burn;E.burn.n--;if(E.burn.n<=0)E.burn=null;if(E.hp<=0){ev.kill=true;return ev;}}
- if(B.regen&&E.hp<E.max){ev.regen=Math.min(B.regen,E.max-E.hp);E.hp+=ev.regen;}
- if(E.frozen>0){E.frozen--;ev.frozen=true;return ev;}if(D.shield){D.shield=false;ev.blocked=true;return ev;}
- const d=E.weak?Math.ceil(E.atk/2):E.atk;D.hp=Math.max(0,D.hp-d);ev.dmg=d;if(B.steal&&D.gold>0){ev.stole=Math.min(D.gold,B.steal);D.gold-=ev.stole;}return ev;}
+ if(B.regen&&E.hp<E.max){ev.regen=Math.min(Math.round(E.max*B.regen),E.max-E.hp);E.hp+=ev.regen;}
+ if(E.frozen>0){E.frozen--;ev.frozen=true;return ev;}let d=E.weak?Math.ceil(E.atk/2):E.atk;
+ if(D.shield){D.shield=false;if(D.fl<5){ev.blocked=true;return ev;}d=Math.ceil(d/2);ev.half=true;}
+ D.hp=Math.max(0,D.hp-d);ev.dmg=d;if(B.steal&&D.gold>0){ev.stole=Math.min(D.gold,B.steal*(1+D.fl));D.gold-=ev.stole;}return ev;}
 /* a cast that failed: the enemy hits harder */
 function dgFail(D){const E=D.E;let d=Math.ceil((E.weak?E.atk/2:E.atk)*1.5);const ev={dmg:0,blocked:false};if(D.shield){D.shield=false;d=Math.ceil(d/2);ev.blocked=true;}D.hp=Math.max(0,D.hp-d);ev.dmg=d;D.fails++;return ev;}
-function dgScroll(D){const book=dgBook(),locked=Object.keys(DG_SP).filter(k=>!book.includes(k));if(!locked.length)return null;const k=locked[Math.floor(D.R()*locked.length)];book.push(k);D.found.push(k);save();return k;}
-function dgLoot(D){const E=D.E,B=DG_EN[E.k],L={gold:B.g||Math.round(E.max/3+D.R()*6),scroll:null,potion:0};
- if(B.boss){L.gold+=40+20*D.fl;L.potion=Math.round(D.max*.3);L.scroll=dgScroll(D);D.bosses++;}else if(D.R()<.18)L.potion=20;
- D.gold+=L.gold;D.kills++;if(L.potion){const h=Math.min(D.max-D.hp,L.potion);D.hp+=h;L.potion=h;}return L;}
+function dgScroll(D){const book=dgBook(),locked=DG_ORDER.filter(k=>!book.includes(k));if(!locked.length)return null;const k=locked[Math.floor(D.R()*locked.length)];book.push(k);D.found.push(k);save();return k;}
+function dgLoot(D){const E=D.E,B=DG_EN[E.k],L={gold:Math.round(E.max/4+D.R()*6+3),scroll:null,potion:0,maxup:0};
+ if(B.boss){L.gold+=40+30*D.fl;L.maxup=20;D.max+=20;D.hp+=20;L.potion=dgCapHeal(D,Math.round(D.max*.3));L.scroll=dgScroll(D);D.bosses++;}else if(D.R()<.18)L.potion=dgCapHeal(D,Math.round(D.max*.2));
+ D.hp+=L.potion;D.gold+=L.gold;D.kills++;return L;}
 function dgChest(D){const r=D.R();if(r<.1)return{mimic:true};
- if(r<.55){D.potions++;if(D.hp>=D.max){D.max+=10;D.hp+=10;return{maxup:10};}const h=Math.min(D.max-D.hp,35);D.hp+=h;return{potion:h};}
- if(r<.8){const g=15+Math.floor(D.R()*25);D.gold+=g;return{gold:g};}const k=dgScroll(D);if(k)return{scroll:k};D.gold+=30;return{gold:30};}
+ if(r<.55){D.potions++;if(D.hp>=D.max){D.max+=10;D.hp+=10;return{maxup:10};}const h=Math.min(D.max-D.hp,Math.round(35+D.max*.1));D.hp+=h;return{potion:h};}
+ if(r<.78){const g=Math.round((15+D.R()*25)*(1+D.fl*.5));D.gold+=g;return{gold:g};}const k=dgScroll(D);if(k)return{scroll:k};const g=30*(1+D.fl);D.gold+=g;return{gold:g};}
+/* deep floors drain you a little every room, so every run ends somewhere */
+function dgDeepDrain(D){if(D.fl<7)return 0;const d=Math.ceil(D.max*Math.min(.5,.1+.06*(D.fl-7)));D.hp=Math.max(0,D.hp-d);return d;}
+/*DG-ENGINE-END*/
 /* ---- running a game ---- */
 function dgSetup(){if(!isPro()){openPaywall('dg');return;}go('dgsetup');}
-function dgGo(){if(!isPro()){openPaywall('dg');return;}if(!bankReady){toast('Loading questions. One second.');return;}dgRec();const D=dgNew(dgLen(),(Date.now()%1e6)+3);dgParts=[];dgPops=[];
- sess={kind:'lr',dg:D,items:[],i:-1,res:[],combo:0,maxCombo:0,label:'Wizard’s Dungeon'};D.msg=`You light your staff and step into <b>${DG_FL[0].n}</b>.`;go('session');dgMusicStart();}
+function dgGo(){if(!isPro()){openPaywall('dg');return;}if(!bankReady){toast('Loading questions. One second.');return;}const R=dgRec(),D=dgNew((Date.now()%1e6)+3);D.best=R.deep;dgParts=[];dgPops=[];
+ sess={kind:'lr',dg:D,items:[],i:-1,res:[],combo:0,maxCombo:0,label:'Wizard’s Dungeon'};D.msg=`You light your staff and step into <b>${dgFloorName(0)}</b>.`;go('session');dgMusicStart();}
 const dgNow=()=>performance.now()/1000;
-function dgEnter(){const D=sess.dg;if(D.phase!=='map')return;D.ri++;const k=D.rooms[D.ri],F=DG_FL[D.fl];D.deep=D.fl*DG_ROOMS+D.ri+1;D.anim={k:'door',t0:dgNow()};D.shield=false;
- if(k==='fight'||k==='boss'){const ek=k==='boss'?F.boss:F.pool[Math.floor(D.R()*F.pool.length)];D.E=dgEnemy(D,ek);D.offers=dgOffers(D);D.phase='fight';
-  D.msg=k==='boss'?`The <b>${DG_EN[ek].n}</b> blocks the stairs.`:`A <b>${DG_EN[ek].n}</b> appears!`;tone(k==='boss'?110:196,.18,'square',.03);if(k==='boss')tone(98,.3,'square',.03,.18);}
- else if(k==='chest'){D.E=null;D.phase='chest';D.msg='A treasure chest sits in the corner.';}
- else{D.E=null;D.phase='fountain';D.msg='A glowing fountain bubbles in the middle of the room.';}
- renderDgBoard();}
+function dgEnter(){const D=sess.dg;if(D.phase!=='map')return;D.ri++;const k=D.rooms[D.ri];D.deep=D.fl*DG_ROOMS+D.ri+1;D.anim={k:'door',t0:dgNow()};D.shield=false;
+ const drained=dgDeepDrain(D),dmsg=drained?` The deep drains you: <b>−${drained}</b> health.`:'';
+ if(D.hp<=0){D.E=null;dgDie(`The darkness on floor ${D.fl+1} is too much.`);return;}
+ if(k==='fight'||k==='boss'){const ek=k==='boss'?DG_BOSS[D.fl%3]:dgPickEnemy(D);D.E=dgEnemy(D,ek);D.offers=dgOffers(D);D.phase='fight';
+  D.msg=(k==='boss'?`The <b>${D.E.name}</b> blocks the stairs.`:`A <b>${D.E.name}</b> appears!`)+dmsg;tone(k==='boss'?110:196,.18,'square',.03);if(k==='boss')tone(98,.3,'square',.03,.18);}
+ else if(k==='chest'){D.E=null;D.phase='chest';D.msg='A treasure chest sits in the corner.'+dmsg;}
+ else{D.E=null;D.phase='fountain';D.msg='A glowing fountain bubbles in the middle of the room.'+dmsg;}
+ if(drained)dgPop(58,70,'-'+drained,'#C8B0F0',true);renderDgBoard();}
 function dgPick(i){const D=sess.dg;if(D.phase!=='fight')return;const k=D.offers[i];if(!k)return;const sp=DG_SP[k];D.cast={k,n:sp.q,L:sp.L,t:sp.t,done:0,ok:true};D.phase='q';dgMusicStop();dgNewQ();}
 function dgNewQ(){sess.items.push(gymPick(sess.dg.cast.L));sess.i=sess.items.length-1;beginItem();renderSession();window.scrollTo(0,0);}
 function dgAnswer(ok,L){const D=sess.dg,c=D.cast;c.done++;if(!ok)c.ok=false;D.log.push({id:cur().id,ok,L,sp:c.k,fl:D.fl,ri:D.ri});}
@@ -2145,35 +2158,36 @@ function dgTick(){const D=sess.dg;if(D.phase!=='q'||sess.checked)return;const le
  if(el){el.textContent=mmss(n);el.classList.toggle('low',left<=10);}if(left<=10&&n!==D._tick&&n>0){D._tick=n;SFX.tick();}if(left<=0)dgTimeout();}
 function dgTimeout(){const D=sess.dg;if(D.phase!=='q'||sess.checked)return;stopTick();sess.checked=true;const it=cur();markSeen(it.id);D.cast.done++;D.cast.ok=false;D.log.push({id:it.id,ok:false,L:D.cast.L,sp:D.cast.k,fl:D.fl,ri:D.ri,to:true});
  SFX.wrong();toast('Out of time. The spell fizzles.');dgResolveFail();}
-function dgAfter(ms,f){clearTimeout(dgT);dgT=setTimeout(()=>{if(view==='session'&&sess&&sess.dg)f();},ms);}
 let dgT=0;
-function dgResolveCast(){const D=sess.dg,sp=DG_SP[D.cast.k],ev=dgHit(D,D.cast.k);D.phase='anim';D.anim={k:'cast',t0:dgNow(),el:sp.el,ev};D.msg=`You cast <b>${sp.n}</b>!`;renderDgBoard();dgMusicStart();dgSndCast(sp.el);
- dgAfter(1150,()=>{if(ev.kill){dgWin();return;}const e2=dgEnemyTurn(D);D.anim={k:'enemy',t0:dgNow(),ev:e2};const B=DG_EN[D.E.k];
-  D.msg=e2.kill?`The ${B.n} burns away.`:e2.frozen?`The ${B.n} is frozen and can’t move.`:e2.blocked?`Your shield blocks the ${B.n}’s attack.`:`The ${B.n} hits you for ${e2.dmg}.${e2.stole?` It swipes ${e2.stole} gold!`:''}`;renderDgBoard();
-  if(!e2.frozen&&!e2.blocked&&!e2.kill)dgSndHit();dgAfter(e2.kill?700:950,()=>{if(e2.kill){dgWin();return;}if(D.hp<=0){dgDie();return;}D.offers=dgOffers(D);D.phase='fight';D.msg=`The ${B.n} has ${D.E.hp} health left. Pick your next spell.`;renderDgBoard();});});}
-function dgResolveFail(){const D=sess.dg,B=DG_EN[D.E.k],ev=dgFail(D),boss=!!B.boss;D.phase='anim';D.anim={k:'fizzle',t0:dgNow(),ev};D.msg='The spell fizzles…';renderDgBoard();dgMusicStart();tone(180,.2,'sawtooth',.03);
- dgAfter(700,()=>{D.anim={k:'enemy',t0:dgNow(),ev:{dmg:ev.dmg,blocked:false,big:true}};D.msg=`The ${B.n} hits you for ${ev.dmg}${ev.blocked?' (your shield took half)':''}.`;renderDgBoard();dgSndHit();
-  dgAfter(1000,()=>{if(D.hp<=0){dgDie();return;}if(boss){D.offers=dgOffers(D);D.phase='fight';D.msg=`You stagger back, but the ${B.n} still blocks the stairs. Try again.`;}else{D.fled++;D.phase='fled';D.E=null;D.msg=`You run for it and find another passage deeper into the dungeon.`;}renderDgBoard();});});}
+function dgAfter(ms,f){clearTimeout(dgT);dgT=setTimeout(()=>{if(view==='session'&&sess&&sess.dg)f();},ms);}
+function dgResolveCast(){const D=sess.dg,sp=DG_SP[D.cast.k],X=DG_FX[D.cast.k],ev=dgHit(D,D.cast.k);D.phase='anim';D.anim={k:'cast',t0:dgNow(),sp:D.cast.k,el:sp.el,ev};D.msg=`You cast <b>${sp.n}</b>!`;renderDgBoard();dgMusicStart();dgSndCast(sp.el,X.hit);
+ dgAfter((X.dur+.2)*1000,()=>{const E=D.E;if(ev.kill){dgWin();return;}const e2=dgEnemyTurn(D);D.anim={k:'enemy',t0:dgNow(),ev:e2};
+  D.msg=(ev.shrug?`The ${E.name} shrugs off the freeze. `:'')+(e2.kill?`The ${E.name} burns away.`:e2.frozen?`The ${E.name} is frozen and can’t move.`:e2.blocked?`Your shield blocks the ${E.name}’s attack.`:`The ${E.name} hits you for ${e2.dmg}${e2.half?' (your shield took half)':''}.${e2.stole?` It swipes ${e2.stole} gold!`:''}`);renderDgBoard();
+  if(!e2.frozen&&!e2.blocked&&!e2.kill)dgSndHit();dgAfter(e2.kill?700:950,()=>{if(e2.kill){dgWin();return;}if(D.hp<=0){dgDie();return;}D.offers=dgOffers(D);D.phase='fight';D.msg=`The ${E.name} has ${E.hp} health left. Pick your next spell.`;renderDgBoard();});});}
+function dgResolveFail(){const D=sess.dg,E=D.E,B=DG_EN[E.k],ev=dgFail(D),boss=!!B.boss;D.phase='anim';D.anim={k:'fizzle',t0:dgNow(),ev};D.msg='The spell fizzles…';renderDgBoard();dgMusicStart();tone(180,.2,'sawtooth',.03);
+ dgAfter(700,()=>{D.anim={k:'enemy',t0:dgNow(),ev:{dmg:ev.dmg,blocked:false,big:true}};D.msg=`The ${E.name} hits you for ${ev.dmg}${ev.blocked?' (your shield took half)':''}.`;renderDgBoard();dgSndHit();
+  dgAfter(1000,()=>{if(D.hp<=0){dgDie();return;}if(boss){D.offers=dgOffers(D);D.phase='fight';D.msg=`You stagger back, but the ${E.name} still blocks the stairs. Try again.`;}else{D.fled++;D.phase='fled';D.E=null;D.msg=`You run for it and find another passage.`;}renderDgBoard();});});}
 function dgWin(){const D=sess.dg,E=D.E,B=DG_EN[E.k],L=dgLoot(D);E.dead=dgNow();D.phase='loot';tone(523,.08,'square',.03);tone(784,.12,'square',.03,.08);
- D.msg=`You ${B.boss?'defeated':'beat'} the <b>${B.n}</b>! +${L.gold} gold${L.potion?`, and you heal ${L.potion}`:''}.${L.scroll?` You found a spell scroll: <b>${DG_SP[L.scroll].n}</b>!`:''}`;
- if(B.boss){confetti(80);if(D.fl+1>=D.N){D.won=true;D.phase='won';D.msg+=` The dungeon is yours.`;dgMusicStop();setTimeout(()=>confetti(140),500);}}renderDgBoard();}
-function dgDie(){const D=sess.dg;D.phase='dead';D.msg=`You collapse on ${DG_FL[D.fl].n}, room ${D.ri+1}. Your spellbook is safe for next time.`;dgMusicStop();tone(196,.3,'triangle',.05);tone(147,.4,'triangle',.05,.25);renderDgBoard();}
+ D.msg=`You ${B.boss?'defeated':'beat'} the <b>${E.name}</b>! +${L.gold} gold${L.potion?`, and you heal ${L.potion}`:''}.${L.maxup?` Your max health goes up by ${L.maxup}.`:''}${L.scroll?` You found a spell scroll: <b>${DG_SP[L.scroll].n}</b>!`:''}`;
+ if(B.boss)confetti(80);renderDgBoard();}
+function dgDie(why){const D=sess.dg;D.phase='dead';const rec=D.deep>D.best;D.msg=`${why?why+' ':''}You fall on floor ${D.fl+1}, room ${Math.max(1,D.ri+1)}.${rec?' That’s your deepest run yet!':''} Your spellbook is safe for next time.`;dgMusicStop();tone(196,.3,'triangle',.05);tone(147,.4,'triangle',.05,.25);if(rec&&D.best)setTimeout(()=>confetti(100),400);renderDgBoard();}
 function dgOnward(){const D=sess.dg;if(!['loot','fled','opened','drank'].includes(D.phase))return;D.E=null;
- if(D.ri>=D.rooms.length-1){D.fl++;D.ri=-1;D.rooms=dgRooms(D.R,D.fl);D.msg=`You take the stairs down to <b>${DG_FL[D.fl].n}</b>.`;}else D.msg='';D.phase='map';renderDgBoard();}
+ if(D.ri>=D.rooms.length-1){D.fl++;D.ri=-1;D.rooms=dgRooms(D.R,D.fl);D.msg=`You take the stairs down to <b>${dgFloorName(D.fl)}</b>${D.fl>=DG_TH.length?`, floor ${D.fl+1}`:''}.${D.fl===7?' The air here is heavy. From now on, every room drains you.':''}`;}else D.msg='';D.phase='map';renderDgBoard();}
 function dgOpen(){const D=sess.dg;if(D.phase!=='chest')return;const r=dgChest(D);D.anim={k:'chest',t0:dgNow(),r};
  if(r.mimic){D.E=dgEnemy(D,'mimic');D.offers=dgOffers(D);D.phase='fight';D.msg='The chest grows teeth. It’s a <b>Mimic</b>!';tone(150,.2,'square',.04);renderDgBoard();return;}
  D.phase='opened';D.msg=r.potion!=null?`A healing potion! You drink it and heal ${r.potion}.`:r.maxup?`A healing potion, but you’re already at full health. Your max health goes up by ${r.maxup} instead.`:r.gold?`${r.gold} gold coins!`:`A spell scroll! <b>${DG_SP[r.scroll].n}</b> is now in your spellbook.`;
  [523,659,784].forEach((q,i)=>tone(q,.08,'square',.025,i*.06));renderDgBoard();}
 function dgDrink(){const D=sess.dg;if(D.phase!=='fountain')return;const h=Math.min(D.max-D.hp,Math.round(D.max*.4));D.hp+=h;D.phase='drank';D.anim={k:'heal',t0:dgNow()};D.msg=h?`The water glows as you drink. You heal ${h}.`:'You’re already at full health, but the water tastes great.';tone(659,.1,'sine',.05);tone(988,.16,'sine',.05,.08);renderDgBoard();}
-function dgEnd(){const D=sess.dg;if(D.over)return;D.over=true;clearTimeout(dgT);dgMusicStop();const R=dgRec();R.g++;if(D.won)R.w++;const tot=D.N*DG_ROOMS;if(!R.bestN||D.deep/tot>R.best/R.bestN||(D.deep/tot===R.best/R.bestN&&tot>R.bestN)){R.best=D.deep;R.bestN=tot;}R.gold=Math.max(R.gold||0,D.gold);
- const bonus=(D.won?40:0)+D.bosses*10;D.xp=bonus;if(bonus){const r=addXP(bonus);reward(r);}save();finish();}
+function dgEnd(){const D=sess.dg;if(D.over)return;D.over=true;clearTimeout(dgT);dgMusicStop();const R=dgRec();R.g++;R.deep=Math.max(R.deep||0,D.deep);R.gold=Math.max(R.gold||0,D.gold);R.kills=(R.kills||0)+D.kills;
+ const bonus=D.bosses*15+D.fl*10;D.xp=bonus;if(bonus){const r=addXP(bonus);reward(r);}save();finish();}
 function dgLeave(){closeModal();clearTimeout(dgT);dgMusicStop();stopTick();sess=null;go('home');}
 function dgAct(a,b){const D=sess&&sess.dg;
- if(a==='dg-setup')return dgSetup();if(a==='dg-go'||a==='dg-again')return dgGo();if(a==='dg-leave')return dgLeave();if(a==='dg-len'){state.settings.dgLen=+b.dataset.n;save();renderDgSetup();return;}
+ if(a==='dg-setup')return dgSetup();if(a==='dg-go'||a==='dg-again')return dgGo();if(a==='dg-leave')return dgLeave();
  if(a==='dg-book'){dgBookModal();return;}if(a==='dg-music'){state.settings.dgMusic=state.settings.dgMusic===false;save();if(dgMusicOn())dgMusicStart();else dgMusicStop();const m=$('[data-act=dg-music]');if(m){m.innerHTML=dgMusicOn()?ICON.sound:ICON.mute;m.setAttribute('aria-pressed',dgMusicOn());}return;}
  if(!D)return;if(a==='dg-enter')dgEnter();else if(a==='dg-spell')dgPick(+b.dataset.i);else if(a==='dg-open')dgOpen();else if(a==='dg-drink')dgDrink();else if(a==='dg-onward')dgOnward();else if(a==='dg-end')dgEnd();
- else if(a==='dg-info'){const k=b.dataset.k,B=DG_EN[k];modal(`<div class="tdinfo"><img src="${dgEnIcon(k,3)}" alt=""><h2>${B.n}</h2><p>${esc(B.d)}</p><p class="muted">${dgTraits(k).join(' · ')||'No special weaknesses.'}</p><button class="btn" data-act="close">Got it</button></div>`);}}
+ else if(a==='dg-info'){const k=b.dataset.k,B=DG_EN[k],E=D.E,me=E&&E.k===k;modal(`<div class="tdinfo"><img src="${dgEnIcon(k,3)}" alt=""><h2>${me?E.name:B.n}</h2><p>${esc(B.d)}</p><p class="muted">${me?`Health ${E.hp}/${E.max} · hits for ${E.atk}`:''}${me&&dgTraits(k).length?' · ':''}${dgTraits(k).join(' · ')}</p><button class="btn" data-act="close">Got it</button></div>`);}}
 function dgTraits(k){const B=DG_EN[k],t=[];if(B.weak)t.push(`Weak to ${DG_EL[B.weak].n.toLowerCase()}`);if(B.res)t.push(`Resists ${DG_EL[B.res].n.toLowerCase()}`);if(B.armor)t.push('Armored');if(B.regen)t.push('Heals each turn');if(B.steal)t.push('Steals gold');if(B.boss)t.push('Boss');return t;}
+const dgDepthTxt=n=>n?`floor ${Math.floor((n-1)/DG_ROOMS)+1}, room ${(n-1)%DG_ROOMS+1}`:'';
 
 /* ---- screens ---- */
 const dgCoin=()=>'<i class="tdcoin" aria-hidden="true"></i>',dgHeart=()=>'<i class="tdheart" aria-hidden="true"></i>';
@@ -2183,51 +2197,148 @@ const DG_RICON={fight:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1
  fountain:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2s4 4.5 4 7.5a4 4 0 0 1-8 0C4 6.5 8 2 8 2z" fill="currentColor"/></svg>',
  unk:'<svg viewBox="0 0 16 16" aria-hidden="true"><text x="8" y="12.5" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">?</text></svg>'};
 function dgHudHTML(){const D=sess.dg,on=dgMusicOn(),pct=Math.round(D.hp/D.max*100);
- return `<div class="dghud"><button class="icon" data-act="quit" aria-label="Leave the dungeon">${ICON.x}</button><span class="dgwhere"><small>${esc(DG_FL[D.fl].n)}</small><b>Floor ${D.fl+1}${D.N>1?`/${D.N}`:''} · Room ${Math.max(1,D.ri+1)}/${DG_ROOMS}</b></span>
+ return `<div class="dghud"><button class="icon" data-act="quit" aria-label="Leave the dungeon">${ICON.x}</button><span class="dgwhere"><small>${esc(dgFloorName(D.fl))}</small><b>Floor ${D.fl+1} · Room ${Math.max(1,D.ri+1)}/${DG_ROOMS}</b></span>
  <span class="dghpbar ${pct<=30?'low':''}" aria-label="Health ${D.hp} of ${D.max}"><i style="width:${pct}%"></i><b>${dgHeart()}${D.hp}/${D.max}</b></span><span class="dggold">${dgCoin()}<b>${D.gold}</b></span><button class="tdbtn" data-act="dg-music" aria-pressed="${on}" aria-label="Music">${on?ICON.sound:ICON.mute}</button></div>`;}
 function dgTrack(){const D=sess.dg,live=['fight','anim','chest','fountain'].includes(D.phase);
  return `<ol class="dgtrack" aria-label="Rooms on this floor">${D.rooms.map((k,i)=>{const seen=i<D.ri||(i===D.ri),st=i<D.ri||(i===D.ri&&!live)?'done':i===D.ri?'cur':i===D.ri+1&&D.phase==='map'?'next':'';
   return `<li class="${st}${k==='boss'?' boss':''}" aria-label="${seen?{fight:'Monster',boss:'Boss',chest:'Chest',fountain:'Fountain'}[k]:k==='boss'?'Boss':'Unknown room'}">${DG_RICON[seen||k==='boss'?k:'unk']}</li>`;}).join('')}</ol>`;}
 function dgCostTxt(sp){return `<span class="dglv l${sp.L}">${sp.q} ${GYM[sp.L].name.toLowerCase()} question${sp.q>1?'s':''}</span><span>${sp.t} sec each</span>`;}
+function dgStars(sp){const n=Math.ceil(sp.rank/6);return `<i class="dgtier t${n}" aria-label="Power ${n} of 5">${'★'.repeat(n)}${'<s>★</s>'.repeat(5-n)}</i>`;}
 function dgSpellCard(k,i,E,stat){const sp=DG_SP[k],el=DG_EL[sp.el],m=E?dgMult(sp,E):1,est=E?dgEst(k,E):sp.pow,ex=sp.fx==='execute'&&E&&!DG_EN[E.k].boss,
   note=E?(ex?'Defeats it outright':m>=1.4?'Super effective':m<=.55?'Barely works':m<1?'Blunted by armor':''):'',tag=stat?'div':'button';
- return `<${tag} class="dgsp"${stat?'':` data-act="dg-spell" data-i="${i}"`} style="--e0:${el.c[0]};--e1:${el.c[1]};--e2:${el.c[2]}"><span class="dgsp-top"><i class="dgel" aria-hidden="true"></i><b>${esc(sp.n)}</b><em>${ex?'KO':est+' dmg'}</em></span><span class="dgsp-d">${esc(sp.d)}${note?` <strong class="${m<1&&!ex?'bad':''}">${note}</strong>`:''}</span><span class="dgsp-c">${dgCostTxt(sp)}</span></${tag}>`;}
+ return `<${tag} class="dgsp"${stat?'':` data-act="dg-spell" data-i="${i}"`} style="--e0:${el.c[0]};--e1:${el.c[1]};--e2:${el.c[2]}"><span class="dgsp-top"><i class="dgel" aria-hidden="true"></i><b>${esc(sp.n)}</b>${dgStars(sp)}<em>${ex?'KO':est+' dmg'}</em></span><span class="dgsp-d">${esc(sp.d)}${note?` <strong class="${m<1&&!ex?'bad':''}">${note}</strong>`:''}</span><span class="dgsp-c">${dgCostTxt(sp)}</span></${tag}>`;}
 function dgFoeHTML(){const D=sess.dg,E=D.E;if(!E)return '';const B=DG_EN[E.k],pct=Math.round(E.hp/E.max*100),st=[];if(E.burn)st.push(`Burning (${E.burn.n})`);if(E.frozen)st.push('Frozen');if(E.weak)st.push('Weakened');if(D.shield)st.push('You have a shield');
  return `<div class="dgfoe"><button class="dgfoe-n" data-act="dg-info" data-k="${E.k}"><img src="${dgEnIcon(E.k,2)}" alt=""><span><b>${esc(B.n)}</b><small>${dgTraits(E.k).join(' · ')||'No weaknesses'}</small></span></button><span class="dgebar" aria-label="${B.n} health ${E.hp} of ${E.max}"><i style="width:${pct}%"></i><b>${E.hp}/${E.max}</b></span>${st.length?`<span class="dgst">${st.join(' · ')}</span>`:''}</div>`;}
 function dgPanelHTML(){const D=sess.dg,msg=D.msg?`<p class="dgmsg">${D.msg}</p>`:'';
  if(D.phase==='fight')return `${dgFoeHTML()}${msg}<div class="dgspells" role="group" aria-label="Pick a spell">${D.offers.map((k,i)=>dgSpellCard(k,i,D.E)).join('')}</div>`;
  if(D.phase==='anim')return `${dgFoeHTML()}${msg}`;
- if(D.phase==='map')return `<h3 class="dgfloor">${esc(DG_FL[D.fl].n)}</h3>${dgTrack()}${msg}<p class="dghint">${D.ri<0?'Four rooms, then the boss that guards the stairs.':D.ri>=D.rooms.length-2?'The boss is behind the next door.':'Something waits behind the next door.'}</p>`;
- const found=D.phase==='loot'||D.phase==='opened'||D.phase==='won'?D.found.filter(k=>D._shown!==k).slice(-1):[];
- return `${D.phase==='loot'||D.phase==='won'?'':dgTrack()}${msg}${found.length&&/scroll/.test(D.msg)?`<div class="dgspells one">${dgSpellCard(found[0],-1,null,true)}</div>`:''}`;}
+ if(D.phase==='map')return `<h3 class="dgfloor">${esc(dgFloorName(D.fl))}<small>Floor ${D.fl+1}</small></h3>${dgTrack()}${msg}<p class="dghint">${D.ri<0?'Four rooms, then the boss that guards the stairs.':D.ri>=D.rooms.length-2?'The boss is behind the next door.':'Something waits behind the next door.'}${D.fl>=7?' Every room drains you now.':''}</p>`;
+ const found=D.phase==='loot'||D.phase==='opened'?D.found.slice(-1):[];
+ return `${D.phase==='loot'||D.phase==='dead'?'':dgTrack()}${msg}${found.length&&/scroll/.test(D.msg)?`<div class="dgspells one">${dgSpellCard(found[0],-1,null,true)}</div>`:''}`;}
 function renderDgBoard(){if(!sess||!sess.dg)return;stopTick();app.innerHTML=`<div class="dgboard">${dgHudHTML()}<div class="dgfield" id="dgfield"></div><div class="dgpanel" id="dgpanel">${dgPanelHTML()}</div></div>`;dgMount();paintAction();}
 function dgActHTML(){const D=sess.dg,b=(a,l)=>`<button class="btn" data-act="${a}">${l}</button>`;
  switch(D.phase){case 'map':return b('dg-enter',D.ri<0&&D.fl===0?'Open the first door':D.ri>=D.rooms.length-2?'Face the boss':'Open the next door');case 'chest':return b('dg-open','Open the chest');case 'fountain':return b('dg-drink','Drink from the fountain');
-  case 'loot':case 'opened':case 'drank':case 'fled':return b('dg-onward',D.ri>=D.rooms.length-1?'Take the stairs down':'Onward');case 'dead':case 'won':return b('dg-end','See results');default:return '';}}
+  case 'loot':case 'opened':case 'drank':case 'fled':return b('dg-onward',D.ri>=D.rooms.length-1?'Take the stairs down':'Onward');case 'dead':return b('dg-end','See results');default:return '';}}
 function dgHead(){const D=sess.dg,c=D.cast,sp=DG_SP[c.k],E=D.E,B=DG_EN[E.k],mine=D.log.slice(D.log.length-c.done+(sess.checked?0:0));
  return `<div class="dgqh"><button class="icon" data-act="quit" aria-label="Leave the dungeon">${ICON.x}</button><div class="dgqm"><span class="kicker">Casting ${esc(sp.n)} · question ${Math.min(c.n,c.done+(sess.checked?0:1))} of ${c.n}</span>
  <div class="dgqs"><span class="dghp">${dgHeart()}<b>${D.hp}</b></span><span class="dgvs"><img src="${dgEnIcon(E.k,1)}" alt="">${esc(B.n)} · ${E.hp}</span><span class="tdqp" aria-hidden="true">${Array.from({length:c.n},(_,i)=>`<i class="${i<mine.length?(mine[i].ok?'ok':'no'):(i===mine.length?'cur':'')}"></i>`).join('')}</span></div></div></div>`;}
-function dgBookModal(){const book=dgBook(),all=Object.keys(DG_SP).sort((a,b)=>dgCost(DG_SP[a])-dgCost(DG_SP[b]));
- modal(`<div class="dgbook"><h2>Spellbook</h2><p class="muted">${book.length} of ${all.length} found. Chests and bosses drop scrolls with new spells.</p><div class="dgspells">${all.map(k=>book.includes(k)?dgSpellCard(k,-1,null,true):`<div class="dgsp locked"><span class="dgsp-top"><i class="dgel" aria-hidden="true"></i><b>Unknown spell</b></span><span class="dgsp-c">${dgCostTxt(DG_SP[k])}</span></div>`).join('')}</div><button class="btn" data-act="close">Close</button></div>`);}
-function renderDgSetup(){const n=dgLen(),R=dgRec(),book=R.book;
+function dgBookModal(){const book=dgBook(),all=DG_ORDER;
+ modal(`<div class="dgbook"><h2>Spellbook</h2><p class="muted">${book.length} of ${all.length} found, weakest to strongest. Chests and bosses drop scrolls with new spells.</p><div class="dgspells">${all.map(k=>book.includes(k)?dgSpellCard(k,-1,null,true):`<div class="dgsp locked"><span class="dgsp-top"><i class="dgel" aria-hidden="true"></i><b>Unknown spell</b>${dgStars(DG_SP[k])}</span><span class="dgsp-c">${dgCostTxt(DG_SP[k])}</span></div>`).join('')}</div><button class="btn" data-act="close">Close</button></div>`);}
+function renderDgSetup(){const R=dgRec(),book=R.book;
  app.innerHTML=`<div class="dgsetup"><div class="shead"><button class="icon" data-act="tab" data-go="home" aria-label="Back">${ICON.back}</button><span class="kicker">Wizard’s Dungeon</span><span></span></div>
- <div class="dgfield solo" id="dgfield"></div><h2 class="tdtitle">Into the dungeon</h2>
- <p class="tdlede">Every monster gives you three spells to choose from. Small spells take one easy question. The biggest take four super hard ones against the clock. Get them all right and the spell lands. Miss one and the monster hits you while you run.</p>
- <h3>How deep?</h3><div class="tchips">${[1,2,3].map(k=>`<button class="btn ${k===n?'':'alt'}" data-act="dg-len" data-n="${k}" aria-pressed="${k===n}">${k} floor${k>1?'s':''}</button>`).join('')}</div>
- <ul class="fbrules"><li>Each floor has four rooms and a boss. Rooms hold monsters, treasure chests (potions, gold, spell scrolls, or a mimic) and healing fountains.</li><li>Monsters have weaknesses. Fire melts slimes, light burns the undead, and armor blunts every spell that doesn’t pierce.</li><li>Run out of health and the run is over. Spells you find stay in your spellbook for good.</li></ul>
- <button class="dgbookbtn" data-act="dg-book"><span class="dgbk" aria-hidden="true"></span><span><b>Spellbook</b><small>${book.length} of ${Object.keys(DG_SP).length} spells found</small></span></button>
+ <div class="dgfield solo" id="dgfield"></div><h2 class="tdtitle">How deep can you go?</h2>
+ <p class="tdlede">Every monster gives you three spells to choose from, and every spell costs something different. A Spark is one super easy question. Oblivion is four super hard ones against the clock. The harder the questions, the harder the spell hits. Get them all right and it lands. Miss one and the monster hits you while you run.</p>
+ <ul class="fbrules"><li>The dungeon never ends. Each floor has four rooms and a boss, and every floor is deadlier than the last. Somewhere around floor 8, even the best wizard falls.</li><li>Rooms hold monsters, treasure chests (potions, gold, spell scrolls, or a mimic) and healing fountains. Beating a boss raises your max health.</li><li>Monsters have weaknesses. Fire melts slimes, light burns the undead, and armor blunts every spell that doesn’t pierce.</li><li>Spells you find stay in your spellbook for good, so every run starts a little stronger.</li></ul>
+ <button class="dgbookbtn" data-act="dg-book"><span class="dgbk" aria-hidden="true"></span><span><b>Spellbook</b><small>${book.length} of ${DG_ORDER.length} spells found</small></span></button>
  <details class="tdguide"><summary>Meet the monsters</summary><ul>${Object.keys(DG_EN).map(k=>`<li><img src="${dgEnIcon(k,2)}" alt=""><span><b>${DG_EN[k].n}</b>${esc(DG_EN[k].d)}<em>${dgTraits(k).join(' · ')}</em></span></li>`).join('')}</ul></details>
- ${R.g?`<p class="muted fbnote">Cleared ${R.w} of ${R.g} · deepest: room ${R.best} of ${R.bestN} · most gold: ${R.gold}</p>`:''}<button class="btn big" data-act="dg-go">${ICON.bolt}<span>Enter the dungeon</span></button></div>`;
+ ${R.g?`<p class="muted fbnote">Deepest: ${dgDepthTxt(R.deep)} · runs: ${R.g} · most gold: ${R.gold}</p>`:''}<button class="btn big" data-act="dg-go">${ICON.bolt}<span>Enter the dungeon</span></button></div>`;
  dgMount();}
-function renderDgResults(){const D=sess.dg,ok=D.log.filter(x=>x.ok).length,xp=sess.res.reduce((t,x)=>t+(x.xp||0),0)+(D.xp||0),won=D.won;
- app.innerHTML=`<section class="tdfinal dgfinal"><div class="stamp anim ${won?'':'red'}">${won?'Victory':'Defeated'}</div><h1 class="htitle">${won?`You beat the ${DG_EN[DG_FL[D.N-1].boss].n} and cleared ${D.N===1?'the first floor':D.N===2?'both floors':`all ${D.N} floors`}.`:`You fell on ${DG_FL[D.fl].n}, room ${Math.max(1,D.ri+1)}.`}</h1>
+function renderDgResults(){const D=sess.dg,ok=D.log.filter(x=>x.ok).length,xp=sess.res.reduce((t,x)=>t+(x.xp||0),0)+(D.xp||0),rec=D.deep>D.best;
+ app.innerHTML=`<section class="tdfinal dgfinal"><div class="stamp anim ${rec?'':'red'}">${rec?'New record':'Fallen'}</div><h1 class="htitle">You reached floor ${D.fl+1}, room ${Math.max(1,D.ri+1)}.</h1>${D.best&&!rec?`<p class="dgsub">Your deepest is ${dgDepthTxt(D.best)}.</p>`:''}
  <div class="dgfield" id="dgfield"></div>${xp?`<div class="xpline"><b id="xpc">0</b><span>XP earned${D.xp?` · includes +${D.xp} bonus`:''}</span></div>`:''}
- <dl class="fbbox"><div><dt>Questions right</dt><dd>${ok}/${D.log.length}</dd></div><div><dt>Spells cast</dt><dd>${D.casts}</dd></div><div><dt>Spells fizzled</dt><dd>${D.fails}</dd></div><div><dt>Monsters beaten</dt><dd>${D.kills}</dd></div><div><dt>Bosses</dt><dd>${D.bosses}</dd></div><div><dt>Gold</dt><dd>${D.gold}</dd></div><div><dt>Damage dealt</dt><dd>${D.dmg}</dd></div><div><dt>Best streak</dt><dd>${sess.maxCombo}</dd></div></dl>
+ <dl class="fbbox"><div><dt>Questions right</dt><dd>${ok}/${D.log.length}</dd></div><div><dt>Spells cast</dt><dd>${D.casts}</dd></div><div><dt>Deepest floor</dt><dd>${D.fl+1}</dd></div><div><dt>Monsters beaten</dt><dd>${D.kills}</dd></div><div><dt>Bosses</dt><dd>${D.bosses}</dd></div><div><dt>Gold</dt><dd>${D.gold}</dd></div><div><dt>Damage dealt</dt><dd>${D.dmg}</dd></div><div><dt>Best streak</dt><dd>${sess.maxCombo}</dd></div></dl>
  ${D.found.length?`<h3 class="sect">New in your spellbook</h3><div class="dgspells">${D.found.map(k=>dgSpellCard(k,-1,null,true)).join('')}</div>`:''}</section>
  <h3 class="sect">Your questions</h3><section class="card"><ol class="rlist">${D.log.map(x=>`<li class="${x.ok?'ok':'no'}">${x.ok?ICON.check:ICON.x}<span>${esc(typeSub(Q[x.id]))}<small class="fbl">${esc(DG_SP[x.sp].n)} · ${GYM[x.L].name}${x.to?' · out of time':''}</small></span></li>`).join('')}</ol>${D.log.some(x=>!x.ok&&!x.to)?'<p class="muted" style="font-size:15px">Missed questions come back in Review tomorrow, then on a spaced schedule.</p>':''}</section>
  <div class="row2 wide"><button class="btn" data-act="dg-again">${ICON.redo} Play again</button><button class="btn alt" data-act="tab" data-go="home">Done</button></div>`;
  if(xp)countUp(xp);dgMount();}
-function dgCardHTML(){const R=state.dg,pro=isPro(),art=dgCardArt();return `<button class="gamecard dgcard" data-act="dg-setup" style="--gw:#1E1830;--ga:#C8A8FF">${art?`<img class="gc-img" src="${art}" alt="">`:''}<span class="gc-txt"><b>Wizard’s Dungeon</b><small>Pick one of three spells for every monster. Bigger spells cost harder questions against the clock. Find potions, gold and new spells on the way down.</small>${R&&R.g?`<small class="gc-best">Cleared ${R.w} of ${R.g} · deepest: room ${R.best} of ${R.bestN}</small>`:''}</span>${pro?'':'<i class="protag">Pro</i>'}</button>`;}
+function dgCardHTML(){const R=state.dg,pro=isPro(),art=dgCardArt();return `<button class="gamecard dgcard" data-act="dg-setup" style="--gw:#1E1830;--ga:#C8A8FF">${art?`<img class="gc-img" src="${art}" alt="">`:''}<span class="gc-txt"><b>Wizard’s Dungeon</b><small>Pick one of three spells for every monster. Bigger spells cost harder questions against the clock, and hit much harder. The dungeon never ends. How deep can you go?</small>${R&&R.deep?`<small class="gc-best">Deepest: ${dgDepthTxt(R.deep)}</small>`:''}</span>${pro?'':'<i class="protag">Pro</i>'}</button>`;}
+
+/* ---- spell effects: one script per spell; hit is when the damage lands ---- */
+const dgCl=v=>v<0?0:v>1?1:v,dgEz=p=>{p=dgCl(p);return p*p*(3-2*p);},dgLp=(a,b,p)=>a+(b-a)*p;
+function dgQd(p,x0,y0,cx,cy,x1,y1){const q=1-p;return[q*q*x0+2*q*p*cx+p*p*x1,q*q*y0+2*q*p*cy+p*p*y1];}
+function dgGlow(g,x,y,r,rgb,a){if(r<=0||a<=0)return;g.globalCompositeOperation='lighter';const gr=g.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,`rgba(${rgb},${a.toFixed(3)})`);gr.addColorStop(1,`rgba(${rgb},0)`);g.fillStyle=gr;g.fillRect(x-r,y-r,r*2,r*2);g.globalCompositeOperation='source-over';}
+function dgRing(g,x,y,rx,ry,c,n){n=n||Math.max(12,Math.round(rx*2));g.fillStyle=c;for(let i=0;i<n;i++){const a=i/n*6.283;g.fillRect(Math.round(x+Math.cos(a)*rx),Math.round(y+Math.sin(a)*ry),1,1);}}
+function dgStar(g,x,y,r,c){x=Math.round(x);y=Math.round(y);g.fillStyle=c;g.fillRect(x-r,y,r*2+1,1);g.fillRect(x,y-r,1,r*2+1);if(r>2)g.fillRect(x-1,y-1,3,3);}
+function dgFlame(g,x,y,w,h,now,s){for(let i=0;i<h;i+=2){const p=i/h,ww=Math.max(1,Math.round(w*(1-p*.8)+Math.sin(now*20+i+s)*1.2));g.fillStyle=p<.3?'#FFE07A':p<.6?'#FF8A2E':'#C8351E';g.fillRect(Math.round(x-ww/2),Math.round(y-i-2),ww,2);}}
+function dgBoltL(g,x0,y0,x1,y1,c1,c2,w){tdZig(g,x0,y0,x1,y1,c1,w+1,7);tdZig(g,x0,y0,x1,y1,c2,w,7);}
+function dgFlash(g,a,c){if(a>0){g.fillStyle=`rgba(${c||'255,255,255'},${Math.min(1,a).toFixed(3)})`;g.fillRect(0,0,DGW,DGH);}}
+const DG_FX={
+ spark:{dur:.75,hit:.32,f(g,u,S){if(u<.3&&Math.random()<.7)dgPart(S.sx+(Math.random()-.5)*10,S.sy+(Math.random()-.5)*10,{life:.15,max:.15,c:'#FFFFFF'});if(u>.18&&u<.4){dgBoltL(g,S.sx,S.sy,S.tx,S.ty,S.C[1],'#FFFFFF',2);dgGlow(g,S.tx,S.ty,20,'200,190,255',.7);dgGlow(g,S.sx,S.sy,12,'200,190,255',.6);}}},
+ ember:{dur:.95,hit:.62,f(g,u,S){for(let i=0;i<3;i++){const p=(u-.08-i*.08)/.42;if(p<0||p>1)continue;const[x,y]=dgQd(p,S.sx,S.sy,(S.sx+S.tx)/2,S.sy-24-i*6,S.tx,S.ty+(i-1)*4),fl=Math.floor(S.now*20+i)%2;
+  tdE(g,x,y,3,3,fl?'#FF5A1F':'#C8351E');tdE(g,x,y,2,2,fl?'#FFB02E':'#FF8A2E');g.fillStyle='#FFE07A';g.fillRect(Math.round(x),Math.round(y)-1,1,2);dgPart(x,y,{vx:-8,vy:-6,life:.3,max:.3,c:'#FF8A2E',s:2});dgGlow(g,x,y,12,'255,140,60',.5);}}},
+ glimmer:{dur:1,hit:.62,f(g,u,S){if(u<.35)for(let i=0;i<4;i++){const a=S.now*6+i*1.57,r=12+u*10;dgStar(g,58+Math.cos(a)*r,100+Math.sin(a)*r*.6,1,'#FFF4C0');}
+  const p=(u-.25)/.37;if(p>=0&&p<=1){const[x,y]=dgQd(p,S.sx,S.sy,(S.sx+S.tx)/2,S.sy-30,S.tx,S.ty);dgStar(g,x,y,5,'#FFFFFF');dgStar(g,x,y,3,'#FFE07A');dgGlow(g,x,y,18,'255,230,140',.6);dgPart(x,y,{life:.3,max:.3,c:'#FFF4C0'});}}},
+ frostbite:{dur:.95,hit:.5,f(g,u,S){if(u<.12)return;const p=dgEz((u-.12)/.38),gap=16*(1-p)+2;g.globalAlpha=u<.8?1:Math.max(0,1-(u-.8)/.15);
+  for(let i=0;i<5;i++){const x=S.tx-12+i*6;tdPoly(g,[[x,S.ty-gap-6],[x+5,S.ty-gap-6],[x+2.5,S.ty-gap+1]],i%2?'#F0FCFF':'#8FD3F5');tdPoly(g,[[x,S.ty+gap+6],[x+5,S.ty+gap+6],[x+2.5,S.ty+gap-1]],i%2?'#8FD3F5':'#F0FCFF');}
+  g.fillStyle='#2E7BC8';g.fillRect(S.tx-13,S.ty-gap-8,30,2);g.fillRect(S.tx-13,S.ty+gap+6,30,2);g.globalAlpha=1;}},
+ leafblade:{dur:1.2,hit:.58,f(g,u,S){for(let i=0;i<4;i++){const p=(u-.08-i*.05)/.45;let x,y;if(p<0)continue;if(p<=1)[x,y]=dgQd(p,S.sx,S.sy,(S.sx+S.tx)/2,S.sy-34+i*6,S.tx,S.ty);else{const q=(p-1)*1.4;if(q>1)continue;[x,y]=dgQd(q,S.tx,S.ty,(S.sx+S.tx)/2,S.ty+30-i*6,S.sx,S.sy);}
+  const r=Math.floor(S.now*16+i)%2;tdPoly(g,r?[[x-6,y],[x,y-3],[x+6,y],[x,y+3]]:[[x,y-6],[x+3,y],[x,y+6],[x-3,y]],i%2?'#7CD65A':'#3E9A40');g.fillStyle='#DFFFB0';g.fillRect(Math.round(x)-1,Math.round(y),3,1);dgPart(x,y,{life:.25,max:.25,c:'#7CD65A'});}}},
+ hex:{dur:1.15,hit:.68,f(g,u,S){const fy=S.ey+1;if(u>.08&&u<1.05){const p=dgEz((u-.08)/.4),r=4+p*18;g.globalAlpha=u>.9?Math.max(0,1-(u-.9)/.15):1;dgRing(g,S.tx,fy,r,r*.35,'#B07AF0',48);dgRing(g,S.tx,fy,r-3,(r-3)*.35,'#7A56B8',40);
+   for(let i=0;i<6;i++){const an=S.now*2+i*1.047;g.fillStyle='#E0C8FF';g.fillRect(Math.round(S.tx+Math.cos(an)*r)-1,Math.round(fy+Math.sin(an)*r*.35)-1,2,2);}g.globalAlpha=1;}
+  const q=dgCl((u-.42)/.26);if(q>0&&u<1){const s=Math.round(3+q*7),cx=S.tx,cy=S.ty-4;g.globalAlpha=u>.8?Math.max(0,1-(u-.8)/.2):1;tdLine(g,cx-s,cy-s,cx+s,cy+s,'#C8A8FF',2);tdLine(g,cx+s,cy-s,cx-s,cy+s,'#C8A8FF',2);dgGlow(g,cx,cy,s*2,'176,120,240',.5);g.globalAlpha=1;}}},
+ fireball:{dur:1.05,hit:.5,f(g,u,S){const p=(u-.1)/.4;if(p>=0&&p<1){const pe=p*p*.5+p*.5,x=dgLp(S.sx,S.tx,pe),y=dgLp(S.sy,S.ty,pe)-Math.sin(pe*Math.PI)*8;tdE(g,x,y,7,6,'#C8351E');tdE(g,x+.5,y-.5,5,4.5,'#FF8A2E');tdE(g,x+1,y-1,2.5,2,'#FFE07A');dgGlow(g,x,y,22,'255,140,40',.6);
+   dgPart(x-3,y,{vx:-30+Math.random()*10,vy:(Math.random()-.5)*14,life:.3,max:.3,c:Math.random()<.5?'#FF8A2E':'#C8351E',s:2});if(Math.random()<.4)dgPart(x-4,y,{vx:-10,vy:-8,life:.5,max:.5,c:'#5D6474',s:2});}
+  const q=(u-.5)/.35;if(q>=0&&q<1){const r=4+q*16;g.globalAlpha=1-q*q;tdE(g,S.tx,S.ty,r,r*.8,q<.3?'#FFFFFF':q<.6?'#FFE07A':'#FF8A2E');tdE(g,S.tx,S.ty,r*.6,r*.5,q<.5?'#FFFFFF':'#FFB02E');g.globalAlpha=1;dgGlow(g,S.tx,S.ty,r*2,'255,150,50',.6*(1-q));}}},
+ icelance:{dur:.9,hit:.42,f(g,u,S,A){const p=(u-.15)/.27;if(p>=0&&p<1){const x=dgLp(S.sx,S.tx,p),y=dgLp(S.sy,S.ty,p);for(let i=3;i>0;i--){g.globalAlpha=.3/i;tdPoly(g,[[x+11-i*8,y],[x-i*8,y-2],[x-11-i*8,y],[x-i*8,y+2]],'#8FD3F5');}g.globalAlpha=1;
+   tdPoly(g,[[x+11,y],[x,y-3],[x-11,y],[x,y+3]],'#8FD3F5');tdPoly(g,[[x+11,y],[x,y-3],[x-11,y]],'#F0FCFF');dgGlow(g,x,y,10,'150,210,255',.4);}
+  if(u>=.42&&!A.sh){A.sh=1;for(let i=0;i<10;i++){const a=Math.random()*6.283;dgPart(S.tx,S.ty,{vx:Math.cos(a)*50,vy:Math.sin(a)*40-10,g:80,life:.5,max:.5,c:i%2?'#F0FCFF':'#8FD3F5',s:2});}}}},
+ chainzap:{dur:1,hit:.56,f(g,u,S){const cx=(S.sx+S.tx)/2,cy=6;if(u>.18&&u<.44){dgBoltL(g,S.sx,S.sy,cx,cy,S.C[1],'#FFFFFF',1);dgGlow(g,cx,cy,16,'200,190,255',.6);}
+  if(u>.38&&u<.64){dgBoltL(g,cx,cy,S.tx,S.ty,S.C[1],'#FFFFFF',2);dgGlow(g,S.tx,S.ty,18,'200,190,255',.55);}if(u>.38&&u<.42)dgFlash(g,.25);}},
+ thorns:{dur:1.2,hit:.56,f(g,u,S){const h=Math.round(dgEz((u-.12)/.4)*28*(u>1?Math.max(0,1-(u-1)/.2):1));if(h<=0)return;
+  for(let i=0;i<5;i++){const bx=S.tx-16+i*8;for(let j=0;j<h;j++){const x=bx+Math.round(Math.sin(j*.3+i)*2);g.fillStyle=j%3?'#2E5A26':'#3E7A2E';g.fillRect(x,S.ey-j,2,1);if(j%5===2){g.fillStyle='#E0392F';g.fillRect(x+(i%2?2:-1),S.ey-j,1,1);}}}}},
+ ward:{dur:1.15,hit:.68,f(g,u,S){const p=dgEz((u-.05)/.35),cx=60,cy=100,R=20;if(u<1.1){g.globalAlpha=u>.9?Math.max(0,1-(u-.9)/.2):1;const n=Math.floor(p*6);
+   for(let i=0;i<n;i++){const a0=i*1.047-1.57,a1=a0+1.047;tdLine(g,cx+Math.cos(a0)*R,cy+Math.sin(a0)*R*1.2,cx+Math.cos(a1)*R,cy+Math.sin(a1)*R*1.2,'#E07CFF',1);}if(p>=1)dgGlow(g,cx,cy,26,'200,120,255',.25);g.globalAlpha=1;}
+  const q=dgCl((u-.4)/.28);if(q>0&&q<1){const x=dgLp(80,S.tx,q),r=6+q*10;dgRing(g,x,S.ty,r*.5,r,'#E07CFF',30);dgRing(g,x-3,S.ty,r*.4,r*.85,'#FFE0FF',24);}}},
+ drain:{dur:1.4,hit:.46,f(g,u,S){if(u>.12&&u<.5){const fl=Math.floor(S.now*30)%2;tdLine(g,S.sx,S.sy,S.tx,S.ty,fl?'#7A56B8':'#2A1E46',2);tdLine(g,S.sx,S.sy,S.tx,S.ty,'#D0B8FF',1);dgGlow(g,S.tx,S.ty,12,'150,100,220',.5);}
+  for(let i=0;i<6;i++){const p=(u-.5-i*.08)/.45;if(p<0||p>1)continue;const[x,y]=dgQd(p,S.tx,S.ty,(S.tx+60)/2,S.ty-30+(i%3)*14,60,100);tdE(g,x,y,2,2,'#E0392F');g.fillStyle='#FFB0A0';g.fillRect(Math.round(x),Math.round(y)-1,1,1);dgGlow(g,x,y,6,'255,60,60',.4);}}},
+ lightning:{dur:1.05,hit:.5,f(g,u,S){if(u<.5)dgFlash(g,dgCl(u/.3)*.3,'10,10,30');if(u>.44&&u<.66){const x0=S.tx+Math.round((Math.random()-.5)*10);dgBoltL(g,x0,0,S.tx,S.ty,S.C[1],'#FFFFFF',3);
+   tdZig(g,S.tx+(x0-S.tx)/2,S.ty/2,S.tx-18,S.ty/2+22,S.C[1],1,3);tdZig(g,S.tx,S.ty*.3,S.tx+16,S.ty*.3+18,S.C[1],1,3);dgGlow(g,S.tx,S.ty,30,'210,200,255',.6);}if(u>.44&&u<.5)dgFlash(g,.55);}},
+ blizzard:{dur:1.4,hit:.78,f(g,u,S){const k=dgCl(u/.4)*(u>1.1?Math.max(0,1-(u-1.1)/.3):1);dgFlash(g,k*.18,'200,230,255');
+  for(let i=0;i<Math.round(k*30);i++){const y=(i*37+Math.floor(S.now*60)*7)%DGH,x=((i*91)+S.now*260)%(DGW+40)-20;g.fillStyle=i%3?'#FFFFFF':'#BFE6F5';g.fillRect(Math.round(x),y,i%4?4:6,1);}
+  if(u>.5){g.globalAlpha=dgCl((u-.5)/.3)*.75;for(let i=0;i<8;i++){g.fillStyle=i%2?'#F0FCFF':'#8FD3F5';g.fillRect(S.tx-12+((i*7)%24),S.ey-4-((i*11)%24),3,3);}g.globalAlpha=1;}}},
+ holy:{dur:1.25,hit:.66,f(g,u,S){const w=Math.round(dgEz((u-.1)/.4)*12*(u>1?Math.max(0,1-(u-1)/.25):1));if(w<=0)return;g.globalCompositeOperation='lighter';g.fillStyle='rgba(255,220,120,.45)';g.fillRect(S.tx-w,0,w*2,S.ey);
+  g.fillStyle='rgba(255,255,230,.6)';g.fillRect(S.tx-Math.ceil(w/3),0,Math.ceil(w*2/3),S.ey);g.globalCompositeOperation='source-over';dgRing(g,S.tx,S.ey,w*1.4,w*.45,'#FFE07A',40);for(let i=0;i<3;i++)dgStar(g,S.tx+(i-1)*Math.round(w/2),(S.now*90+i*40)%S.ey,1,'#FFFFFF');}},
+ vines:{dur:1.4,hit:.72,f(g,u,S){const h=Math.round(dgEz((u-.1)/.55)*40);g.globalAlpha=u>1.15?Math.max(0,1-(u-1.15)/.25):1;
+  for(let v=0;v<2;v++)for(let j=0;j<h;j++){const x=S.tx+Math.sin(j*.32+v*3.14+S.now*2)*13;g.fillStyle=j%4?'#2E7A34':'#4CA040';g.fillRect(Math.round(x)-1,S.ey-j,3,1);if(j%9===4){g.fillStyle='#7CD65A';g.fillRect(Math.round(x)+2,S.ey-j-1,2,2);}}
+  g.globalAlpha=1;if(u>.72&&u<1.3&&Math.random()<.5)dgPart(S.tx+(Math.random()-.5)*18,S.ty+8,{vy:-16,life:.6,max:.6,c:Math.random()<.5?'#9CFF5A':'#5ACB3A',s:2});}},
+ missiles:{dur:1.45,hit:.9,f(g,u,S,A){for(let i=0;i<5;i++){const p=(u-.08-i*.08)/.5;if(p>1&&!A['m'+i]){A['m'+i]=1;dgBurst(S.tx,S.ty,6,S.C,30);}if(p<0||p>1)continue;
+  const[x,y]=dgQd(p,S.sx,S.sy,(S.sx+S.tx)/2,S.sy+[-50,40,-30,55,-15][i],S.tx,S.ty);tdE(g,x,y,2.5,2.5,'#E07CFF');g.fillStyle='#FFFFFF';g.fillRect(Math.round(x),Math.round(y),1,1);dgGlow(g,x,y,9,'220,120,255',.5);dgPart(x,y,{life:.2,max:.2,c:'#9A2EC8'});}}},
+ shadowbolt:{dur:1.15,hit:.52,f(g,u,S,A){const p=(u-.14)/.38;if(p>=0&&p<1){const pe=p*p,x=dgLp(S.sx,S.tx,pe),y=dgLp(S.sy,S.ty,pe);for(let i=3;i>=0;i--){g.globalAlpha=i?.25/i:1;const xx=x-i*9;tdPoly(g,[[xx+13,y],[xx,y-3],[xx-13,y],[xx,y+3]],i?'#7A56B8':'#120C20');}
+   g.globalAlpha=1;tdLine(g,x-12,y,x+12,y,'#D0B8FF',1);dgGlow(g,x,y,12,'120,80,200',.45);}
+  if(u>=.52&&!A.imp){A.imp=1;for(let i=0;i<22;i++){const a=i/22*6.283,r=26;dgPart(S.tx+Math.cos(a)*r,S.ty+Math.sin(a)*r,{vx:-Math.cos(a)*r*3,vy:-Math.sin(a)*r*3,life:.33,max:.33,c:i%2?'#7A56B8':'#D0B8FF',s:2});}}}},
+ flamewall:{dur:1.5,hit:.86,f(g,u,S){const rise=dgEz((u-.05)/.3),go=dgEz((u-.4)/.46),x0=dgLp(84,S.tx-10,go),h=Math.round(rise*30*(u>1.2?Math.max(0,1-(u-1.2)/.25):1));if(h<=0)return;
+  for(let i=0;i<4;i++)dgFlame(g,x0+i*5,S.ey+2,7,h-(i%2)*4,S.now,i*3);dgGlow(g,x0+8,S.ey-h/2,h,'255,130,40',.5);if(Math.random()<.6)dgPart(x0+Math.random()*18,S.ey-h,{vy:-30,vx:(Math.random()-.5)*10,life:.4,max:.4,c:'#FFB02E'});}},
+ glacier:{dur:1.4,hit:.72,f(g,u,S,A){const c=dgCl((u-.08)/.4);if(u<1.2){g.fillStyle='#E0F6FF';for(const ang of[-2.8,-.3,2.9,.25])for(let j=0;j<c*30;j+=2)g.fillRect(Math.round(S.tx+Math.cos(ang)*j),Math.round(S.ey+2+Math.sin(ang)*j*.3),2,1);}
+  const h=Math.round(dgEz((u-.5)/.22)*54);if(h>0&&u<1.15){tdPoly(g,[[S.tx-10,S.ey+2],[S.tx+10,S.ey+2],[S.tx+2,S.ey+2-h]],'#8FD3F5');tdPoly(g,[[S.tx-10,S.ey+2],[S.tx-1,S.ey+2],[S.tx+2,S.ey+2-h]],'#F0FCFF');tdPoly(g,[[S.tx+4,S.ey+2],[S.tx+16,S.ey+2],[S.tx+13,S.ey-h*.4]],'#5BAEE8');dgGlow(g,S.tx,S.ey-h/2,h*.7,'150,210,255',.35);}
+  if(u>=1.15&&!A.sh){A.sh=1;for(let i=0;i<16;i++){const a=Math.random()*6.283;dgPart(S.tx,S.ey-24,{vx:Math.cos(a)*50,vy:Math.sin(a)*50-20,g:90,life:.6,max:.6,c:i%2?'#F0FCFF':'#8FD3F5',s:2});}}}},
+ inferno:{dur:1.6,hit:.96,f(g,u,S){dgFlash(g,dgCl(u/.3)*(u>1.3?Math.max(0,1-(u-1.3)/.3):1)*.15,'255,90,20');
+  for(let i=0;i<5;i++){const t=(u-.08-i*.1)/.38;if(t<0||t>1)continue;const x=90+i*20,h=Math.round(Math.sin(t*Math.PI)*32);dgFlame(g,x,S.ey+3,8,h,S.now,i);dgGlow(g,x,S.ey-h/2,h*.8,'255,120,40',.4);}
+  const t=(u-.7)/.5;if(t>0&&t<1){const h=Math.round(Math.sin(t*Math.PI)*70);for(let i=0;i<3;i++)dgFlame(g,S.tx-6+i*6,S.ey+3,12,h-(i===1?0:10),S.now,i*5);dgGlow(g,S.tx,S.ey-h/2,h,'255,140,40',.6);}}},
+ radiance:{dur:1.45,hit:.76,f(g,u,S){const L=dgEz((u-.05)/.6)*220,a=u>1.05?Math.max(0,1-(u-1.05)/.35):1,cx=60,cy=96;if(L>0&&a>0){g.globalCompositeOperation='lighter';g.fillStyle=`rgba(255,235,160,${(.22*a).toFixed(3)})`;
+   for(let i=0;i<14;i++){const an=i/14*6.283+S.now*.6;g.beginPath();g.moveTo(cx,cy);g.lineTo(cx+Math.cos(an-.07)*L,cy+Math.sin(an-.07)*L);g.lineTo(cx+Math.cos(an+.07)*L,cy+Math.sin(an+.07)*L);g.closePath();g.fill();}g.globalCompositeOperation='source-over';dgGlow(g,cx,cy,30,'255,240,180',.6*a);}
+  if(u>.7&&u<.8)dgFlash(g,.7*(1-(u-.7)/.1),'255,255,240');}},
+ quake:{dur:1.75,hit:.88,f(g,u,S){if(u>.15&&u<1.25)dgShake=Math.max(dgShake,1.4);const c=dgCl((u-.15)/.5);g.fillStyle='#1B1410';let x=70,y=S.ey+6;for(let i=0;i<c*30;i++){x+=4.2;y+=Math.round(Math.sin(i*1.7)*2);g.fillRect(Math.round(x),y,4,1);}
+  if(u>.55&&u<1.1&&Math.random()<.6)for(let k=0;k<2;k++)dgPart(S.tx+(Math.random()-.5)*34,S.ey+2,{vx:(Math.random()-.5)*40,vy:-60-Math.random()*50,g:160,life:.9,max:.9,c:Math.random()<.5?'#6E6458':'#9A8E7E',s:3});
+  if(u>.6&&u<1.3&&Math.random()<.5)dgPart(S.tx+(Math.random()-.5)*40,S.ey,{vx:(Math.random()-.5)*20,vy:-8,life:.8,max:.8,c:'#B8A890',s:2});}},
+ thunder:{dur:1.9,hit:1.16,f(g,u,S){const cl=dgEz(u/.4)*(u>1.55?Math.max(0,1-(u-1.55)/.35):1);dgFlash(g,cl*.35,'15,15,35');for(let i=0;i<7;i++){const x=S.tx-70+i*24+Math.sin(S.now+i)*4,y=-14+cl*20;tdE(g,x,y,16,9,'#3A3E52');tdE(g,x-3,y-2,12,6,'#50566E');}
+  if(u>.3&&u<1.6){g.fillStyle='rgba(170,190,230,.5)';for(let i=0;i<Math.round(cl*30);i++)g.fillRect(Math.round((i*53+S.now*200)%DGW),Math.round((i*29+S.now*320)%DGH),1,4);}
+  for(const[t0,dx]of[[.66,-22],[.9,18],[1.12,0]])if(u>t0&&u<t0+.16){dgBoltL(g,S.tx+dx,8,S.tx+dx*.3,S.ty,S.C[1],'#FFFFFF',dx?2:3);dgGlow(g,S.tx+dx*.3,S.ty,26,'210,200,255',.5);if(u<t0+.05)dgFlash(g,.45);}}},
+ soulrend:{dur:1.7,hit:.88,f(g,u,S){const p=(u-.14)/.72;if(p>=0&&p<1){const x=dgLp(S.sx,S.tx-6,p),y=dgLp(S.sy,S.ty,p)+Math.sin(p*12)*6;for(let i=3;i>0;i--){g.globalAlpha=.15*i/3;tdE(g,x-i*8,y,6,6,'#9EC8F0');}g.globalAlpha=1;
+   const jaw=p>.75?Math.round((p-.75)*16):0,rx=Math.round(x),ry=Math.round(y);tdBall(g,x,y,7,6,['#7A9EC8','#C8E0F4','#FFFFFF']);g.fillStyle='#0E1020';g.fillRect(rx-4,ry-2,3,3);g.fillRect(rx+1,ry-2,3,3);g.fillRect(rx-1,ry+2,2,1);g.fillStyle='#C8E0F4';g.fillRect(rx-4,ry+4+jaw,8,2);dgGlow(g,x,y,14,'150,200,255',.45);}
+  if(u>.88&&u<1.05)for(let i=0;i<3;i++)tdLine(g,S.tx-10+i*6,S.ty-12,S.tx-4+i*6,S.ty+10,'#E0392F',1);
+  for(let i=0;i<5;i++){const q=(u-.95-i*.07)/.5;if(q<0||q>1)continue;const[x,y]=dgQd(q,S.tx,S.ty,(S.tx+60)/2,S.ty-40+i*8,60,96);tdE(g,x,y,2,3,'#C8E0F4');g.fillStyle='#FFFFFF';g.fillRect(Math.round(x),Math.round(y)-1,1,1);dgGlow(g,x,y,6,'180,220,255',.4);}}},
+ meteor:{dur:2.05,hit:1.22,f(g,u,S,A){dgFlash(g,dgCl(u)*(u>1.5?Math.max(0,1-(u-1.5)/.5):1)*.3,'120,20,10');
+  const p=(u-.3)/.92;if(p>=0&&p<1){const pe=p*p,x=dgLp(S.tx-150,S.tx,pe),y=dgLp(-40,S.ty,pe);for(let i=1;i<10;i++){g.globalAlpha=1-i/10;tdE(g,x-i*7,y-i*4,7-i*.5,5-i*.4,i<3?'#FFE07A':i<6?'#FF8A2E':'#C8351E');}g.globalAlpha=1;
+   tdBall(g,x,y,7,7,['#3A2418','#6B4A2B','#A87A4A']);g.fillStyle='#FFB02E';g.fillRect(Math.round(x)+2,Math.round(y)-5,3,2);dgGlow(g,x,y,26,'255,140,40',.6);dgPart(x,y,{vx:-40+Math.random()*20,vy:-20+Math.random()*12,life:.5,max:.5,c:Math.random()<.4?'#5D6474':'#FF8A2E',s:2});}
+  const q=(u-1.22)/.55;if(q>=0&&q<1){if(q<.08)dgFlash(g,.8);g.globalAlpha=1-q;const r=8+q*34;tdE(g,S.tx,S.ty+6,r,r*.75,'#C8351E');tdE(g,S.tx,S.ty+4,r*.75,r*.55,'#FF8A2E');tdE(g,S.tx,S.ty+2,r*.45,r*.35,'#FFE07A');dgRing(g,S.tx,S.ey+2,q*140,q*26,'#FFE07A',90);g.globalAlpha=1;dgGlow(g,S.tx,S.ty,60,'255,150,60',.7*(1-q));}
+  if(u>=1.22&&!A.boom){A.boom=1;dgShake=3.2;for(let i=0;i<30;i++){const a=Math.random()*3.14+3.14;dgPart(S.tx,S.ey,{vx:Math.cos(a)*90,vy:Math.sin(a)*90,g:150,life:.9,max:.9,c:i%3?'#6B4A2B':'#FF8A2E',s:2});}}}},
+ timestop:{dur:1.95,hit:1.28,f(g,u,S,A){const k=dgCl(u/.35)*(u>1.32?Math.max(0,1-(u-1.32)/.3):1),cx=S.tx,cy=S.ty;if(k>0){g.globalCompositeOperation='saturation';g.fillStyle=`rgba(128,128,128,${k.toFixed(3)})`;g.fillRect(0,0,DGW,DGH);g.globalCompositeOperation='source-over';dgFlash(g,k*.15,'120,140,220');
+   dgRing(g,cx,cy,24,24,'#E0C8FF',60);dgRing(g,cx,cy,28,28,'#9A7AE0',70);for(let i=0;i<12;i++){const a=i/12*6.283;g.fillStyle='#FFFFFF';g.fillRect(Math.round(cx+Math.cos(a)*24),Math.round(cy+Math.sin(a)*24),2,2);}
+   const sp=Math.max(0,1-u/1.1),ah=S.now*sp*8+1,am=S.now*sp*1.2;tdLine(g,cx,cy,cx+Math.cos(ah)*18,cy+Math.sin(ah)*18,'#FFFFFF',1);tdLine(g,cx,cy,cx+Math.cos(am)*12,cy+Math.sin(am)*12,'#E0C8FF',2);}
+  if(u>=1.28&&!A.gl){A.gl=1;dgShake=2;A.cr=Array.from({length:9},(_,i)=>i/9*6.283+Math.random()*.4);for(let i=0;i<18;i++){const a=Math.random()*6.283;dgPart(cx,cy,{vx:Math.cos(a)*70,vy:Math.sin(a)*70,g:60,life:.7,max:.7,c:'#E0F0FF',s:2});}}
+  if(A.cr&&u<1.6){g.globalAlpha=Math.max(0,1-(u-1.28)/.32);for(const a of A.cr){let x=cx,y=cy;for(let j=0;j<10;j++){const nx=x+Math.cos(a+(j%2?.2:-.2))*12,ny=y+Math.sin(a+(j%2?.2:-.2))*12;tdLine(g,x,y,nx,ny,'#FFFFFF',1);x=nx;y=ny;}}g.globalAlpha=1;}}},
+ judgment:{dur:2.05,hit:1.28,f(g,u,S,A){const b=dgEz(u/.6)*(u>1.6?Math.max(0,1-(u-1.6)/.4):1);if(b>0){g.globalCompositeOperation='lighter';const gr=g.createLinearGradient(0,0,0,S.ey);gr.addColorStop(0,`rgba(255,230,150,${(.5*b).toFixed(3)})`);gr.addColorStop(1,'rgba(255,230,150,0)');g.fillStyle=gr;g.fillRect(S.tx-30,0,60,S.ey);g.globalCompositeOperation='source-over';}
+  const p=(u-.55)/.73;if(p>=0&&p<1){const tip=dgLp(-70,S.ey-4,p*p),x=S.tx;g.fillStyle='#FFFFFF';g.fillRect(x-3,tip-50,7,44);g.fillStyle='#FFF4C0';g.fillRect(x-3,tip-50,2,44);tdPoly(g,[[x-3,tip-6],[x+4,tip-6],[x+.5,tip]],'#FFFFFF');g.fillStyle='#E0B43A';g.fillRect(x-11,tip-53,23,4);g.fillStyle='#9C7A18';g.fillRect(x-1,tip-63,3,10);tdE(g,x+.5,tip-65,3,3,'#FFE07A');dgGlow(g,x,tip-25,40,'255,230,140',.55);}
+  const q=(u-1.28)/.6;if(q>=0&&q<1){g.globalAlpha=1-q;dgRing(g,S.tx,S.ey,q*90,q*20,'#FFE07A',80);dgRing(g,S.tx,S.ey,q*60,q*13,'#FFFFFF',60);g.globalAlpha=1;dgGlow(g,S.tx,S.ty,70,'255,230,150',.8*(1-q));if(q<.1)dgFlash(g,.7,'255,250,220');}
+  if(u>=1.28&&!A.boom){A.boom=1;dgShake=2.6;}}},
+ tempest:{dur:2.1,hit:1.36,f(g,u,S,A){const grow=dgEz((u-.08)/.5),H=Math.round(grow*84);if(H<=0)return;g.globalAlpha=u>1.65?Math.max(0,1-(u-1.65)/.4):1;dgFlash(g,.25*grow,'20,20,40');
+  for(let i=0;i<H;i+=3){const p=i/84,w=6+p*30;dgRing(g,S.tx+Math.sin(S.now*7+i*.15)*(4+p*10),S.ey-i,w,3,i%2?'#9A92B8':'#C8C2E0',Math.round(w));}
+  for(let i=0;i<6;i++){const a=S.now*6+i,r=10+(i%3)*10;g.fillStyle=i%2?'#6E6458':'#8B5A2B';g.fillRect(Math.round(S.tx+Math.cos(a)*r),Math.round(S.ey-10-i*12+Math.sin(a)*3),2,2);}
+  if(Math.floor(S.now*6)%3===0)tdZig(g,S.tx-6,S.ey-H*.8,S.tx+4,S.ey-H*.2,'#FFFFFF',1,4);g.globalAlpha=1;if(u>1.3&&u<1.38){dgBoltL(g,S.tx,0,S.tx,S.ty,S.C[1],'#FFFFFF',3);dgFlash(g,.4);}if(u>=1.36&&!A.boom){A.boom=1;dgShake=2.8;}}},
+ oblivion:{dur:2.25,hit:1.46,f(g,u,S,A){dgFlash(g,dgCl(u/1.2)*(u>1.6?Math.max(0,1-(u-1.6)/.5):1)*.7,'4,2,10');const open=dgEz((u-.2)/.6),col=u>1.46?Math.max(0,1-(u-1.46)/.08):1,cx=S.tx,cy=S.ty-4;
+  if(open>0&&col>0){const R=26*open*col;for(let i=0;i<40;i++){const a=S.now*3+i/40*6.283,rr=R*(.8+.2*Math.sin(i));g.fillStyle=i%3?'#B07AF0':'#FF7AD0';g.fillRect(Math.round(cx+Math.cos(a)*rr),Math.round(cy+Math.sin(a)*rr*.38),2,1);}tdE(g,cx,cy,R*.45,R*.45,'#000000');dgRing(g,cx,cy,R*.47,R*.47,'#7A56B8',30);}
+  if(u>.3&&u<1.45&&Math.random()<.9){const a=Math.random()*6.283,r=90;dgPart(cx+Math.cos(a)*r,cy+Math.sin(a)*r*.6,{vx:-Math.cos(a)*r*1.6,vy:-Math.sin(a)*r,life:.6,max:.6,c:Math.random()<.5?'#D0B8FF':'#7A56B8'});}
+  const q=(u-1.46)/.5;if(q>=0&&q<1){if(q<.15)dgFlash(g,.9*(1-q/.15));g.globalAlpha=1-q;dgRing(g,cx,cy,q*160,q*90,'#FFFFFF',120);g.globalAlpha=1;}if(u>=1.46&&!A.boom){A.boom=1;dgShake=3.4;}}}};
 
 /* ---- art ---- */
 let dgCv=null,dgG=null,dgRAF=0,dgCache={},dgParts=[],dgPops=[],dgShake=0,dgDemo=null,dgCardURL=null;
@@ -2235,7 +2346,9 @@ function dgMemo(key,w,h,draw,outline){if(dgCache[key])return dgCache[key];const 
 function dgTint(key,src,col){return dgMemo(key,src.width,src.height,g=>{g.drawImage(src,0,0);g.globalCompositeOperation='source-atop';g.fillStyle=col;g.fillRect(0,0,src.width,src.height);});}
 const DG_PAL=[{wall:['#3A4A3E','#4C5E4F','#5A6E5C'],mort:'#222C25',floor:['#2C3630','#36423A','#404E44'],dark:'#0E1310'},
  {wall:['#3C3850','#4C4864','#5A5576'],mort:'#211E30',floor:['#2E2A40','#38344C','#433E58'],dark:'#100E18'},
- {wall:['#4A2824','#5C332E','#6E3E36'],mort:'#241210',floor:['#36201C','#422824','#4E302A'],dark:'#160A08'}];
+ {wall:['#4A2824','#5C332E','#6E3E36'],mort:'#241210',floor:['#36201C','#422824','#4E302A'],dark:'#160A08'},
+ {wall:['#3E5A72','#4C6C88','#5C7E9C'],mort:'#24364A',floor:['#6A8AA4','#7C9CB4','#90B0C6'],dark:'#0C1622'},
+ {wall:['#231B30','#2C223E','#372C4E'],mort:'#110C18',floor:['#1C1626','#241C32','#2C233C'],dark:'#050308'}];
 function dgBg(fl){return dgMemo('bg'+fl,DGW,DGH,g=>{const P=DG_PAL[fl],R=tdRng(31+fl);g.fillStyle=P.mort;g.fillRect(0,0,DGW,100);
  for(let r=0;r<13;r++){const y=r*8-2,off=r%2?9:0;for(let x=-off;x<DGW;x+=18){g.fillStyle=P.wall[Math.floor(R()*3)];g.fillRect(x+1,y+1,16,6);g.fillStyle='rgba(255,255,255,.07)';g.fillRect(x+1,y+1,16,1);g.fillStyle='rgba(0,0,0,.18)';g.fillRect(x+1,y+6,16,1);}}
  let y=98;for(const h of[5,7,9,11,13,16]){const w=14+h*2;g.fillStyle=P.mort;g.fillRect(0,y,DGW,h);let x=-Math.floor(R()*w);while(x<DGW){g.fillStyle=P.floor[Math.floor(R()*3)];g.fillRect(x+1,y+1,w-2,h-1);g.fillStyle='rgba(255,255,255,.05)';g.fillRect(x+1,y+1,w-2,1);x+=w;}y+=h;}
@@ -2250,12 +2363,17 @@ function dgBg(fl){return dgMemo('bg'+fl,DGW,DGH,g=>{const P=DG_PAL[fl],R=tdRng(3
  if(fl===1){const sk=(x,yy)=>{tdE(g,x,yy,3,2.5,'#D8D0C0');g.fillStyle='#1B1D2E';g.fillRect(x-2,yy-1,1,1);g.fillRect(x+1,yy-1,1,1);g.fillRect(x-1,yy+1,2,1);};sk(14,124);sk(20,127);sk(240,126);sk(246,123);sk(234,129);
   g.strokeStyle='rgba(220,220,230,.35)';g.lineWidth=1;for(let i=0;i<5;i++){g.beginPath();g.moveTo(0,i*6);g.lineTo(i*6,0);g.stroke();g.beginPath();g.moveTo(DGW,i*6);g.lineTo(DGW-i*6,0);g.stroke();}
   for(const cx of[88,168]){g.fillStyle='#ECE4CC';g.fillRect(cx,80,3,7);g.fillStyle='#FFD447';g.fillRect(cx+1,77,1,2);}}
+ if(fl===3){for(let x=4;x<DGW;x+=9+Math.floor(R()*8)){const L=3+Math.floor(R()*9);tdPoly(g,[[x,0],[x+4,0],[x+2,L]],R()<.5?'#E0F6FF':'#A8D8F0');}for(let i=0;i<90;i++){g.fillStyle=R()<.6?'#F0FCFF':'#C8E8F8';g.fillRect(Math.floor(R()*DGW),100+Math.floor(R()*44),1+Math.floor(R()*3),1);}g.fillStyle='rgba(230,248,255,.25)';g.fillRect(0,92,DGW,6);}
+ if(fl===4){g.fillStyle='#7A3AC8';for(let i=0;i<7;i++){let x=10+Math.floor(R()*236),yy=104+Math.floor(R()*36);for(let k=0;k<9;k++){g.fillRect(x,yy,2,1);x+=Math.floor(R()*3)+1;yy+=Math.floor(R()*3)-1;}}g.fillStyle='#FF6AD0';g.fillRect(124,62,2,1);g.fillRect(130,62,2,1);}
  if(fl===2){g.fillStyle='#FF7A2E';for(let i=0;i<6;i++){let x=20+Math.floor(R()*216),yy=106+Math.floor(R()*34);for(let k=0;k<10;k++){g.fillRect(x,yy,2,1);x+=Math.floor(R()*3)-1+2;yy+=Math.floor(R()*3)-1;}}}
  const vg=g.createRadialGradient(DGW/2,DGH*.55,40,DGW/2,DGH*.55,170);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.55)');g.fillStyle=vg;g.fillRect(0,0,DGW,DGH);});}
-function dgDrawRoom(g,fl,now){g.drawImage(dgBg(fl),0,0);
- for(const tx of[40,216]){const f=Math.sin(now*13+tx)*.5+.5,h=Math.round(f*2);g.fillStyle='#E0502A';g.fillRect(tx-2,31-h,5,6+h);g.fillStyle='#FF9F2E';g.fillRect(tx-1,30-h,3,5+h);g.fillStyle='#FFE07A';g.fillRect(tx,32-h,1,3);}
- g.globalCompositeOperation='lighter';for(const tx of[40,216]){const r=34+Math.sin(now*9+tx)*2,gr=g.createRadialGradient(tx,34,0,tx,34,r);gr.addColorStop(0,'rgba(255,160,80,.28)');gr.addColorStop(1,'rgba(255,160,80,0)');g.fillStyle=gr;g.fillRect(tx-r,34-r,r*2,r*2);}
- if(fl===2){const a=.06+.04*Math.sin(now*2);g.fillStyle=`rgba(255,90,30,${a.toFixed(3)})`;g.fillRect(0,100,DGW,44);}g.globalCompositeOperation='source-over';}
+const DG_TORCH=[['#E0502A','#FF9F2E','#FFE07A','255,160,80'],['#E0502A','#FF9F2E','#FFE07A','255,160,80'],['#E0502A','#FF9F2E','#FFE07A','255,150,70'],['#3E9BE0','#9ED8F0','#F0FCFF','140,200,255'],['#7A3AC8','#C07AF0','#F0D8FF','190,120,255']];
+function dgDrawRoom(g,f,now){const th=f%5,T=DG_TORCH[th];g.drawImage(dgBg(th),0,0);
+ for(const tx of[40,216]){const q=Math.sin(now*13+tx)*.5+.5,h=Math.round(q*2);g.fillStyle=T[0];g.fillRect(tx-2,31-h,5,6+h);g.fillStyle=T[1];g.fillRect(tx-1,30-h,3,5+h);g.fillStyle=T[2];g.fillRect(tx,32-h,1,3);}
+ g.globalCompositeOperation='lighter';for(const tx of[40,216]){const r=34+Math.sin(now*9+tx)*2,gr=g.createRadialGradient(tx,34,0,tx,34,r);gr.addColorStop(0,`rgba(${T[3]},.28)`);gr.addColorStop(1,`rgba(${T[3]},0)`);g.fillStyle=gr;g.fillRect(tx-r,34-r,r*2,r*2);}
+ if(th===2){const a=.06+.04*Math.sin(now*2);g.fillStyle=`rgba(255,90,30,${a.toFixed(3)})`;g.fillRect(0,100,DGW,44);}if(th===4){const a=.05+.04*Math.sin(now*1.6);g.fillStyle=`rgba(150,70,230,${a.toFixed(3)})`;g.fillRect(0,100,DGW,44);}g.globalCompositeOperation='source-over';
+ if(th===3&&Math.random()<.25)dgPart(Math.random()*DGW,-2,{vx:(Math.random()-.5)*6,vy:12+Math.random()*8,life:6,max:6,c:'#F0FCFF'});if(th===4&&Math.random()<.15)dgPart(Math.random()*DGW,100+Math.random()*40,{vx:(Math.random()-.5)*4,vy:-6-Math.random()*6,life:2.5,max:2.5,c:Math.random()<.5?'#C07AF0':'#7A3AC8'});
+ if(f>=5){g.fillStyle=`rgba(120,0,10,${Math.min(.3,.05*(f-4)).toFixed(3)})`;g.fillRect(0,0,DGW,DGH);}}
 /* the wizard: pose 0 standing, 1 casting */
 function dgWizSpr(f,pose){return dgMemo(`wz:${f}:${pose}`,30,42,g=>{const d=f,P='#4B3A9E',S='#3A2C80',L='#6A58C4';
  tdPoly(g,[[7,21],[18,21],[22,40],[3,40]],P);tdPoly(g,[[14,21],[18,21],[22,40],[15,40]],S);g.fillStyle='#E0B43A';g.fillRect(3,39,19,1);g.fillRect(7,28,11,2);g.fillStyle=L;g.fillRect(8,22,2,6);
@@ -2321,15 +2439,15 @@ function dgDrawEnemy(g,D,now,A,u){const E=D.E,B=DG_EN[E.k],z=DG_SZ[E.k]||36,f=Ma
  if(E.dead){const t=now-E.dead;a=1-t/.7;if(a<=0)return;y+=Math.round((1-a)*5);}
  if(A&&A.k==='enemy'&&!A.ev.frozen&&!A.ev.kill)x+=Math.round(-38*Math.sin(Math.PI*Math.min(1,Math.max(0,(u-.05)/.4))));
  tdE(g,x,(B.boss?124:120)+1,z*.32,2.5,'rgba(0,0,0,.4)');const spr=dgEnSpr(E.k,f),sx=Math.round(x-z/2),sy=Math.round(y-z);g.globalAlpha=a;g.drawImage(spr,sx,sy);
- if((A&&A.k==='cast'&&u>.5&&u<.66)||(E.dead&&now-E.dead<.25))g.drawImage(dgTint(`enw:${E.k}:${f}`,spr,'#FFFFFF'),sx,sy);
+ if((A&&A.k==='cast'&&A.hitAt&&now-A.hitAt<.16)||(E.dead&&now-E.dead<.25))g.drawImage(dgTint(`enw:${E.k}:${f}`,spr,'#FFFFFF'),sx,sy);
  if(E.frozen>0){g.globalAlpha=a*.45;g.drawImage(dgTint(`enf:${E.k}:${f}`,spr,'#8FD3F5'),sx,sy);g.globalAlpha=a;for(let i=0;i<4;i++){const px=sx+6+((i*11)%(z-10)),py=sy+z-8-(i%2)*6;g.fillStyle='#E0F6FF';g.fillRect(px,py,2,2);}}
  if(E.burn){for(let i=0;i<3;i++){const ph=now*6+i*2,px=sx+z*.3+i*z*.2,py=sy+6-((ph*3)%6);g.fillStyle=i%2?'#FFB02E':'#FF5A1F';g.fillRect(Math.round(px),Math.round(py),2,2);}}
  g.globalAlpha=1;if(!E.dead&&!D.demo){const bw=B.boss?44:28,bx=Math.round(x-bw/2),by=sy-5;g.fillStyle='rgba(10,10,20,.8)';g.fillRect(bx-1,by-1,bw+2,4);g.fillStyle='#3A1A1A';g.fillRect(bx,by,bw,2);g.fillStyle=E.hp/E.max>.5?'#62C44E':E.hp/E.max>.25?'#FFD447':'#E0392F';g.fillRect(bx,by,Math.round(bw*E.hp/E.max),2);}}
 function dgDrawWizard(g,D,now,A,u){const x=58,y=120;tdE(g,x,y+1,9,2.5,'rgba(0,0,0,.4)');if(D.phase==='dead'&&!(A&&A.k==='enemy'&&u<.9)){dgGrave(g,x,y);return;}
- const pose=A&&A.k==='cast'&&u<.62?1:0,f=Math.floor(now*1.7)%2,spr=dgWizSpr(f,pose),hurt=A&&A.k==='enemy'&&A.ev&&A.ev.dmg&&u>.22&&u<.5,ox=hurt?-2:0;
+ const X=A&&A.k==='cast'?DG_FX[A.sp]:null,pose=X&&u<X.hit+.15?1:0,f=Math.floor(now*1.7)%2,spr=dgWizSpr(f,pose),hurt=A&&A.k==='enemy'&&A.ev&&A.ev.dmg&&u>.22&&u<.5,ox=hurt?-2:0;
  g.drawImage(spr,x-12+ox,y-40);if(hurt&&Math.floor(u*20)%2===0){g.globalAlpha=.7;g.drawImage(dgTint(`wzr:${f}:${pose}`,spr,'#FF3A3A'),x-12+ox,y-40);g.globalAlpha=1;}
  if(D.shield){const r=17+Math.sin(now*4);g.globalAlpha=.35+.1*Math.sin(now*3);tdE(g,x+2,y-18,r,r+3,'#9ED8F0');g.globalAlpha=1;tdE(g,x+2,y-18,r-1,r+2,'rgba(158,216,240,.15)');}
- const el=A&&A.k==='cast'&&u<.7?A.el:null,oc=el?DG_EL[el].c:['#2E7BC8','#8FD3F5','#FFFFFF'],ox2=pose?x+14:x+10,oy2=pose?y-34:y-35,pr=pose?3+Math.sin(now*30)*.7:2;
+ const el=X&&u<X.hit+.25?A.el:null,oc=el?DG_EL[el].c:['#2E7BC8','#8FD3F5','#FFFFFF'],ox2=pose?x+14:x+10,oy2=pose?y-34:y-35,pr=pose?3+Math.sin(now*30)*.7:2;
  tdE(g,ox2,oy2,pr+1,pr+1,oc[0]);tdE(g,ox2,oy2,pr,pr,oc[1]);g.fillStyle=oc[2];g.fillRect(Math.round(ox2)-1,Math.round(oy2)-1,1,1);
  g.globalCompositeOperation='lighter';const gr=g.createRadialGradient(ox2,oy2,0,ox2,oy2,pose?22:12);gr.addColorStop(0,el?'rgba(255,255,255,.35)':'rgba(140,200,255,.25)');gr.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gr;g.fillRect(ox2-24,oy2-24,48,48);g.globalCompositeOperation='source-over';}
 function dgDrawChest(g,open,u,r){const x=192,y=120,o=open?Math.min(1,u/.3):0;tdE(g,x,y+1,15,2.5,'rgba(0,0,0,.4)');g.fillStyle='#4A3220';g.fillRect(x-14,y-16,28,16);g.fillStyle='#8B5A2B';g.fillRect(x-13,y-15,26,14);g.fillStyle='#E0B43A';g.fillRect(x-14,y-16,28,2);g.fillRect(x-2,y-16,4,16);g.fillRect(x-14,y-2,28,2);
@@ -2348,16 +2466,10 @@ function dgDrawParts(g,dt){for(const p of dgParts){p.life-=dt;if(p.life<=0)conti
 function dgDrawPops(g,now){for(const p of dgPops){const t=now-p.t0;if(t>1.1)continue;g.globalAlpha=Math.min(1,(1.1-t)*3);ptxt(g,p.txt,Math.round(p.x),Math.round(p.y-t*16),p.big?2:1,p.c,'c','#0A0C1C');}g.globalAlpha=1;dgPops=dgPops.filter(p=>now-p.t0<=1.1);}
 const DG_TIP=[72,86],DG_HITP=[194,98];
 function dgDrawAnim(g,D,A,u,now){const ev=A.ev||{},C=A.el?DG_EL[A.el].c:null,[tx,ty]=D.E&&DG_EN[D.E.k].boss?[190,92]:DG_HITP,[sx,sy]=DG_TIP;
- if(A.k==='cast'){const p=Math.min(1,Math.max(0,(u-.15)/.35)),ix=sx+(tx-sx)*p,iy=sy+(ty-sy)*p-Math.sin(p*Math.PI)*14;
-  if(u<.15&&Math.random()<.6)dgPart(sx+(Math.random()-.5)*14,sy+(Math.random()-.5)*14,{vx:(sx-(sx+0))*0,vy:-10,life:.3,max:.3,c:C[1]});
-  if(u>=.15&&u<.5){if(A.el==='fire'){tdE(g,ix,iy,5,5,C[0]);tdE(g,ix,iy,3.5,3.5,C[1]);tdE(g,ix-1,iy-1,1.5,1.5,C[2]);dgPart(ix,iy,{vx:-20,vy:(Math.random()-.5)*10,life:.3,max:.3,c:Math.random()<.5?C[0]:C[1],s:2});}
-   else if(A.el==='ice'){for(let k=0;k<3;k++){const q=Math.max(0,p-k*.12),qx=sx+(tx-sx)*q,qy=sy+(ty-sy)*q+(k-1)*5;tdPoly(g,[[qx+5,qy],[qx,qy-2],[qx-5,qy],[qx,qy+2]],k%2?C[2]:C[1]);}}
-   else if(A.el==='storm'){if(u>.3){g.globalAlpha=.25;g.fillStyle='#FFFFFF';g.fillRect(0,0,DGW,DGH);g.globalAlpha=1;tdZig(g,tx+(Math.random()-.5)*8,0,tx,ty,C[2],2,6);tdZig(g,tx,0,tx,ty,C[1],1,6);}}
-   else if(A.el==='arcane'){for(let k=0;k<3;k++){const q=Math.max(0,Math.min(1,p*1.2-k*.1)),qx=sx+(tx-sx)*q,qy=sy+(ty-sy)*q+Math.sin(q*9+k*2)*8;tdE(g,qx,qy,2.5,2.5,C[1]);g.fillStyle=C[2];g.fillRect(Math.round(qx),Math.round(qy),1,1);}}
-   else if(A.el==='nature'){const h=Math.round(Math.min(1,(u-.15)/.3)*34);for(let k=0;k<4;k++){const vx=tx-12+k*8;for(let i=0;i<h;i++){g.fillStyle=i%4?'#3E8A3A':'#7CD65A';g.fillRect(vx+Math.round(Math.sin(i*.4+k)*2),118-i,2,1);}}if(Math.random()<.5)dgPart(tx+(Math.random()-.5)*20,118-h,{vy:-14,vx:(Math.random()-.5)*16,life:.5,max:.5,c:'#7CD65A',s:2});}
-   else if(A.el==='light'){const w=Math.round(Math.min(1,(u-.15)/.2)*12);g.globalCompositeOperation='lighter';g.fillStyle='rgba(255,230,140,.55)';g.fillRect(tx-w,0,w*2,ty+20);g.fillStyle='rgba(255,255,255,.6)';g.fillRect(tx-Math.round(w/3),0,Math.round(w*2/3),ty+20);g.globalCompositeOperation='source-over';}
-   else{tdE(g,ix,iy,5,5,'#120C20');tdE(g,ix,iy,3,3,C[1]);dgPart(ix,iy,{vx:-14,vy:(Math.random()-.5)*12,life:.35,max:.35,c:C[1]});}}
-  if(u>=.5&&!A.hit){A.hit=1;dgBurst(tx,ty,ev.crit?30:18,C,ev.crit?70:50);dgShake=ev.crit?2:1;if(ev.dmg)dgPop(tx,ty-26,ev.dmg,ev.crit?'#FFE14A':'#FFFFFF',true);if(ev.crit)dgPop(tx,ty-40,'CRIT!','#FFE14A');if(ev.exec)dgPop(tx,ty-40,'ERASED','#D0B8FF');if(ev.heal)dgPop(58,72,'+'+ev.heal,'#7CFF7A');if(ev.chill)dgPop(tx,ty-40,'FROZEN','#8FD3F5');}}
+ if(A.k==='cast'){const X=DG_FX[A.sp]||DG_FX.spark,sp=DG_SP[A.sp]||DG_SP.spark,S={sx,sy,tx,ty,ex:tx,ey:D.E&&DG_EN[D.E.k].boss?124:120,C,ev,now};X.f(g,u,S,A);
+  if(u>=X.hit&&!A.hit){A.hit=1;A.hitAt=now;const rk=sp.rank;dgBurst(tx,ty,(ev.crit?24:8)+Math.round(rk/2),C,40+rk*1.5);dgShake=Math.max(dgShake,(rk>25?2.6:rk>20?2:rk>10?1.4:1)*(ev.crit?1.3:1));
+   if(ev.dmg)dgPop(tx,ty-26,ev.dmg,ev.crit?'#FFE14A':'#FFFFFF',true);if(ev.crit)dgPop(tx,ty-40,'CRIT!','#FFE14A');if(ev.exec)dgPop(tx,ty-40,'ERASED','#D0B8FF');if(ev.heal)dgPop(58,72,'+'+ev.heal,'#7CFF7A');if(ev.chill)dgPop(tx,ty-40,'FROZEN','#8FD3F5');if(ev.shrug)dgPop(tx,ty-40,'RESISTED','#B9C0CF');}
+  if((sp.rank>=16||D.demo)&&u<1.1){g.globalAlpha=Math.min(1,(1.1-u)*4,u*8);ptxt(g,sp.n,DGW/2,6,2,sp.rank>=26?'#FFE07A':'#F4F1E4','c','#0A0C1C');g.globalAlpha=1;}}
  else if(A.k==='enemy'){if(ev.burn&&!A.b){A.b=1;dgPop(tx,ty-30,'-'+ev.burn,'#FF8A2E');dgBurst(tx,ty,8,['#FF5A1F','#FFB02E'],30);}if(ev.regen&&!A.r){A.r=1;dgPop(tx+12,ty-22,'+'+ev.regen,'#7CFF7A');}
   if(ev.frozen&&!A.f){A.f=1;dgPop(tx,ty-34,'FROZEN','#8FD3F5');dgBurst(tx,ty,10,['#E0F6FF','#8FD3F5'],24);}
   if(u>=.22&&!A.hit&&!ev.frozen&&!ev.kill){A.hit=1;if(ev.blocked){dgPop(60,70,'BLOCKED','#9ED8F0');dgBurst(66,100,14,['#9ED8F0','#FFFFFF'],40);}else if(ev.dmg){dgPop(60,70,'-'+ev.dmg,'#FF6A5A',true);dgBurst(62,102,12,['#FF3A3A','#FFB0A0'],40);dgShake=ev.big?2.2:1.2;}if(ev.stole)dgPop(60,58,'-'+ev.stole+' GOLD','#FFD447');}}
@@ -2367,12 +2479,12 @@ function dgDrawAnim(g,D,A,u,now){const ev=A.ev||{},C=A.el?DG_EL[A.el].c:null,[tx
 function dgDraw(g,D,now,dt){g.save();if(dgShake>0){g.translate(Math.round((Math.random()-.5)*dgShake*3),Math.round((Math.random()-.5)*dgShake*3));dgShake=Math.max(0,dgShake-dt*4);}
  dgDrawRoom(g,D.fl,now);const A=D.anim,u=A?now-A.t0:99;
  if(D.phase==='fountain'||D.phase==='drank')dgDrawFountain(g,now);if(D.phase==='chest'||D.phase==='opened')dgDrawChest(g,D.phase==='opened',A&&A.k==='chest'?u:9,A&&A.k==='chest'?A.r:null);
- if(D.E)dgDrawEnemy(g,D,now,A,u);if(D.phase==='won'){for(let i=0;i<7;i++)tdE(g,180+i*5,118-(i%3)*2,3,2,'#FFD447');if(Math.random()<.2)dgPart(170+Math.random()*50,100+Math.random()*20,{vy:-10,life:.5,max:.5,c:'#FFFFFF'});}
+ if(D.E)dgDrawEnemy(g,D,now,A,u);
  dgDrawWizard(g,D,now,A,u);if(A)dgDrawAnim(g,D,A,u,now);dgDrawParts(g,dt);dgDrawPops(g,now);
  if(A&&A.k==='door'&&u<.45){g.fillStyle=`rgba(0,0,0,${(1-u/.45).toFixed(3)})`;g.fillRect(0,0,DGW,DGH);}g.restore();}
-function dgDemoState(now){if(!dgDemo)dgDemo={fl:0,E:null,anim:null,phase:'fight',hp:100,max:100,next:now+1,i:0,demo:true};const M=dgDemo;
- if(!M.E||(M.E.dead&&now-M.E.dead>1)){const ks=['slime','skeleton','bat','mushroom','ghost','imp','golem','spider','wraith','goblin'],k=ks[M.i++%ks.length];M.E={k,hp:30,max:30};M.fl=['skeleton','ghost','spider','golem'].includes(k)?1:['imp','wraith'].includes(k)?2:0;M.next=now+.9;M.anim={k:'door',t0:now};}
- if(now>=M.next&&!M.E.dead){const els=Object.keys(DG_EL),el=els[Math.floor(Math.random()*els.length)],dmg=9+Math.floor(Math.random()*9);M.E.hp=Math.max(0,M.E.hp-dmg);M.anim={k:'cast',t0:now,el,ev:{dmg}};M.next=now+2.1;if(M.E.hp<=0)M.E.dying=now+.6;}
+function dgDemoState(now){if(!dgDemo)dgDemo={fl:0,E:null,anim:null,phase:'fight',hp:100,max:100,next:now+1,i:0,si:Math.floor(Math.random()*30),demo:true};const M=dgDemo;
+ if(!M.E||(M.E.dead&&now-M.E.dead>1)){const ks=['slime','skeleton','bat','mushroom','ghost','imp','golem','spider','wraith','goblin','icegolem','eye','knight','troll'],k=ks[M.i++%ks.length];M.E={k,hp:3,max:3};M.fl=(M.i-1)%5;M.next=now+.9;M.anim={k:'door',t0:now};}
+ if(now>=M.next&&!M.E.dead){const sk=DG_ORDER[M.si++%DG_ORDER.length],X=DG_FX[sk];M.E.hp--;M.anim={k:'cast',t0:now,sp:sk,el:DG_SP[sk].el,ev:{dmg:DG_SP[sk].pow}};M.next=now+X.dur+.8;if(M.E.hp<=0)M.E.dying=now+X.dur;}
  if(M.E.dying&&now>=M.E.dying&&!M.E.dead)M.E.dead=now;return M;}
 function dgCanvas(){if(!dgCv){dgCv=document.createElement('canvas');dgCv.width=DGW;dgCv.height=DGH;dgCv.className='dgcv';dgCv.setAttribute('role','img');dgCv.setAttribute('aria-label','The wizard and the room ahead');dgG=dgCv.getContext('2d');dgG.imageSmoothingEnabled=false;}return dgCv;}
 function dgMount(){const h=$('#dgfield');if(!h)return;const c=dgCanvas();if(c.parentNode!==h)h.appendChild(c);dgLoop();}
@@ -2399,8 +2511,8 @@ function dgMusicPump(){if(!DGM.on)return;if(!dgMusicOn()||!(view==='dgsetup'||(v
   if(nt!=='-'&&nt!=='.'){let len=1;while(i+len<8&&DG_MEL[bar][i+len]==='-')len++;dgVoice(tdHz(nt),t,E*len*.9,.028,null,DGM.pulse);}
   if(i===0||i===4)dgVoice(tdHz(DG_BASS[ch][i?1:0]),t,E*3.6,.1,'triangle');if(i%2===1)dgVoice(tdHz(DG_BASS[ch][0])*2,t,E*.8,.022,'triangle');
   if(i===0)dgKick(t);if(i===4)dgNoise(t,false,.035,.1);if(i%2===1)dgNoise(t,true,.01,.03);DGM.next+=E;DGM.step=(st+1)%total;}}
-function dgSndCast(el){const T={fire:[[330,.08,'sawtooth'],[220,.2,'sawtooth',.05]],ice:[[1319,.06,'sine'],[1760,.08,'sine',.05]],storm:[[880,.04,'square'],[440,.12,'square',.04]],arcane:[[659,.08,'triangle'],[988,.12,'triangle',.06]],nature:[[392,.1,'triangle'],[523,.12,'triangle',.07]],light:[[784,.1,'sine'],[1175,.18,'sine',.08]],shadow:[[147,.16,'sawtooth'],[110,.2,'sawtooth',.08]]}[el]||[];
- T.forEach(([f,d,ty,w])=>tone(f,d,ty,.035,w||0));setTimeout(()=>tone(98,.12,'square',.04),500);}
+function dgSndCast(el,hit){const T={fire:[[330,.08,'sawtooth'],[220,.2,'sawtooth',.05]],ice:[[1319,.06,'sine'],[1760,.08,'sine',.05]],storm:[[880,.04,'square'],[440,.12,'square',.04]],arcane:[[659,.08,'triangle'],[988,.12,'triangle',.06]],nature:[[392,.1,'triangle'],[523,.12,'triangle',.07]],light:[[784,.1,'sine'],[1175,.18,'sine',.08]],shadow:[[147,.16,'sawtooth'],[110,.2,'sawtooth',.08]]}[el]||[];
+ T.forEach(([f,d,ty,w])=>tone(f,d,ty,.035,w||0));setTimeout(()=>{tone(98,.14,'square',.045);tone(65,.2,'triangle',.06,.02);},(hit||.5)*1000);}
 function dgSndHit(){setTimeout(()=>{tone(140,.1,'square',.05);tone(90,.14,'triangle',.06,.03);},220);}
 
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')dgMusicStop();});
@@ -3606,7 +3718,7 @@ async function boot(hot){loadLocal();
  try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>JSON.parse(JSON.stringify({view,lessonId,openType,sess},(k,v)=>k==='autoT'?undefined:v)));}catch(e){}}
 if(StatusBar){try{StatusBar.setStyle({style:matchMedia('(prefers-color-scheme: dark)').matches?'DARK':'LIGHT'});}catch(e){}}
 const hot=window.claude&&window.claude.hot;
-if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},get td(){return sess&&sess.td},get is(){return state.island},get dg(){return sess&&sess.dg},dgEng:{DG_SP,DG_EN,DG_FL,dgNew,dgOffers,dgHit,dgEnemyTurn,dgFail,dgEst,dgMult,dgRec,get demo(){return dgDemo}},set isHour(v){isHourDbg=v},isEng:{isState,isSim,isWorld,isCanPlace,isAssign,isRankOf,isPts,isCap,isHappy,isRun,isDirty,IS_CAT,IS_PLOTS,get cam(){return isCam},get ui(){return isUI},get ft(){return isFT}},get tdMusic(){return TDM.on},set tdSpeed(v){tdSpeedDbg=v},tdEng:{tdSpawn,tdStartWave,tdWave,tdRun,tdBuild,tdUpgrade,tdPower,tdReady,tdCanBuild,tdStats,TD_TW,TD_EN,TD_PATH,get tune(){return TD_TUNE},set tune(v){TD_TUNE=v}},tdShotT:(t,now)=>{tdFx(t,true);tdDraw(t,now||1,.016,null);},fbDyn:r=>fbDynLevel(r),fbOut:(ok,L)=>fbOutcome(ok,L),fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);const T0=S.T,ban=S.ev.filter(e=>e.k==='ban').map(e=>[+e.t.toFixed(2),e.txt]);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return{T:+T0.toFixed(2),ban};}};
+if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},get td(){return sess&&sess.td},get is(){return state.island},get dg(){return sess&&sess.dg},dgEng:{DG_SP,DG_EN,DG_TH,DG_ORDER,DG_FX,dgNew,dgOffers,dgHit,dgEnemyTurn,dgFail,dgEst,dgMult,dgRec,dgEnemy,dgRooms,get demo(){return dgDemo}},set isHour(v){isHourDbg=v},isEng:{isState,isSim,isWorld,isCanPlace,isAssign,isRankOf,isPts,isCap,isHappy,isRun,isDirty,IS_CAT,IS_PLOTS,get cam(){return isCam},get ui(){return isUI},get ft(){return isFT}},get tdMusic(){return TDM.on},set tdSpeed(v){tdSpeedDbg=v},tdEng:{tdSpawn,tdStartWave,tdWave,tdRun,tdBuild,tdUpgrade,tdPower,tdReady,tdCanBuild,tdStats,TD_TW,TD_EN,TD_PATH,get tune(){return TD_TUNE},set tune(v){TD_TUNE=v}},tdShotT:(t,now)=>{tdFx(t,true);tdDraw(t,now||1,.016,null);},fbDyn:r=>fbDynLevel(r),fbOut:(ok,L)=>fbOutcome(ok,L),fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);const T0=S.T,ban=S.ev.filter(e=>e.k==='ban').map(e=>[+e.t.toFixed(2),e.txt]);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return{T:+T0.toFixed(2),ban};}};
 if(hot&&typeof hot.ready==='function')hot.ready(d=>boot(d||{}));else boot((hot&&hot.data)||{});
 }
 </script>

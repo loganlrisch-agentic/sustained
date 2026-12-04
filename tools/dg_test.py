@@ -41,19 +41,26 @@ async def main():
         await pg.evaluate("__t.free=false"); await closemodal(pg)
         await clk(pg, ".dgcard"); await pg.wait_for_selector(".dgsetup"); await pg.wait_for_timeout(2500)
         check("12 of 30" in await pg.inner_text(".dgbookbtn"), "the spellbook starts with 12 of 30 spells")
+        costs = await pg.evaluate("__t.dgEng.DG_ORDER.map(k=>{const s=__t.dgEng.DG_SP[k];return s.q+'x'+s.L+'@'+s.t})")
+        check(len(set(costs)) == 30, "all 30 spells cost something different")
+        pows = await pg.evaluate("__t.dgEng.DG_ORDER.map(k=>__t.dgEng.DG_SP[k].pow)")
+        check(all(b > a for a, b in zip(pows, pows[1:])), f"each pricier spell hits harder ({pows[0]} up to {pows[-1]})")
+        check(await pg.evaluate("__t.dgEng.DG_ORDER.every(k=>__t.dgEng.DG_FX[k]&&__t.dgEng.DG_FX[k].f)"), "every spell has its own animation")
         await pg.screenshot(path=os.path.join(OUT, "01-setup.png"))
         await clk(pg, "[data-act=dg-book]"); await pg.wait_for_timeout(200)
         check(await pg.evaluate("document.querySelectorAll('#modal .dgsp').length") == 30, "the spellbook lists all 30 spells")
         await closemodal(pg)
-        await clk(pg, "[data-act=dg-len][data-n='2']")
-        print("== B: a two-floor run")
+        print("== B: an endless run")
         await clk(pg, "[data-act=dg-go]"); await pg.wait_for_selector(".dgboard")
         await pg.screenshot(path=os.path.join(OUT, "02-map.png"))
-        fights = 0; failed = False; timed = False; shots = set(); steps = 0; hp0 = None
+        fights = 0; failed = False; timed = False; shots = set(); steps = 0; hp0 = None; deep_jump = False
         while steps < 160:
             steps += 1
             ph = await pg.evaluate("__t.dg&&__t.dg.phase")
             if ph in ("dead", "won") or ph is None: break
+            if ph == "map" and not deep_jump and await pg.evaluate("__t.dg.fl>=1"):
+                mx = await pg.evaluate("__t.dg.max"); check(mx >= 120, f"beating the first boss raises max health (now {mx})")
+                await pg.evaluate("(()=>{const D=__t.dg;D.fl=9;D.ri=-1;D.rooms=__t.dgEng.dgRooms(D.R,9);})()"); deep_jump = True
             if ph == "map": await clk(pg, "[data-act=dg-enter]")
             elif ph == "fight":
                 if "fight" not in shots: shots.add("fight"); await pg.wait_for_timeout(500); await pg.screenshot(path=os.path.join(OUT, "03-fight.png"))
@@ -88,15 +95,16 @@ async def main():
             elif ph == "q":
                 await answer(pg, True); await clk(pg, "[data-act=next]")
             await pg.wait_for_timeout(120)
-        D = await pg.evaluate("JSON.stringify({ph:__t.dg.phase,fl:__t.dg.fl,ri:__t.dg.ri,hp:__t.dg.hp,gold:__t.dg.gold,kills:__t.dg.kills,fails:__t.dg.fails,bosses:__t.dg.bosses,found:__t.dg.found,log:__t.dg.log.length})")
+        D = await pg.evaluate("JSON.stringify({ph:__t.dg.phase,fl:__t.dg.fl,ri:__t.dg.ri,hp:__t.dg.hp,max:__t.dg.max,gold:__t.dg.gold,kills:__t.dg.kills,fails:__t.dg.fails,bosses:__t.dg.bosses,found:__t.dg.found,log:__t.dg.log.length})")
         print("   end of run:", D)
-        check(await pg.evaluate("['dead','won'].includes(__t.dg.phase)"), "the run reaches an ending")
+        check(deep_jump and await pg.evaluate("__t.dg.phase==='dead'"), "on floor 10 the run ends in death")
         check(failed and timed, "both the miss and the time-out paths ran")
         await pg.screenshot(path=os.path.join(OUT, "07-end.png"))
         await clk(pg, "[data-act=dg-end]"); await pg.wait_for_selector(".dgfinal"); await pg.wait_for_timeout(800)
         await pg.screenshot(path=os.path.join(OUT, "08-results.png"), full_page=True)
         R = await pg.evaluate("JSON.stringify(__t.state.dg)")
-        check(await pg.evaluate("__t.state.dg.g") == 1, "the record counts the run " + R[:120])
+        check(await pg.evaluate("__t.state.dg.g") == 1 and await pg.evaluate("__t.state.dg.deep") >= 46, "the record keeps the deepest room " + R[:90])
+        check("floor 10" in await pg.inner_text(".dgfinal .htitle"), "results say how deep you got")
         print("== C: leaving mid-run")
         await clk(pg, "[data-act=dg-again]"); await pg.wait_for_selector(".dgboard")
         await clk(pg, "[data-act=dg-enter]"); await pg.wait_for_timeout(300)
