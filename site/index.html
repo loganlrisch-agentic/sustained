@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Sustained</title>
 <link rel="icon" href="data:,">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>/* fonts ship inside the app (SIL Open Font License, see fonts/OFL-LICENSES.txt), so nothing loads from Google */@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Atkinson Hyperlegible';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Caveat';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/caveat-latin-700-normal.woff2) format('woff2')}</style>
 <style>
 /* VOICE everyday study game: quick hits, instant rewards, never cluttered
    IDEA a yellow legal pad crossed with a courtroom: rubber stamps (Sustained / Overruled), notary seals for levels, tally marks for days
@@ -467,6 +465,7 @@ body[data-view=island] .app{padding:0;max-width:none;zoom:1}
 .istoast{display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:12px;background:rgba(20,24,38,.9);color:#F4F1E4;font:600 14px/1.3 var(--sans);box-shadow:0 3px 10px rgba(0,0,0,.25);transition:opacity .4s,transform .4s}
 .istoast img{height:30px;image-rendering:pixelated}.istoast.out{opacity:0;transform:translateY(6px)}
 @media (prefers-reduced-motion:reduce){.istuthi{animation:none}.istoast{transition:none}}
+:root{--dg-good:#1E7F4F;--dg-star:#9A6B00}:root[data-theme=dark]{--dg-good:#5CD69A;--dg-star:#E0B84A}@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--dg-good:#5CD69A;--dg-star:#E0B84A}}
 .dgfield{line-height:0;overflow:hidden;background:#0E0C14}
 .dgfield canvas{display:block;width:100%;height:auto;image-rendering:pixelated;image-rendering:crisp-edges}
 .dgsetup .dgfield,.dgfinal .dgfield{border-radius:14px;box-shadow:0 8px 20px rgba(20,26,51,.18);margin:12px auto 0;max-width:560px}
@@ -480,7 +479,7 @@ body[data-view=island] .app{padding:0;max-width:none;zoom:1}
 .dgpanel{margin-top:10px}.dgfloor{font:700 24px/1.1 var(--cond);margin:4px 0 8px;text-align:center}
 .dgtrack{list-style:none;display:flex;justify-content:center;gap:6px;margin:6px 0 10px;padding:0}.dgtrack li{width:40px;height:40px;border-radius:10px;border:2px solid var(--ink);background:var(--paper);display:grid;place-items:center;color:#8A92A6}
 .dgtrack li svg{width:20px;height:20px}.dgtrack li.done{background:#E4E9F2;color:#5D6474;border-color:#9AA0AE}.dgtrack li.cur{background:#FFD447;color:#1B1D2E}.dgtrack li.next{border-style:dashed;color:var(--ink)}.dgtrack li.boss{color:#C8352E}.dgtrack li.boss.done{color:#5D6474}
-.dgmsg{font-size:16px;line-height:1.45;margin:8px 2px;text-align:center}.dghint{font-size:14px;color:var(--mute,#6B7080);text-align:center;margin:4px 0 0}
+.dgmsg{font-size:16px;line-height:1.45;margin:8px 2px;text-align:center}.dghint{font-size:14px;color:var(--muted);text-align:center;margin:4px 0 0}
 .dgfoe{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:8px 10px;border-radius:14px;background:#1E1A2C;color:#F4F1E4}
 .dgfoe-n{display:flex;align-items:center;gap:8px;flex:1 1 auto;min-width:0;background:none;border:0;color:inherit;font:inherit;text-align:left;padding:0;cursor:pointer}
 .dgfoe-n img{height:36px;width:auto;image-rendering:pixelated;flex:none}.dgfoe-n b{display:block;font:700 18px/1.1 var(--cond)}.dgfoe-n small{display:block;font-size:13px;opacity:.75;margin-top:2px}
@@ -491,8 +490,8 @@ body[data-view=island] .app{padding:0;max-width:none;zoom:1}
 button.dgsp:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}.dgsp::before{content:'';position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--e1)}
 .dgsp-top{display:flex;align-items:center;gap:8px}.dgsp-top b{flex:1;font:700 19px/1.1 var(--cond)}.dgsp-top em{font:700 16px/1 var(--cond);font-style:normal;color:var(--e0)}
 .dgel{width:16px;height:16px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 35%,var(--e2),var(--e1) 45%,var(--e0));box-shadow:0 0 0 1.5px var(--ink)}
-.dgsp-d{font-size:14px;line-height:1.35}.dgsp-d strong{color:#2FA36B;white-space:nowrap}.dgsp-d strong.bad{color:#C8352E}
-.dgsp-c{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;color:var(--mute,#6B7080)}.dglv{font-weight:700;color:var(--ink)}.dglv.l3,.dglv.l4{color:#C8352E}.dglv.l0{color:#2FA36B}
+.dgsp-d{font-size:14px;line-height:1.35}.dgsp-d strong{color:var(--dg-good);white-space:nowrap}.dgsp-d strong.bad{color:#C8352E}
+.dgsp-c{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;color:var(--muted)}.dglv{font-weight:700;color:var(--ink)}.dglv.l3,.dglv.l4{color:#C8352E}.dglv.l0{color:var(--dg-good)}
 .dgsp.locked{opacity:.55;box-shadow:none;border-style:dashed;cursor:default}.dgsp.locked .dgel{background:#C9CED8}
 .dgqh{display:flex;align-items:center;gap:6px;background:#1E1A2C;color:#F4F1E4;border-radius:14px;padding:6px 10px 8px 2px}.dgqh .icon{color:#F4F1E4}.dgqm{flex:1;min-width:0}.dgqh .kicker{color:#F4F1E4;opacity:.8;font-size:13px}
 .dgqs{display:flex;align-items:center;gap:12px;margin-top:4px;font:700 18px/1 var(--cond)}.dghp{display:inline-flex;align-items:center;gap:5px;color:#FF9A8E}.dgvs{display:inline-flex;align-items:center;gap:5px;color:#C8B8FF;font-size:16px;white-space:nowrap;overflow:hidden}.dgvs img{height:20px;width:auto;image-rendering:pixelated}
@@ -500,11 +499,11 @@ button.dgsp:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}.dgsp
 .dgbookbtn b{display:block;font:700 18px/1.1 var(--cond)}.dgbookbtn small{display:block;font-size:13px;opacity:.75}
 .dgbk{width:30px;height:36px;border-radius:4px 6px 6px 4px;background:#6B4A9A;box-shadow:inset 4px 0 0 #4A2E7A,inset 0 0 0 2px #E0B43A;flex:none}
 .dgbook{max-height:min(80vh,640px);overflow:auto}.dgbook .dgspells{margin:10px 0 14px}.dgbook .dgsp{box-shadow:none;cursor:default}
-.tdguide li img{height:36px;width:auto;image-rendering:pixelated;flex:none}.tdguide li em{display:block;font-style:normal;font-size:13px;color:var(--mute,#6B7080);margin-top:2px}
+.tdguide li img{height:36px;width:auto;image-rendering:pixelated;flex:none}.tdguide li em{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:2px}
 .timer.low{color:#E0392F;font-weight:800}
 @media (min-width:700px){.dgspells:not(.one){grid-template-columns:repeat(3,1fr)}.dgbook .dgspells{grid-template-columns:repeat(2,1fr)}}
-.dgtier{font-style:normal;font-size:11px;letter-spacing:-1px;color:#E0A81E;white-space:nowrap}.dgtier s{text-decoration:none;color:#D8D2C2}.dgtier.t5{color:#C8352E}
-.dgfloor small{display:block;font:600 13px/1.2 var(--sans);color:var(--mute,#6B7080);margin-top:2px}.dgsub{text-align:center;margin:6px 0 0;color:var(--mute,#6B7080)}
+.dgtier{font-style:normal;font-size:11px;letter-spacing:-1px;color:var(--dg-star);white-space:nowrap}.dgtier s{text-decoration:none;color:#D8D2C2}.dgtier.t5{color:#C8352E}
+.dgfloor small{display:block;font:600 13px/1.2 var(--sans);color:var(--muted);margin-top:2px}.dgsub{text-align:center;margin:6px 0 0;color:var(--muted)}
 
 
 .fbbox{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 18px;margin:12px 0 0}
@@ -3376,8 +3375,8 @@ function noteProjection(){const p=projection();if(p.sc==null)return{p};const tod
 function projCard(){const p=projection();
  if(p.sc==null)return `<button class="card proj locked" data-act="proj-info"><div class="pl"><span class="plabel">Projected LR score</span><b class="pscore">1??</b></div><div class="pr"><div class="pbar"><i style="width:${Math.round(p.n/PROJ_MIN*100)}%"></i></div><small>Answer ${p.need} more LR question${p.need===1?'':'s'} to see your projected score.</small></div></button>`;
  const r=noteProjection(),d=r.delta||0;
- return `<button class="card proj" data-act="proj-info"><div class="pl"><span class="plabel">Projected LR score${p.early?' · early estimate':''}</span><b class="pscore" id="pscore" data-to="${p.sc}">${p.sc}</b><span class="prange">${p.lo}–${p.hi}</span></div><div class="pr">${d?`<span class="pdelta ${d>0?'up':'down'}">${d>0?'▲':'▼'} ${Math.abs(d)} this week</span>`:'<span class="pdelta">Holding steady</span>'}<small>Last ${p.n} LR questions${p.off?` + ${p.off} official section${p.off>1?'s':''}`:''}, adjusted for difficulty</small></div></button>`;}
-function openProjInfo(){modal(`<h2>Projected LR score</h2><p>This estimates your score on the 120–180 scale as if every scored section were Logical Reasoning. It only reflects LR.</p><p>It appears after 5 LR questions as an early estimate with a wide range, and the range narrows as you answer more. It uses your last 150 LR questions from the past 30 days, with recent ones counting more. Once you've answered at least 5 hard questions, your real accuracy on them counts. Until then, it's estimated from your easy and medium results.</p><p>Untimed practice usually runs higher than a timed 35-minute section. To make the projection sharper, log your official LR section results in the Log tab. Your last three count for 70% of the projection.</p><div class="row2"><button class="btn" data-act="tab" data-go="log">Log an official section</button><button class="btn alt sm" data-act="close">Close</button></div>`);}
+ return `<button class="card proj" data-act="proj-info"><div class="pl"><span class="plabel">Projected LR score${p.early?' · early estimate':''}</span><b class="pscore" id="pscore" data-to="${p.sc}">${p.sc}</b><span class="prange">${p.lo}–${p.hi}</span></div><div class="pr">${d?`<span class="pdelta ${d>0?'up':'down'}">${d>0?'▲':'▼'} ${Math.abs(d)} this week</span>`:'<span class="pdelta">Holding steady</span>'}<small>Estimate from your last ${p.n} LR questions${p.off?` + ${p.off} official section${p.off>1?'s':''}`:''}, adjusted for difficulty</small></div></button>`;}
+function openProjInfo(){modal(`<h2>Projected LR score</h2><p>This estimates your score on the 120–180 scale as if every scored section were Logical Reasoning. It only reflects LR.</p><p>It appears after 5 LR questions as an early estimate with a wide range, and the range narrows as you answer more. It uses your last 150 LR questions from the past 30 days, with recent ones counting more. Once you've answered at least 5 hard questions, your real accuracy on them counts. Until then, it's estimated from your easy and medium results.</p><p>Untimed practice usually runs higher than a timed 35-minute section. To make the projection sharper, log your official LR section results in Stats, under Official log. Your last three count for 70% of the projection.</p><p class="muted">This is an estimate for practice, not an official LSAT score or a prediction of your test-day result. LSAC doesn’t produce or endorse it.</p><div class="row2"><button class="btn" data-act="tab" data-go="log">Log an official section</button><button class="btn alt sm" data-act="close">Close</button></div>`);}
 function animateProj(){const el=$('#pscore');if(!el)return;const to=+el.dataset.to,from=state.projSeen||0;if(!from||from===to||reduce){state.projSeen=to;return;}
  const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1100),e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(to-from)*e);if(k<1)requestAnimationFrame(f);};requestAnimationFrame(f);
  if(to>from){setTimeout(()=>{el.classList.add('bump');buzz(20);},1000);}state.projSeen=to;save();}

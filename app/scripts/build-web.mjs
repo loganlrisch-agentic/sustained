@@ -9,7 +9,13 @@ const site = join(here, "..", "..", "site");
 const www = join(here, "..", "www");
 if (existsSync(www)) rmSync(www, { recursive: true });
 mkdirSync(www, { recursive: true });
-for (const f of ["index.html", "bank.json", "q-formal.json", "q-frames.json", "q-hard.json"]) cpSync(join(site, f), join(www, f));
+// The app loads bank.json, then every file it lists, so copy exactly those (a stale hard-coded list broke the build once).
+const bank = JSON.parse(readFileSync(join(site, "bank.json"), "utf8"));
+for (const f of ["index.html", "bank.json", ...(bank.files || [])]) {
+  if (!existsSync(join(site, f))) throw new Error(`site/${f} is missing: run python3 tools/build.py first`);
+  cpSync(join(site, f), join(www, f));
+}
+cpSync(join(site, "fonts"), join(www, "fonts"), { recursive: true }); // bundled fonts, so nothing loads from Google
 
 // App configuration for the native build. The Supabase anon key is a public client key: row-level security
 // in supabase/schema.sql decides what each signed-in user can read and write. Never put a service-role key here.
