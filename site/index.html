@@ -987,7 +987,7 @@ const AUTH_ON=!!(CFG.supabaseUrl&&CFG.supabaseKey),AUTH_REQUIRED=AUTH_ON&&CFG.re
 const authSkipped=()=>{try{return localStorage.getItem('sustained-auth-skip')==='1';}catch(e){return false;}};
 function skipAuth(){try{localStorage.setItem('sustained-auth-skip','1');}catch(e){}go('home');}
 function openAuth(){closeModal();authStep={stage:'start',email:'',err:'',busy:false};go('auth');}
-const SUPPORT_EMAIL=CFG.supportEmail||'loganlrisch@gmail.com';
+const SUPPORT_EMAIL=CFG.supportEmail||'sustainedprep@gmail.com';
 const TERMS_URL=CFG.termsUrl||'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 const PRIVACY_URL=CFG.privacyUrl||(CFG.siteUrl?CFG.siteUrl.replace(/\/$/,'')+'/privacy.html':'');
 let auth=null;try{auth=JSON.parse(localStorage.getItem(AK)||'null');}catch(e){}
