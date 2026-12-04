@@ -8,7 +8,8 @@ Keep "LSAT® Prep" out of every title: LSAT Prep® is its own LSAC registered tr
 
 1. **Join the Apple Developer Program as an individual** ($99 a year). Enroll in the Apple Developer app on your iPhone. If the ID check won't take your vertical license, don't keep retrying: use your passport or a horizontal license, or ask Apple Developer Support for manual verification.
 2. **Have a trademark lawyer check the name and the marketing copy.** LSAC says any use of its marks with a non-LSAC product needs its permission, so following its guidelines lowers the risk but doesn't remove it.
-3. **In App Store Connect, accept the Paid Apps Agreement** (Business) and add the W-9 tax form and your bank account. Subscriptions can't be sold until this is done.
+3. **In App Store Connect, accept the Paid Apps Agreement** (Business) and add the W-9 tax form and your bank account. Subscriptions can't be sold, or tested in TestFlight, until the agreement shows **Active**, which can take a day or two, so do this first.
+   - On the same Business page, answer the **Digital Services Act** trader question. Selling subscriptions makes you a trader, and Apple then shows your address, phone and email on EU storefronts. If you'd rather not publish those yet, untick the EU countries under Pricing and Availability and add them later.
 4. **Register the bundle ID** at developer.apple.com/account, under Identifiers. Choose App IDs, then App, and enter `com.loganrisch.sustained`. Under Capabilities, check **Sign in with Apple**.
 5. **Create the app** in App Store Connect: Apps, +, New App, with the name above, bundle ID `com.loganrisch.sustained`, and SKU `sustainedprep`.
 6. **Create the subscriptions.** In the app's page, go to Subscriptions, make a group named "Sustained Pro", and add two auto-renewable subscriptions:
@@ -58,7 +59,7 @@ No one can promise approval, since a person reviews every app and Apple's own ch
 
 > Sustained is LSAT® Logical Reasoning practice with original questions. No account is required: tap "Not now" on the first screen. Optional sign-in (Sign in with Apple or an email code) syncs progress and adds the user's Daily Climb to that day's results. Accounts can be deleted in Settings > Delete account.
 >
-> Free users get the Daily Climb (10 questions a day) and 5 practice questions a day. Sustained Pro (monthly or yearly auto-renewing subscription) unlocks unlimited questions, sub-type drills, the Hard set, and Blitz. To reach the paywall, answer 5 practice questions, or open Settings > Sustained Pro, or tap "Go unlimited" in the Drill tab. Restore purchases is on the paywall and in Settings.
+> Free users get the Daily Climb (10 questions a day), 5 practice questions a day, and the Island tab, a village they build with shells earned by answering questions elsewhere in the app (no questions are answered on the Island). Sustained Pro (monthly or yearly auto-renewing subscription) unlocks unlimited questions, sub-type drills, the Hard set, timed sections, and the games: Football, Tower Defense, Wizard's Dungeon, the Dynamic Gym and Blitz. To reach the paywall, answer 5 practice questions, or open Settings > Sustained Pro, or tap "Go unlimited" in the Drill tab. Restore purchases is on the paywall and in Settings.
 >
 > LSAT® is a registered trademark of the Law School Admission Council, which is not affiliated with and does not endorse this app. "LSAT" is used only to identify the exam the app prepares for, and all practice questions are original.
 
@@ -74,7 +75,8 @@ No one can promise approval, since a person reviews every app and Apple's own ch
 - Daily Climb with a mountain that changes every day, hard questions on the top four steps, and live "how everyone did today" results tied to accounts.
 - Optional accounts: Sign in with Apple and email codes, progress synced to the account, sign out, and account deletion in Settings (required by guideline 5.1.1(v)), with Sign in with Apple revoked on deletion. Without an account, progress stays on the phone and the climb chart shows your own results.
 - Subscriptions: StoreKit 2, with a paywall (prices, terms, renewal wording, Restore purchases, links to the terms and privacy policy) and a free tier of the Daily Climb plus 5 practice questions a day. Pro adds unlimited questions, sub-type drills, the Hard set, and Blitz.
-- App icon, splash screen, haptics, daily reminders, the export-compliance flag, a privacy manifest, iPhone-only portrait layout, and fifteen daily mountain scenes.
+- App icon, splash screen, haptics, daily reminders, the export-compliance flag, a privacy manifest, iPhone and iPad layouts, and fifteen daily mountain scenes.
+- The Island tab (free) and four Pro games: Football, Tower Defense, Wizard's Dungeon, and the Dynamic Gym.
 - Cloud build that compile-checks native changes and, when run by hand, signs and uploads to TestFlight.
 - Privacy policy, terms, and support pages in `web/`.
 
@@ -93,7 +95,7 @@ No one can promise approval, since a person reviews every app and Apple's own ch
 
 ## Review timing
 
-Apple's goal is to review half of submissions within 24 hours and 90 percent within 48 hours, though some developers reported longer waits in 2026. Plan for at least one round of rejection and resubmission. First-time apps, especially web-based ones, often get one.
+Apple's goal is to review half of submissions within 24 hours and 90 percent within 48 hours, though some developers reported longer waits in 2026. Plan for at least one round of rejection and resubmission. First-time apps, especially web-based ones, often get one. In recent years Apple has kept reviewing through the holidays but warned that reviews take longer in the days before Christmas, so for a late-December launch, submit by about December 15.
 
 ## Commands
 
