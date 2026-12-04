@@ -1435,7 +1435,7 @@ function renderFbResults(){const F=sess.fb,st=F.stats,r=sess.res,ok=r.filter(x=>
 const TD_C=9,TD_R=14,
  TD_WP=[[1.5,-1],[1.5,2.5],[7.5,2.5],[7.5,5.5],[1.5,5.5],[1.5,8.5],[7.5,8.5],[7.5,11.5],[4.5,11.5],[4.5,12.9]],
  TD_BLOCK=new Set(['0,0','8,0','0,13','8,13','3,12','4,12','5,12','3,13','4,13','5,13']),
- TD_PAY=[80,100,120,150,180],TD_START=150,TD_LIVES=20,
+ TD_PAY=[185,230,275,345,415],TD_START=150,TD_LIVES=20,
  TD_UNLOCK=[['goblin',0],['wolf',.1],['slime',.2],['troll',.32],['knight',.42],['ghost',.54],['boar',.66]],
  TD_EN={
   goblin:{n:'Goblin',pl:'Goblins',hp:3,sp:1.3,leak:1,t:1,gap:.7,d:'The basic raider. Weak alone, dangerous in a crowd.'},
@@ -1840,9 +1840,9 @@ function tdDemoFeed(T){if(T.si>=T.wave.sp.length-3){const ks=['goblin','goblin',
  T.lives=1e6;for(const w of T.tw)if(tdReady(w)&&T.en.length>8&&Math.random()<.004)tdPower(T,w);if(T.phase!=='wave')T.phase='wave';}
 function tdGo(){if(!isPro()){openPaywall('td');return;}if(!bankReady){toast('Loading questions. One second.');return;}const N=tdLen(),T=tdNew(N,(Date.now()%1e6)+7);tdDemoT=null;tdParts=[];
  sess={kind:'lr',td:{N,T,form:.7,qi:0,phase:'q',ui:{},spd:1,log:[],xp:0,over:false,won:false,lastPhase:'build'},items:[],i:-1,res:[],combo:0,maxCombo:0,label:'Tower Defense'};tdNewQ();go('session');}
-function tdNewQ(){const D=sess.td,L=sess.items.length?fbDynLevel(D.form):0;sess.items.push(gymPick(L));sess.i=sess.items.length-1;beginItem();}
-function tdAnswer(ok,L){const D=sess.td,T=D.T,m=ok?tdPay(T,L):0;D.form=fbFormStep(D.form,ok,L,sess.combo);if(ok){T.cash+=m;T.earned+=m;}D.pop=m;D.log.push({id:cur().id,ok,L,m,r:T.round});}
-function tdNext(){const D=sess.td;if(D.phase!=='q'||!sess.checked)return;if(D.qi<3){D.qi++;tdNewQ();renderSession();window.scrollTo(0,0);return;}
+function tdNewQ(){const L=Math.floor(Math.random()*5);sess.items.push(gymPick(L));sess.i=sess.items.length-1;beginItem();}
+function tdAnswer(ok,L){const D=sess.td,T=D.T,m=ok?tdPay(T,L):0;if(ok){T.cash+=m;T.earned+=m;}D.pop=m;D.log.push({id:cur().id,ok,L,m,r:T.round});}
+function tdNext(){const D=sess.td;if(D.phase!=='q'||!sess.checked)return;if(D.qi<1){D.qi++;tdNewQ();renderSession();window.scrollTo(0,0);return;}
  const T=D.T;D.phase='board';D.ui={};T.phase='build';D.lastPhase='build';if(!T.wave)T.wave=tdWave(T,T.round);renderSession();window.scrollTo(0,0);}
 function tdWaveGo(){const D=sess.td,T=D.T;if(T.phase!=='build')return;tdStartWave(T);D.lastPhase='wave';T.fx.push({k:'start',r:T.round,boss:T.wave.boss,t:T.t});const n=$('#tdnext');if(n)n.remove();paintAction();tdMusicStart();window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});}
 function tdRoundEnd(){const D=sess.td,T=D.T;D.ui.sel=null;D.ui.spot=null;paintAction();tdPaintTray();tdPaintHud(true);if(T.phase==='won'){setTimeout(()=>{confetti(140);},400);}if(T.phase==='lost'||T.phase==='won')tdMusicStop();}
@@ -1866,8 +1866,8 @@ function tdAct(a,b){const D=sess&&sess.td;if(!D)return;const T=D.T,u=D.ui;
 /* ---- screens ---- */
 const tdCoin=()=>'<i class="tdcoin" aria-hidden="true"></i>',tdHeart=()=>'<i class="tdheart" aria-hidden="true"></i>';
 function tdHead(){const D=sess.td,T=D.T,rs=D.log.filter(x=>x.r===T.round);
- return `<div class="tdqh"><button class="icon" data-act="quit" aria-label="Leave the game">${ICON.x}</button><div class="tdqm"><span class="kicker">Tower Defense · Round ${T.round} of ${T.N} · Question ${D.qi+1} of 4</span>
- <div class="tdqs"><span class="tdgold">${tdCoin()}<b>${T.cash}</b>${sess.checked&&D.pop?`<em class="tdpop">+${D.pop}</em>`:''}</span><span class="tdlife">${tdHeart()}<b>${T.lives}</b></span><span class="tdqp" aria-label="This round's questions">${[0,1,2,3].map(i=>`<i class="${i<rs.length?(rs[i].ok?'ok':'no'):(i===D.qi?'cur':'')}"></i>`).join('')}</span></div></div></div>`;}
+ return `<div class="tdqh"><button class="icon" data-act="quit" aria-label="Leave the game">${ICON.x}</button><div class="tdqm"><span class="kicker">Tower Defense · Round ${T.round} of ${T.N} · Question ${D.qi+1} of 2</span>
+ <div class="tdqs"><span class="tdgold">${tdCoin()}<b>${T.cash}</b>${sess.checked&&D.pop?`<em class="tdpop">+${D.pop}</em>`:''}</span><span class="tdlife">${tdHeart()}<b>${T.lives}</b></span><span class="tdqp" aria-label="This round's questions">${[0,1].map(i=>`<i class="${i<rs.length?(rs[i].ok?'ok':'no'):(i===D.qi?'cur':'')}"></i>`).join('')}</span></div></div></div>`;}
 function tdHudHTML(){const D=sess.td,T=D.T,on=tdMusicOn();return `<button class="icon" data-act="quit" aria-label="Leave the game">${ICON.x}</button><span class="tdrd"><small>Round</small><b>${T.round}<i>/${T.N}</i></b></span>
  <span class="tdgold">${tdCoin()}<b id="tdcash">${T.cash}</b></span><span class="tdlife">${tdHeart()}<b id="tdlives">${T.lives}</b></span>
  <button class="tdbtn" data-act="td-music" aria-pressed="${on}" aria-label="Music">${on?ICON.sound:ICON.mute}</button><button class="tdbtn spd" data-act="td-speed" aria-label="Game speed ${D.spd} times">${D.spd}×</button>`;}
@@ -1886,7 +1886,7 @@ function tdPaintHud(force){const D=sess&&sess.td;if(!D)return;const T=D.T,c=$('#
  if(l&&l.textContent!=String(T.lives))l.textContent=T.lives;const h=$('#tdhud');if(force&&h)h.innerHTML=tdHudHTML();const p=$('#tdpow');if(p){const x=tdPowHTML();if(p._h!==x){p._h=x;p.innerHTML=x;}}
  if(force&&D.ui.pick!=null){const t=$('#tdtray');if(t&&!t.querySelector('.tdpanel'))t.innerHTML=tdTrayHTML();}}
 function tdActHTML(){const T=sess.td.T;if(T.phase==='build')return `<button class="btn" data-act="td-wave">${ICON.bolt} ${T.wave&&T.wave.boss?'Start the final round':'Start round '+T.round}</button>`;
- if(T.phase==='cleared')return `<button class="btn" data-act="td-next">Next round: 4 questions</button>`;if(T.phase==='won'||T.phase==='lost')return `<button class="btn" data-act="td-end">See results</button>`;return '';}
+ if(T.phase==='cleared')return `<button class="btn" data-act="td-next">Next round: 2 questions</button>`;if(T.phase==='won'||T.phase==='lost')return `<button class="btn" data-act="td-end">See results</button>`;return '';}
 function renderTdBoard(){const D=sess.td,T=D.T;
  app.innerHTML=`<div class="tdboard"><div class="tdhud" id="tdhud">${tdHudHTML()}</div>${T.phase==='build'?`<div class="tdnext" id="tdnext">${tdNextHTML()}</div>`:''}<div class="tdfield" id="tdfield"></div><div class="tdpow" id="tdpow"></div><div class="tdtray" id="tdtray">${tdTrayHTML()}</div></div>`;
  paintAction();tdMount();tdPaintHud();if(T.phase==='build'||T.phase==='wave')tdMusicStart();}
@@ -1899,13 +1899,13 @@ function tdCardArt(){if(tdCardURL!=null)return tdCardURL;try{const c=tdCv2(256,1
   en('goblin',14);en('wolf',36,1);en('slime',64,1);en('knight',104);en('goblin',124,1);en('troll',150);en('boar',178,1);
   tdE(g,104,70,9,7,'rgba(255,159,46,.85)');tdE(g,104,70,4,3,'#FFF3B0');tdLine(g,60,52,66,56,'#7A5233');g.fillStyle='#F4F4F4';g.fillRect(66,56,1,1);
   tdZig(g,128,42,150,64,'#FFFFFF',2,3);tdZig(g,128,42,150,64,'#E0A8FF',1,3);ptxt(g,'TOWER DEFENSE',128,8,2,'#FFE14A','c','#0A0C1C');});tdCardURL=c.toDataURL();}catch(e){tdCardURL='';}return tdCardURL;}
-function tdCardHTML(){const R=state.td,pro=isPro(),art=tdCardArt();return `<button class="gamecard tdcard" data-act="td-setup" style="--gw:#1F3A28;--ga:#FFD447">${art?`<img class="gc-img" src="${art}" alt="">`:''}<span class="gc-txt"><b>Tower Defense</b><small>Earn gold with four questions a round, then build and upgrade towers to hold the castle against goblins, ghosts and a dragon.</small>${R&&R.g?`<small class="gc-best">Record: ${R.w}–${R.l} · best: round ${R.best} of ${R.bestN}</small>`:''}</span>${pro?'':'<i class="protag">Pro</i>'}</button>`;}
+function tdCardHTML(){const R=state.td,pro=isPro(),art=tdCardArt();return `<button class="gamecard tdcard" data-act="td-setup" style="--gw:#1F3A28;--ga:#FFD447">${art?`<img class="gc-img" src="${art}" alt="">`:''}<span class="gc-txt"><b>Tower Defense</b><small>Earn gold with two questions a round, then build and upgrade towers to hold the castle against goblins, ghosts and a dragon.</small>${R&&R.g?`<small class="gc-best">Record: ${R.w}–${R.l} · best: round ${R.best} of ${R.bestN}</small>`:''}</span>${pro?'':'<i class="protag">Pro</i>'}</button>`;}
 function renderTdSetup(){const n=tdLen(),R=state.td;if(!tdDemoT)tdStartDemo();
  app.innerHTML=`<div class="tdsetup"><div class="shead"><button class="icon" data-act="tab" data-go="home" aria-label="Back">${ICON.back}</button><span class="kicker">Tower Defense</span><span></span></div>
  <div class="tdfield solo" id="tdfield"></div><h2 class="tdtitle">Hold the castle</h2>
- <p class="tdlede">Each round starts with four questions. Every right answer earns gold, and harder questions pay more. Spend it on towers and upgrades, then send in the wave.</p>
+ <p class="tdlede">Each round starts with two questions. Every right answer earns gold, and harder questions pay more. Spend it on towers and upgrades, then send in the wave.</p>
  <h3>Game length</h3><div class="tchips">${[5,8,12].map(k=>`<button class="btn ${k===n?'':'alt'}" data-act="td-len" data-n="${k}" aria-pressed="${k===n}">${k} rounds</button>`).join('')}</div>
- <ul class="fbrules"><li>Questions start easy and get harder as you play well. A super hard question pays nearly twice what an easy one does.</li><li>Every tower has <b>5 upgrades</b>, and each one adds a new ability. Level 5 unlocks a power you tap during a wave.</li><li>Enemies that reach the castle cost lives. Survive the dragon in the final round to win.</li></ul>
+ <ul class="fbrules"><li>Each question is a random difficulty, from super easy to super hard. A super hard question pays nearly twice what an easy one does.</li><li>Every tower has <b>5 upgrades</b>, and each one adds a new ability. Level 5 unlocks a power you tap during a wave.</li><li>Enemies that reach the castle cost lives. Survive the dragon in the final round to win.</li></ul>
  <details class="tdguide"><summary>Meet the enemies</summary><ul>${['goblin','wolf','slime','troll','knight','ghost','boar','dragon'].map(k=>`<li><img src="${tdEnIcon(k)}" alt=""><span><b>${TD_EN[k].n}</b>${esc(TD_EN[k].d)}</span></li>`).join('')}</ul></details>
  <details class="tdguide"><summary>Towers and upgrades</summary><ul>${TD_ORDER.map(k=>{const B=TD_TW[k];return `<li><img src="${tdTwIcon(k,0)}" alt="" class="tw"><span><b>${B.n} · ${B.c} gold</b>${esc(B.d)}<em>${B.ups.map((u,i)=>`${i+1}. ${esc(u.n)}`).join(' · ')}</em></span></li>`;}).join('')}</ul></details>
  ${R&&R.g?`<p class="muted fbnote">Your record: ${R.w}–${R.l} · best: round ${R.best} of ${R.bestN}</p>`:''}<button class="btn big" data-act="td-go">${ICON.bolt}<span>Start round 1</span></button></div>`;
@@ -2049,7 +2049,7 @@ function paintAction(){const a=$('#act');let h='';if(view==='session'&&sess&&ses
  if(sess.fb){h=fbActHTML();}else if(sess.td&&sess.td.phase==='board'){h=tdActHTML();}else if(sess.exam&&!sess.exam.done){const last=sess.i+1>=sess.items.length;h=`<div class="exnav"><button class="btn alt" data-act="exam-prev" ${sess.i?'':'disabled'}>Back</button><button class="btn" data-act="${last?'exam-ask':'exam-next'}">${last?'Finish section':'Next'}</button></div>`;}
  else if(sess.exam&&sess.exam.done){h=`<div class="exnav"><button class="btn alt" data-act="exam-prev" ${sess.i?'':'disabled'}>Back</button><button class="btn" data-act="${sess.i+1<sess.items.length?'exam-next':'exam-results'}">${sess.i+1<sess.items.length?'Next':'Back to results'}</button></div>`;}
  else if(!sess.checked){if(it.k==='lr')h=`<button class="btn" data-act="check" ${sess.pick==null?'disabled':''}>Check answer</button>`;}
- else{const out=sess.climb&&!sess.res[sess.res.length-1].ok;h=`<button class="btn" data-act="next">${sess.td?(sess.td.qi<3?'Next question':'To the castle'):sess.gym?'Next round':sess.climb?(out?'See where you landed':sess.i+1<sess.items.length?'Next camp':'Claim the summit'):(sess.i+1<sess.items.length?'Next':'See results')}</button>`;}}
+ else{const out=sess.climb&&!sess.res[sess.res.length-1].ok;h=`<button class="btn" data-act="next">${sess.td?(sess.td.qi<1?'Next question':'To the castle'):sess.gym?'Next round':sess.climb?(out?'See where you landed':sess.i+1<sess.items.length?'Next camp':'Claim the summit'):(sess.i+1<sess.items.length?'Next':'See results')}</button>`;}}
  a.innerHTML=h;a.hidden=!h;}
 function startTick(){stopTick();tick();timerId=setInterval(tick,sess&&sess.kind==='blitz'?100:250);}
 function stopTick(){clearInterval(timerId);timerId=null;}

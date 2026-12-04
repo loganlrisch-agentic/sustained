@@ -36,7 +36,7 @@ function spend(T,W,style){const st=W.s;
   ups.sort((a,b)=>a.w.lv-b.w.lv||a.u.c-b.u.c);const pick=ups.find(x=>T.cash>=x.u.c);if(!pick)break;tdUpgrade(T,pick.w);}}
 function play(N,prof,seed,style){style=style||'focus';const T=tdNew(N,seed);let form=.7,combo=0,first=true;const acc=PROF[prof];const log=[];
  for(let r=1;r<=N;r++){T.round=r;
-  for(let q=0;q<4;q++){const L=first?0:dynLevel(form);first=false;const ok=Math.random()<acc[L];combo=ok?combo+1:0;form=formStep(form,ok,L,combo);if(ok){const m=tdPay(T,L);T.cash+=m;T.earned+=m;}}
+  for(let q=0;q<2;q++){const L=Math.floor(Math.random()*5),ok=Math.random()<acc[L];if(ok){const m=tdPay(T,L);T.cash+=m;T.earned+=m;}} // two questions, random difficulty
   T.wave=tdWave(T,r);spend(T,T.wave,style);const lv0=T.lives;tdStartWave(T);let guard=0;while(T.phase==='wave'&&guard++<20000){tdRun(T,1/20,1/30);for(const w of T.tw)if(tdReady(w)&&(T.en.length>=6||T.en.some(e=>TD_EN[e.k].boss)))tdPower(T,w);}
   log.push({r,leak:lv0-T.lives,cash:T.cash,tw:T.tw.length,ups:T.ups});if(T.phase==='lost')return{win:false,reached:r,lives:0,log,T};T.wave=null;}
  return{win:true,reached:N,lives:T.lives,log,T};}

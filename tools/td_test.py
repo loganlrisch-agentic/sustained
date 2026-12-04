@@ -17,7 +17,7 @@ async def clk(pg,sel):
             await pg.wait_for_timeout(300)
     await pg.click(sel)
 async def answer_round(pg,right=True):
-    for i in range(4):
+    for i in range(2):
         await closemodal(pg)
         k=await pg.evaluate("(()=>{const s=__t.sess,it=s.items[s.i],q=__t.Q[it.id];return it.perm.indexOf(q.ans)})()")
         if not right:k=(k+1)%5
@@ -46,7 +46,7 @@ async def main():
         await pg.evaluate("__t.free=false");await pg.evaluate("document.querySelector('#modal [data-act=close]')&&document.querySelector('#modal [data-act=close]').click()");await pg.wait_for_timeout(200)
         await pg.goto(URL);await pg.wait_for_function("window.__t&&Object.keys(__t.Q).length>1300",timeout=20000)
         print("== B: a full 5-round game, all answers right")
-        await start(pg,5);print("   opener level:",await pg.evaluate("__t.sess.items[0].gl"))
+        await start(pg,5);print("   first level:",await pg.evaluate("__t.sess.items[0].gl"))
         for r in range(1,6):
             await answer_round(pg,True);await pg.wait_for_selector(".tdboard")
             music=await pg.evaluate("__t.tdMusic");await spend(pg)
