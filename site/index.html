@@ -969,7 +969,7 @@ document.addEventListener('submit',e=>{if(e.target&&e.target.id==='authform'){e.
  Prices come from the App Store, so they're set in App Store Connect, not here. The yearly plan shows its real saving
  against paying monthly. A crossed-out price appears only when the App Store reports a real introductory offer. */
 const Native=NP('Sustained'),PRO_ON=NATIVE&&!!Native,PRO_IDS=['sustained.pro.yearly','sustained.pro.monthly'],FREE_DAILY=5;
-const PREVIEW_PLANS=[{id:'sustained.pro.yearly',price:'$79.99',priceValue:79.99,currency:'USD',period:{unit:'year',value:1}},{id:'sustained.pro.monthly',price:'$19.99',priceValue:19.99,currency:'USD',period:{unit:'month',value:1},intro:{mode:'freeTrial',price:'$0.00',priceValue:0,unit:'week',value:1,periods:1,eligible:true}}];
+const PREVIEW_PLANS=[{id:'sustained.pro.yearly',price:'$119.99',priceValue:119.99,currency:'USD',period:{unit:'year',value:1}},{id:'sustained.pro.monthly',price:'$19.99',priceValue:19.99,currency:'USD',period:{unit:'month',value:1},intro:{mode:'freeTrial',price:'$0.00',priceValue:0,unit:'week',value:1,periods:1,eligible:true}}];
 let pro=null;try{pro=JSON.parse(localStorage.getItem('sustained-pro')||'null');}catch(e){}
 function setPro(active){const mine=(active||[]).filter(e=>PRO_IDS.includes(e.id));pro=mine.length?{until:Math.max(...mine.map(e=>e.expires||Date.now()+400*DAY)),id:mine[0].id}:null;try{localStorage.setItem('sustained-pro',JSON.stringify(pro));}catch(e){}}
 let dbgFree=false;/* set only from the ?debug test hook, to preview the free plan */
