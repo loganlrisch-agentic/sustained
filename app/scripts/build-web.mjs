@@ -16,6 +16,12 @@ for (const f of ["index.html", "bank.json", ...(bank.files || [])]) {
   cpSync(join(site, f), join(www, f));
 }
 cpSync(join(site, "fonts"), join(www, "fonts"), { recursive: true }); // bundled fonts, so nothing loads from Google
+// Capacitor's core script defines Capacitor.registerPlugin, which the app uses to reach Sign in with Apple,
+// subscriptions, haptics and reminders. The native bridge iOS injects doesn't include it, so without this
+// file the app behaves like the website (no Apple button, Pro stuck on "Preview").
+const core = join(here, "..", "node_modules", "@capacitor", "core", "dist", "capacitor.js");
+if (!existsSync(core)) throw new Error("node_modules/@capacitor/core/dist/capacitor.js is missing: run npm ci in app/");
+cpSync(core, join(www, "capacitor.js"));
 
 // App configuration for the native build. The Supabase anon key is a public client key: row-level security
 // in supabase/schema.sql decides what each signed-in user can read and write. Never put a service-role key here.
@@ -30,6 +36,7 @@ const config = {
   requireAccount: process.env.REQUIRE_ACCOUNT === "true", // sign-in is optional unless this is set to "true"
 };
 const html = readFileSync(join(www, "index.html"), "utf8")
-  .replace("<head>", `<head>\n<script>window.APP_CONFIG=${JSON.stringify(config)};</script>`);
+  .replace("<head>", `<head>\n<script>window.APP_CONFIG=${JSON.stringify(config)};</script>\n<script src="capacitor.js"></script>`);
+if (!html.includes('<script src="capacitor.js"></script>')) throw new Error("couldn't add capacitor.js to index.html");
 writeFileSync(join(www, "index.html"), html);
 console.log("www/ built from ../site", { ...config, supabaseKey: config.supabaseKey ? "(set)" : "" });
