@@ -23,7 +23,8 @@ cpSync(join(site, "fonts"), join(www, "fonts"), { recursive: true }); // bundled
 // With it, sign-in is offered at first launch (skippable), in Settings, and on the Daily Climb results.
 const config = {
   native: true,
-  supabaseUrl: process.env.SUPABASE_URL || "",
+  // Accept the URL however it was copied from Supabase: drop a trailing /rest/v1/ or /auth/v1/ and any slashes.
+  supabaseUrl: (process.env.SUPABASE_URL || "").trim().replace(/\/(rest|auth|functions)\/v1\/?$/, "").replace(/\/+$/, ""),
   supabaseKey: process.env.SUPABASE_ANON_KEY || "",
   siteUrl: process.env.SITE_URL || "",
   requireAccount: process.env.REQUIRE_ACCOUNT === "true", // sign-in is optional unless this is set to "true"
