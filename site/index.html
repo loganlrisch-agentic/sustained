@@ -705,6 +705,7 @@ button.dgsp:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}.dgsp
 .acct-av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;font:700 20px/1 var(--cond)}.acct-av svg{width:24px;height:24px}
 .acct>.btn{grid-column:1/-1;margin-top:8px;justify-content:center}.acct.plan{grid-template-columns:1fr}.acct.in>.btn,.acct .btn.sm{width:100%}
 .acctbtn{position:relative}.acctbtn svg{width:24px;height:24px}.acctdot{position:absolute;top:7px;right:7px;width:9px;height:9px;border-radius:50%;background:var(--red);border:2px solid var(--bg,var(--paper))}
+#panel{padding-top:0}.shbar{position:sticky;top:0;z-index:5;margin:0 -18px 2px;padding:10px 10px 4px;background:var(--paper);border-radius:22px 22px 0 0}.pclose{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--ink);cursor:pointer;padding:0}.pclose:active{background:rgba(127,127,127,.18)}.pclose svg{width:24px;height:24px}
 .probar{display:grid;gap:2px;width:100%;text-align:left;margin:8px 0 4px;padding:12px 14px;border-radius:12px;border:2px solid var(--blue-d);background:var(--blue-soft);color:var(--ink);cursor:pointer}
 .probar b{font:700 19px var(--cond);color:var(--blue)}.probar span{font-size:14px;color:var(--muted)}
 .auth .linkbtn.skip{justify-self:center;font-size:16px}.csign{width:auto;margin-top:10px;padding:6px 16px;min-height:40px;font-size:17px}
@@ -3796,7 +3797,7 @@ function logOK(id){const e=state.log.find(x=>x.id===id);if(!e)return;e.reps++;e.
 function logMiss(id){const e=state.log.find(x=>x.id===id);if(!e)return;e.reps++;e.stage=0;e.due=sod(new Date()).getTime()+DAY;const r=addXP(5);save();toast('Back in the queue · +5 XP for the re-do');renderLog();reward(r);}
 
 /* ---------------- modals ---------------- */
-function modal(html){$('#panel').innerHTML=html;$('#modal').hidden=false;}
+function modal(html){$('#panel').innerHTML=`<div class="shbar"><button class="pclose" data-act="close" aria-label="Close">${ICON.x}</button></div>`+html;$('#panel').scrollTop=0;$('#modal').hidden=false;}
 function closeModal(){const f=afterModal;afterModal=null;$('#modal').hidden=true;$('#panel').innerHTML='';if(f)setTimeout(f,300);}
 function radio(name,label,opts){return `<h3>${esc(label)}</h3>${opts.map(([v,t])=>`<label class="opt"><input type="radio" name="${name}" value="${v}" data-set="1" ${String(state.settings[name])===String(v)?'checked':''}>${esc(t)}</label>`).join('')}`;}
 function openSettings(){const today=sod(new Date());modal(`<h2>Settings</h2>${accountBlock()}${radio('test','Your LSAT',[...LSATS.filter(t=>t.d>=today).map(t=>[t.k,t.name+' '+t.d.getFullYear()+' · starts '+t.d.toLocaleDateString(undefined,{month:'short',day:'numeric'})]),['none','Not sure yet'],['custom','Another date']])}<p class="muted dateRow" ${state.settings.test==='custom'?'':'hidden'}><input type="date" id="tdate" value="${esc(state.settings.testDate||'')}" aria-label="Your test date"></p>${radio('theme','Appearance',[['dark','Dark'],['light','Light'],['system','Match my phone']])}${radio('textSize','Text size',[['s','Small'],['m','Default'],['l','Large'],['xl','Extra large']])}${radio('pace','Timer for LR questions',[['off','Off (shows elapsed time only)'],['std','Standard pace · about 1:24 per question'],['x15','1.5× pace · about 2:06 per question']])}
