@@ -1031,7 +1031,16 @@ async function authApple(){try{const nonce=randHex(16),r=await Native.signInWith
 async function authSubmit(f){const d=new FormData(f);authStep.err='';authStep.busy=true;renderAuth();
  try{if(authStep.stage==='email'){const email=String(d.get('email')||'').trim();authStep.email=email;await sb('/auth/v1/otp',{method:'POST',token:false,body:{email,create_user:true}});authStep.stage='code';}
   else{const j=await sb('/auth/v1/verify',{method:'POST',token:false,body:{type:'email',email:authStep.email,token:String(d.get('code')||'').trim()}});authStep.busy=false;await afterSignIn(sessionFrom(j));return;}}
- catch(e){authStep.err=authStep.stage==='email'?'Couldn’t send a code to that address. Check it and try again.':'That code didn’t work. Check it, or ask for a new one.';}
+ catch(e){const m=String(e&&e.message||''),st=e&&e.status;
+  authStep.err=authStep.stage==='email'
+   ?(st===429||/rate|too many|security purposes/i.test(m)?'Too many codes asked for. Wait a minute, then try again.'
+    :/signups? not allowed|disabled/i.test(m)?'Email sign-up is turned off right now. Use Sign in with Apple, or try again later.'
+    :/invalid.*email|valid email/i.test(m)?'That email address doesn’t look right. Check it and try again.'
+    :st>=500||/sending|smtp|mail/i.test(m)?'We couldn’t send the email just now. Try again in a few minutes, or use Sign in with Apple.'
+    :!navigator.onLine?'You’re offline. Connect to the internet and try again.'
+    :'Couldn’t send a code. Try again in a minute.')
+   :(/expired/i.test(m)?'That code expired. Ask for a new one.':'That code didn’t work. Check it, or ask for a new one.');
+  try{console.warn('auth',st,m);}catch(_){}}
  authStep.busy=false;renderAuth();}
 document.addEventListener('submit',e=>{if(e.target&&e.target.id==='authform'){e.preventDefault();authSubmit(e.target);}});
 
