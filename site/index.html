@@ -1070,7 +1070,7 @@ const NUDGE='sustained-signin-nudge',LIMITDAY='sustained-limit-day';let afterMod
 function onceToday(k){try{if(localStorage.getItem(k)===dk())return false;localStorage.setItem(k,dk());return true;}catch(e){return false;}}
 function nudgeSignIn(){if(!AUTH_ON||auth||isPro()||!onceToday(NUDGE))return false;
  modal(`<div class="nudge"><h2>Save today’s work</h2><p>Make a free account so your streak, stats and Daily Climb are saved and follow you to any device.</p><button class="btn" data-act="auth-open">Sign in or create account</button><button class="linkbtn" data-act="close">Not now</button></div>`);return true;}
-async function openPaywall(reason){afterModal=reason==='limit'&&AUTH_ON&&!auth?()=>nudgeSignIn():null;const head={limit:`You’ve used today’s ${FREE_DAILY} free questions.`,drills:'Sub-type drills and the Hard set are part of Pro.',section:'Timed sections are part of Pro.',climb:'Climbing again is part of Pro.',gym:'The Dynamic Gym is part of Pro.',football:'Football is part of Pro.',td:'Tower Defense is part of Pro.',dg:'The Wizard’s Dungeon is part of Pro.',blitz:'Blitz is part of Pro.'}[reason]||'Go unlimited.';
+async function openPaywall(reason){afterModal=reason==='limit'&&AUTH_ON&&!auth?()=>nudgeSignIn():null;const head={limit:`You’ve used today’s ${FREE_DAILY} free questions.`,drills:'The Hard set is part of Pro.',section:'Timed sections are part of Pro.',climb:'Climbing again is part of Pro.',gym:'The Dynamic Gym is part of Pro.',football:'Football is part of Pro.',td:'Tower Defense is part of Pro.',dg:'The Wizard’s Dungeon is part of Pro.',blitz:'Blitz is part of Pro.'}[reason]||'Go unlimited.';
  modal(`<div class="pw"><span class="pwkick">Sustained Pro</span><h2>${head}</h2><ul class="pwl"><li>Unlimited LR questions, every day</li><li>Every sub-type drill and the Hard set</li><li>Timed sections</li><li>Games: Football, Tower Defense, the Wizard’s Dungeon, the Dynamic Gym and Blitz</li><li>Replay the Daily Climb with ten new questions</li></ul><div id="plans" class="plans"><p class="muted">Loading plans…</p></div>
   <button class="btn big" id="buybtn" data-act="buy" disabled>Continue</button><p class="pwnote" id="pwnote" hidden></p>${PRO_ON?'':'<p class="muted pwprev">Preview. Purchases work in the iPhone app.</p>'}<p class="legal">${LEGAL}</p>
   <div class="pwlinks"><button class="linkbtn" data-act="restore">Restore purchases</button><a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?`<a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}</div><button class="linkbtn dim" data-act="close">Not now</button></div>`);
@@ -3486,7 +3486,7 @@ function recordDrill(k,ok,ms){const d=state.drill[k]||(state.drill[k]={n:0,c:0,m
 /* ---------------- sessions ---------------- */
 function lrItem(id){const q=Q[id];return{k:'lr',id,perm:shuffle([0,1,2,3,4])};}
 function beginItem(){Object.assign(sess,{pick:null,checked:false,flag:false,reason:null,open:[],hl:[],struck:[],t0:Date.now(),ms:0,lastXP:0,extraXP:0});if(sess.exam){sess.pick=sess.exam.picks[sess.i];sess.flag=sess.exam.flags[sess.i];if(sess.exam.done)sess.checked=true;}}
-function startLR(o={}){if(!isPro()){if(o.diff==='hard'||(o.ids&&!o.review)){openPaywall('drills');return;}const left=freeLeft();if(!left){openPaywall('limit');return;}o={...o,n:Math.min(o.n||state.settings.setLen,left)};}const n=o.n||state.settings.setLen,ids=chooseLR(n,o);if(!ids.length){toast('Nothing to practice here yet.');return;}
+function startLR(o={}){if(!isPro()){if(o.diff==='hard'){openPaywall('drills');return;}const left=freeLeft();if(!left){openPaywall('limit');return;}o={...o,n:Math.min(o.n||state.settings.setLen,left)};}const n=o.n||state.settings.setLen,ids=chooseLR(n,o);if(!ids.length){toast('Nothing to practice here yet.');return;}
  sess={kind:'lr',items:ids.map(lrItem),i:0,res:[],combo:0,maxCombo:0,label:o.label||'Rapid fire'};beginItem();go('session');}
 function startDrill(k){sess={kind:'drill',drill:k,items:[],i:0,res:[],combo:0,maxCombo:0,label:DRILLS[k].name};let prev=null;for(let i=0;i<10;i++){prev=genKind(k,prev);sess.items.push(prev);}beginItem();go('session');}
 function startBlitz(){sess={kind:'blitz',items:[genAny()],i:0,res:[],misses:[],combo:0,maxCombo:0,score:0,end:Date.now()+60000,label:'Blitz'};beginItem();go('session');}
@@ -3525,7 +3525,7 @@ function strike(k){if(!sess||sess.checked||(sess.fb&&sess.fb.phase!=='pre'))retu
 function toggleHL(i){if(!sess||sess.kind!=='lr')return;const a=sess.hl,j=a.indexOf(i);if(j>=0)a.splice(j,1);else a.push(i);const el=$(`.sen[data-s="${i}"]`);if(el)el.classList.toggle('hl',j<0);}
 function check(){if(sess&&sess.fb){fbSnap();return;}if(!sess||sess.pick==null||sess.checked)return;const it=cur(),q=Q[it.id];sess.ms=Date.now()-sess.t0;sess.checked=true;stopTick();
  const ok=recordLR(q,sess.pick,sess.ms,sess.flag);let g=0;if(ok){sess.combo++;sess.maxCombo=Math.max(sess.maxCombo,sess.combo);g=Math.round((q.diff==='hard'||q.diff==='vhard'?18:q.diff==='medium'?14:10)*mult(sess.combo));}else sess.combo=0;
- if(sess.combo>state.best.combo)state.best.combo=sess.combo;sess.lastXP=g;sess.res.push({id:q.id,ok,ms:sess.ms,flag:sess.flag,pick:sess.pick,xp:g});if(!sess.climb)useFree();
+ if(sess.combo>state.best.combo)state.best.combo=sess.combo;sess.lastXP=g;sess.res.push({id:q.id,ok,ms:sess.ms,flag:sess.flag,pick:sess.pick,xp:g});useFree(); /* Daily Climb answers count toward the free 5 too, but the climb never stops partway: it always runs to the end */
  if(liveClimb()){state.climb.steps=sess.res.filter(x=>x.ok).length;if(!ok)state.climb.out=true;}
  if(liveReplay()){state.climbX.steps=sess.res.filter(x=>x.ok).length;if(!ok)state.climbX.out=true;}
  if(sess.gym){const G=sess.gym,d=gymStep(G,ok);G.anim=d>0?'up hit':d<0?'down miss':ok?'hit':'miss';G.shown=false;if(d>0)G.ups++;if(d)setTimeout(()=>toast(d>0?`${ICON.bolt} Up to ${GYM[G.lvl].name}: ${GYM[G.lvl].stage}`:`Back to ${GYM[G.lvl].name}. Shake it off.`),400);}
@@ -3692,7 +3692,7 @@ function renderDrill(){const st=subStats(),order=BANK.typeOrder,y=window.scrollY
  app.innerHTML=`<div class="drtop"><h1 class="title">Drill</h1>${tot?`<span class="drh-stats"><b>${tot}</b> answered, <b>${pct(right,tot)}%</b> right</span>`:''}</div>
  ${hero}
  <button class="btn alt big" data-act="section">${ICON.timer}<span>Timed section<small>25 questions in 35 minutes, scored at the end</small></span></button>
- ${isPro()?'':`<button class="probar drpro" data-act="see-plans"><b>Go unlimited</b><span>Sub-type drills, timed sections and the Hard set come with Pro.</span></button>`}
+ ${isPro()?'':`<button class="probar drpro" data-act="see-plans"><b>Go unlimited</b><span>Free: ${freeLeft()} of ${FREE_DAILY} questions left today. Pro adds unlimited drilling, timed sections and the Hard set.</span></button>`}
  <h3 class="sect">Pick a question type</h3>${fams}${extra.length?`<h4 class="plh">More types</h4><div class="pl">${extra.map(typeRow).join('')}</div>`:''}
  <h4 class="plh">Challenge</h4><div class="pl"><div class="plt">${plRow('data-act="hard-set"','Hard set','5 of the hardest questions, +18 XP each')}</div></div>`;
  if(y)window.scrollTo(0,y);}
