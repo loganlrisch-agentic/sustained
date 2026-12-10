@@ -57,8 +57,18 @@ def setup():
     team, bundle, run = os.environ["TEAM_ID"], os.environ["BUNDLE_ID"], os.environ.get("GITHUB_RUN_ID", str(int(time.time())))
 
     # 1. the app's bundle ID record
-    st, d = call("GET", f"/bundleIds?filter[identifier]={bundle}&limit=20")
-    ids = [x for x in d.get("data", []) if x["attributes"]["identifier"] == bundle]
+    # Apple's API sometimes answers 500 for a while: retry, and fall back to listing every bundle ID
+    ids, st, d = [], 0, {}
+    for attempt in range(6):
+        path = f"/bundleIds?filter[identifier]={bundle}&limit=20" if attempt % 2 == 0 else "/bundleIds?limit=200&fields[bundleIds]=identifier"
+        st, d = call("GET", path)
+        ids = [x for x in d.get("data", []) if x.get("attributes", {}).get("identifier") == bundle]
+        if st == 200 and ids:
+            break
+        if st < 500:
+            break
+        print(f"Apple answered {st}; retrying in 20 s", flush=True)
+        time.sleep(20)
     if st != 200 or not ids:
         sys.exit(f"::error::Bundle ID {bundle} isn't registered under Identifiers at developer.apple.com ({st}: {errtext(d)})")
     bundle_rid = ids[0]["id"]
