@@ -3046,6 +3046,8 @@ function isDoor(I,o){const C=IS_CAT[o.k],c=isWalk(I),cand=[[o.x+Math.floor(C.w/2
  if(C.flat||C.path||(!C.solid&&!C.cap&&!C.jobs&&C.w*C.h<=1)){cand.unshift([o.x+Math.floor(C.w/2),o.y+Math.floor(C.h/2)]);}
  return cand.find(([x,y])=>isIn(x,y)&&c[isIdx(x,y)]<Infinity)||null;}
 const isHour=()=>{if(isHourDbg!=null)return isHourDbg;const d=new Date();return d.getHours()+d.getMinutes()/60;};
+/* Holiday snow: from December 1 to January 6 the island gets heavy snow most of the time, in spells about eight minutes long. */
+function isSnowAmt(){const d=new Date(),m=d.getMonth();if(!(m===11||(m===0&&d.getDate()<=6)))return 0;const ph=(Date.now()/480000)%1;return ph<.78?Math.min(1,Math.sin(ph/.78*Math.PI)*1.7):0;}
 const isSeason=()=>{const m=new Date().getMonth();return m<2||m===11?'winter':m<5?'spring':m<8?'summer':'autumn';};
 function isRun(v){return isRT[v.id]||(isRT[v.id]={x:0,y:0,path:[],st:'new',t:0,dir:1,face:'d',f:0,b:null,bt:0,inside:0});}
 function isSpawnAt(I,v){const r=isRun(v),h=isObj(I,v.home),night=isHour()>=22||isHour()<6.2;let p=null;
@@ -3421,7 +3423,8 @@ function isAmbStep(I,dt,now,vx,vy,vw,vh,night,se){const A=isAmbient();A.t+=dt;fo
  if(A.gulls.length<3&&!night&&Math.random()<dt*.15){const L=Math.random()<.5;A.gulls.push({x:L?-20:IS_WP+20,y:60+Math.random()*(IS_HP-120),vx:(L?1:-1)*(22+Math.random()*10),vy:(Math.random()-.5)*6,ph:Math.random()*6});}
  for(const gl of A.gulls){gl.x+=gl.vx*dt;gl.y+=gl.vy*dt;}A.gulls=A.gulls.filter(gl=>gl.x>-40&&gl.x<IS_WP+40);for(const c of A.clouds){c.x+=c.sp*dt;if(c.x>IS_WP+80)c.x=-80;}
  const R=Math.random;
- if(se==='winter'&&R()<dt*14)isParts.push({k:'snow',x:vx+R()*vw,y:vy-4,vx:(R()-.5)*6,vy:10+R()*8,life:vh/12,c:'#FFFFFF'});
+ if(se==='winter'){const k=isSnowAmt(),want=Math.round(40+520*k),have=isParts.reduce((t,p)=>t+(p.k==='snow'&&p.life>0&&p.y>vy-10&&p.y<vy+vh?1:0),0),fill=have<want*.7;
+  for(let n=Math.min(fill?40:4,fill?want-have:Math.floor(dt*want*(16+7*k)/Math.max(1,vh)+R()));n>0;n--)isParts.push({k:'snow',x:vx+R()*(vw+40)-20,y:fill?vy+R()*vh:vy-4,vx:(R()-.5)*6-5*k,vy:12+R()*9+7*k,life:vh/10,c:'#FFFFFF',s:R()<.06*k?3:R()<.3+.3*k?2:1,ph:R()*6});}
  if(se==='spring'&&R()<dt*5)isParts.push({k:'petal',x:vx+R()*vw,y:vy-4,vx:8+R()*6,vy:7+R()*5,life:vh/8,c:R()<.5?'#F5A3B5':'#FFD0E0'});
  if(se==='autumn'&&R()<dt*4)isParts.push({k:'leaf',x:vx+R()*vw,y:vy-4,vx:6+R()*6,vy:9+R()*5,life:vh/9,c:R()<.5?'#E07A30':'#C99A1E'});
  if(!night&&se!=='winter'&&R()<dt*1.2){const fl=I.objs.filter(o=>['flowers','garden','bush','park','florist','greenhouse'].includes(o.k));if(fl.length){const o=fl[Math.floor(R()*fl.length)];isParts.push({k:'fly',x:o.x*16+8,y:o.y*16+4,vx:0,vy:0,life:6+R()*4,c:['#FFFFFF','#FFD447','#F07FA0','#9ED8F0'][Math.floor(R()*4)],ph:R()*6});}}
@@ -3433,9 +3436,10 @@ function isFenceMasks(I){if(!isFenceDirty)return;isFenceDirty=false;const occ=is
 function isDraw(I,dt,now){const g=isG,cw=isCv.width,ch=isCv.height,x0=Math.round(isCam.x-cw/2),y0=Math.round(isCam.y-ch/2),h=isHour(),dk=isDarkness(h),night=dk[3]>.3,se=isSeason(),lights=[];
  isFenceMasks(I);isAmbStep(I,dt,now,x0,y0,cw,ch,night,se);
  g.setTransform(1,0,0,1,0,0);g.fillStyle='#2873B2';g.fillRect(0,0,cw,ch);g.setTransform(1,0,0,1,-x0,-y0);g.drawImage(isTerrain(I),0,0);
- // water: sparkles and shore foam in view
- for(const p of isFoamPts()){if(p[0]<x0-4||p[1]<y0-4||p[0]>x0+cw+4||p[1]>y0+ch+4)continue;const s=Math.sin(now*1.6+p[2]);if(s>.55){g.fillStyle=s>.85?'#FFFFFF':'rgba(255,255,255,.7)';g.fillRect(p[0],p[1],2,1);}}
- for(let i=0;i<cw*ch/1400;i++){const x=x0+((i*977+Math.floor(now*2)*131)%cw),y=y0+((i*613+Math.floor(now*2)*71)%ch),tx=(x/16)|0,ty=(y/16)|0;if(!isIn(tx,ty)||isWorld().t[isIdx(tx,ty)]>1)continue;g.fillStyle='rgba(255,255,255,.55)';g.fillRect(x,y,2,1);}
+ // water: sparkles and shore foam in view, never on the dock's boards
+ const DK=isWorld().dock,onDock=(x,y)=>x>=DK.x*16&&x<(DK.x+DK.w)*16&&y>=DK.y*16-6&&y<(DK.y+DK.h)*16+2;
+ for(const p of isFoamPts()){if(p[0]<x0-4||p[1]<y0-4||p[0]>x0+cw+4||p[1]>y0+ch+4||onDock(p[0],p[1]))continue;const s=Math.sin(now*1.6+p[2]);if(s>.55){g.fillStyle=s>.85?'#FFFFFF':'rgba(255,255,255,.7)';g.fillRect(p[0],p[1],2,1);}}
+ for(let i=0;i<cw*ch/1400;i++){const x=x0+((i*977+Math.floor(now*2)*131)%cw),y=y0+((i*613+Math.floor(now*2)*71)%ch),tx=(x/16)|0,ty=(y/16)|0;if(!isIn(tx,ty)||isWorld().t[isIdx(tx,ty)]>1||onDock(x,y))continue;g.fillStyle='rgba(255,255,255,.55)';g.fillRect(x,y,2,1);}
  // paths
  for(const key in I.paths){const[x,y]=key.split(',').map(Number);if(x*16>x0+cw||y*16>y0+ch||x*16+16<x0||y*16+16<y0)continue;const k=I.paths[key],m=(I.paths[x+','+(y-1)]?1:0)|(I.paths[(x+1)+','+y]?2:0)|(I.paths[x+','+(y+1)]?4:0)|(I.paths[(x-1)+','+y]?8:0);g.drawImage(isPathSpr(k,m),x*16,y*16);}
  // build grid while placing
@@ -3464,7 +3468,7 @@ function isDraw(I,dt,now){const g=isG,cw=isCv.width,ch=isCv.height,x0=Math.round
   if(p.k==='splash'){const u=1-p.life/.6;isR(g,p.x-2-u*3,p.y-u*4,1,1,'#FFFFFF');isR(g,p.x+2+u*3,p.y-u*4,1,1,'#FFFFFF');isR(g,p.x,p.y-1,1,1,'#E8F8FF');continue;}
   if(p.k==='smoke'){p.x+=p.vx*dt;p.y+=p.vy*dt;g.globalAlpha=Math.min(1,p.life/1.5)*.7;const s=p.life>1.6?1:2;isR(g,p.x,p.y,s+1,s,p.c);g.globalAlpha=1;continue;}
   if(p.k==='bee'){p.ph+=dt*8;isR(g,p.ox+Math.cos(p.ph)*5,p.oy+Math.sin(p.ph*1.3)*3,1,1,'#FFD447');continue;}
-  p.x+=p.vx*dt+(p.k==='leaf'||p.k==='petal'?Math.sin(p.life*3)*8*dt:0);p.y+=p.vy*dt;if(p.k==='heart'){g.globalAlpha=Math.min(1,p.life);isGlyph(g,'heart',p.x-3,p.y-3,'#E0392F');g.globalAlpha=1;continue;}isR(g,p.x,p.y,p.k==='snow'?1:2,1,p.c);}
+  p.x+=p.vx*dt+(p.k==='leaf'||p.k==='petal'?Math.sin(p.life*3)*8*dt:p.k==='snow'?Math.sin(p.life*2+(p.ph||0))*6*dt:0);p.y+=p.vy*dt;if(p.k==='heart'){g.globalAlpha=Math.min(1,p.life);isGlyph(g,'heart',p.x-3,p.y-3,'#E0392F');g.globalAlpha=1;continue;}isR(g,p.x,p.y,p.k==='snow'?(p.s||1):2,p.k==='snow'?(p.s||1):1,p.c);}
  if(isParts.length>500||Math.random()<.02)isParts=isParts.filter(p=>p.life>0);
  for(const gl of A.gulls){const f=Math.floor(now*5+gl.ph)%2;isR(g,gl.x-3,gl.y+(f?0:-1),3,1,'#F4F4F4');isR(g,gl.x+1,gl.y+(f?0:-1),3,1,'#F4F4F4');isR(g,gl.x,gl.y,1,1,'#F4F4F4');isR(g,gl.x-6,gl.y+18,8,2,'rgba(20,40,70,.12)');}
  for(const v of I.vill){const r=isRun(v);if(r.st==='inside'||!r.b)continue;isBubble(g,Math.round(r.x),Math.round(r.y-19),r.b);}
