@@ -1,0 +1,78 @@
+{
+ "id": "7-island",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phoneBg": "#14161D",
+ "phoneInk": "#EEEADB",
+ "date": "2026-12-23",
+ "tagline": "Study a little. Watch your island grow.",
+ "cta": "Free on the App Store",
+ "clips": {
+  "istown": {
+   "src": "/home/claude/reels/raw/island.webm",
+   "from": 4.5,
+   "to": 11.4,
+   "crop": "440:956:0:0"
+  },
+  "iswish": {
+   "src": "/home/claude/reels/raw/island.webm",
+   "from": 11.6,
+   "to": 15.0,
+   "crop": "440:956:0:0"
+  },
+  "isgrant": {
+   "src": "/home/claude/reels/raw/island.webm",
+   "from": 15.1,
+   "to": 19.3,
+   "crop": "440:956:0:0"
+  },
+  "isvill": {
+   "src": "/home/claude/reels/raw/island.webm",
+   "from": 19.4,
+   "to": 24.5,
+   "crop": "440:956:0:0"
+  }
+ },
+ "fits": [
+  [
+   "Answer anywhere",
+   "Every question in the app earns shells"
+  ],
+  [
+   "Build and grow",
+   "Homes, shops, wishes and gifts"
+  ]
+ ],
+ "lines": [
+  {
+   "show": "phone:istown",
+   "say": "Every LSAT question you answer earns shells for your own island.",
+   "cap": "Every LSAT question you answer earns shells for your own island."
+  },
+  {
+   "show": "phone:istown",
+   "say": "Spend them on homes, shops and parks, and new villagers move in by boat.",
+   "cap": "Spend them on homes, shops and parks, and new villagers move in by boat."
+  },
+  {
+   "show": "phone:iswish",
+   "say": "Every villager has their own personality, and they make wishes. An ice cream cart near home. A bigger house.",
+   "cap": "Every villager has their own personality, and they make wishes. An ice cream cart near home. A bigger house."
+  },
+  {
+   "show": "phone:isgrant",
+   "say": "Grant a wish, and they get happier and leave you a gift.",
+   "cap": "Grant a wish, and they get happier and leave you a gift."
+  },
+  {
+   "show": "phone:isvill",
+   "say": "Keep everyone happy, and your island ranks up and unlocks more to build.",
+   "cap": "Keep everyone happy, and your island ranks up and unlocks more to build."
+  },
+  {
+   "show": "end",
+   "say": "SustainedPrep. Study a little, and watch your island grow. Try it free on the App Store.",
+   "cap": ""
+  }
+ ]
+}

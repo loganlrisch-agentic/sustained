@@ -1,0 +1,68 @@
+{
+ "id": "1-short-attention",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phoneBg": "#14161D",
+ "phoneInk": "#EEEADB",
+ "cta": "Free on the App Store",
+ "date": "2026-12-05",
+ "tagline": "LSAT prep built for short attention spans.",
+ "timer": {
+  "label": "STUDY SESSION",
+  "start": 10800,
+  "dir": -1,
+  "rate": 1
+ },
+ "pains": [
+  "Long",
+  "Dry",
+  "Stuck on your laptop"
+ ],
+ "fits": [
+  [
+   "Five minutes is enough",
+   "Do a set in line, on the bus, between classes"
+  ],
+  [
+   "Actually fun",
+   "Games that keep you coming back"
+  ]
+ ],
+ "lines": [
+  {
+   "show": "hook",
+   "say": "Can't sit through a three-hour LSAT study session?",
+   "cap": "Can't sit through a 3‑hour LSAT study session?"
+  },
+  {
+   "show": "problem",
+   "say": "Most prep is long, dry, and stuck on your laptop.",
+   "cap": "Most prep is long, dry, and stuck on your laptop."
+  },
+  {
+   "show": "phone:home",
+   "say": "SustainedPrep is LSAT prep built for short attention spans.",
+   "cap": "SustainedPrep is LSAT prep built for short attention spans."
+  },
+  {
+   "show": "phone:q,checked",
+   "say": "Quick Logical Reasoning questions on your phone, with every answer explained.",
+   "cap": "Quick Logical Reasoning questions on your phone, with every answer explained."
+  },
+  {
+   "show": "phone:football,island",
+   "say": "And it plays like a game. Right answers win football drives and build your own island.",
+   "cap": "And it plays like a game. Right answers win football drives and build your own island."
+  },
+  {
+   "show": "fit",
+   "say": "A few minutes at a time, and you'll actually want to come back.",
+   "cap": "A few minutes at a time, and you'll actually want to come back."
+  },
+  {
+   "show": "end",
+   "say": "SustainedPrep. LSAT prep built for short attention spans. Try it free on the App Store.",
+   "cap": ""
+  }
+ ]
+}

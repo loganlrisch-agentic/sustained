@@ -1,0 +1,57 @@
+{
+ "id": "2-plays-like-a-game",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phoneBg": "#14161D",
+ "phoneInk": "#EEEADB",
+ "cta": "Free on the App Store",
+ "date": "2026-12-08",
+ "tagline": "LSAT prep that plays like a game.",
+ "fits": [
+  [
+   "Real LSAT skills",
+   "Logical Reasoning, with every answer explained"
+  ],
+  [
+   "Built like a game",
+   "Streaks, football, your own island"
+  ]
+ ],
+ "lines": [
+  {
+   "show": "phone:football",
+   "say": "This is LSAT prep. Seriously.",
+   "cap": "This is LSAT prep. Seriously."
+  },
+  {
+   "show": "phone:football",
+   "say": "Answer the question right, and your play works.",
+   "cap": "Answer the question right, and your play works."
+  },
+  {
+   "show": "phone:island",
+   "say": "Your answers earn coins to build your own island.",
+   "cap": "Your answers earn coins to build your own island."
+  },
+  {
+   "show": "phone:home",
+   "say": "And every day there's a new climb. Ten questions, each one harder. One miss and you're out.",
+   "cap": "And every day there's a new climb. 10 questions, each one harder. One miss and you're out."
+  },
+  {
+   "show": "phone:checked",
+   "say": "Underneath, it's real Logical Reasoning practice, with every answer explained.",
+   "cap": "Underneath, it's real Logical Reasoning practice, with every answer explained."
+  },
+  {
+   "show": "fit",
+   "say": "Real LSAT skills, built like a game you'll want to open.",
+   "cap": "Real LSAT skills, built like a game you'll want to open."
+  },
+  {
+   "show": "end",
+   "say": "SustainedPrep. LSAT prep that plays like a game. Try it free on the App Store.",
+   "cap": ""
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "4-five-minutes",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phoneBg": "#14161D",
+ "phoneInk": "#EEEADB",
+ "cta": "Free on the App Store",
+ "date": "2026-12-14",
+ "tagline": "LSAT prep in five-minute bites.",
+ "timer": {
+  "label": "UNTIL CLASS STARTS",
+  "start": 300,
+  "dir": -1,
+  "rate": 1
+ },
+ "fits": [
+  [
+   "Quick prep on the go",
+   "A few questions in line, on the bus, between classes"
+  ],
+  [
+   "The fun extra",
+   "Next to whatever main prep you already use"
+  ]
+ ],
+ "lines": [
+  {
+   "show": "hook",
+   "say": "Got five minutes before class? That's enough.",
+   "cap": "Got 5 minutes before class? That's enough."
+  },
+  {
+   "show": "phone:home",
+   "say": "SustainedPrep breaks LSAT prep into tiny, game-like sets.",
+   "cap": "SustainedPrep breaks LSAT prep into tiny, game-like sets."
+  },
+  {
+   "show": "phone:q,checked",
+   "say": "Answer a few questions, and see exactly why each choice is right or wrong.",
+   "cap": "Answer a few questions, and see exactly why each choice is right or wrong."
+  },
+  {
+   "show": "phone:island",
+   "say": "Every answer grows your island, so a short set still feels like progress.",
+   "cap": "Every answer grows your island, so a short set still feels like progress."
+  },
+  {
+   "show": "phone:drill",
+   "say": "It even finds your weakest question type and aims you at it.",
+   "cap": "It even finds your weakest question type and aims you at it."
+  },
+  {
+   "show": "fit",
+   "say": "Quick prep on the go, or the fun extra next to your main prep.",
+   "cap": "Quick prep on the go, or the fun extra next to your main prep."
+  },
+  {
+   "show": "end",
+   "say": "SustainedPrep. LSAT prep in five-minute bites. Try it free on the App Store.",
+   "cap": ""
+  }
+ ]
+}

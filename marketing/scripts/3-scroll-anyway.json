@@ -1,0 +1,67 @@
+{
+ "id": "3-scroll-anyway",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phoneBg": "#14161D",
+ "phoneInk": "#EEEADB",
+ "cta": "Free on the App Store",
+ "date": "2026-12-11",
+ "tagline": "Make your scrolling count.",
+ "timer": {
+  "label": "SCREEN TIME TODAY",
+  "start": 11520,
+  "dir": 1,
+  "rate": 40
+ },
+ "pains": [
+  "Doomscrolling",
+  "Zero LSAT progress"
+ ],
+ "fits": [
+  [
+   "Built for your phone",
+   "Short questions, one thumb, any time"
+  ],
+  [
+   "Holds your attention",
+   "Games and streaks, not hours of video"
+  ]
+ ],
+ "lines": [
+  {
+   "show": "hook",
+   "say": "You're going to be on your phone anyway.",
+   "cap": "You're going to be on your phone anyway."
+  },
+  {
+   "show": "problem",
+   "say": "So why not make a few of those minutes count toward the LSAT?",
+   "cap": "So why not make a few of those minutes count toward the LSAT?"
+  },
+  {
+   "show": "phone:home",
+   "say": "SustainedPrep turns spare minutes into LSAT practice.",
+   "cap": "SustainedPrep turns spare minutes into LSAT practice."
+  },
+  {
+   "show": "phone:q,football",
+   "say": "Short questions, built for your phone, wrapped in games that actually hold your attention.",
+   "cap": "Short questions, built for your phone, wrapped in games that actually hold your attention."
+  },
+  {
+   "show": "score",
+   "say": "And a projected score you can watch climb.",
+   "cap": "And a projected score you can watch climb."
+  },
+  {
+   "show": "fit",
+   "say": "Same phone. Same few minutes. Real LSAT practice.",
+   "cap": "Same phone. Same few minutes. Real LSAT practice."
+  },
+  {
+   "show": "end",
+   "say": "SustainedPrep. Make your scrolling count. Try it free on the App Store.",
+   "cap": ""
+  }
+ ]
+}

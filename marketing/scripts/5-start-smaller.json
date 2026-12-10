@@ -1,0 +1,62 @@
+{
+ "id": "5-start-smaller",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phoneBg": "#14161D",
+ "phoneInk": "#EEEADB",
+ "cta": "Free on the App Store",
+ "date": "2026-12-17",
+ "tagline": "LSAT prep that keeps your attention.",
+ "pains": [
+  "35 minutes",
+  "25 questions",
+  "No breaks"
+ ],
+ "fits": [
+  [
+   "Start small",
+   "Short sets you can actually finish"
+  ],
+  [
+   "Build up",
+   "Timed sections when you're ready"
+  ]
+ ],
+ "lines": [
+  {
+   "show": "problem",
+   "say": "Can't focus through a full LSAT section yet? You're not alone.",
+   "cap": "Can't focus through a full LSAT section yet? You're not alone."
+  },
+  {
+   "show": "problem",
+   "say": "A real section is thirty-five minutes and twenty-five questions, with no breaks.",
+   "cap": "A real section is 35 minutes and 25 questions, with no breaks."
+  },
+  {
+   "show": "phone:drill",
+   "say": "So start smaller. SustainedPrep gives you short sets, aimed at your weakest spots.",
+   "cap": "So start smaller. SustainedPrep gives you short sets, aimed at your weakest spots."
+  },
+  {
+   "show": "phone:checked",
+   "say": "Every answer is explained, traps and all.",
+   "cap": "Every answer is explained, traps and all."
+  },
+  {
+   "show": "phone:football",
+   "say": "And when you need a break, the break is still practice.",
+   "cap": "And when you need a break, the break is still practice."
+  },
+  {
+   "show": "fit",
+   "say": "Start small, then build up to a full timed section.",
+   "cap": "Start small, then build up to a full timed section."
+  },
+  {
+   "show": "end",
+   "say": "SustainedPrep. LSAT prep that keeps your attention. Try it free on the App Store.",
+   "cap": ""
+  }
+ ]
+}

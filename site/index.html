@@ -249,7 +249,7 @@ textarea{resize:vertical}
 /* chrome */
 .act{position:fixed;left:0;right:0;bottom:0;z-index:6;padding:12px max(16px,env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:var(--pad);border-top:2px solid var(--ink)}
 .act>*{max-width:720px;margin:0 auto}
-.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--paper);border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom)}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--paper);border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom)}
 .tabs button{background:none;border:0;min-height:60px;display:grid;justify-items:center;align-content:center;gap:2px;font-size:12px;font-weight:700;color:var(--muted)}
 .tabs button[aria-current=page]{color:var(--blue)}
 .tabs button{position:relative}.tabdot{position:absolute;top:9px;left:calc(50% + 7px);width:9px;height:9px;border-radius:50%;background:#E0392F;border:2px solid var(--paper)}
@@ -782,6 +782,17 @@ body::before{left:max(6px,calc(50% - var(--colw) / 2 - 18px))}
 .bstep h3{margin:2px 0 4px;font-size:17px}.bstep p{margin:4px 0}.bstep mark{background:#fff3a6;padding:0 2px}.bleft{margin:2px 0 0 4px}
 .lres{padding:12px 14px;border-radius:12px;font-weight:800;margin-bottom:8px;border:2px solid var(--ink)}.lres.ok{background:#e3f1ff}.lres.no{background:#ffe5e2}
 @keyframes pop{from{transform:translateY(6px);opacity:0}to{transform:none;opacity:1}}
+.clwrap{position:relative;margin:7px -12px -8px}
+.clcv{display:block;width:100%;height:210px}
+@media (min-width:700px){.clcv{height:250px}}
+.clcust{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:0;padding:0;background:rgba(10,12,24,.42);color:#fff;display:grid;place-items:center;cursor:pointer}
+.clcust .lk{position:absolute;right:-3px;bottom:-3px;width:18px;height:18px;border-radius:50%;background:#fff;color:#141A33;display:grid;place-items:center}
+.clcust .lk svg{width:11px;height:11px}
+.clp h2{margin:0 0 4px}.clprev{display:block;width:100%;height:190px;border-radius:12px;margin:10px 0 4px}
+.swg{margin-top:14px}.swg b{display:block;font-size:15px;margin-bottom:7px}
+.sws{display:flex;flex-wrap:wrap;gap:9px}
+.sw{width:40px;height:40px;border-radius:50%;background:var(--c);border:0;box-shadow:inset 0 0 0 2px rgba(128,128,128,.45);padding:0;cursor:pointer}
+.sw.on{outline:3px solid var(--ink);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -791,7 +802,6 @@ body::before{left:max(6px,calc(50% - var(--colw) / 2 - 18px))}
 <button data-act="tab" data-go="home"><i data-ic="bolt"></i>Play</button>
 <button data-act="tab" data-go="island" class="isltab"><i data-ic="isle"></i>Island<b class="tabdot" hidden></b></button>
 <button data-act="tab" data-go="drill"><i data-ic="grid"></i>Drill</button>
-<button data-act="tab" data-go="learn"><i data-ic="book"></i>Learn</button>
 <button data-act="tab" data-go="stats"><i data-ic="bars"></i>Stats</button>
 </nav>
 <div class="toasts" id="toasts" aria-live="polite"></div>
@@ -916,12 +926,10 @@ const ACH=[
  ['combo15','×15','Unstoppable','Hit a 15-answer combo',s=>s.best.combo>=15],
  ['streak3','3d','Three-peat','Practice three days in a row',s=>streak(s)>=3],
  ['streak7','7d','Week of reps','Practice seven days in a row',s=>streak(s)>=7],
- ['cond50','A→B','Contrapositive pro','Get 50 If–then or What follows reps right',s=>((s.drill.translate?.c||0)+(s.drill.infer?.c||0))>=50],
  ['causal10','WHY','Cause and effect','Answer 10 causal questions right',s=>lrAtts(s).filter(a=>a[3]&&Q[a[2]]&&Q[a[2]].concepts.includes('causal')).length>=10],
  ['types','ALL','Full docket','Answer every question type at least once',s=>{const seen=new Set(lrAtts(s).map(a=>Q[a[2]]&&Q[a[2]].type));return BANK&&BANK.typeOrder.every(t=>seen.has(t));}],
  ['log1','LOG','On the record','Log your first official miss',s=>s.log.length>=1],
  ['redo5','5×','Second look','Re-do 5 official questions correctly',s=>s.stats.redos>=5],
- ['read5','5','Studied up','Finish 5 lessons',s=>Object.keys(s.read).length>=5],
  ['blitz15','15','Speed reader','Score 15 or more in a 60-second Blitz',s=>s.best.blitz>=15],
  ['why10','10','Know thyself','Tag the reason for 10 misses',s=>s.stats.whys>=10],
  ['lvl5','L5','Counsel','Reach level 5',s=>levelOf(s.xp)>=4]
@@ -998,7 +1006,13 @@ const SUPPORT_EMAIL=CFG.supportEmail||'sustainedprep@gmail.com';
 const TERMS_URL=CFG.termsUrl||'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 const PRIVACY_URL=CFG.privacyUrl||(CFG.siteUrl?CFG.siteUrl.replace(/\/$/,'')+'/privacy.html':'');
 let auth=null;try{auth=JSON.parse(localStorage.getItem(AK)||'null');}catch(e){}
-function setAuth(a){auth=a;try{a?localStorage.setItem(AK,JSON.stringify(a)):localStorage.removeItem(AK);}catch(e){}}
+function setAuth(a){auth=a;try{a?localStorage.setItem(AK,JSON.stringify(a)):localStorage.removeItem(AK);}catch(e){}checkComp();}
+/* Complimentary Pro for a few accounts, matched by a SHA-256 hash of the signed-in email so the addresses aren't in the app. */
+const COMP_PRO=['aa7d696dfd69ada1a1642d8fcc442618a6aeefe6021829b113e0e617b4cc50d8','f10c9ab2942aeb430434db16eb808301f5e419699f3e2258570c07f4ebcbc9c4'];
+let compPro=false;
+async function checkComp(boot){const was=compPro;let on=false;try{const e=auth&&auth.user&&auth.user.email;if(e&&window.crypto&&crypto.subtle){const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(e.trim().toLowerCase()));on=COMP_PRO.includes([...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,'0')).join(''));}}catch(e){}
+ compPro=on;if(!boot&&on!==was&&view!=='session')try{render();}catch(e){}}
+checkComp(true);
 function sessionFrom(j){return{access_token:j.access_token,refresh_token:j.refresh_token,expires_at:Date.now()+(j.expires_in||3600)*1000,user:{id:j.user&&j.user.id,email:(j.user&&j.user.email)||''}};}
 let refreshing=null;
 async function freshToken(){if(!auth||auth.expires_at-Date.now()>60000)return;
@@ -1029,7 +1043,7 @@ function renderAuth(){const S=sceneFor(dk());
   :authStep.stage==='email'?`<form id="authform" class="authform"><label>Email<input type="email" name="email" autocomplete="email" required value="${esc(authStep.email)}"></label><button class="btn" type="submit" ${authStep.busy?'disabled':''}>${authStep.busy?'Sending…':'Email me a code'}</button><button class="linkbtn" type="button" data-act="auth-back">Back</button></form>`
   :`<form id="authform" class="authform"><p class="authnote">Enter the code we sent to <b>${esc(authStep.email)}</b>.</p><label>Code<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="12" pattern="[0-9 ]*" required></label><button class="btn" type="submit" ${authStep.busy?'disabled':''}>${authStep.busy?'Checking…':'Sign in'}</button><button class="linkbtn" type="button" data-act="auth-resend" ${authStep.busy?'disabled':''}>Send a new code</button><button class="linkbtn" type="button" data-act="auth-email">Use a different email</button></form>`;
  app.innerHTML=`<section class="auth hero" style="${sceneVars(S)}"><div class="authtop"><h1 class="brand">Sustained</h1><p class="tagline">LSAT prep that holds your attention.</p></div>${sceneSVG(S,0)}<div class="authbox">${body}${authStep.err?`<p class="autherr" role="alert">${esc(authStep.err)}</p>`:''}${!AUTH_REQUIRED&&authStep.stage==='start'?'<button class="linkbtn skip" data-act="auth-skip">Not now</button>':''}
-  <p class="fine">${AUTH_REQUIRED?'Your account saves your progress and puts your Daily Climb on today’s leaderboard.':'An account is optional. It saves your progress across devices and puts your Daily Climb on today’s leaderboard.'} By continuing, you agree to the <a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?` and <a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}.</p></div></section>`;}
+  <p class="fine">${AUTH_REQUIRED?'Your account saves your progress across devices.':'An account is optional. It saves your progress across devices.'} By continuing, you agree to the <a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?` and <a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}.</p></div></section>`;}
 async function authApple(){try{const nonce=randHex(16),r=await Native.signInWithApple({nonce});
  const j=await sb('/auth/v1/token?grant_type=id_token',{method:'POST',token:false,body:{provider:'apple',id_token:r.identityToken,nonce}});const sess=sessionFrom(j);
  if(r.authorizationCode)fetch(CFG.supabaseUrl+'/functions/v1/apple-token',{method:'POST',headers:{apikey:CFG.supabaseKey,Authorization:'Bearer '+sess.access_token,'Content-Type':'application/json'},body:JSON.stringify({code:r.authorizationCode})}).catch(()=>{});
@@ -1059,7 +1073,7 @@ const PREVIEW_PLANS=[{id:'sustained.pro.yearly',price:'$119.99',priceValue:119.9
 let pro=null;try{pro=JSON.parse(localStorage.getItem('sustained-pro')||'null');}catch(e){}
 function setPro(active){const mine=(active||[]).filter(e=>PRO_IDS.includes(e.id));pro=mine.length?{until:Math.max(...mine.map(e=>e.expires||Date.now()+400*DAY)),id:mine[0].id}:null;try{localStorage.setItem('sustained-pro',JSON.stringify(pro));}catch(e){}}
 let dbgFree=false;/* set only from the ?debug test hook, to preview the free plan */
-function isPro(){return !dbgFree&&(!PRO_ON||!!(pro&&pro.until+3*DAY>Date.now()));}
+function isPro(){return !dbgFree&&(!PRO_ON||compPro||!!(pro&&pro.until+3*DAY>Date.now()));}
 function freeLeft(){const f=state.free||{};return Math.max(0,FREE_DAILY-(f.d===dk()?f.n:0));}
 function useFree(){if(isPro())return;const f=state.free&&state.free.d===dk()?state.free:{d:dk(),n:0};f.n++;state.free=f;}
 async function refreshPro(){if(!PRO_ON)return;try{const r=await Native.entitlements();setPro(r.active);}catch(e){}if(['home','drill'].includes(view))render();}
@@ -1070,8 +1084,8 @@ const NUDGE='sustained-signin-nudge',LIMITDAY='sustained-limit-day';let afterMod
 function onceToday(k){try{if(localStorage.getItem(k)===dk())return false;localStorage.setItem(k,dk());return true;}catch(e){return false;}}
 function nudgeSignIn(){if(!AUTH_ON||auth||isPro()||!onceToday(NUDGE))return false;
  modal(`<div class="nudge"><h2>Save today’s work</h2><p>Make a free account so your streak, stats and Daily Climb are saved and follow you to any device.</p><button class="btn" data-act="auth-open">Sign in or create account</button><button class="linkbtn" data-act="close">Not now</button></div>`);return true;}
-async function openPaywall(reason){afterModal=reason==='limit'&&AUTH_ON&&!auth?()=>nudgeSignIn():null;const head={limit:`You’ve used today’s ${FREE_DAILY} free questions.`,drills:'The Hard set is part of Pro.',section:'Timed sections are part of Pro.',climb:'Climbing again is part of Pro.',gym:'The Dynamic Gym is part of Pro.',football:'Football is part of Pro.',td:'Tower Defense is part of Pro.',dg:'The Wizard’s Dungeon is part of Pro.',blitz:'Blitz is part of Pro.'}[reason]||'Go unlimited.';
- modal(`<div class="pw"><span class="pwkick">Sustained Pro</span><h2>${head}</h2><ul class="pwl"><li>Unlimited LR questions, every day</li><li>Every sub-type drill and the Hard set</li><li>Timed sections</li><li>Games: Football, Tower Defense, the Wizard’s Dungeon, the Dynamic Gym and Blitz</li><li>Replay the Daily Climb with ten new questions</li></ul><div id="plans" class="plans"><p class="muted">Loading plans…</p></div>
+async function openPaywall(reason){afterModal=reason==='limit'&&AUTH_ON&&!auth?()=>nudgeSignIn():null;const head={limit:`You’ve used today’s ${FREE_DAILY} free questions.`,drills:'The Hard set is part of Pro.',section:'Timed sections are part of Pro.',climb:'Climbing again is part of Pro.',climber:'Dressing your climber is part of Pro.',gym:'The Dynamic Gym is part of Pro.',football:'Football is part of Pro.',td:'Tower Defense is part of Pro.',dg:'The Wizard’s Dungeon is part of Pro.',blitz:'Blitz is part of Pro.'}[reason]||'Go unlimited.';
+ modal(`<div class="pw"><span class="pwkick">Sustained Pro</span><h2>${head}</h2><ul class="pwl"><li>Unlimited LR questions, every day</li><li>Every sub-type drill and the Hard set</li><li>Timed sections</li><li>Games: Football, Tower Defense, the Wizard’s Dungeon, the Dynamic Gym and Blitz</li><li>Replay the Daily Climb with ten new questions, and dress your climber</li></ul><div id="plans" class="plans"><p class="muted">Loading plans…</p></div>
   <button class="btn big" id="buybtn" data-act="buy" disabled>Continue</button><p class="pwnote" id="pwnote" hidden></p>${PRO_ON?'':'<p class="muted pwprev">Preview. Purchases work in the iPhone app.</p>'}<p class="legal">${LEGAL}</p>
   <div class="pwlinks"><button class="linkbtn" data-act="restore">Restore purchases</button><a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?`<a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}</div><button class="linkbtn dim" data-act="close">Not now</button></div>`);
  if(!plans){try{plans=PRO_ON?(await Native.getProducts({ids:PRO_IDS})).products:PREVIEW_PLANS;}catch(e){plans=null;}}paintPlans();}
@@ -1092,8 +1106,8 @@ async function restorePurchases(){if(!PRO_ON){toast('Purchases work in the iPhon
 const PERSON_SVG='<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5"/></svg>';
 function accountBlock(){let h='';
  if(AUTH_ON&&auth){const em=auth.user&&auth.user.email||'';h+=`<div class="acct"><span class="acct-av on" aria-hidden="true">${em?esc(em[0].toUpperCase()):PERSON_SVG}</span><span class="acct-tx"><b>Signed in</b><small>${em?esc(em):'With Apple'}. Your progress is backed up.</small></span><button class="btn alt sm" data-act="sign-out">Sign out</button></div>`;}
- else if(AUTH_ON)h+=`<div class="acct out"><span class="acct-av" aria-hidden="true">${PERSON_SVG}</span><span class="acct-tx"><b>Save your progress</b><small>Keep your streak, stats and Daily Climb on any device, and join the leaderboard.</small></span><button class="btn acct-go" data-act="auth-open">Sign in or create account</button></div>`;
- h+=PRO_ON?(isPro()?`<div class="acct plan"><span class="acct-tx"><b>Sustained Pro</b><small>Active. Unlimited questions and every game.</small></span><button class="btn alt sm" data-act="manage-sub">Manage</button></div>`:`<div class="acct plan"><span class="acct-tx"><b>Free plan</b><small>${freeLeft()} of ${FREE_DAILY} free questions left today.</small></span><button class="btn sm" data-act="see-plans">Go unlimited</button></div>`)+'<button class="linkbtn" data-act="restore">Restore purchases</button>'
+ else if(AUTH_ON)h+=`<div class="acct out"><span class="acct-av" aria-hidden="true">${PERSON_SVG}</span><span class="acct-tx"><b>Save your progress</b><small>Keep your streak, stats and Daily Climb on any device.</small></span><button class="btn acct-go" data-act="auth-open">Sign in or create account</button></div>`;
+ h+=PRO_ON?(isPro()?`<div class="acct plan"><span class="acct-tx"><b>Sustained Pro</b><small>${compPro&&!(pro&&pro.until>Date.now())?"Complimentary. Unlimited questions and every game.":"Active. Unlimited questions and every game."}</small></span>${compPro&&!(pro&&pro.until>Date.now())?"":`<button class="btn alt sm" data-act="manage-sub">Manage</button>`}</div>`:`<div class="acct plan"><span class="acct-tx"><b>Free plan</b><small>${freeLeft()} of ${FREE_DAILY} free questions left today.</small></span><button class="btn sm" data-act="see-plans">Go unlimited</button></div>`)+'<button class="linkbtn" data-act="restore">Restore purchases</button>'
   :`<div class="setrow"><span>Sustained Pro plans</span><button class="btn alt sm" data-act="see-plans">Preview</button></div>`;
  if(AUTH_ON&&auth)h+='<button class="linkbtn danger" data-act="delete-account">Delete account</button>';
  h+=`<div class="setlegal"><a href="mailto:${SUPPORT_EMAIL}?subject=Sustained%20support">Contact support</a><a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?`<a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}</div>`;
@@ -1135,7 +1149,7 @@ let climbPost=null;
 function endClimb(){const c=state.climb;if(!c||c.done)return;c.won=c.steps>=CLIMB_N;c.done=true;
  state.climbHist=(state.climbHist||[]).filter(x=>x.d!==c.d);state.climbHist.push({d:c.d,steps:c.steps});
  if(state.climbHist.length>365)state.climbHist.splice(0,state.climbHist.length-365);
- if(c.won){const r=addXP(50);reward(r);}save();climbPost=submitClimb(c.d,c.steps);}
+ if(c.won){const r=addXP(50);reward(r);}save();}
 async function submitClimb(day,steps){if(!AUTH_ON||!auth)return;try{await sb('/rest/v1/climb_results',{method:'POST',prefer:'resolution=ignore-duplicates,return=minimal',body:{day,steps,user_id:auth.user.id}});}catch(e){}}
 /* Climb again (Pro): after today's climb, ten fresh questions on the same mountain, in the same easy-to-Summit bands.
  It skips today's ladder and anything seen in the last 60 days, today included. Only the first climb of the day goes to
@@ -1164,7 +1178,8 @@ function endReplay(){const x=state.climbX;if(!x||x.done)return;x.won=x.steps>=CL
 function againHTML(note=true){const x=todayReplay(),going=!!(x&&!x.done),pro=isPro();
  return `<button class="btn go again" data-act="climb-again">${pro?ICON.redo:ICON.lock}<span>${going?`Resume climb ${x.n+1}`:'Climb again'}<small>${going?`You’re at ${campName(x.steps)} of a fresh ladder.`:'Ten new questions on the same mountain'}</small></span>${pro?'':'<i class="protag">Pro</i>'}</button>`
   +(note&&x&&x.done?`<p class="againnote">${x.n} extra ${x.n===1?'climb':'climbs'} today · best: ${x.best>=CLIMB_N?'Summit':campName(x.best)}</p>`:'');}
-async function climbDist(day){if(AUTH_ON&&auth){try{if(climbPost)await climbPost;const c=await sb('/rest/v1/rpc/climb_counts',{method:'POST',body:{d:day}});if(Array.isArray(c)&&c.length===CLIMB_N+1)return{global:true,counts:c.map(Number)};}catch(e){}}
+/* Only your own climbs are shown. Nothing is compared with other players. */
+async function climbDist(day){
  const counts=Array(CLIMB_N+1).fill(0);(state.climbHist||[]).slice(-30).forEach(x=>counts[Math.max(0,Math.min(CLIMB_N,x.steps))]++);return{global:false,counts};}
 function untilTomorrow(){const t=sod(new Date()).getTime()+DAY-Date.now(),h=Math.floor(t/36e5),m=Math.floor(t%36e5/6e4);return h?`${h}h ${m}m`:`${m}m`;}
 /* ---------------- daily mountain scenes ----------------
@@ -1246,7 +1261,211 @@ async function paintCurve(el,day,mine){if(!el)return;const d=await climbDist(day
   const note=n<=1?'You’re the first climber today.':mine>=CLIMB_N?`Summit. Only <b>${top}%</b> of today’s players made it to the top.`:below?`You climbed higher than <b>${Math.round(below/(n-1)*100)}%</b> of today’s players.`:`Today’s average is <b>${avg}</b> steps. A new climb drops tomorrow.`;
   el.innerHTML=`<div class="ctitle"><b>How everyone did today</b><span>${n.toLocaleString()} ${n===1?'player':'players'}</span></div>${curveSVG(d.counts,mine)}<p class="cnote">${note}</p>`;}
  else{const best=d.counts.reduce((m,c,i)=>c?i:m,0);
-  el.innerHTML=`<div class="ctitle"><b>Your climbs</b><span>last 30 days</span></div>${curveSVG(d.counts,mine)}<p class="cnote">Your best this month: <b>${best}</b> of ${CLIMB_N}. ${AUTH_ON&&!auth?'Sign in to put your climb on today’s leaderboard and see how everyone did.':AUTH_ON?'Couldn’t reach today’s results, so this chart shows your own climbs.':'This version charts your own climbs. The app shows how everyone did.'}</p>${AUTH_ON&&!auth?'<button class="btn sm csign" data-act="auth-open">Sign in</button>':''}`;}}
+  el.innerHTML=`<div class="ctitle"><b>Your climbs</b><span>last 30 days</span></div>${curveSVG(d.counts,mine)}<p class="cnote">Your best this month: <b>${best}</b> of ${CLIMB_N}. A new climb drops tomorrow.</p>`;}}
+/* ---------------- Daily Climb: the climbing wall ----------------
+ A climber moves camp to camp on a canvas above the question. When you lock in an answer the move plays out first
+ (a clean climb to the next camp, or a slip and a fall back onto the rope), and only then does the verdict show.
+ The climb gets harder as the questions do: a hike through the foothills first, then a rock face,
+ steep ice from Camp 7, and a summit push in wind and snow for the last question.
+ Pro players can dress their climber. */
+const CL_G=130,CL_Z=.5,CL_TIER=['Foothills','Rock face','Steep ice','Summit push'];
+const CL_LOOK={
+ skin:[['#F3D2B3','Light'],['#E0AC82','Fair'],['#B9825A','Tan'],['#86593A','Brown'],['#55372A','Deep']],
+ helmet:[['#E0392F','Red'],['#FDE776','Yellow'],['#2F6FD6','Blue'],['#F4F1E8','White'],['#2F9E6B','Green'],['#F28C28','Orange'],['#8E5BD6','Purple'],['#22263A','Black']],
+ jacket:[['#2F6FD6','Blue'],['#E0392F','Red'],['#2F9E6B','Green'],['#F28C28','Orange'],['#8E5BD6','Purple'],['#F2C94C','Yellow'],['#22263A','Black'],['#E85D9E','Pink']],
+ pants:[['#2B2F45','Navy'],['#5A4632','Brown'],['#6B7A8F','Gray'],['#3E5C3A','Olive'],['#7A2E2E','Maroon'],['#C9B79C','Khaki']],
+ rope:[['#FDE776','Yellow'],['#E0392F','Red'],['#2F9E6B','Green'],['#4FA3F7','Blue'],['#F28C28','Orange'],['#E85D9E','Pink']]};
+const CL_PART={skin:'Skin',helmet:'Helmet',jacket:'Jacket',pants:'Pants',rope:'Rope'};
+const CL_DEF={skin:1,helmet:0,jacket:0,pants:0,rope:0};
+const CL_ICON=svg('<path d="M8.5 4 4 6.5l1.8 4 2.2-1V20h8V9.5l2.2 1 1.8-4L15.5 4c-.6 1.6-1.9 2.5-3.5 2.5S9.1 5.6 8.5 4z"/>',20);
+let clA=null;
+function clTier(i){return i>=9?3:i>=6?2:i>=3?1:0;}
+function clLook(){const L=Object.assign({},CL_DEF,isPro()&&state.climber||{}),o={};for(const k in CL_LOOK){const a=CL_LOOK[k];o[k]=(a[L[k]]||a[CL_DEF[k]])[0];}return o;}
+function clMix(a,b,t){const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),A=p(a),B=p(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('');}
+function clHash(n){const x=Math.sin(n*12.9898+78.233)*43758.5453;return x-Math.floor(x);}
+function clSeed(str){let h=2166136261;for(const c of String(str))h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0;}
+function clRng(s){s=s||1;return()=>{s^=s<<13;s>>>=0;s^=s>>>17;s^=s<<5;s>>>=0;return s/4294967296;};}
+const clCache={};
+/* Today's mountain. Its outline, the ridge between its sunny and shady faces, where the camps sit, the route, the trees,
+ crags and snowfields all come from a seed made from the date, and its colours and weather come from the day's scene,
+ so every day's climb is a different mountain. */
+function clMtn(day){const key='m|'+day;if(clCache[key])return clCache[key];const r=clRng(clSeed(key)),S=sceneFor(day),As=CLIMB_N*CL_G,top=As+26;
+ const M={As,top,Wb:540+r()*170,p:.92+r()*.22,camps:[],trees:[],crags:[],snow:[],far:[],mid:[],side:r()<.5?1:-1};
+ /* straight rocky slopes: each side is a line through a dozen points with small random kinks, so the outline has shoulders and notches like a real peak */
+ const NN=12,side=sc=>{const o=[];let prev=1e9;for(let i=0;i<=NN;i++){const a=i/NN*top,f=Math.pow(1-a/top,M.p);let w=i===NN?0:M.Wb*sc*f*(1+(i&&i<NN?(r()-.45)*.3:0));w=Math.min(w,prev);prev=w;o.push([a,w]);}return o;};
+ const lerpN=(N,a)=>{a=Math.max(0,Math.min(top,a));const i=Math.min(N.length-2,Math.floor(a/top*(N.length-1))),p=N[i],q=N[i+1];return p[1]+(q[1]-p[1])*((a-p[0])/(q[0]-p[0]));};
+ const ln=side(1),rn=side(.9+r()*.1),rgn=Array.from({length:7},(_,i)=>i===6?0:(r()-.45)*.45);
+ M.L=a=>lerpN(ln,a);M.R=a=>lerpN(rn,a);
+ M.ridge=a=>{const f=Math.max(0,Math.min(1,a/top))*6,i=Math.min(5,Math.floor(f)),g=rgn[i]+(rgn[i+1]-rgn[i])*(f-i),w=Math.min(M.L(a),M.R(a));return Math.max(-M.L(a)+3,Math.min(M.R(a)-3,g*w));};
+ for(let k=0;k<=CLIMB_N;k++){const a=k*CL_G,w=M.side<0?M.L(a):M.R(a);M.camps.push(k===CLIMB_N?0:M.side*(k%2?.52+.12*r():.66+.12*r())*w);}
+ /* the route between camps: switchbacks low down, a wandering line in the middle, a straight line up the steep top */
+ M.route=[];for(let k=0;k<CLIMB_N;k++){const x0=M.camps[k],x1=M.camps[k+1],a0=k*CL_G,a1=a0+CL_G,t=clTier(k),pts=[[x0,a0]];
+  if(t===0){const n=3;for(let j=1;j<=n;j++){const f=j/(n+1),w=Math.min(M.L(a0+f*CL_G),M.R(a0+f*CL_G));pts.push([x0+(x1-x0)*f+(j%2?1:-1)*Math.min(46,w*.2),a0+f*CL_G]);}}
+  else if(t===1){const f=.5,w=Math.min(M.L(a0+f*CL_G),M.R(a0+f*CL_G));pts.push([x0+(x1-x0)*f+(r()-.5)*Math.min(40,w*.25),a0+f*CL_G]);}
+  pts.push([x1,a1]);M.route.push(pts);}
+ const treeTop=S.trees||S.palms||S.wheat?As*(.2+r()*.1):0;M.treeTop=treeTop;
+ for(let i=0;i<70&&treeTop;i++){const a=r()*treeTop,w=Math.min(M.L(a),M.R(a));M.trees.push({a,x:(r()*2-1)*w*.95,s:.7+r()*.6});}
+ M.trees.sort((p,q)=>q.a-p.a);
+ for(let i=0;i<18;i++){const a=treeTop*.6+r()*(As-treeTop*.6),w=Math.min(M.L(a),M.R(a));M.crags.push({a,x:(r()*2-1)*w*.8,s:10+r()*16,sh:r()});}
+ M.snowA=S.snow?As*(S.flakes?.32:.5+r()*.12):S.lava?null:As*.86;
+ for(let i=0;i<12&&M.snowA!=null;i++){const a=M.snowA+r()*(top-M.snowA),w=Math.min(M.L(a),M.R(a));M.snow.push({a,x:(r()*2-1)*w*.8,s:10+r()*26});}
+ const rng=(arr,n,h)=>{for(let i=0;i<=n;i++)arr.push(h*(.35+.65*r()));};rng(M.far,9,1);rng(M.mid,7,1);
+ return clCache[key]=M;}
+/* The state of the scene with no move playing: standing at the current camp, slumped after a fall, or celebrating on top. */
+function clStill(){const at=Math.min(CLIMB_N,sess.res.filter(x=>x.ok).length),last=sess.res[sess.res.length-1],fell=!!(sess.checked&&last&&!last.ok),M=clMtn(sess.day||dk());
+ return{hipX:M.camps[at]-8,hipWY:-at*CL_G-16+(fell?6:0),pose:fell?'slump':at>=CLIMB_N?'cheer':'stand',anchor:at,reached:at,prog:at,tier:clTier(Math.min(sess.i,9))};}
+const clEase=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+function clRouteX(M,k,a){const P=M.route[Math.max(0,Math.min(CLIMB_N-1,k))];for(let i=1;i<P.length;i++){if(a<=P[i][1]||i===P.length-1){const p=P[i-1],q=P[i],f=Math.max(0,Math.min(1,(a-p[1])/((q[1]-p[1])||1)));return p[0]+(q[0]-p[0])*f;}}return P[0][0];}
+function clMoveState(A,now){const u=Math.min(1,(now-A.t0)/A.dur),k=A.from,y0=-k*CL_G-16,y1=-(k+1)*CL_G-16,M=4+A.tier,t=now/1000,Mt=clMtn(sess.day||dk()),
+ jit=A.tier>=2?Math.sin(t*38)*.7*(A.tier-1):0,hike=A.tier===0;
+ const at=wy=>clRouteX(Mt,k,-(wy+16));
+ const climb=(c,moves,frac)=>{const m=Math.min(moves-1,Math.floor(c*moves)),f=c*moves-m,rise=hike?c*frac:(m+clEase(Math.max(0,(f-.4)/.6)))/moves*frac,wy=y0+(y1-y0)*rise;
+  return{hipX:at(wy)+(hike?0:Math.sin((m+f)*Math.PI)*4*(m%2?1:-1)+jit),hipWY:wy-(hike?Math.abs(Math.sin(c*moves*2*Math.PI))*1.5:0),pose:hike?'hike':'climb',m,f,step:c*moves*2,anchor:k,reached:k,prog:k+rise};};
+ let s;
+ if(A.ok){
+  if(u<.12)s={hipX:Mt.camps[k]-8+u/.12*8,hipWY:y0,pose:hike?'stand':'chalk',pp:u/.12,anchor:k,reached:k,prog:k};
+  else if(u<.86)s=climb((u-.12)/.74,hike?6:M,1);
+  else s={hipX:Mt.camps[k+1]-8,hipWY:y1,pose:'cheer',anchor:k+1,reached:k+1,prog:k+1,banner:(u-.86)/.14};}
+ else{const half=.48,yh=y0+(y1-y0)*half,xh=at(yh);
+  if(u<.1)s={hipX:Mt.camps[k]-8+u/.1*8,hipWY:y0,pose:hike?'stand':'chalk',pp:u/.1,anchor:k,reached:k,prog:k};
+  else if(u<.46)s=climb((u-.1)/.36,hike?3:2,half);
+  else if(u<.58)s={hipX:xh+Math.sin(t*44)*1.4,hipWY:yh+(u-.46)/.12*3,pose:'hang',anchor:k,reached:k,prog:k+half};
+  else if(u<.74){const p=(u-.58)/.16;s={hipX:xh+(Mt.camps[k]-6-xh)*p,hipWY:yh+3+(y0-yh-3)*p*p,pose:'fall',tilt:p*.55,anchor:k,reached:k,prog:k+half*(1-p)};}
+  else if(u<.86){const p=(u-.74)/.12;s={hipX:Mt.camps[k]-6,hipWY:y0-Math.sin(p*Math.PI)*9*(1-p)+p*6,pose:p<.5?'fall':'slump',tilt:(1-p)*.3,anchor:k,reached:k,prog:k,shake:(1-p)*3};}
+  else s={hipX:Mt.camps[k]-6,hipWY:y0+6,pose:'slump',anchor:k,reached:k,prog:k,banner:(u-.86)/.14};}
+ s.tier=A.tier;s.u=u;return s;}
+function clParts(A,s,now){const P=A.parts,ev=A.ev,u=s.u,hy=s.hipWY,hx=s.hipX;
+ const add=(n,o)=>{for(let i=0;i<n;i++)P.push(Object.assign({x:hx+(Math.random()-.5)*10,y:hy-20,vx:(Math.random()-.5)*40,vy:-20-Math.random()*30,life:1,r:2+Math.random()*2.5},o()));};
+ if(u>.05&&!ev.chalk&&A.tier>0){ev.chalk=1;add(7,()=>({col:'rgba(255,255,255,.85)',y:hy-4,vy:-10-Math.random()*20,g:-6,dec:.9}));}
+ if(!A.ok&&u>.46&&!ev.crumble){ev.crumble=1;add(9,()=>({col:clMix(A.S.rockD,'#000000',.2),x:hx-2+(Math.random()-.5)*8,y:hy-36,vx:(Math.random()-.5)*50,vy:-30+Math.random()*20,g:420,dec:.55,r:1.5+Math.random()*2.5,rock:1}));}
+ if(!A.ok&&u>.74&&!ev.dust){ev.dust=1;add(10,()=>({col:'rgba(235,225,210,.8)',y:hy+15,vx:(Math.random()-.5)*90,vy:-12-Math.random()*18,g:20,dec:1.2,r:3+Math.random()*4}));}
+ if(A.ok&&u>.86&&!ev.spark){ev.spark=1;add(14,()=>({col:Math.random()<.5?A.S.acc:'#FFFFFF',y:hy-20,vx:(Math.random()-.5)*110,vy:-60-Math.random()*60,g:160,dec:.8,r:1.8+Math.random()*1.8}));if(A.from+1>=CLIMB_N)confetti(70);}
+ const dt=Math.min(.05,(now-(A.last||now))/1000);A.last=now;
+ for(const p of P){p.vy+=(p.g||0)*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt*(p.dec||1);}
+ A.parts=P.filter(p=>p.life>0);}
+/* Draw one frame. s is the climber's state, from clStill() or clMoveState(). */
+function clDraw(cv,s,now,A){const dpr=Math.min(3,window.devicePixelRatio||1),W=cv.clientWidth||320,H=cv.clientHeight||210;
+ if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);}
+ const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);const day=sess.day||dk(),S=sceneFor(day),M=clMtn(day),L=clLook(),cx=W/2,base=H*.8,t=now/1000;
+ const z=CL_Z,camY=s.hipWY+16+(s.shake?Math.sin(now/22)*s.shake:0),camX=s.hipX*.75,X=wx=>cx+(wx-camX)*z,Y=wy=>base+(wy-camY)*z,alt=-camY;
+ /* sky */
+ const sg=c.createLinearGradient(0,0,0,H);sg.addColorStop(0,S.sky);sg.addColorStop(1,clMix(S.sky,S.stars?'#000000':'#FFFFFF',.16));c.fillStyle=sg;c.fillRect(0,0,W,H);
+ const sr=clRng(clSeed(day+'sky'));
+ if(S.stars){c.fillStyle='rgba(255,255,255,.8)';for(let i=0;i<40;i++){const x=sr()*W,y=sr()*H;c.globalAlpha=.4+.6*Math.abs(Math.sin(t*1.3+i));c.fillRect(x,y,1.3,1.3);}c.globalAlpha=1;}
+ if(S.aurora){for(let b=0;b<2;b++){c.strokeStyle=b?'rgba(140,255,200,.22)':'rgba(90,220,255,.2)';c.lineWidth=16-b*6;c.beginPath();for(let x=0;x<=W;x+=12){const y=H*(.18+b*.08)+Math.sin(x*.018+t*.6+b)*10;x?c.lineTo(x,y):c.moveTo(x,y);}c.stroke();}}
+ if(S.rainbow){['#E0392F','#F28C28','#F2C94C','#2F9E6B','#2F6FD6','#8E5BD6'].forEach((col,i)=>{c.strokeStyle=col;c.globalAlpha=.35;c.lineWidth=4;c.beginPath();c.arc(W*.3,H*.95,H*.75-i*4,Math.PI*1.08,Math.PI*1.62);c.stroke();});c.globalAlpha=1;}
+ if(!S.noOrb){const oa=S.orbAt||[296,50],ox=Math.min(W-24,oa[0]/360*W),oy=Math.min(H*.42,oa[1]/200*H)+alt*.02,orr=(S.orbR||(S.moon?13:17))*1.1;
+  c.fillStyle=S.orb;c.globalAlpha=.25;c.beginPath();c.arc(ox,oy,orr*1.8,0,Math.PI*2);c.fill();c.globalAlpha=1;c.beginPath();c.arc(ox,oy,orr,0,Math.PI*2);c.fill();
+  if(S.crescent||S.moon){c.fillStyle=S.sky;c.beginPath();c.arc(ox+orr*.45,oy-orr*.25,orr*.85,0,Math.PI*2);c.fill();}}
+ if(S.clouds){c.fillStyle='rgba(255,255,255,.75)';for(let i=0;i<4;i++){const w=50+sr()*50,x=((sr()*W*1.4+t*(6+i*3))%(W+140))-70,y=12+sr()*H*.35+alt*.05;c.beginPath();c.ellipse(x,y,w*.5,9,0,0,Math.PI*2);c.ellipse(x-w*.2,y-6,w*.22,9,0,0,Math.PI*2);c.ellipse(x+w*.15,y-8,w*.25,11,0,0,Math.PI*2);c.fill();}}
+ if(S.birds){c.strokeStyle=clMix(S.sky,'#000000',.45);c.lineWidth=1.3;for(let i=0;i<3;i++){const x=((sr()*W+t*14)%(W+40))-20,y=20+sr()*40+Math.sin(t*2+i)*3;c.beginPath();c.moveTo(x-5,y-2);c.quadraticCurveTo(x-2,y-4,x,y);c.quadraticCurveTo(x+2,y-4,x+5,y-2);c.stroke();}}
+ /* far and middle ranges, sliding slower than the mountain */
+ const range=(hs,col,par,h0,amp)=>{c.fillStyle=col;c.beginPath();const y0=base+h0+0;const yb=base+h0+alt*par*z;c.moveTo(0,H);hs.forEach((h,i)=>{const x=i/(hs.length-1)*W*1.1-W*.05-camX*par*.4;c.lineTo(x,yb-h*amp);if(i<hs.length-1)c.lineTo(x+W/(hs.length-1)*.55,yb-h*amp*.55);});c.lineTo(W,H);c.closePath();c.fill();};
+ range(M.far,S.far,.12,40,110);
+ if(S.sea){const sy=base+60+alt*.18;c.fillStyle=S.sea;c.fillRect(0,sy,W,H);}
+ range(M.mid,S.mid,.28,70,80);
+ if(S.mist){c.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<3;i++){const y=base+20+alt*.25-i*36;c.fillRect(0,y,W,10+i*3);}}
+ /* the mountain itself, sampled across the visible altitudes */
+ const aLo=Math.max(0,alt-(H-base)/z-30),aHi=Math.min(M.top,alt+base/z+30),step=8,Lp=[],Rp=[],Gp=[];
+ for(let a=aLo;;a+=step){const aa=Math.min(a,M.top);Lp.push([X(-M.L(aa)),Y(-aa)]);Rp.push([X(M.R(aa)),Y(-aa)]);Gp.push([X(M.ridge(aa)),Y(-aa)]);if(aa>=aHi||aa>=M.top)break;}
+ const yLo=Y(-aLo),poly=(a,b)=>{c.beginPath();c.moveTo(a[0][0],H+4);a.forEach(p=>c.lineTo(p[0],p[1]));for(let i=b.length-1;i>=0;i--)c.lineTo(b[i][0],b[i][1]);c.lineTo(b[0][0],H+4);c.closePath();};
+ if(aLo<M.top){
+  poly(Lp,Gp);c.fillStyle=S.rockL;c.fill();poly(Gp,Rp);c.fillStyle=S.rockD;c.fill();
+  c.save();poly(Lp,Rp);c.clip();
+  /* forest or meadow band at the bottom */
+  if(alt-(H-base)/z<M.treeTop+40){const gy=Y(-(M.treeTop||CL_G*.8));c.fillStyle=clMix(S.fg,S.rockL,.15);c.beginPath();c.moveTo(0,H);const off=camX*z,s0=Math.floor((off-20)/22);for(let i=s0;i<=s0+Math.ceil(W/22)+2;i++)c.lineTo(i*22-off+cx-W/2,gy-clHash(i)*12);c.lineTo(W,H);c.fill();}
+  /* crags, denser and darker as the mountain gets steeper */
+  for(const g of M.crags){if(g.a<aLo-30||g.a>aHi+30)continue;const x=X(g.x),y=Y(-g.a),z=g.s*(.5+g.a/M.As*.5);c.fillStyle=clMix(g.x<M.ridge(g.a)?S.rockL:S.rockD,'#000000',.22);c.globalAlpha=.55;c.beginPath();c.moveTo(x-z,y+z*.2);c.lineTo(x-z*.45,y-z*.32);c.lineTo(x+z*.5,y-z*.38);c.lineTo(x+z,y+z*.15);c.closePath();c.fill();c.strokeStyle=clMix(S.rockL,'#FFFFFF',.4);c.beginPath();c.moveTo(x-z*.95,y+z*.15);c.lineTo(x-z*.45,y-z*.32);c.lineTo(x+z*.5,y-z*.38);c.stroke();c.globalAlpha=1;}
+  /* snowfields, and a snowcap on top */
+  if(M.snowA!=null){const scol=S.snow||clMix(S.rockL,'#FFFFFF',.55);for(const f of M.snow){if(f.a<aLo-40||f.a>aHi+40)continue;const x=X(f.x),y=Y(-f.a),z=f.s*.6;c.fillStyle=f.x<M.ridge(f.a)?scol:(S.snowD||clMix(scol,'#000000',.12));c.globalAlpha=.8;c.beginPath();c.moveTo(x-z*.5,y-z*.2);c.lineTo(x+z*.2,y-z*.5);c.lineTo(x+z*.55,y+z*.1);c.lineTo(x+z*.1,y+z*.9);c.lineTo(x-z*.2,y+z*.3);c.closePath();c.fill();c.globalAlpha=1;}
+   const capA=Math.max(M.snowA,M.top-150);if(aHi>capA){c.fillStyle=scol;c.beginPath();let first=true;for(let a=capA;a<=M.top;a+=6){const p=[X(-M.L(a)),Y(-a)];first?c.moveTo(p[0],p[1]+8):c.lineTo(p[0],p[1]);first=false;}for(let a=M.top;a>=capA;a-=6)c.lineTo(X(M.R(a)),Y(-a));
+    {let i=0;for(let x=X(M.R(capA));x>X(-M.L(capA));x-=9,i++)c.lineTo(x,Y(-capA)+(i%2?3:12+clHash(i+capA)*8));}c.closePath();c.fill();
+    c.fillStyle=S.snowD||clMix(scol,'#000000',.12);c.beginPath();for(let a=capA;a<=M.top;a+=6)c.lineTo(X(M.ridge(a)),Y(-a));for(let a=M.top;a>=capA;a-=6)c.lineTo(X(M.R(a)),Y(-a));c.closePath();c.fill();}}
+  /* ice streaks or lava cracks high up */
+  if(aHi>3*CL_G){const ir=clRng(clSeed(day+'ice'));for(let i=0;i<10;i++){const a=CL_G*(6+ir()*4),x=(ir()*2-1)*Math.min(M.L(a),M.R(a))*.6,len=8+ir()*14;if(a<aLo-40||a>aHi+40)continue;
+   c.strokeStyle=S.lava?'rgba(255,110,40,.85)':S.snow?'rgba(225,242,255,.55)':'rgba(0,0,0,.14)';c.lineWidth=S.lava?1.6:2;c.beginPath();c.moveTo(X(x),Y(-a));c.lineTo(X(x+(ir()-.5)*8),Y(-a)+len);c.stroke();}}
+  /* trees (or palms, or wheat) low on the mountain */
+  for(const tr of M.trees){if(tr.a<aLo-30||tr.a>aHi+30)continue;const x=X(tr.x),y=Y(-tr.a),z=tr.s*(S.palms?8:6.5);
+   if(S.palms){c.strokeStyle=S.trunk||'#8A5A2B';c.lineWidth=2;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+3,y-z,x+1,y-z*1.6);c.stroke();c.fillStyle=S.tree;for(let i=0;i<5;i++){const an=-Math.PI/2+(i-2)*.6;c.beginPath();c.ellipse(x+1+Math.cos(an)*z*.5,y-z*1.6+Math.sin(an)*z*.3+3,z*.55,z*.15,an,0,Math.PI*2);c.fill();}}
+   else if(S.wheat&&!S.trees){c.strokeStyle=S.tree;c.lineWidth=1.4;c.beginPath();c.moveTo(x,y);c.lineTo(x,y-z);c.stroke();}
+   else if(S.treeShape==='round'){c.fillStyle=S.trunk||'#6B4A2E';c.fillRect(x-1,y-z*.6,2,z*.6);c.fillStyle=S.tree;c.beginPath();c.arc(x,y-z*.85,z*.55,0,Math.PI*2);c.fill();}
+   else{c.fillStyle=S.tree;c.beginPath();c.moveTo(x,y-z*1.5);c.lineTo(x+z*.55,y);c.lineTo(x-z*.55,y);c.fill();}}
+  c.restore();
+  /* edge lines so the silhouette reads against the sky */
+  c.strokeStyle=clMix(S.rockD,'#000000',.3);c.lineWidth=1.4;c.beginPath();Lp.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.stroke();c.beginPath();Rp.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.stroke();}
+ if(Y(0)<H){const gy=Y(0);c.fillStyle=S.fg;c.fillRect(0,gy,W,H-gy);}
+ /* the route: dashed ahead, solid where you've climbed */
+ const prog=s.prog!=null?s.prog:(s.reached||0);c.lineCap='round';c.lineJoin='round';
+ for(let k=0;k<CLIMB_N;k++){const P=M.route[k];if(Y(-P[0][1])<-40||Y(-P[P.length-1][1])>H+40)continue;const done=Math.max(0,Math.min(1,prog-k));
+  if(k===(s.anchor||0)){c.strokeStyle=S.trail;c.globalAlpha=.55;c.lineWidth=2.2;c.setLineDash([4,6]);c.beginPath();P.forEach((p,i)=>i?c.lineTo(X(p[0]),Y(-p[1])):c.moveTo(X(p[0]),Y(-p[1])));c.stroke();c.setLineDash([]);c.globalAlpha=1;}
+  if(done>0){const aEnd=k*CL_G+done*CL_G;c.strokeStyle=S.trail;c.lineWidth=3.4;c.beginPath();c.moveTo(X(P[0][0]),Y(-P[0][1]));for(let i=1;i<P.length;i++){if(P[i][1]<=aEnd)c.lineTo(X(P[i][0]),Y(-P[i][1]));else{c.lineTo(X(clRouteX(M,k,aEnd)),Y(-aEnd));break;}}c.stroke();}}
+ /* one camp at a time: the one you're at, and the next one only as you reach it */
+ const here=s.anchor||0,shown=[here];if(s.prog!=null&&s.prog>here+.7&&here<CLIMB_N)shown.push(here+1);
+ for(const k of shown){const x=X(M.camps[k]),y=Y(-k*CL_G);if(y<-30||y>H+30)continue;c.globalAlpha=k===here?1:Math.min(1,(s.prog-here-.7)/.25);
+  if(k<CLIMB_N){c.fillStyle=clMix(S.rockL,'#FFFFFF',.25);c.beginPath();c.ellipse(x+4,y+1,24,5,0,0,Math.PI*2);c.fill();c.fillStyle='rgba(0,0,0,.18)';c.beginPath();c.ellipse(x+4,y+3,24,3.5,0,0,Math.PI);c.fill();clTent(c,x+16,y,S);if(k>0)clFlag(c,x-13,y,S.acc,10);}
+  else clFlag(c,x+2,y,S.acc,22);c.globalAlpha=1;}
+ /* weather on the headwall: wind and snow (or embers, or rain) */
+ if(s.tier>=3||S.storm||S.flakes||alt>8*CL_G){const heavy=s.tier>=3||alt>8.5*CL_G,n=heavy?34:S.flakes||S.storm?18:10,r=clRng(77);
+  c.fillStyle=S.lava?'rgba(255,150,80,.85)':S.storm&&!heavy?'rgba(220,230,255,.6)':S.snow||S.flakes?'rgba(255,255,255,.88)':'rgba(255,245,225,.55)';
+  for(let i=0;i<n;i++){const sp=40+r()*60,x=((r()*W+t*sp*(heavy?1.8:.6))%(W+20))-10,y=((r()*H+t*sp)%(H+10))-5;if(S.storm&&!heavy){c.fillRect(x,y,1,7);}else{c.beginPath();c.arc(x,y,1+r()*1.4,0,Math.PI*2);c.fill();}}
+  if(heavy){c.strokeStyle='rgba(255,255,255,.4)';c.lineWidth=1.2;for(let i=0;i<4;i++){const y=(r()*H+t*30)%H,x=((t*260+r()*W)%(W+120))-120;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+40,y-5,x+90,y+2);c.stroke();}}
+  if(S.storm&&(Math.floor(t*10)%47===0)){c.fillStyle='rgba(255,255,255,.25)';c.fillRect(0,0,W,H);}}
+ /* the rope, from the anchor at the last camp up to the harness */
+ const hx=X(s.hipX),hy=Y(s.hipWY),ax=X(M.camps[s.anchor||0])-2,ay=Y(-(s.anchor||0)*CL_G)-1;
+ if(Math.hypot(hx-ax,hy-ay)>6){c.strokeStyle=L.rope;c.lineWidth=2;c.beginPath();c.moveTo(ax,ay);const midx=(ax+hx)/2-6,midy=(ay+hy)/2+Math.min(14,Math.abs(ay-hy)*.15+4);c.quadraticCurveTo(midx,midy,hx,hy+1);c.stroke();}
+ clClimber(c,hx,hy,.82,L,s,now);
+ if(A){for(const p of A.parts){c.globalAlpha=Math.max(0,Math.min(1,p.life));c.fillStyle=p.col;c.beginPath();if(p.rock)c.rect(X(p.x)-p.r/2,Y(p.y)-p.r/2,p.r,p.r);else c.arc(X(p.x),Y(p.y),p.r,0,Math.PI*2);c.fill();}c.globalAlpha=1;}
+ if(s.banner!=null&&A){const b=Math.min(1,s.banner*5),sc=b<1?b*1.12:1+Math.sin(now/120)*.015,ok=A.ok,big=ok?(A.from+1>=CLIMB_N?'SUMMIT!':'CAMP '+(A.from+1)):'SLIPPED!',sub=ok?(A.from+1>=CLIMB_N?'Ten for ten':CL_TIER[clTier(A.from+1)]+' ahead'):(A.from?'Caught at Camp '+A.from:'Caught at base camp');
+  c.save();c.translate(cx,H*.22);c.scale(sc,sc);c.font='700 28px "Barlow Condensed","Arial Narrow",sans-serif';const w1=c.measureText(big).width;c.font='600 13px "Barlow Condensed","Arial Narrow",sans-serif';const w2=c.measureText(sub).width,bw=Math.max(w1,w2)+34;
+  c.fillStyle=ok?S.btn:'#B3261E';clRound(c,-bw/2,-24,bw,50,12);c.fill();c.fillStyle=ok?S.btnInk:'#FFFFFF';c.textAlign='center';c.font='700 28px "Barlow Condensed","Arial Narrow",sans-serif';c.fillText(big,0,6);c.font='600 13px "Barlow Condensed","Arial Narrow",sans-serif';c.globalAlpha=.85;c.fillText(sub,0,21);c.globalAlpha=1;c.restore();}}
+function clRound(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();}
+function clTent(c,x,y,S){c.fillStyle=S.hot;c.beginPath();c.moveTo(x-12,y);c.lineTo(x,y-14);c.lineTo(x+12,y);c.fill();c.fillStyle=clMix(S.hot,'#000000',.4);c.beginPath();c.moveTo(x-3,y);c.lineTo(x,y-8);c.lineTo(x+3,y);c.fill();}
+function clFlag(c,x,y,col,h){c.strokeStyle='#F4EEDC';c.lineWidth=1.6;c.beginPath();c.moveTo(x,y);c.lineTo(x,y-h);c.stroke();c.fillStyle=col;c.beginPath();c.moveTo(x+.8,y-h);c.lineTo(x+h*.62,y-h+h*.22);c.lineTo(x+.8,y-h+h*.44);c.fill();}
+function clLabel(c,txt,x,y,S,W){c.font='600 11px "Barlow Condensed","Arial Narrow",sans-serif';const w=c.measureText(txt).width+12;let lx=Math.max(4,Math.min(W-w-4,x-w));c.fillStyle='rgba(10,12,24,.52)';clRound(c,lx,y-9,w,16,8);c.fill();c.fillStyle='#FFFFFF';c.textAlign='left';c.fillText(txt,lx+6,y+3);}
+function clIK(r,t,a,b,bend){let dx=t[0]-r[0],dy=t[1]-r[1],d=Math.hypot(dx,dy)||.001;if(d>a+b-.05){const k=(a+b-.05)/d;dx*=k;dy*=k;d=a+b-.05;}
+ const ang=Math.atan2(dy,dx),cc=Math.acos(Math.max(-1,Math.min(1,(a*a+d*d-b*b)/(2*a*d)))),e=ang+bend*cc;return{el:[r[0]+a*Math.cos(e),r[1]+a*Math.sin(e)],end:[r[0]+dx,r[1]+dy]};}
+/* The climber, seen from behind, facing the wall. Limb targets are set by the pose; elbows and knees come from a two-bone solve. */
+function clClimber(c,x,y,sc,L,s,now){const t=now/1000,pose=s.pose;let la,ra,ll,rl,hd=0,lean=0;
+ switch(pose){
+  case 'chalk':{const q=Math.sin((s.pp||0)*Math.PI);la=[-8,-2];ra=[2+q*2,3-q*3];ll=[-4.5,16];rl=[4.5,16];break;}
+  case 'climb':{const m=s.m||0,f=s.f||0,left=m%2===0,reach=f<.4?f/.4:1,pull=f<.4?0:(f-.4)/.6,ah=f<.4?-19-16*reach:-35+8*pull,oh=f<.4?-27:-27+8*pull,hi=f<.4?14:14-6*Math.sin(pull*Math.PI);
+   la=[-7,left?ah:oh];ra=[7,left?oh:ah];ll=[-6,left?14:hi];rl=[6,left?hi:14];break;}
+  case 'hike':{const st=s.step||0,sw=Math.sin(st*Math.PI);la=[-9,-3+sw*3];ra=[9,-3-sw*3];ll=[-4,16-Math.max(0,sw)*5];rl=[4,16-Math.max(0,-sw)*5];break;}
+  case 'cheer':{const w=Math.sin(now/140)*2;la=[-10,-33+w];ra=[10,-33-w];ll=[-4.5,16];rl=[4.5,16];break;}
+  case 'hang':{const w=Math.sin(t*9)*3;la=[-2,-38];ra=[11+w,-12+w];ll=[-3+w*.5,17];rl=[5-w*.5,16];break;}
+  case 'fall':{const w=Math.sin(t*20)*4;la=[-11,-30+w];ra=[11,-31-w];ll=[-8,12];rl=[7,14];break;}
+  case 'slump':{la=[-9,3];ra=[9,4];ll=[-10,7];rl=[10,8];hd=2;lean=.08;break;}
+  default:{const br=Math.sin(now/600)*.6;la=[-8,-2+br];ra=[8,-2+br];ll=[-4.5,16];rl=[4.5,16];}}
+ c.save();c.translate(x,y);c.scale(sc,sc);if(s.tilt)c.rotate(s.tilt);if(lean)c.rotate(lean);c.lineCap='round';c.lineJoin='round';
+ const limb=(root,tgt,a,b,bend,col,wid,endCol,endR)=>{const k=clIK(root,tgt,a,b,bend);c.strokeStyle=col;c.lineWidth=wid;c.beginPath();c.moveTo(root[0],root[1]);c.lineTo(k.el[0],k.el[1]);c.lineTo(k.end[0],k.end[1]);c.stroke();c.fillStyle=endCol;c.beginPath();c.ellipse(k.end[0],k.end[1],endR*1.15,endR,0,0,Math.PI*2);c.fill();};
+ limb([-3.2,0],ll,9.5,9.5,1,L.pants,4.4,'#1E1F26',2.4);limb([3.2,0],rl,9.5,9.5,-1,L.pants,4.4,'#1E1F26',2.4);
+ c.fillStyle=L.jacket;clRound(c,-6.6,-17.5,13.2,18.5,4);c.fill();
+ c.fillStyle=clMix(L.jacket,'#000000',.28);clRound(c,-4.6,-15.5,9.2,10.5,2.5);c.fill();
+ c.fillStyle='#2A2B33';c.fillRect(-6.4,-1.5,12.8,2.6);c.fillStyle='#F2F2F2';c.beginPath();c.arc(3.5,1,1.5,0,Math.PI*2);c.fill();
+ limb([-5.5,-15],la,8,8.5,-1,L.jacket,3.8,L.skin,2.1);limb([5.5,-15],ra,8,8.5,1,L.jacket,3.8,L.skin,2.1);
+ c.fillStyle=L.skin;c.fillRect(-1.6,-21+hd,3.2,3);c.beginPath();c.arc(0,-23.5+hd,5.3,0,Math.PI*2);c.fill();
+ c.fillStyle=L.helmet;c.beginPath();c.arc(0,-24.2+hd,5.9,Math.PI,0);c.lineTo(6.6,-23.4+hd);c.lineTo(-6.6,-23.4+hd);c.closePath();c.fill();
+ c.fillStyle='rgba(255,255,255,.35)';c.beginPath();c.arc(-2.2,-27.2+hd,1.4,0,Math.PI*2);c.fill();
+ c.restore();}
+function clMount(){const cv=$('#clcv');if(!cv||!sess||!sess.climb)return;if(sess.clAnim&&!clA){sess.clAnim=false;renderSession(true);return;}if(!clA)requestAnimationFrame(now=>{if(!clA&&$('#clcv'))clDraw($('#clcv'),clStill(),now,null);});}
+function clPlay(ok,done){const from=Math.min(CLIMB_N-1,sess.res.filter(x=>x.ok).length-(ok?1:0)),tier=clTier(from);
+ clA={ok,from,tier,S:sceneFor(sess.day),t0:performance.now(),dur:ok?[2300,2500,2800,3100][tier]:3000,parts:[],ev:{},done};
+ const loop=now=>{const A=clA;if(!A)return;const s=clMoveState(A,now);clParts(A,s,now);const cv=$('#clcv');if(cv)clDraw(cv,s,now,A);
+  if(s.u>=1){if(!A.held){A.held=now;}if(now-A.held>420){clA=null;A.done();return;}}requestAnimationFrame(loop);};
+ requestAnimationFrame(loop);}
+function openClimber(){const L=Object.assign({},CL_DEF,state.climber||{});
+ modal(`<div class="clp"><h2>Your climber</h2><p class="muted">Pick how your Daily Climb climber looks. It saves as you tap.</p><canvas id="clprev" class="clprev" role="img" aria-label="Preview of your climber"></canvas>
+ ${Object.keys(CL_LOOK).map(k=>`<div class="swg"><b>${CL_PART[k]}</b><div class="sws">${CL_LOOK[k].map(([col,nm],i)=>`<button class="sw ${L[k]===i?'on':''}" data-act="cl-pick" data-k="${k}" data-v="${i}" style="--c:${col}" aria-label="${CL_PART[k]}: ${nm}" aria-pressed="${L[k]===i}"></button>`).join('')}</div></div>`).join('')}
+ <button class="btn" data-act="close" style="margin-top:18px">Done</button></div>`);requestAnimationFrame(clPreview);}
+function clPreview(){const cv=$('#clprev');if(!cv)return;const dpr=Math.min(3,window.devicePixelRatio||1),W=cv.clientWidth||300,H=cv.clientHeight||190;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+ const c=cv.getContext('2d'),S=sceneFor(dk()),L=clLook0();c.setTransform(dpr,0,0,dpr,0,0);c.fillStyle=S.sky;c.fillRect(0,0,W,H);
+ c.fillStyle=S.far;c.beginPath();c.moveTo(0,H);c.lineTo(W*.2,H*.45);c.lineTo(W*.38,H*.7);c.lineTo(W*.8,H*.35);c.lineTo(W,H*.6);c.lineTo(W,H);c.fill();
+ c.fillStyle=S.rockL;c.beginPath();c.moveTo(W*.08,H);c.lineTo(W*.56,H*.1);c.lineTo(W*.62,H);c.fill();c.fillStyle=S.rockD;c.beginPath();c.moveTo(W*.56,H*.1);c.lineTo(W*.98,H);c.lineTo(W*.62,H);c.fill();
+ if(S.snow){c.fillStyle=S.snow;c.beginPath();c.moveTo(W*.56,H*.1);c.lineTo(W*.65,H*.3);c.lineTo(W*.57,H*.26);c.lineTo(W*.47,H*.3);c.fill();}
+ const gy=H-20;c.fillStyle=clMix(S.rockL,'#FFFFFF',.25);c.beginPath();c.ellipse(W/2,gy+2,70,9,0,0,Math.PI*2);c.fill();clTent(c,W/2+52,gy,S);
+ c.strokeStyle=L.rope;c.lineWidth=3;c.beginPath();c.moveTo(W/2-46,gy);c.quadraticCurveTo(W/2-34,gy-20,W/2-3,gy-36);c.stroke();
+ clClimber(c,W/2,gy-16*2.2,2.2,L,{pose:'stand'},performance.now());}
+function clLook0(){const L=Object.assign({},CL_DEF,state.climber||{}),o={};for(const k in CL_LOOK){const a=CL_LOOK[k];o[k]=(a[L[k]]||a[CL_DEF[k]])[0];}return o;}
 /* ---------------- Dynamic Gym (Pro) ----------------
  Adaptive training. You start at super easy and move by these rules, counting only answers given at your current level:
  super easy: 1 right moves you up. Easy and medium: 2 right in a row move you up; 2 wrong in a row move you down.
@@ -3438,7 +3657,7 @@ function renderIsland(){const I=isState();document.querySelectorAll('#toasts .to
 function heroClimb(){settleClimbs();const c=climbToday(),S=sceneFor(dk()),date=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
  if(c&&c.done)return `<section class="hero done" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}</span><span class="kicker dim">New climb in ${untilTomorrow()}</span></div>
   <h1 class="htitle">${c.won?'Summit. Ten for ten.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}${againHTML()}
-  <div class="curvebox" id="curvebox"><div class="ctitle"><b>Today’s results</b><span>loading…</span></div></div></section>`;
+  <div class="curvebox" id="curvebox"><div class="ctitle"><b>Your climbs</b><span>loading…</span></div></div></section>`;
  const going=!!c,ready=bankReady||liveClimb();
  return `<section class="hero" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}</span><span class="kicker dim">${date}</span></div>
   <h1 class="htitle">${going?`You’re at ${campName(c.steps)}. <br>Nothing’s lost. Keep climbing.`:'10 questions. Each one harder. <br>One miss and you’re out.'}</h1>${hillSVG(going?c.steps:0,{day:dk()})}
@@ -3530,9 +3749,14 @@ function check(){if(sess&&sess.fb){fbSnap();return;}if(!sess||sess.pick==null||s
  if(liveReplay()){state.climbX.steps=sess.res.filter(x=>x.ok).length;if(!ok)state.climbX.out=true;}
  if(sess.gym){const G=sess.gym,d=gymStep(G,ok);G.anim=d>0?'up hit':d<0?'down miss':ok?'hit':'miss';G.shown=false;if(d>0)G.ups++;if(d)setTimeout(()=>toast(d>0?`${ICON.bolt} Up to ${GYM[G.lvl].name}: ${GYM[G.lvl].stage}`:`Back to ${GYM[G.lvl].name}. Shake it off.`),400);}
  if(sess.td)tdAnswer(ok,it.gl);if(sess.dg)dgAnswer(ok,it.gl);
- const r=addXP(g);save();renderSession(true);
- if(ok){SFX.right(sess.combo);buzz(12);if([3,6,10].includes(sess.combo)){setTimeout(()=>{SFX.combo();toast(`${ICON.flame} ${sess.combo} in a row · ×${mult(sess.combo)} XP`);},250);}}else{SFX.wrong();buzz([25,40,25]);}
- reward(r);}
+ const r=addXP(g);save();
+ const show=()=>{renderSession(true);
+  if(ok){SFX.right(sess.combo);buzz(12);if([3,6,10].includes(sess.combo)){setTimeout(()=>{SFX.combo();toast(`${ICON.flame} ${sess.combo} in a row · ×${mult(sess.combo)} XP`);},250);}}else{SFX.wrong();buzz([25,40,25]);}
+  reward(r);};
+ /* Daily Climb: the move plays out on the wall first, then the verdict shows */
+ if(sess.climb&&!reduce){sess.clAnim=true;clPlay(ok,()=>{if(!sess||!sess.clAnim)return;sess.clAnim=false;if(view==='session')show();else reward(r);});
+  renderSession();window.scrollTo({top:0,behavior:'smooth'});if(!ok)buzz([20,30,20]);}
+ else show();}
 function dchoose(k){if(!sess||sess.checked)return;const it=cur();sess.pick=k;sess.checked=true;sess.ms=Date.now()-sess.t0;stopTick();const ok=k===it.ans;recordDrill(it.k,ok,sess.ms);
  let g=0;if(ok){sess.combo++;sess.maxCombo=Math.max(sess.maxCombo,sess.combo);g=Math.round(4*mult(sess.combo))+(sess.ms<5000?2:0);}else sess.combo=0;
  if(sess.combo>state.best.combo)state.best.combo=sess.combo;sess.lastXP=g;sess.res.push({ok,ms:sess.ms,xp:g,k:it.k});const r=addXP(g);save();renderSession(true);
@@ -3556,15 +3780,16 @@ function toggleExp(k){const it=cur(),orig=it.perm[k],q=Q[it.id],el=$('#exp'+k);i
  if(opening&&!sess.open.includes(orig)){sess.open.push(orig);if(orig!==sess.pick&&sess.extraXP<4){sess.extraXP++;const r=addXP(1);save();reward(r);}}}
 
 /* ---------------- render ---------------- */
-function go(v){view=v;applyTextSize();if(['home','island','drill','learn','stats','log'].includes(v)){try{history.replaceState(null,'',v==='home'?location.pathname+location.search:'#'+v);}catch(e){}}render();window.scrollTo(0,0);}
-const tabOf=v=>({home:'home',fbsetup:'home',tdsetup:'home',dgsetup:'home',session:'home',results:'home',drill:'drill',learn:'learn',lesson:'learn',stats:'stats',log:'stats',island:'island'})[v];
+function go(v){view=v;applyTextSize();if(['home','island','drill','stats','log'].includes(v)){try{history.replaceState(null,'',v==='home'?location.pathname+location.search:'#'+v);}catch(e){}}render();window.scrollTo(0,0);}
+const tabOf=v=>({home:'home',fbsetup:'home',tdsetup:'home',dgsetup:'home',session:'home',results:'home',drill:'drill',stats:'stats',log:'stats',island:'island'})[v];
 function render(){stopTick();if(!(view==='session'&&sess&&sess.td&&sess.td.phase==='board'))tdMusicStop();if(view!=='island')isMusicStop();if(!(view==='dgsetup'||(view==='session'&&sess&&sess.dg&&sess.dg.phase!=='q')))dgMusicStop();if(AUTH_ON&&!auth&&view!=='auth'&&view!=='session'&&(AUTH_REQUIRED||!authSkipped()))view='auth';if(view==='auth'&&(!AUTH_ON||auth))view='home';document.body.dataset.view=view;document.body.classList.remove('hurry');$('#tabs').hidden=view==='session'||view==='auth';$('#act').hidden=true;
  $$('#tabs button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===tabOf(view)?'page':'false'));isBadge();
- ({auth:renderAuth,fbsetup:renderFbSetup,tdsetup:renderTdSetup,dgsetup:renderDgSetup,island:renderIsland,home:renderHome,session:renderSession,results:renderResults,drill:renderDrill,learn:renderLearn,lesson:renderLesson,stats:renderStats,log:renderLog}[view]||renderHome)();if(view==='stats')drawTally();}
+ ({auth:renderAuth,fbsetup:renderFbSetup,tdsetup:renderTdSetup,dgsetup:renderDgSetup,island:renderIsland,home:renderHome,session:renderSession,results:renderResults,drill:renderDrill,stats:renderStats,log:renderLog}[view]||renderHome)();if(view==='stats')drawTally();}
 function paintAction(){const a=$('#act');let h='';if(view==='session'&&sess&&sess.kind!=='blitz'){const it=cur();
  if(sess.fb){h=fbActHTML();}else if(sess.td&&sess.td.phase==='board'){h=tdActHTML();}else if(sess.dg&&sess.dg.phase!=='q'){h=dgActHTML();}else if(sess.exam&&!sess.exam.done){const last=sess.i+1>=sess.items.length;h=`<div class="exnav"><button class="btn alt" data-act="exam-prev" ${sess.i?'':'disabled'}>Back</button><button class="btn" data-act="${last?'exam-ask':'exam-next'}">${last?'Finish section':'Next'}</button></div>`;}
  else if(sess.exam&&sess.exam.done){h=`<div class="exnav"><button class="btn alt" data-act="exam-prev" ${sess.i?'':'disabled'}>Back</button><button class="btn" data-act="${sess.i+1<sess.items.length?'exam-next':'exam-results'}">${sess.i+1<sess.items.length?'Next':'Back to results'}</button></div>`;}
- else if(!sess.checked){if(it.k==='lr')h=`<button class="btn" data-act="check" ${sess.pick==null?'disabled':''}>Check answer</button>`;}
+ else if(sess.clAnim){h='<button class="btn" disabled>Climbing…</button>';}
+ else if(!sess.checked){if(it.k==='lr')h=`<button class="btn" data-act="check" ${sess.pick==null?'disabled':''}>${sess.climb?'Lock it in and climb':'Check answer'}</button>`;}
  else{const out=sess.climb&&!sess.res[sess.res.length-1].ok;h=`<button class="btn" data-act="next">${sess.td?(sess.td.qi<1?'Next question':'To the castle'):sess.dg?(dgMore()?'Next question':sess.dg.cast&&sess.dg.cast.ok?'Cast the spell':'See what happens'):sess.gym?'Next round':sess.climb?(out?'See where you landed':sess.i+1<sess.items.length?'Next camp':'Claim the summit'):(sess.i+1<sess.items.length?'Next':'See results')}</button>`;}}
  a.innerHTML=h;a.hidden=!h;}
 function startTick(){stopTick();tick();timerId=setInterval(tick,sess&&sess.kind==='blitz'?100:250);}
@@ -3574,7 +3799,7 @@ function tick(){if(view!=='session'||!sess){stopTick();return;}if(sess.fb){fbTic
  if(sess.exam&&!sess.exam.done){const left=Math.max(0,sess.exam.end-Date.now()),t=$('#timer');if(t){t.textContent=mmss(left/1000);t.classList.toggle('low',left<5*60000);}if(left<=0)finishExam(true);return;}
  if(sess.checked)return;const el=(Date.now()-sess.t0)/1000,t=$('#timer');if(t)t.textContent=mmss(el);const p=PACE[state.settings.pace];if(p){const bar=$('#pace');if(bar){bar.style.width=Math.min(100,el/p*100)+'%';bar.classList.toggle('over',el>p);}}}
 function head(){if(sess.fb)return fbHead();if(sess.td)return tdHead();if(sess.dg)return dgHead();if(sess.gym){const G=sess.gym,a=G.shown?'':G.anim;G.shown=true;return `<div class="chead"><button class="icon" data-act="quit" aria-label="End workout">${ICON.x}</button><div class="gymhd" style="${gymVars(G.lvl)}"><div class="gymtop"><span class="kicker">${esc(GYM[G.lvl].stage)} · ${esc(GYM[G.lvl].name)}</span><span class="gpips" aria-label="Level ${G.lvl+1} of 5">${GYM.map((_,i)=>`<i class="${i<=G.lvl?'on':''}"></i>`).join('')}</span></div>${gymSVG(G.lvl,{anim:a,streak:sess.combo})}</div></div>`;}
- if(sess.climb){const at=sess.res.filter(x=>x.ok).length,S=sceneFor(sess.day);return `<div class="chead"><button class="icon" data-act="quit" aria-label="Pause the climb">${ICON.back}</button><div class="chm" style="${sceneVars(S)}"><span class="kicker">${sess.replay?'Climb '+(sess.rn+1):esc(S.name)} · Camp ${Math.min(CLIMB_N,sess.i+1)} of ${CLIMB_N}${sess.i>=CLIMB_N-1?' · Summit':sess.i>=6?' · Hard':sess.i===0&&Q[sess.items[0].id]&&Q[sess.items[0].id].se?' · Warm-up':''}</span>${hillSVG(at,{mini:true,won:at>=CLIMB_N,day:sess.day})}</div></div>`;}
+ if(sess.climb){const at=sess.res.filter(x=>x.ok).length,S=sceneFor(sess.day);return `<div class="chead"><button class="icon" data-act="quit" aria-label="Pause the climb">${ICON.back}</button><div class="chm" style="${sceneVars(S)}"><span class="kicker">${sess.replay?'Climb '+(sess.rn+1)+' · ':''}${at>=CLIMB_N?'Summit':at?`Camp ${at} of ${CLIMB_N}`:'Base camp'}${at<CLIMB_N?' · '+CL_TIER[clTier(Math.min(sess.i,CLIMB_N-1))]:''}</span><div class="clwrap"><canvas id="clcv" class="clcv" role="img" aria-label="Your climber at ${esc(campName(at))}"></canvas><button class="clcust" data-act="cl-style" aria-label="Customize your climber">${CL_ICON}${isPro()?'':`<i class="lk">${ICON.lock}</i>`}</button></div></div></div>`;}
  const dots=sess.items.map((_,i)=>`<i class="${i<sess.res.length?(sess.res[i].ok?'ok':'no'):(i===sess.i?'cur':'')}"></i>`).join('');
  return `<div class="shead"><button class="icon" data-act="quit" aria-label="End session">${ICON.x}</button><div class="dots">${dots}</div><span class="combo ${sess.lastXP&&sess.combo>=2?'pop':''}" ${sess.combo>=2?'':'hidden'}>${ICON.flame}${sess.combo}</span><button class="icon" data-act="sound" aria-label="Sound ${state.settings.sound?'on':'off'}">${state.settings.sound?ICON.sound:ICON.mute}</button></div>`;}
 function stimHTML(t){let si=0;return t.split('\n').map(par=>{let label='';const m=par.match(/^([A-Z][^:.!?]{1,40}):\s+/);if(m){label=m[1];par=par.slice(m[0].length);}
@@ -3584,9 +3809,9 @@ function renderSession(anim=false){if(!sess){go('home');return;}if(sess.kind==='
  const it=cur(),isLR=it.k==='lr',q=isLR?Q[it.id]:it,name=isLR?TYPES[q.type].name:DRILLS[it.k].name;
  app.innerHTML=`<div class="stop${sess.fb?' fbstop':''}">${head()}<div class="srow">${sess.exam&&!sess.exam.done?`<span class="chip">Question ${sess.i+1} of ${sess.items.length}</span>`:`<span class="chip">${esc(name)}</span>`}${sess.fb&&sess.fb.cur&&sess.fb.cur.blitz?'<span class="chip hard">Blitz · 30 sec</span>':''}${(sess.gym||sess.fb||sess.td||sess.dg)&&it.gl!=null?`<span class="chip ${it.gl>=3?'hard':'soft'}">${GYM[it.gl].name}</span>`:isLR&&!(sess.exam&&!sess.exam.done)&&(q.diff==='hard'||q.diff==='vhard')?`<span class="chip hard">${sess.climb&&q.diff==='vhard'?'Summit':'Hard'}</span>`:''}${isLR&&subName(q)&&!(sess.exam&&!sess.exam.done)?`<span class="chip soft">${esc(subName(q))}</span>`:''}${isLR&&!sess.checked?`<button class="flag ${sess.flag?'on':''}" data-act="flag" aria-pressed="${sess.flag}">${ICON.flag}Not sure</button>`:''}${sess.fb?'':`<span class="timer" id="timer">${sess.checked?mmss(sess.ms/1000):'0:00'}</span>`}</div></div>
  ${isLR&&PACE[state.settings.pace]&&!sess.checked?'<div class="pace"><i id="pace"></i></div>':''}${isLR?lrCard(q,it,anim):drillCard(it,anim)}`;
- paintAction();if(sess.fb)fbMount();if(!sess.checked)startTick();
+ paintAction();if(sess.fb)fbMount();if(sess.climb)clMount();if(!sess.checked)startTick();
  if(anim&&isLR)requestAnimationFrame(()=>{const c=$('.vrow')||$('.cwrap');if(c){const y=c.getBoundingClientRect().top+scrollY-80;window.scrollTo({top:Math.max(0,y),behavior:reduce?'auto':'smooth'});}});}
-function lrCard(q,it,anim){const ch=sess.checked,okNow=sess.pick===q.ans,P=it.perm;
+function lrCard(q,it,anim){const ch=sess.checked&&!sess.clAnim,okNow=sess.pick===q.ans,P=it.perm;
  const rows=P.map((o,k)=>{let cls='ch';if(!ch&&sess.pick===o)cls+=' sel';if(ch){if(o===q.ans)cls+=' right';else if(o===sess.pick)cls+=' wrong';}
   const open=ch&&(state.settings.allexp||o===sess.pick||sess.open.includes(o));
   return `<div class="chw ${!ch&&sess.struck.includes(o)?'struck':''}"><button class="${cls}" data-act="${ch?'toggle':'choose'}" data-k="${k}" aria-pressed="${sess.pick===o}"><span class="bub">${LET[k]}</span><span class="ctext">${esc(q.ch[o])}</span>${ch&&o===q.ans?`${o!==sess.pick?`<span class="whyt">${open?'Hide':'Why?'}</span>`:''}<span class="mark">${ICON.check}</span>`:ch&&o===sess.pick?`<span class="mark">${ICON.x}</span>`:ch?`<span class="whyt">${open?'Hide':'Why?'}</span>`:''}</button>${ch?'':`<button class="x" data-act="strike" data-k="${k}" aria-label="Cross out ${LET[k]}">${ICON.slash}</button>`}</div>${ch?`<div class="exp" id="exp${k}" ${open?'':'hidden'}>${o!==q.ans&&q.trap[o]?`<span class="trap">Trap: ${esc(BANK.traps[q.trap[o]]||q.trap[o])}</span>`:''}<p>${esc(nt(q.why[o]))}</p></div>`:''}`;}).join('');
@@ -3595,7 +3820,6 @@ function lrCard(q,it,anim){const ch=sess.checked,okNow=sess.pick===q.ans,P=it.pe
  <div class="cwrap">${ch?`<div class="vrow"><div class="stamp ${okNow?'':'no'} ${anim?'anim':''}">${okNow?'Sustained':'Overruled'}</div>${anim&&sess.lastXP?`<span class="xpf">+${sess.lastXP} XP</span>`:''}</div>`:''}<div class="choices">${rows}</div></div>
  ${ch?`<p class="hint">${okNow?'':`The answer is (${LET[P.indexOf(q.ans)]}). `}${state.settings.allexp?'Tap a choice to hide or show its explanation.':okNow?'Tap another choice to see why it’s wrong.':'Tap it to see why it’s right, or tap the others to see why they’re wrong (+1 XP each).'}</p>
  <aside class="take"><span class="hand">Takeaway</span><p>${esc(nt(q.take))}</p></aside>
- <div class="pills">${links.map(([id,t])=>`<button class="pill" data-act="lesson" data-l="${id}">${esc(t)}</button>`).join('')}</div>
  ${okNow?'':`<div class="pills"><p>What went wrong? (+3 XP)</p>${REASONS.map(([k,t])=>`<button class="pill ${sess.reason===k?'on':''}" data-act="reason" data-r="${k}" ${sess.reason?'disabled':''}>${t}</button>`).join('')}</div>`}
 `:''}</div></div></article>`;}
 function drillCard(it,anim){const ch=sess.checked,ok=sess.pick===it.ans;
@@ -3612,7 +3836,7 @@ function renderBlitz(){const it=cur(),left=Math.max(0,sess.end-Date.now());
 function renderResults(){if(!sess){go('home');return;}if(sess.exam&&sess.exam.done)return renderSectionResults();if(sess.gym)return renderGymResults();if(sess.fb)return renderFbResults();if(sess.td)return renderTdResults();if(sess.dg)return renderDgResults();
  if(sess.climb){const R=!!sess.replay,X=state.climbX,c=R?(X&&X.n===sess.rn?X:{steps:sess.res.filter(x=>x.ok).length,won:false,d:sess.day,n:sess.rn,best:0}):(state.climb||{steps:0,won:false,d:dk()}),
   S=sceneFor(c.d),bonus=R?c.paidN===c.n:c.won,xp=sess.res.reduce((t,x)=>t+(x.xp||0),0)+(bonus?50:0),first=state.climb&&state.climb.d===c.d?state.climb:null;
-  const box=R?`<div class="curvebox"><div class="ctitle"><b>Today on ${esc(S.name)}</b><span>${c.n+1} climbs</span></div><p class="cnote">First climb: <b>${first?(first.won?'Summit':campName(first.steps)):'not yet'}</b>. Best extra climb: <b>${(c.best||0)>=CLIMB_N?'Summit':campName(c.best||0)}</b>. ${AUTH_ON?'Only your first climb counts on today’s leaderboard.':'Only your first climb counts in your climb history.'}</p></div>`:'<div class="curvebox" id="curvebox"><div class="ctitle"><b>Today’s results</b><span>loading…</span></div></div>';
+  const box=R?`<div class="curvebox"><div class="ctitle"><b>Today on ${esc(S.name)}</b><span>${c.n+1} climbs</span></div><p class="cnote">First climb: <b>${first?(first.won?'Summit':campName(first.steps)):'not yet'}</b>. Best extra climb: <b>${(c.best||0)>=CLIMB_N?'Summit':campName(c.best||0)}</b>. Only your first climb counts in your climb history.</p></div>`:'<div class="curvebox" id="curvebox"><div class="ctitle"><b>Your climbs</b><span>loading…</span></div></div>';
   app.innerHTML=`<section class="hero done" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}${R?' · Climb '+(c.n+1):''}</span><span class="kicker dim">New climb in ${untilTomorrow()}</span></div><div class="stamp anim ${c.won?'':'red'}">${c.won?'Summit':'Out at '+campName(c.steps)}</div><h1 class="htitle">${c.won?'Ten for ten. Sustained.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:R?'This climb ended at base camp.':'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}${xp?`<div class="xpline"><b id="xpc">0</b><span>XP earned${bonus?' · includes +50 summit bonus':''}</span></div>`:''}${box}${againHTML(false)}</section>
   <div class="row2 wide"><button class="btn" data-act="start-lr">${ICON.redo} Keep practicing</button><button class="btn alt" data-act="tab" data-go="home">Done</button></div>`;
   if(xp)countUp(xp);if(!R)paintCurve($('#curvebox'),c.d,c.steps);if(c.won&&!sess.cheered){sess.cheered=1;setTimeout(()=>confetti(180),300);}return;}
@@ -3657,7 +3881,7 @@ function drRing(x){if(!x||!x.n)return '<span class="drring new">New</span>';cons
 /* shared legal-pad list: ruled rows, red-pen circle on weak numbers */
 const PEN='<svg class="pen" viewBox="0 0 64 36" preserveAspectRatio="none" aria-hidden="true"><path d="M9 21C6 10 29 3 49 6c13 2 13 19-4 24-17 5-39 1-40-10-1-6 7-11 17-13"/></svg>';
 function plPct(c,n,lo=.6){if(!n)return '<span class="plp"></span>';const p=pct(c,n),w=c/n<lo;return `<span class="plp${w?' lo':''}">${p}%${w?PEN:''}</span>`;}
-function plRow(attrs,name,sub,right,chev=true){return `<button class="plr" ${attrs}><span class="pln"><b>${esc(name)}</b>${sub?`<small>${sub}</small>`:''}</span>${right||''}${chev?'<i class="plc" aria-hidden="true"></i>':''}</button>`;}
+function plRow(attrs,name,sub,right,chev=true){const tag=attrs?'button':'div';if(!attrs)chev=false;return `<${tag} class="plr" ${attrs}><span class="pln"><b>${esc(name)}</b>${sub?`<small>${sub}</small>`:''}</span>${right||''}${chev?'<i class="plc" aria-hidden="true"></i>':''}</${tag}>`;}
 /* the Drill hero: a target on a practice range; each arrow is one recent answer on your weakest type */
 function rangeSVG(shots,label){const L=[];const r=seeded('range:'+shots.map(s=>s.id).join(','));const cx=236,cy=104;
  let g=`<rect width="360" height="220" fill="#2A52EC"/><circle cx="62" cy="50" r="27" fill="#FDE776" opacity=".16"/><circle cx="62" cy="50" r="16" fill="#FDE776"/>`;
@@ -3760,11 +3984,11 @@ function renderStats(){const lr=lrAtts(state),n=lr.length,c=lr.filter(a=>a[3]).l
  <section class="card" style="display:flex;gap:14px;align-items:center">${seal(lv+1,72)}<div><b class="rank">${esc(rankOf(lv))}</b><p class="muted" style="margin:2px 0 0">${state.xp} XP so far. Best combo ${state.best.combo}, Blitz best ${state.best.blitz}.</p></div></section>
  <section class="card plan"><h2>${phase2?'January to April: game time':'Now through December: accuracy first'}</h2><ul>${phase2?'<li>Turn on Standard pace in Settings.</li><li>Warm up with a Blitz before each official section.</li><li>Clear Review every week.</li>':'<li>Leave the timer off. Accuracy before speed.</li><li>Read the explanation for every choice, not just the one you picked.</li><li>Tag why you missed. Your patterns show up below.</li>'}</ul>${next?`<p class="muted" style="font-size:15px"><b>${next[0].toLocaleDateString(undefined,{month:'short',day:'numeric'})}:</b> ${esc(next[1])}</p>`:''}</section>
  <h3 class="sect">Trophy case <small>${Object.keys(state.ach).length} of ${ACH.length}</small></h3><section class="card"><div class="trophies">${ACH.map(a=>{const got=!!state.ach[a[0]];return `<div class="trophy ${got?'':'locked'}">${seal(a[1],60,got?'var(--blue)':'var(--muted)')}<b>${esc(a[2])}</b><span>${esc(a[3])}</span></div>`;}).join('')}</div></section>
- ${concepts.length?`<h3 class="sect">Concepts, weakest first</h3><div class="pl">${concepts.map(([id,t,s])=>row(t,s.c,s.n,`data-act="lesson" data-l="${id}"`)).join('')}</div>`:'<p class="lead" style="margin-top:18px">Answer a few questions and your weak spots show up here.</p>'}
+ ${concepts.length?`<h3 class="sect">Concepts, weakest first</h3><div class="pl">${concepts.map(([id,t,s])=>row(t,s.c,s.n,'')).join('')}</div>`:'<p class="lead" style="margin-top:18px">Answer a few questions and your weak spots show up here.</p>'}
  ${firm.length?`<h3 class="sect">Weakest sub-types</h3><div class="pl">${firm.map(subRow).join('')}</div>`:''}${subs.length>firm.length?`<details class="plmore"><summary>Every sub-type you’ve tried</summary><div class="pl">${subs.map(subRow).join('')}</div></details>`:''}
- ${traps.length?`<h3 class="sect">Traps you fall for</h3><div class="pl">${traps.map(([k,v])=>kvRow(BANK.traps[k]||k,v)).join('')}</div><button class="link" data-act="lesson" data-l="traps">What each trap means</button>`:''}
+ ${traps.length?`<h3 class="sect">Traps you fall for</h3><div class="pl">${traps.map(([k,v])=>kvRow(BANK.traps[k]||k,v)).join('')}</div>`:''}
  ${reasons.length?`<h3 class="sect">Why you missed</h3><div class="pl">${reasons.map(([t,v])=>kvRow(t,v)).join('')}</div>`:''}
- ${reps.length?`<h3 class="sect">Logic reps</h3><div class="pl">${reps.map(([k,d])=>{const x=state.drill[k];return `<div class="plt">${plRow(`data-act="drill" data-d="${k}"`,d.name,`${(x.ms/x.n/1000).toFixed(1)} seconds each`,plPct(x.c,x.n))}</div>`;}).join('')}</div>`:''}
+
  <p class="muted" id="sync" style="font-size:14px;margin-top:18px"></p><button class="btn alt sm" data-act="settings">${ICON.gear} Settings</button>`;paintSync();}
 
 const INTV=[1,3,7,14,30];
@@ -3802,7 +4026,7 @@ function closeModal(){const f=afterModal;afterModal=null;$('#modal').hidden=true
 function radio(name,label,opts){return `<h3>${esc(label)}</h3>${opts.map(([v,t])=>`<label class="opt"><input type="radio" name="${name}" value="${v}" data-set="1" ${String(state.settings[name])===String(v)?'checked':''}>${esc(t)}</label>`).join('')}`;}
 function openSettings(){const today=sod(new Date());modal(`<h2>Settings</h2>${accountBlock()}${radio('test','Your LSAT',[...LSATS.filter(t=>t.d>=today).map(t=>[t.k,t.name+' '+t.d.getFullYear()+' · starts '+t.d.toLocaleDateString(undefined,{month:'short',day:'numeric'})]),['none','Not sure yet'],['custom','Another date']])}<p class="muted dateRow" ${state.settings.test==='custom'?'':'hidden'}><input type="date" id="tdate" value="${esc(state.settings.testDate||'')}" aria-label="Your test date"></p>${radio('theme','Appearance',[['dark','Dark'],['light','Light'],['system','Match my phone']])}${radio('textSize','Text size',[['s','Small'],['m','Default'],['l','Large'],['xl','Extra large']])}${radio('pace','Timer for LR questions',[['off','Off (shows elapsed time only)'],['std','Standard pace · about 1:24 per question'],['x15','1.5× pace · about 2:06 per question']])}
  ${radio('setLen','Questions per rapid-fire set',[[5,'5'],[10,'10']])}${radio('fbLen','Football game length',[[8,'8 plays'],[15,'15 plays'],[25,'25 plays']])}${radio('focus','What to serve first',[['cc','Conditional and causal reasoning'],['auto','My weakest concepts'],['all','Everything evenly']])}
- ${radio('goal','Daily XP goal',[[40,'40 XP'],[60,'60 XP'],[100,'100 XP']])}${radio('sound','Sound effects',[[true,'On'],[false,'Off']])}${radio('autoNext','Logic reps: jump to the next one after a right answer',[[true,'On'],[false,'Off']])}
+ ${radio('goal','Daily XP goal',[[40,'40 XP'],[60,'60 XP'],[100,'100 XP']])}${radio('sound','Sound effects',[[true,'On'],[false,'Off']])}
  ${radio('allexp','After you answer',[[false,'Explain only my pick, tap others for why'],[true,'Explain every choice at once']])}
  ${radio('notation','Negation in diagrams',[['slash','/A'],['not','not A']])}
  ${NATIVE?radio('remind','Daily study reminder',[['off','Off'],[8,'8:00 a.m.'],[12,'Noon'],[17,'5:00 p.m.'],[20,'8:00 p.m.']]):''}
@@ -3811,7 +4035,7 @@ function openSettings(){const today=sod(new Date());modal(`<h2>Settings</h2>${ac
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act;if(a.startsWith('is-')){isAct(a,b);return;}if(a.startsWith('dg-')){dgAct(a,b);return;}
  switch(a){
  case 'start-lr':startLR();break;case 'auth-apple':authApple();break;case 'auth-skip':skipAuth();break;case 'auth-open':openAuth();break;case 'auth-email':authStep={stage:'email',email:authStep.email,err:'',busy:false};renderAuth();break;case 'auth-resend':(async()=>{authStep.err='';authStep.busy=true;renderAuth();try{await sb('/auth/v1/otp',{method:'POST',token:false,body:{email:authStep.email,create_user:true}});authStep.busy=false;toast('New code sent. Use the newest email.');}catch(e){authStep.busy=false;authStep.err=(e&&e.status===429)||/rate|security purposes/i.test(String(e&&e.message))?'Wait a minute before asking for another code.':'Couldn’t send a new code. Try again in a minute.';}renderAuth();})();break;
- case 'auth-back':authStep={stage:'start',email:'',err:'',busy:false};renderAuth();break;case 'see-plans':openPaywall('settings');break;case 'plan':planPick=b.dataset.id;paintPlans();break;case 'buy':buy();break;case 'restore':restorePurchases();break;case 'manage-sub':if(Native)Native.manageSubscriptions().catch(()=>{});break;case 'sign-out':signOut();break;case 'delete-account':confirmDelete();break;case 'delete-yes':deleteAccount();break;case 'hard-set':startLR({n:5,diff:'hard',label:'Hard set'});break;case 'climb':startClimb();break;case 'climb-again':startReplay();break;case 'gym':startGym();break;case 'fb-setup':fbSetup();break;case 'td-setup':tdSetup();break;case 'td-go':case 'td-again':tdGo();break;case 'td-leave':tdLeave();break;case 'td-len':state.settings.tdLen=+b.dataset.n;save();renderTdSetup();break;case 'td-pick':case 'td-cancel':case 'td-close':case 'td-build':case 'td-up':case 'td-sell':case 'td-power':case 'td-speed':case 'td-music':case 'td-wave':case 'td-next':case 'td-end':case 'td-info':tdAct(a,b);break;case 'fb-go':fbGo();break;case 'fb-snap':fbSnap();break;case 'fb-next':fbNext();break;case 'fb-skip':fbSkip();break;case 'fb-leave':fbLeave();break;case 'fb-diff':state.settings.fbDiff=b.dataset.d;save();renderFbSetup();break;case 'fb-len':state.settings.fbLen=+b.dataset.n;save();renderFbSetup();break;case 'fb-again':{const o=sess&&sess.fb&&sess.fb.opp;fbPend={opp:fbPk(FB_TEAMS.filter(t=>t!==o)),me:FB_ME};fbGo();break;}case 'proj-info':openProjInfo();break;case 'lrsec-del':{state.lrSec=state.lrSec.filter(x=>String(x.t)!==b.dataset.t);save();renderLog();break;}case 'review':startLR({review:true,n:10,label:'Review'});break;case 'blitz':if(!isPro()){openPaywall('blitz');break;}startBlitz();break;
+ case 'auth-back':authStep={stage:'start',email:'',err:'',busy:false};renderAuth();break;case 'see-plans':openPaywall('settings');break;case 'plan':planPick=b.dataset.id;paintPlans();break;case 'buy':buy();break;case 'restore':restorePurchases();break;case 'manage-sub':if(Native)Native.manageSubscriptions().catch(()=>{});break;case 'sign-out':signOut();break;case 'delete-account':confirmDelete();break;case 'delete-yes':deleteAccount();break;case 'hard-set':startLR({n:5,diff:'hard',label:'Hard set'});break;case 'climb':startClimb();break;case 'climb-again':startReplay();break;case 'cl-style':if(!isPro()){openPaywall('climber');break;}openClimber();break;case 'cl-pick':{state.climber=Object.assign({},state.climber||{});state.climber[b.dataset.k]=+b.dataset.v;save();$$(`.sw[data-k="${b.dataset.k}"]`).forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});clPreview();const cv=$('#clcv');if(cv&&!clA&&sess&&sess.climb)clDraw(cv,clStill(),performance.now(),null);break;}case 'gym':startGym();break;case 'fb-setup':fbSetup();break;case 'td-setup':tdSetup();break;case 'td-go':case 'td-again':tdGo();break;case 'td-leave':tdLeave();break;case 'td-len':state.settings.tdLen=+b.dataset.n;save();renderTdSetup();break;case 'td-pick':case 'td-cancel':case 'td-close':case 'td-build':case 'td-up':case 'td-sell':case 'td-power':case 'td-speed':case 'td-music':case 'td-wave':case 'td-next':case 'td-end':case 'td-info':tdAct(a,b);break;case 'fb-go':fbGo();break;case 'fb-snap':fbSnap();break;case 'fb-next':fbNext();break;case 'fb-skip':fbSkip();break;case 'fb-leave':fbLeave();break;case 'fb-diff':state.settings.fbDiff=b.dataset.d;save();renderFbSetup();break;case 'fb-len':state.settings.fbLen=+b.dataset.n;save();renderFbSetup();break;case 'fb-again':{const o=sess&&sess.fb&&sess.fb.opp;fbPend={opp:fbPk(FB_TEAMS.filter(t=>t!==o)),me:FB_ME};fbGo();break;}case 'proj-info':openProjInfo();break;case 'lrsec-del':{state.lrSec=state.lrSec.filter(x=>String(x.t)!==b.dataset.t);save();renderLog();break;}case 'review':startLR({review:true,n:10,label:'Review'});break;case 'blitz':if(!isPro()){openPaywall('blitz');break;}startBlitz();break;
  case 'drill':startDrill(b.dataset.d);break;case 'drill-sub':{const ids=Object.values(Q).filter(q=>q.sub===b.dataset.s).map(q=>q.id);startLR({ids,label:SUBS[b.dataset.s][1]});break;}
  case 'drill-type':{const ids=Object.values(Q).filter(q=>q.type===b.dataset.t).map(q=>q.id);startLR({ids,label:TYPES[b.dataset.t].name});break;}
  case 'type':openType=openType===b.dataset.t?null:b.dataset.t;renderDrill();break;
@@ -3842,7 +4066,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#modal').hidden
  if(k==='enter'){e.preventDefault();if(sess.kind==='lr'&&!sess.checked)check();else if(sess.checked)next();}
  if(k==='f'&&sess.kind==='lr'&&!sess.checked){sess.flag=!sess.flag;const f=$('.flag');if(f)f.classList.toggle('on',sess.flag);}});
 window.addEventListener('pagehide',()=>{flush();});
-window.addEventListener('hashchange',()=>{const h=(location.hash||'').slice(1)||'home';if(view==='session'||!BANK)return;if(['home','island','drill','learn','stats','log'].includes(h)&&h!==view){view=h;render();window.scrollTo(0,0);}});
+window.addEventListener('hashchange',()=>{const h=(location.hash||'').slice(1)||'home';if(view==='session'||!BANK)return;if(['home','island','drill','stats','log'].includes(h)&&h!==view){view=h;render();window.scrollTo(0,0);}});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flush();});
 
 /* ---------------- boot ---------------- */
@@ -3852,13 +4076,13 @@ async function boot(hot){loadLocal();
  try{const r=await fetch('bank.json',{cache:'no-cache'});if(!r.ok)throw new Error(r.status);BANK=await r.json();}
  catch(e){app.innerHTML='<section class="card"><h2>Couldn’t load the questions</h2><p>Check your connection, then try again.</p><button class="btn" id="retry">Try again</button></section>';$('#retry').onclick=()=>boot(hot);return;}
  BANK.questions.forEach(addQ);BANK.lessons.forEach(l=>LES[l.id]=l);TYPES=BANK.drills.types;SUBS=BANK.subs;
- const h=(location.hash||'').slice(1);if(['island','drill','learn','stats','log'].includes(h))view=h;
+ const h=(location.hash||'').slice(1);if(['island','drill','stats','log'].includes(h))view=h;
  if(hot&&hot.view){view=hot.view;sess=hot.sess||null;lessonId=hot.lessonId||null;openType=hot.openType||null;if((view==='session'||view==='results')&&!sess)view='home';if(sess&&sess.kind==='blitz'&&view==='session'){sess=null;view='home';}}
  render();Promise.all((BANK.files||[]).map(loadFile)).then(()=>{bankReady=true;if(view==='home')renderHome();});initDb();checkAch();if(AUTH_ON&&auth){freshToken().then(()=>pullProgress()).then(()=>{if(view!=='session')render();});}if(PRO_ON){try{const L=Native.addListener('entitlements',r=>{setPro(r.active);render();});if(L&&L.catch)L.catch(()=>{});}catch(e){}refreshPro();}
  try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>JSON.parse(JSON.stringify({view,lessonId,openType,sess},(k,v)=>k==='autoT'?undefined:v)));}catch(e){}}
 applyTheme();
 const hot=window.claude&&window.claude.hot;
-if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},get td(){return sess&&sess.td},get is(){return state.island},get dg(){return sess&&sess.dg},dgEng:{DG_SP,DG_EN,DG_TH,DG_ORDER,DG_FX,dgNew,dgOffers,dgHit,dgEnemyTurn,dgFail,dgEst,dgMult,dgRec,dgEnemy,dgRooms,get demo(){return dgDemo}},set isHour(v){isHourDbg=v},isEng:{isState,isSim,isWorld,isCanPlace,isAssign,isRankOf,isPts,isCap,isHappy,isRun,isDirty,IS_CAT,IS_PLOTS,get cam(){return isCam},get ui(){return isUI},get ft(){return isFT}},get tdMusic(){return TDM.on},set tdSpeed(v){tdSpeedDbg=v},tdEng:{tdSpawn,tdStartWave,tdWave,tdRun,tdBuild,tdUpgrade,tdPower,tdReady,tdCanBuild,tdStats,TD_TW,TD_EN,TD_PATH,get tune(){return TD_TUNE},set tune(v){TD_TUNE=v}},tdShotT:(t,now)=>{tdFx(t,true);tdDraw(t,now||1,.016,null);},fbDyn:r=>fbDynLevel(r),fbOut:(ok,L)=>fbOutcome(ok,L),fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);const T0=S.T,ban=S.ev.filter(e=>e.k==='ban').map(e=>[+e.t.toFixed(2),e.txt]);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return{T:+T0.toFixed(2),ban};}};
+if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,clMtn,clDraw,clRouteX,clTier,clClimber,CL_G,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},get td(){return sess&&sess.td},get is(){return state.island},get dg(){return sess&&sess.dg},dgEng:{DG_SP,DG_EN,DG_TH,DG_ORDER,DG_FX,dgNew,dgOffers,dgHit,dgEnemyTurn,dgFail,dgEst,dgMult,dgRec,dgEnemy,dgRooms,get demo(){return dgDemo}},set isHour(v){isHourDbg=v},isEng:{isState,isSim,isWorld,isCanPlace,isAssign,isRankOf,isPts,isCap,isHappy,isRun,isDirty,IS_CAT,IS_PLOTS,get cam(){return isCam},get ui(){return isUI},get ft(){return isFT}},get tdMusic(){return TDM.on},set tdSpeed(v){tdSpeedDbg=v},tdEng:{tdSpawn,tdStartWave,tdWave,tdRun,tdBuild,tdUpgrade,tdPower,tdReady,tdCanBuild,tdStats,TD_TW,TD_EN,TD_PATH,get tune(){return TD_TUNE},set tune(v){TD_TUNE=v}},tdShotT:(t,now)=>{tdFx(t,true);tdDraw(t,now||1,.016,null);},fbDyn:r=>fbDynLevel(r),fbOut:(ok,L)=>fbOutcome(ok,L),fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);const T0=S.T,ban=S.ev.filter(e=>e.k==='ban').map(e=>[+e.t.toFixed(2),e.txt]);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return{T:+T0.toFixed(2),ban};}};
 if(hot&&typeof hot.ready==='function')hot.ready(d=>boot(d||{}));else boot((hot&&hot.data)||{});
 }
 </script>

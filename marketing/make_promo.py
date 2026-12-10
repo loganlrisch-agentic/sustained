@@ -48,10 +48,10 @@ body{font-family:AH,sans-serif;-webkit-font-smoothing:antialiased}
 .pain{position:relative;font:700 72px/1 BC;color:#141A33;background:#fff;border-radius:999px;padding:26px 52px 22px;box-shadow:0 10px 0 rgba(0,0,0,.18)}
 .pain:after{content:"";position:absolute;left:30px;right:30px;top:50%;height:10px;margin-top:-5px;background:#E0392F;border-radius:6px;transform:scaleX(var(--x,0));transform-origin:left center}
 .phone{position:absolute;left:50%;top:646px;width:560px;height:1212px;margin-left:-280px;border-radius:76px;background:#0E1222;padding:16px;box-shadow:0 30px 90px rgba(0,0,0,.5);transform-origin:50% 0}
-.phone .scr{position:relative;width:100%;height:100%;border-radius:60px;overflow:hidden;background:#FDE776}
+.phone .scr{position:relative;width:100%;height:100%;border-radius:60px;overflow:hidden;background:%PBG%}
 .phone img{position:absolute;left:0;top:58px;width:100%;height:auto;opacity:0}
-.phone .sb{position:absolute;left:0;right:0;top:0;height:58px;background:#FDE776;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:0 46px 0 54px;font:700 25px/1 AH;color:#141A33}
-.phone .sb i{display:inline-block;width:40px;height:19px;border:2.5px solid #141A33;border-radius:6px;position:relative}.phone .sb i:after{content:"";position:absolute;left:2px;top:2px;bottom:2px;width:70%;background:#141A33;border-radius:2px}
+.phone .sb{position:absolute;left:0;right:0;top:0;height:58px;background:%PBG%;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:0 46px 0 54px;font:700 25px/1 AH;color:%PINK%}
+.phone .sb i{display:inline-block;width:40px;height:19px;border:2.5px solid %PINK%;border-radius:6px;position:relative}.phone .sb i:after{content:"";position:absolute;left:2px;top:2px;bottom:2px;width:70%;background:%PINK%;border-radius:2px}
 .phone .isl{position:absolute;left:50%;top:10px;width:150px;height:40px;margin-left:-75px;border-radius:30px;background:#0E1222;z-index:3}
 .fits{position:absolute;left:84px;right:84px;top:700px;display:grid;gap:34px}
 .fit{display:flex;gap:34px;align-items:center;background:#fff;border-radius:40px;padding:38px 44px;box-shadow:0 10px 0 rgba(0,0,0,.18),0 26px 50px rgba(0,0,0,.25)}
@@ -74,10 +74,10 @@ body{font-family:AH,sans-serif;-webkit-font-smoothing:antialiased}
 <div class="mod" id="m-problem"><div class="pains">%PAINS%</div></div>
 <div class="mod" id="m-phone"><div class="phone" id="phone"><div class="scr"><div class="sb"><span>9:41</span><i></i></div><div class="isl"></div>%IMGS%</div></div></div>
 <div class="mod" id="m-fit"><div class="fits">
-<div class="fit"><svg viewBox="0 0 110 110"><rect x="30" y="8" width="50" height="94" rx="12" fill="none" stroke="#2A52EC" stroke-width="8"/><rect x="45" y="18" width="20" height="6" rx="3" fill="#2A52EC"/><path d="M42 62l10 10 18-22" fill="none" stroke="#2A52EC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Quick prep on the go</b><span>A few questions in line, on the bus, between classes</span></div></div>
-<div class="fit"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="46" fill="none" stroke="#E0392F" stroke-width="8"/><path d="M55 33v44M33 55h44" stroke="#E0392F" stroke-width="9" stroke-linecap="round"/></svg><div><b>The fun extra</b><span>Next to whatever main prep you already use</span></div></div>
+<div class="fit"><svg viewBox="0 0 110 110"><rect x="30" y="8" width="50" height="94" rx="12" fill="none" stroke="#2A52EC" stroke-width="8"/><rect x="45" y="18" width="20" height="6" rx="3" fill="#2A52EC"/><path d="M42 62l10 10 18-22" fill="none" stroke="#2A52EC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>%F1B%</b><span>%F1S%</span></div></div>
+<div class="fit"><svg viewBox="0 0 110 110"><circle cx="55" cy="55" r="46" fill="none" stroke="#E0392F" stroke-width="8"/><path d="M55 33v44M33 55h44" stroke="#E0392F" stroke-width="9" stroke-linecap="round"/></svg><div><b>%F2B%</b><span>%F2S%</span></div></div>
 </div></div>
-<div class="mod" id="m-end"><div id="end"><div class="blk"><img src="data:image/png;base64,%ICON%" alt=""><h2>SustainedPrep</h2><div class="l1">LSAT prep that keeps your attention.</div><div class="pill">%CTA%</div><div class="fine">LSAT® is a registered trademark of the Law School Admission Council, which is not affiliated with and does not endorse SustainedPrep.</div></div></div></div>
+<div class="mod" id="m-end"><div id="end"><div class="blk"><img src="data:image/png;base64,%ICON%" alt=""><h2>SustainedPrep</h2><div class="l1">%TAG%</div><div class="pill">%CTA%</div><div class="fine">LSAT® is a registered trademark of the Law School Admission Council, which is not affiliated with and does not endorse SustainedPrep.</div></div></div></div>
 <div id="cap"></div>
 </div>
 <script>
@@ -109,7 +109,7 @@ function frame(t){
     let cur=null,nxt=null,mix=0;
     for(const [l,i] of shows){const nm=l.show.includes(':')?l.show.split(':')[1].split(','):['home'];const st=l.start-.15,en=i+1<L.length?L[i+1].start-.15:T.total;
       if(t>=st-.3){if(nm.length>1){const mid=st+(en-st)*.48;cur=t<mid?nm[0]:nm[1];}else cur=nm[0];}}
-    imgs.forEach(im=>{const on=im.dataset.n===cur;const o=+im.style.opacity||0;im.style.opacity=on?Math.min(1,o+.34).toFixed(2):Math.max(0,o-.34).toFixed(2);});
+    imgs.forEach(im=>{if(im.dataset.clip&&im.dataset.n===cur){window.__c0=window.__c0||{};if(window.__c0[cur]==null)window.__c0[cur]=t;const k=Math.min(+im.dataset.nf,1+Math.floor((t-window.__c0[cur])*30)),f=im.dataset.clip+'/f'+String(k).padStart(5,'0')+'.jpg';if(im.dataset.cf!==f){im.dataset.cf=f;im.src=f;}}});imgs.forEach(im=>{const on=im.dataset.n===cur;const o=+im.style.opacity||0;im.style.opacity=on?Math.min(1,o+.34).toFixed(2):Math.max(0,o-.34).toFixed(2);});
     const sc=startOf('score');if(sc){const z=eio(seg(t,sc.start-.1,sc.start+.5))*(1-eio(seg(t,sc.start+sc.dur+.05,sc.start+sc.dur+.4)));$('#phone').style.transform+=` scale(${1+.62*z}) translateY(${-60*z}px)`;}
   }
   // fit
@@ -150,12 +150,23 @@ async def build_page(pg, spec, tim):
         burst += (f'<b style="left:{sx:.0f}px;top:{sy:.0f}px;background:{colors[i % 5]}" data-vx="{np.cos(ang) * sp:.0f}" '
                   f'data-vy="{np.sin(ang) * sp:.0f}" data-r="{rng.uniform(-720, 720):.0f}"></b>')
     names = sorted({n for l in spec["lines"] if l["show"].startswith("phone:") for n in l["show"].split(":")[1].split(",")} | {"home"})
-    imgs = "".join(f'<img data-n="{n}" src="file://{SCREENS}/{n}.png" alt="">' for n in names)
+    clips = spec.get("clips", {})
+    imgs = ""
+    for n in names:
+        if n in clips:
+            d = clip_frames(spec["id"], n, clips[n])
+            nf = len([f for f in os.listdir(d) if f.endswith(".jpg")])
+            imgs += f'<img data-n="{n}" data-clip="file://{d}" data-nf="{nf}" src="file://{d}/f00001.jpg" alt="">'
+        else:
+            imgs += f'<img data-n="{n}" src="file://{SCREENS}/{n}.png" alt="">'
+
     with open(ICON, "rb") as f:
         icon = base64.b64encode(f.read()).decode()
+    fits = spec.get("fits") or [["Quick prep on the go", "A few questions in line, on the bus, between classes"], ["The fun extra", "Next to whatever main prep you already use"]]
     rep = {"%FONT%": "file://" + FONT_DIR, "%VARS%": ";".join(f"--{k}:{S[k]}" for k in ("sky", "fg", "ink", "hot", "btn", "btnInk", "acc")),
            "%SKY%": sky, "%OFFX%": f"{off_x:.1f}", "%OFFY%": f"{OFF_Y:.1f}", "%SW%": f"{360 * SC:.1f}", "%SH%": f"{220 * SC:.1f}",
            "%SVG0%": info["a"], "%ORX%": f"{SUMMIT_X * SC:.1f}", "%SVG1%": info["b"], "%BURST%": burst, "%IMGS%": imgs, "%ICON%": icon,
+           "%F1B%": esc(fits[0][0]), "%F1S%": esc(fits[0][1]), "%F2B%": esc(fits[1][0]), "%F2S%": esc(fits[1][1]), "%TAG%": esc(spec.get("tagline", "LSAT prep that keeps your attention.")), "%PBG%": spec.get("phoneBg", "#FDE776"), "%PINK%": spec.get("phoneInk", "#141A33"),
            "%CTA%": esc(spec.get("cta", "Coming soon to the App Store")),
            "%TLABEL%": esc(spec.get("timer", {}).get("label", "STUDY SESSION")),
            "%TSTART%": str(spec.get("timer", {}).get("start", 10800)), "%TDIR%": str(spec.get("timer", {}).get("dir", -1)),
@@ -170,6 +181,20 @@ async def build_page(pg, spec, tim):
     await pg.evaluate("document.fonts.ready")
     await pg.wait_for_function("[...document.images].every(i=>i.complete)")
     await pg.wait_for_timeout(200)
+
+
+def clip_frames(rid, name, c):
+    """Cut a gameplay recording into 30 fps JPEG frames for the phone screen (cached)."""
+    d = f"/home/claude/promo-out/clips/{rid}-{name}"
+    key = json.dumps(c, sort_keys=True)
+    if os.path.exists(f"{d}/key.json") and open(f"{d}/key.json").read() == key:
+        return d
+    subprocess.run(["rm", "-rf", d])
+    os.makedirs(d)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["from"]), "-to", str(c["to"]), "-i", c["src"],
+                    "-vf", (f"crop={c['crop']}," if c.get("crop") else "") + "fps=30,scale=640:-2:flags=lanczos", "-q:v", "3", f"{d}/f%05d.jpg"], check=True)
+    open(f"{d}/key.json", "w").write(key)
+    return d
 
 
 def music(dur, sr=44100, bpm=96):
@@ -267,6 +292,7 @@ async def main():
                 for tt in np.arange(max(0, t - 1.2), t, 1 / FPS):
                     await pg.evaluate(f"frame({tt})")
                 await pg.evaluate(f"frame({t})")
+                await pg.wait_for_function("[...document.images].every(i=>i.complete)")
                 await pg.screenshot(path=f"{out}/t{t:05.2f}.jpg", type="jpeg", quality=88)
             await b.close()
             return
@@ -277,6 +303,7 @@ async def main():
         total = int(dur * FPS)
         for i in range(total):
             await pg.evaluate(f"frame({i / FPS})")
+            await pg.wait_for_function("[...document.images].every(i=>i.complete)")
             ff.stdin.write(await pg.screenshot(type="jpeg", quality=92))
         ff.stdin.close()
         if ff.wait() != 0:

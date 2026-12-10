@@ -1,0 +1,78 @@
+{
+ "id": "6-football",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phoneBg": "#14161D",
+ "phoneInk": "#EEEADB",
+ "date": "2026-12-20",
+ "tagline": "LSAT prep that plays like a game.",
+ "cta": "Try Pro free for a week",
+ "clips": {
+  "fbq": {
+   "src": "/home/claude/reels/raw/football.webm",
+   "from": 1.2,
+   "to": 4.4,
+   "crop": "440:956:0:0"
+  },
+  "fbplay": {
+   "src": "/home/claude/reels/raw/football.webm",
+   "from": 22.0,
+   "to": 28.8,
+   "crop": "440:956:0:0"
+  },
+  "fbmiss": {
+   "src": "/home/claude/reels/raw/football.webm",
+   "from": 13.0,
+   "to": 19.6,
+   "crop": "440:956:0:0"
+  },
+  "fbexp": {
+   "src": "/home/claude/reels/raw/football.webm",
+   "from": 9.0,
+   "to": 11.0,
+   "crop": "440:956:0:0"
+  }
+ },
+ "fits": [
+  [
+   "Real LSAT questions",
+   "Every play is a Logical Reasoning question"
+  ],
+  [
+   "A real game",
+   "Drives, downs and a final score"
+  ]
+ ],
+ "lines": [
+  {
+   "show": "phone:fbq",
+   "say": "LSAT prep, but it's football.",
+   "cap": "LSAT prep, but it's football."
+  },
+  {
+   "show": "phone:fbplay",
+   "say": "Every play is a real Logical Reasoning question. Pick your answer, call the play, and watch it run.",
+   "cap": "Every play is a real Logical Reasoning question. Pick your answer, call the play, and watch it run."
+  },
+  {
+   "show": "phone:fbmiss",
+   "say": "Get it right and you move the chains. Get it wrong, and you might get sacked or picked off.",
+   "cap": "Get it right and you move the chains. Get it wrong, and you might get sacked or picked off."
+  },
+  {
+   "show": "phone:fbexp",
+   "say": "After every play, you see exactly why each answer was right or wrong.",
+   "cap": "After every play, you see exactly why each answer was right or wrong."
+  },
+  {
+   "show": "fit",
+   "say": "Real LSAT practice, in a game you'll actually want to finish.",
+   "cap": "Real LSAT practice, in a game you'll actually want to finish."
+  },
+  {
+   "show": "end",
+   "say": "SustainedPrep. LSAT prep that plays like a game. Try Pro free for a week on the App Store.",
+   "cap": ""
+  }
+ ]
+}

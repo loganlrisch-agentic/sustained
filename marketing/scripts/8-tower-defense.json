@@ -1,0 +1,78 @@
+{
+ "id": "8-tower-defense",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phoneBg": "#14161D",
+ "phoneInk": "#EEEADB",
+ "date": "2026-12-26",
+ "tagline": "LSAT prep that plays like a game.",
+ "cta": "Try Pro free for a week",
+ "clips": {
+  "tdhook": {
+   "src": "/home/claude/reels/raw/tower.webm",
+   "from": 14.5,
+   "to": 19.5,
+   "crop": "440:956:0:0"
+  },
+  "tdq": {
+   "src": "/home/claude/reels/raw/tower.webm",
+   "from": 2.0,
+   "to": 10.0,
+   "crop": "440:956:0:0"
+  },
+  "tdbuild": {
+   "src": "/home/claude/reels/raw/tower.webm",
+   "from": 10.4,
+   "to": 13.6,
+   "crop": "440:956:0:0"
+  },
+  "tdwave": {
+   "src": "/home/claude/reels/raw/tower.webm",
+   "from": 19.5,
+   "to": 25.4,
+   "crop": "440:956:0:0"
+  }
+ },
+ "fits": [
+  [
+   "Real LSAT questions",
+   "Two per round, and harder ones pay more"
+  ],
+  [
+   "Real strategy",
+   "Build, upgrade and hold the castle"
+  ]
+ ],
+ "lines": [
+  {
+   "show": "phone:tdhook",
+   "say": "Goblins, ghosts and a dragon are coming for your castle.",
+   "cap": "Goblins, ghosts and a dragon are coming for your castle."
+  },
+  {
+   "show": "phone:tdq",
+   "say": "Every round starts with two LSAT questions. Each right answer earns gold, and harder questions pay more.",
+   "cap": "Every round starts with two LSAT questions. Each right answer earns gold, and harder questions pay more."
+  },
+  {
+   "show": "phone:tdbuild",
+   "say": "Spend it on archers, cannons, frost towers and mages.",
+   "cap": "Spend it on archers, cannons, frost towers and mages."
+  },
+  {
+   "show": "phone:tdwave",
+   "say": "Upgrade your towers, then hold the line as every wave gets tougher.",
+   "cap": "Upgrade your towers, then hold the line as every wave gets tougher."
+  },
+  {
+   "show": "fit",
+   "say": "Real LSAT practice, with real strategy on top.",
+   "cap": "Real LSAT practice, with real strategy on top."
+  },
+  {
+   "show": "end",
+   "say": "SustainedPrep. LSAT prep that plays like a game. Try Pro free for a week on the App Store.",
+   "cap": ""
+  }
+ ]
+}
