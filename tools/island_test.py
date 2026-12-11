@@ -58,7 +58,7 @@ async def main():
 
         print("== A: a new user sees a dot on the Island tab")
         check(await pg.evaluate("!document.querySelector('.isltab .tabdot').hidden"), "dot shows before the first visit")
-        check(await pg.evaluate("[...document.querySelectorAll('nav [data-act=tab]')].map(b=>b.dataset.go).join(',')") == "home,island,drill,learn,stats", "Island is the second tab")
+        check(await pg.evaluate("[...document.querySelectorAll('nav [data-act=tab]')].map(b=>b.dataset.go).join(',')") == "home,island,drill,stats", "Island is the second tab")
 
         print("== B: questions anywhere earn shells")
         await clk(pg, "[data-act=climb]"); await pg.wait_for_selector(".qcard"); await answer(pg, 3)

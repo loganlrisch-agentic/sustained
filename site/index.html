@@ -3162,7 +3162,9 @@ function isDoor(I,o){const C=IS_CAT[o.k],c=isWalk(I),cand=[[o.x+Math.floor(C.w/2
  return cand.find(([x,y])=>isIn(x,y)&&c[isIdx(x,y)]<Infinity)||null;}
 const isHour=()=>{if(isHourDbg!=null)return isHourDbg;const d=new Date();return d.getHours()+d.getMinutes()/60;};
 /* Holiday snow: from December 1 to January 6 the island gets heavy snow most of the time, in spells about eight minutes long. */
-function isSnowAmt(){const d=new Date(),m=d.getMonth();if(!(m===11||(m===0&&d.getDate()<=6)))return 0;const ph=(Date.now()/480000)%1;return ph<.78?Math.min(1,Math.sin(ph/.78*Math.PI)*1.7):0;}
+function isHoliday(){const d=new Date(),m=d.getMonth();return m===11||(m===0&&d.getDate()<=6);}
+/* it never fully stops in the holidays: heavy spells, then a steady lighter fall between them */
+function isSnowAmt(){if(!isHoliday())return 0;const ph=(Date.now()/480000)%1;return ph<.78?Math.max(.55,Math.min(1,Math.sin(ph/.78*Math.PI)*1.7)):.55;}
 const isSeason=()=>{const m=new Date().getMonth();return m<2||m===11?'winter':m<5?'spring':m<8?'summer':'autumn';};
 function isRun(v){return isRT[v.id]||(isRT[v.id]={x:0,y:0,path:[],st:'new',t:0,dir:1,face:'d',f:0,b:null,bt:0,inside:0});}
 function isSpawnAt(I,v){const r=isRun(v),h=isObj(I,v.home),night=isHour()>=22||isHour()<6.2;let p=null;
@@ -3241,11 +3243,11 @@ const IS_GLYPH={cup:['..o.o..','...o...','.#####.','.######','.####.#','.######'
  wish:['..###..','.#ooo#.','..#o#..','...#...','...#...','...#...']};
 function isGlyph(g,name,x,y,c,c2){const G=IS_GLYPH[name];if(!G)return;for(let j=0;j<G.length;j++)for(let i=0;i<G[j].length;i++){const ch=G[j][i];if(ch==='#')isP(g,x+i,y+j,c);else if(ch==='o')isP(g,x+i,y+j,c2||'#FFFFFF');}}
 /* ---- terrain: computed per pixel from the height field, so coastlines are organic ---- */
-const IS_GRASS={spring:['#76C258','#6BB64F','#84CE64'],summer:['#6ABD49','#60B142','#78C855'],autumn:['#A2B650','#95A848','#B1C35C'],winter:['#76B977','#6CAE6E','#86C585']};
-function isTerrain(I){const W=isWorld(),se=isSeason(),key=se+'|'+I.plots.join(',');if(isTerrC&&isTerrKey===key)return isTerrC;isTerrKey=key;
+const IS_GRASS={spring:['#76C258','#6BB64F','#84CE64'],summer:['#6ABD49','#60B142','#78C855'],autumn:['#A2B650','#95A848','#B1C35C'],winter:['#76B977','#6CAE6E','#86C585'],snow:['#EEF3F8','#DCE6EF','#F8FBFD']};
+function isTerrain(I){const W=isWorld(),se=isSeason(),hol=se==='winter'&&isHoliday(),key=se+(hol?'*':'')+'|'+I.plots.join(',');if(isTerrC&&isTerrKey===key)return isTerrC;isTerrKey=key;
  const c=isTerrC||document.createElement('canvas');c.width=IS_WP;c.height=IS_HP;const g=c.getContext('2d'),img=g.createImageData(IS_WP,IS_HP),a=img.data,GS=4,gw=IS_WP/GS+1,gh=IS_HP/GS+1,hg=new Float32Array(gw*gh);
  for(let y=0;y<gh;y++)for(let x=0;x<gw;x++)hg[y*gw+x]=isHeight(x*GS/IS_T,y*GS/IS_T);
- const hex=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)],G=IS_GRASS[se].map(hex),deep=[hex('#2C7DBE'),hex('#2873B2')],shal=[hex('#4DAEDC'),hex('#5ABBE4')],sand=[hex('#EFD293'),hex('#E6C47F'),hex('#F7E2AC')],wild=[hex('#4E8E3E'),hex('#457F37')];
+ const hex=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)],G=IS_GRASS[hol?'snow':se].map(hex),deep=[hex('#2C7DBE'),hex('#2873B2')],shal=[hex('#4DAEDC'),hex('#5ABBE4')],sand=hol?[hex('#F1E6CC'),hex('#E8DBBE'),hex('#F8F1E0')]:[hex('#EFD293'),hex('#E6C47F'),hex('#F7E2AC')],wild=hol?[hex('#C9D6E1'),hex('#BCCAD7')]:[hex('#4E8E3E'),hex('#457F37')];
  const R=tdRng(99);
  for(let y=0;y<IS_HP;y++){const gy=y/GS,y0=Math.floor(gy),fy=gy-y0;for(let x=0;x<IS_WP;x++){const gx=x/GS,x0=Math.floor(gx),fx=gx-x0,i0=y0*gw+x0;
   const h=hg[i0]*(1-fx)*(1-fy)+hg[i0+1]*fx*(1-fy)+hg[i0+gw]*(1-fx)*fy+hg[i0+gw+1]*fx*fy,tx=(x/IS_T)|0,ty=(y/IS_T)|0,ti=ty*IS_W+tx,patch=isN3(x/IS_WP*24,y/IS_HP*24);let n=R();n=n<.07?n:n>.96?n:(patch>.62?.3:.7);let col;
@@ -3253,8 +3255,8 @@ function isTerrain(I){const W=isWorld(),se=isSeason(),key=se+'|'+I.plots.join(',
   else if(h>.08)col=sand[n<.07?1:n>.96?2:0];else if(h>-.03)col=shal[n<.07?1:0];else col=deep[n<.07?1:0];
   if(h>.16&&h<.175&&W.t[ti]!==4)col=sand[1];const p=(y*IS_WP+x)*4;a[p]=col[0];a[p+1]=col[1];a[p+2]=col[2];a[p+3]=255;}}
  g.putImageData(img,0,0);
- for(let i=0;i<520;i++){const x=Math.floor(R()*IS_WP),y=Math.floor(R()*IS_HP),tx=(x/IS_T)|0,ty=(y/IS_T)|0,ti=ty*IS_W+tx;if(W.t[ti]!==3||!I.plots.includes(W.plot[ti]))continue;g.fillStyle=se==='autumn'?'#C9C060':'#8AD66A';g.fillRect(x,y,1,2);g.fillStyle='#4A9A3A';g.fillRect(x,y+2,1,1);}
- for(let i=0;i<70;i++){const x=Math.floor(R()*IS_WP),y=Math.floor(R()*IS_HP),tx=(x/IS_T)|0,ty=(y/IS_T)|0,ti=ty*IS_W+tx;if(W.t[ti]!==3||!I.plots.includes(W.plot[ti]))continue;const cc=['#F4F4F4','#FFE14A','#F5A3B5','#B8D8FF'][i%4];g.fillStyle=cc;g.fillRect(x-1,y,1,1);g.fillRect(x+1,y,1,1);g.fillRect(x,y-1,1,1);g.fillRect(x,y+1,1,1);g.fillStyle='#FFD447';g.fillRect(x,y,1,1);}
+ for(let i=0;i<520;i++){const x=Math.floor(R()*IS_WP),y=Math.floor(R()*IS_HP),tx=(x/IS_T)|0,ty=(y/IS_T)|0,ti=ty*IS_W+tx;if(W.t[ti]!==3||!I.plots.includes(W.plot[ti]))continue;g.fillStyle=hol?'#C4D3E0':se==='autumn'?'#C9C060':'#8AD66A';g.fillRect(x,y,1,2);g.fillStyle=hol?'#AFC1D1':'#4A9A3A';g.fillRect(x,y+2,1,1);}
+ for(let i=0;i<70;i++){const x=Math.floor(R()*IS_WP),y=Math.floor(R()*IS_HP),tx=(x/IS_T)|0,ty=(y/IS_T)|0,ti=ty*IS_W+tx;if(hol||W.t[ti]!==3||!I.plots.includes(W.plot[ti]))continue;const cc=['#F4F4F4','#FFE14A','#F5A3B5','#B8D8FF'][i%4];g.fillStyle=cc;g.fillRect(x-1,y,1,1);g.fillRect(x+1,y,1,1);g.fillRect(x,y-1,1,1);g.fillRect(x,y+1,1,1);g.fillStyle='#FFD447';g.fillRect(x,y,1,1);}
  for(let i=0;i<60;i++){const x=Math.floor(R()*IS_WP),y=Math.floor(R()*IS_HP),tx=(x/IS_T)|0,ty=(y/IS_T)|0;if(W.t[ty*IS_W+tx]!==2)continue;g.fillStyle=i%3?'#F7EBD0':'#E8A0A8';g.fillRect(x,y,2,1);}
  // overgrown land you haven't bought yet: thick trees
  for(let ty=0;ty<IS_H;ty++)for(let tx=0;tx<IS_W;tx++){const ti=ty*IS_W+tx;if(W.t[ti]!==3||I.plots.includes(W.plot[ti]))continue;if(((tx*7+ty*13)%3)===0||R()<.35){const x=tx*IS_T+8+Math.round(R()*4-2),y=ty*IS_T+10;
@@ -3270,8 +3272,14 @@ function isPathSpr(k,m){const key='p:'+k+':'+m;if(isCache[key])return isCache[ke
  const R=tdRng(m*31+k.length);for(let i=0;i<10;i++){const x=x0+1+Math.floor(R()*(x1-x0-2)),y=y0+1+Math.floor(R()*(y1-y0-2));g.fillStyle=i%3?C[2]:C[0];g.fillRect(x,y,k==='p_brick'?2:1,1);}
  if(k==='p_brick'||k==='p_board'){g.fillStyle=C[0];for(let y=y0+3;y<y1;y+=4)g.fillRect(x0+1,y,x1-x0-2,1);}if(k==='p_flower'){g.fillStyle='#62B26A';g.fillRect(x0+1,y0+1,1,1);g.fillStyle='#F5A3B5';g.fillRect(x1-3,y1-3,1,1);g.fillStyle='#FFE14A';g.fillRect(x0+3,y1-3,1,1);}});return isCache[key]=c;}
 /* ---- object sprites: canvas sized to the footprint plus room above for roofs and treetops ---- */
-function isSprite(o){const C=IS_CAT[o.k],se=isSeason(),key=`o:${o.k}:${o.lv}:${o.v||0}:${se}:${o.m||0}`;if(isCache[key])return isCache[key];const W=C.w*16+8,H=C.h*16+C.ht+4,meta={win:[],light:[],smoke:null};
- const c=tdCv2(W,H,g=>{const X=4,Y=C.ht+2,FW=C.w*16,FH=C.h*16;(IS_DRAW[o.k]||IS_DRAW.box)(g,X,Y,FW,FH,o,meta,C);});if(!C.flat&&!C.path)isOutline(c);c.meta=meta;return isCache[key]=c;}
+function isSprite(o){const C=IS_CAT[o.k],se=isSeason(),hol=se==='winter'&&isHoliday(),key=`o:${o.k}:${o.lv}:${o.v||0}:${se}${hol?'*':''}:${o.m||0}`;if(isCache[key])return isCache[key];const W=C.w*16+8,H=C.h*16+C.ht+4,meta={win:[],light:[],smoke:null};
+ const c=tdCv2(W,H,g=>{const X=4,Y=C.ht+2,FW=C.w*16,FH=C.h*16;(IS_DRAW[o.k]||IS_DRAW.box)(g,X,Y,FW,FH,o,meta,C);});if(!C.flat&&!C.path){isOutline(c);if(hol&&!C.water)isSnowCap(c);}else if(hol&&!C.water)isSnowFlat(c);c.meta=meta;return isCache[key]=c;}
+/* lawns and fields under snow: green turns snowy white, everything else keeps its color */
+function isSnowFlat(c){const g=c.getContext('2d'),d=g.getImageData(0,0,c.width,c.height),a=d.data;for(let i=0;i<a.length;i+=4){if(a[i+3]<40)continue;const r=a[i],gg=a[i+1],b=a[i+2];if(gg>r+12&&gg>b+6){const k=.8,l=(r+gg+b)/3>120?1:.92;a[i]=r+(238*l-r)*k;a[i+1]=gg+(243*l-gg)*k;a[i+2]=b+(248*l-b)*k;}}g.putImageData(d,0,0);}
+/* a snow layer on every upward-facing edge of a sprite: a soft rim above, then two rows of white */
+function isSnowCap(c){const g=c.getContext('2d'),W=c.width,H=c.height,d=g.getImageData(0,0,W,H),a=d.data,o=new Uint8ClampedArray(a),put=(x,y,r,gg,b)=>{if(y<0||y>=H)return;const i=(y*W+x)*4;o[i]=r;o[i+1]=gg;o[i+2]=b;o[i+3]=255;};
+ for(let y=1;y<H-2;y++)for(let x=0;x<W;x++){const i=(y*W+x)*4;if(a[i+3]<40||a[i-W*4+3]>=40)continue;put(x,y-1,168,186,204);put(x,y,255,255,255);if(a[i+W*4+3]>=40)put(x,y+1,236,243,249);}
+ d.data.set(o);g.putImageData(d,0,0);}
 function isWin(g,x,y,w,h,meta,frame){isR(g,x,y,w,h,frame||'#6B4A2B');isR(g,x+1,y+1,w-2,h-2,'#9ED8F0');isP(g,x+1,y+1,'#E8F8FF');if(w>4)isR(g,x+Math.floor(w/2),y+1,1,h-2,frame||'#6B4A2B');meta&&meta.win.push([x+1,y+1,w-2,h-2]);}
 function isDoorD(g,x,y,w,h,col){isR(g,x,y,w,h,'#4A3220');isR(g,x+1,y+1,w-2,h-1,col||'#8B5A2B');isP(g,x+w-2,y+Math.floor(h/2),'#FFD447');}
 function isRoofD(g,x,y,w,h,C,inset){for(let i=0;i<h;i++){const k=Math.round((inset||0)*(1-i/Math.max(1,h-1)));isR(g,x+k,y+i,w-2*k,1,i===h-1?C[0]:i<2?C[2]:(i%3===2?C[0]:C[1]));}isR(g,x+Math.round(inset||0)+1,y+1,Math.max(1,Math.floor(w/5)),Math.max(1,h-3),C[2]);}
@@ -3538,8 +3546,8 @@ function isAmbStep(I,dt,now,vx,vy,vw,vh,night,se){const A=isAmbient();A.t+=dt;fo
  if(A.gulls.length<3&&!night&&Math.random()<dt*.15){const L=Math.random()<.5;A.gulls.push({x:L?-20:IS_WP+20,y:60+Math.random()*(IS_HP-120),vx:(L?1:-1)*(22+Math.random()*10),vy:(Math.random()-.5)*6,ph:Math.random()*6});}
  for(const gl of A.gulls){gl.x+=gl.vx*dt;gl.y+=gl.vy*dt;}A.gulls=A.gulls.filter(gl=>gl.x>-40&&gl.x<IS_WP+40);for(const c of A.clouds){c.x+=c.sp*dt;if(c.x>IS_WP+80)c.x=-80;}
  const R=Math.random;
- if(se==='winter'){const k=isSnowAmt(),want=Math.round(40+520*k),have=isParts.reduce((t,p)=>t+(p.k==='snow'&&p.life>0&&p.y>vy-10&&p.y<vy+vh?1:0),0),fill=have<want*.7;
-  for(let n=Math.min(fill?40:4,fill?want-have:Math.floor(dt*want*(16+7*k)/Math.max(1,vh)+R()));n>0;n--)isParts.push({k:'snow',x:vx+R()*(vw+40)-20,y:fill?vy+R()*vh:vy-4,vx:(R()-.5)*6-5*k,vy:12+R()*9+7*k,life:vh/10,c:'#FFFFFF',s:R()<.06*k?3:R()<.3+.3*k?2:1,ph:R()*6});}
+ if(se==='winter'){const k=isSnowAmt(),want=Math.round(40+(isHoliday()?1150:520)*k),have=isParts.reduce((t,p)=>t+(p.k==='snow'&&p.life>0&&p.y>vy-10&&p.y<vy+vh?1:0),0),fill=have<want*.7;
+  for(let n=Math.min(fill?40:4,fill?want-have:Math.floor(dt*want*(16+7*k)/Math.max(1,vh)+R()));n>0;n--)isParts.push({k:'snow',x:vx+R()*(vw+40)-20,y:fill?vy+R()*vh:vy-4,vx:(R()-.5)*6-5*k,vy:12+R()*9+7*k,life:vh/10,c:'#FFFFFF',s:R()<.1*k?3:R()<.38+.3*k?2:1,ph:R()*6});}
  if(se==='spring'&&R()<dt*5)isParts.push({k:'petal',x:vx+R()*vw,y:vy-4,vx:8+R()*6,vy:7+R()*5,life:vh/8,c:R()<.5?'#F5A3B5':'#FFD0E0'});
  if(se==='autumn'&&R()<dt*4)isParts.push({k:'leaf',x:vx+R()*vw,y:vy-4,vx:6+R()*6,vy:9+R()*5,life:vh/9,c:R()<.5?'#E07A30':'#C99A1E'});
  if(!night&&se!=='winter'&&R()<dt*1.2){const fl=I.objs.filter(o=>['flowers','garden','bush','park','florist','greenhouse'].includes(o.k));if(fl.length){const o=fl[Math.floor(R()*fl.length)];isParts.push({k:'fly',x:o.x*16+8,y:o.y*16+4,vx:0,vy:0,life:6+R()*4,c:['#FFFFFF','#FFD447','#F07FA0','#9ED8F0'][Math.floor(R()*4)],ph:R()*6});}}
@@ -3740,7 +3748,9 @@ function isTutGo(n){const I=isState();if(n>=IS_TUT.length){I.tut=1;save();isUI.t
 function isTutSync(){const box=$('#istut');if(!box)return;document.querySelectorAll('.istuthi').forEach(e=>e.classList.remove('istuthi'));if(isUI.tut<0){box.hidden=true;return;}const I=isState(),S=IS_TUT[isUI.tut],pip=I.vill[0];
  box.innerHTML=`<img src="${pip?isPortrait(pip,3):''}" alt=""><div><p>${S.t(I)}</p><div class="istutb">${S.next?`<button class="btn sm" data-act="is-tutnext">${S.last?'Let’s go':'Next'}</button>`:''}<button class="linkbtn" data-act="is-tutskip">Skip tour</button></div></div>`;box.hidden=false;
  if(S.hi){const el=document.querySelector(S.hi);if(el)el.classList.add('istuthi');}}
-/* ---- island music: an original easygoing tune in F, marimba pluck over offbeat chords ---- */
+/* ---- island music: an original easygoing tune in F, marimba pluck over offbeat chords. In the holidays (December 1 to
+ January 6) it plays Christmas music instead: Jingle Bells (1857) and Deck the Halls (traditional), both public domain,
+ arranged in G for celesta over sleigh bells, a soft pad and pizzicato bass. ---- */
 const ISM={on:false,timer:0,next:0,step:0,g:null,noise:null},
  IS_MEL=('A4 - C5 A4 - F4 G4 A4|F4 - D4 F4 - A4 G4 F4|D5 - C5 A#4 - A4 A#4 C5|E4 - G4 - C5 - . .|A4 - C5 A4 - F4 G4 A4|C5 - E5 C5 - A4 G4 A4|D5 - F5 D5 - A#4 C5 D5|C5 - - - G4 - E4 -|'+
  'F4 A4 D5 - D5 C5 A4 -|A#4 D5 F5 - F5 E5 D5 -|C5 A4 F4 - A4 C5 F5 -|E5 - D5 C5 - A#4 A4 G4|F4 A#4 D5 - C5 A#4 A4 -|G4 C5 E5 - D5 C5 A#4 G4|A4 - C5 - F5 - E5 -|F5 - - - . . . .|'+
@@ -3749,6 +3759,13 @@ const ISM={on:false,timer:0,next:0,step:0,g:null,noise:null},
  IS_CH='F Dm Bb C F Am Bb C Dm Bb F C Bb C F F Bb C Am Dm Gm C F F Bb C Am Dm Gm C F C'.split(' '),
  IS_CHN={F:['F3','A3','C4'],Dm:['D3','F3','A3'],Bb:['F3','A#3','D4'],C:['E3','G3','C4'],Am:['E3','A3','C4'],Gm:['D3','G3','A#3']},
  IS_BASS={F:['F2','C3'],Dm:['D2','A2'],Bb:['A#1','F2'],C:['C2','G2'],Am:['A1','E2'],Gm:['G1','D2']};
+const XM_MEL=('B4 - B4 - B4 - - -|B4 - B4 - B4 - - -|B4 - D5 - G4 - - A4|B4 - - - - - - -|C5 - C5 - C5 - - C5|C5 - B4 - B4 - B4 B4|B4 - A4 - A4 - B4 -|A4 - - - D5 - - -|'+
+ 'B4 - B4 - B4 - - -|B4 - B4 - B4 - - -|B4 - D5 - G4 - - A4|B4 - - - - - - -|C5 - C5 - C5 - - C5|C5 - B4 - B4 - B4 B4|D5 - D5 - C5 - A4 -|G4 - - - - - . .|'+
+ 'D5 - - C5 B4 - A4 -|G4 - A4 - B4 - G4 -|A4 B4 C5 A4 B4 - - A4|G4 - F#4 - G4 - - -|D5 - - C5 B4 - A4 -|G4 - A4 - B4 - G4 -|A4 B4 C5 A4 B4 - - A4|G4 - F#4 - G4 - - -|'+
+ 'A4 - - B4 C5 - A4 -|B4 - - C5 D5 - A4 -|B4 C#5 D5 - E5 F#5 G5 -|F#5 - E5 - D5 - - -|D5 - - C5 B4 - A4 -|G4 - A4 - B4 - G4 -|E5 E5 E5 E5 D5 - - C5|B4 - A4 - G4 - - -').split('|').map(b=>b.trim().split(/\s+/)),
+ XM_CH='G G G G C G A7 D7 G G G G C G D7 G G G D7 G G G D7 G D7 G A7 D G G C G'.split(' '),
+ XM_CHN={G:['G3','B3','D4'],C:['G3','C4','E4'],D7:['F#3','A3','C4'],A7:['G3','C#4','E4'],D:['F#3','A3','D4']},
+ XM_BASS={G:['G2','D3'],C:['C3','G2'],D7:['D2','A2'],A7:['A2','E2'],D:['D2','A2']};
 const isMusicOn=()=>!!(state.settings.sound&&state.settings.isMusic!==false);
 function isMusicStart(){if(ISM.on||!isMusicOn()||view!=='island'||document.visibilityState==='hidden')return;try{actx=actx||new(window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume();}catch(e){return;}
  if(!ISM.noise){const len=actx.sampleRate*.1,b=actx.createBuffer(1,len,actx.sampleRate),d=b.getChannelData(0);for(let i=0;i<len;i++)d[i]=Math.random()*2-1;ISM.noise=b;}
@@ -3757,7 +3774,21 @@ function isMusicStop(){if(!ISM.on)return;ISM.on=false;clearInterval(ISM.timer);t
 function isPluck(f,t,dur,vol,type){const o=actx.createOscillator(),g=actx.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);g.connect(ISM.g);o.start(t);o.stop(t+dur+.02);}
 function isShake(t,v){const s=actx.createBufferSource(),f=actx.createBiquadFilter(),g=actx.createGain();s.buffer=ISM.noise;f.type='highpass';f.frequency.value=7000;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+.045);s.connect(f);f.connect(g);g.connect(ISM.g);s.start(t);s.stop(t+.06);}
 function isConga(t,f0,v){const o=actx.createOscillator(),g=actx.createGain();o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f0*.72,t+.12);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+.16);o.connect(g);g.connect(ISM.g);o.start(t);o.stop(t+.18);}
-function isMusicPump(){if(!ISM.on)return;if(!isMusicOn()||view!=='island'){isMusicStop();return;}const E=.28,total=IS_MEL.length*8;
+/* celesta: a bell tone with a few quickly fading partials */
+function isBell(f,t,dur,vol){[[1,1],[2,.38],[3.01,.14],[4.2,.05]].forEach(([m,v],k)=>{const o=actx.createOscillator(),g=actx.createGain();o.type='sine';o.frequency.setValueAtTime(f*m,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol*v,t+.004);g.gain.exponentialRampToValueAtTime(.0001,t+dur/(1+k*.8));o.connect(g);g.connect(ISM.g);o.start(t);o.stop(t+dur+.02);});}
+function isPad(f,t,dur,vol){const o=actx.createOscillator(),o2=actx.createOscillator(),lp=actx.createBiquadFilter(),g=actx.createGain();o.type=o2.type='triangle';o.frequency.setValueAtTime(f,t);o2.frequency.setValueAtTime(f*1.004,t);lp.type='lowpass';lp.frequency.value=1400;
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.25);g.gain.setValueAtTime(vol,t+dur*.7);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(lp);o2.connect(lp);lp.connect(g);g.connect(ISM.g);o.start(t);o2.start(t);o.stop(t+dur+.02);o2.stop(t+dur+.02);}
+/* sleigh bells: three quick high jingles */
+function isJingle(t,v){for(let k=0;k<3;k++){const s=actx.createBufferSource(),f=actx.createBiquadFilter(),g=actx.createGain(),tt=t+k*.018;s.buffer=ISM.noise;f.type='bandpass';f.frequency.value=7200+k*1300;f.Q.value=2.5;
+ g.gain.setValueAtTime(v*(1-k*.25),tt);g.gain.exponentialRampToValueAtTime(.0001,tt+.09);s.connect(f);f.connect(g);g.connect(ISM.g);s.start(tt);s.stop(tt+.1);}}
+function isXmasPump(){const E=.26,total=XM_MEL.length*8;
+ while(ISM.next<actx.currentTime+.4){const st=ISM.step%total,bar=Math.floor(st/8),i=st%8,t=ISM.next,nt=XM_MEL[bar][i],ch=XM_CH[bar],jb=bar<16;
+  if(nt!=='-'&&nt!=='.'){let len=1;while(i+len<8&&XM_MEL[bar][i+len]==='-')len++;const f=tdHz(nt);isBell(f,t,Math.min(1.6,.5+E*len),.07);if(len>=3)isBell(f*2,t+E*.5,.5,.012);}
+  if(i===0){for(const n of XM_CHN[ch])isPad(tdHz(n),t,E*8,.011);isBell(tdHz(XM_CHN[ch][2])*2,t,.6,.014);}
+  if(i===0||i===4)isPluck(tdHz(XM_BASS[ch][i?1:0]),t,E*1.6,.09,'triangle');
+  if(jb)isJingle(t,i%2?.012:.022);else if(i%2===0)isJingle(t,.012);
+  ISM.next+=E;ISM.step=(st+1)%total;}}
+function isMusicPump(){if(!ISM.on)return;if(!isMusicOn()||view!=='island'){isMusicStop();return;}if(isHoliday()){isXmasPump();return;}const E=.28,total=IS_MEL.length*8;
  while(ISM.next<actx.currentTime+.4){const st=ISM.step,bar=Math.floor(st/8),i=st%8,t=ISM.next,nt=IS_MEL[bar][i],ch=IS_CH[bar];
   if(nt!=='-'&&nt!=='.'){let len=1;while(i+len<8&&IS_MEL[bar][i+len]==='-')len++;const f=tdHz(nt);isPluck(f,t,.35+E*len*.7,.075);isPluck(f*4,t,.09,.012);isPluck(f*2,t,.18,.01,'triangle');}
   if(i===2||i===6)for(const n of IS_CHN[ch])isPluck(tdHz(n),t+.004,.16,.016,'triangle');
@@ -4201,7 +4232,7 @@ async function boot(hot){loadLocal();
  try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>JSON.parse(JSON.stringify({view,lessonId,openType,sess},(k,v)=>k==='autoT'?undefined:v)));}catch(e){}}
 applyTheme();
 const hot=window.claude&&window.claude.hot;
-if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,clMtn,clDraw,clMoveState,clStill,clRouteX,clTier,clClimber,CL_G,CLIMB_N,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},get td(){return sess&&sess.td},get is(){return state.island},get dg(){return sess&&sess.dg},dgEng:{DG_SP,DG_EN,DG_TH,DG_ORDER,DG_FX,dgNew,dgOffers,dgHit,dgEnemyTurn,dgFail,dgEst,dgMult,dgRec,dgEnemy,dgRooms,get demo(){return dgDemo}},set isHour(v){isHourDbg=v},isEng:{isState,isSim,isWorld,isCanPlace,isAssign,isRankOf,isPts,isCap,isHappy,isRun,isDirty,IS_CAT,IS_PLOTS,get cam(){return isCam},get ui(){return isUI},get ft(){return isFT}},get tdMusic(){return TDM.on},set tdSpeed(v){tdSpeedDbg=v},tdEng:{tdSpawn,tdStartWave,tdWave,tdRun,tdBuild,tdUpgrade,tdPower,tdReady,tdCanBuild,tdStats,TD_TW,TD_EN,TD_PATH,get tune(){return TD_TUNE},set tune(v){TD_TUNE=v}},tdShotT:(t,now)=>{tdFx(t,true);tdDraw(t,now||1,.016,null);},fbDyn:r=>fbDynLevel(r),fbOut:(ok,L)=>fbOutcome(ok,L),fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);const T0=S.T,ban=S.ev.filter(e=>e.k==='ban').map(e=>[+e.t.toFixed(2),e.txt]);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return{T:+T0.toFixed(2),ban};}};
+if(/[?&]debug\b/.test(location.search))window.__t={ISM,setActx:x=>{actx=x;},isXmasPump,chooseLR,climbIds,replayIds,clMtn,clDraw,clMoveState,clStill,clRouteX,clTier,clClimber,CL_G,CLIMB_N,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},get td(){return sess&&sess.td},get is(){return state.island},get dg(){return sess&&sess.dg},dgEng:{DG_SP,DG_EN,DG_TH,DG_ORDER,DG_FX,dgNew,dgOffers,dgHit,dgEnemyTurn,dgFail,dgEst,dgMult,dgRec,dgEnemy,dgRooms,get demo(){return dgDemo}},set isHour(v){isHourDbg=v},isEng:{isState,isSim,isWorld,isCanPlace,isAssign,isRankOf,isPts,isCap,isHappy,isRun,isDirty,IS_CAT,IS_PLOTS,get cam(){return isCam},get ui(){return isUI},get ft(){return isFT}},get tdMusic(){return TDM.on},set tdSpeed(v){tdSpeedDbg=v},tdEng:{tdSpawn,tdStartWave,tdWave,tdRun,tdBuild,tdUpgrade,tdPower,tdReady,tdCanBuild,tdStats,TD_TW,TD_EN,TD_PATH,get tune(){return TD_TUNE},set tune(v){TD_TUNE=v}},tdShotT:(t,now)=>{tdFx(t,true);tdDraw(t,now||1,.016,null);},fbDyn:r=>fbDynLevel(r),fbOut:(ok,L)=>fbOutcome(ok,L),fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);const T0=S.T,ban=S.ev.filter(e=>e.k==='ban').map(e=>[+e.t.toFixed(2),e.txt]);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return{T:+T0.toFixed(2),ban};}};
 if(hot&&typeof hot.ready==='function')hot.ready(d=>boot(d||{}));else boot((hot&&hot.data)||{});
 }
 </script>
