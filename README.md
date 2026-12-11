@@ -19,7 +19,7 @@ LSAT® Logical Reasoning prep built to keep your attention. Every question is or
 
 ## Daily Climb
 
-Ten questions a day, the same ten for every player: three easy, three medium, then four hard, each picked by a date seed from a difficulty band. One of fifteen mountain scenes each day. One miss ends the climb, and ten in a row reaches the summit. Leaving mid-climb pauses it, and closing the app after a miss ends it. Signed-in players post one result per day, and the chart shows how everyone did. Without accounts, the chart shows the player's own last 30 days and says so.
+Five questions a day, the same five for every player: one super easy, one easy, one medium, one hard, then one super hard, each picked by a date seed. One of fifteen mountain scenes each day. One miss ends the climb, and five in a row reaches the summit. Leaving mid-climb pauses it, and closing the app after a miss ends it. Signed-in players post one result per day, and the chart shows how everyone did. Without accounts, the chart shows the player's own last 30 days and says so.
 
 ## Accuracy process
 

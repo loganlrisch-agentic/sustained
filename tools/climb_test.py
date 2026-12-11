@@ -3,7 +3,7 @@
 import asyncio, json, sys
 from playwright.async_api import async_playwright
 SHOTS="/home/claude/sustained/review/shots/"
-COUNTS=[40,62,75,81,70,55,38,24,14,7,3]
+COUNTS=[40,75,81,55,24,7]
 async def setup(p, scheme="light", global_=False):
     b = await p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
     ctx = await b.new_context(viewport={"width":390,"height":844}, color_scheme=scheme)
@@ -15,7 +15,7 @@ async def setup(p, scheme="light", global_=False):
         u, m = route.request.url, route.request.method
         if "/rest/v1/climb_results" in u:
             pg.posted.append(json.loads(route.request.post_data)); return await route.fulfill(status=201, body="")
-        if "/rpc/climb_counts" in u:
+        if "/rpc/climb_counts_all" in u:
             c=list(COUNTS)
             for x in pg.posted: c[x["steps"]]+=1
             return await route.fulfill(status=200, content_type="application/json", body=json.dumps(c))
@@ -42,8 +42,8 @@ async def run_miss(p, scheme):
     await pg.screenshot(path=SHOTS+f"40-home-{scheme}.png")
     await pg.click("[data-act=climb]"); await pg.wait_for_selector(".qcard")
     await pg.screenshot(path=SHOTS+f"41-step1-{scheme}.png")
-    for i in range(3): await answer(pg); await nxt(pg); await pg.wait_for_timeout(250)
-    await pg.screenshot(path=SHOTS+f"42-step4-{scheme}.png")
+    for i in range(2): await answer(pg); await nxt(pg); await pg.wait_for_timeout(250)
+    await pg.screenshot(path=SHOTS+f"42-step3-{scheme}.png")
     await answer(pg, False); lbl = await pg.inner_text("[data-act=next]"); await nxt(pg)
     await pg.wait_for_timeout(3800); await pg.screenshot(path=SHOTS+f"43-out-{scheme}.png", full_page=True)
     print(f"[miss/{scheme}] next label:", lbl, "| results:", await hero(pg))
@@ -57,7 +57,7 @@ async def run_summit(p):
     ids = await pg.evaluate("__t.climbIds(new Date().toLocaleDateString('en-CA')).map(id=>__t.Q[id].type+'/'+__t.Q[id].diff)")
     print("[summit] ladder:", ids)
     await pg.click("[data-act=climb]"); await pg.wait_for_selector(".qcard")
-    for i in range(10):
+    for i in range(5):
         await answer(pg); lbl = await pg.inner_text("[data-act=next]"); await nxt(pg); await pg.wait_for_timeout(250)
     await pg.wait_for_timeout(3800); await pg.screenshot(path=SHOTS+"45-summit.png", full_page=True)
     print("[summit] last label:", lbl, "| results:", await hero(pg))
@@ -67,9 +67,9 @@ async def run_summit(p):
 async def run_global_mid(p):
     b,pg = await setup(p, "light", True)
     await pg.click("[data-act=climb]"); await pg.wait_for_selector(".qcard")
-    for i in range(5): await answer(pg); await nxt(pg); await pg.wait_for_timeout(200)
+    for i in range(3): await answer(pg); await nxt(pg); await pg.wait_for_timeout(200)
     await answer(pg, False); await nxt(pg); await pg.wait_for_timeout(3800)
-    await pg.screenshot(path=SHOTS+"46-global-out5.png", full_page=True)
+    await pg.screenshot(path=SHOTS+"46-global-out3.png", full_page=True)
     print("[global] results:", await hero(pg)); print("[global] posted:", pg.posted, "errors:", pg.errs); await b.close()
 
 async def run_pause(p):
@@ -88,7 +88,7 @@ async def run_pause(p):
     await answer(pg, False); await nxt(pg); await pg.wait_for_timeout(1500)
     print("[pause] results:", await hero(pg))
     # missed, then the app closes before results: must be settled on next load
-    await pg.evaluate("""(()=>{const k='lsat-reps-v2',s=JSON.parse(localStorage.getItem(k));const y=new Date(Date.now()-864e5).toLocaleDateString('en-CA');s.climb={d:y,steps:4,done:false,won:false,out:false};s.climbHist=[];localStorage.setItem(k,JSON.stringify(s));})()""")
+    await pg.evaluate("""(()=>{const k='lsat-reps-v2',s=JSON.parse(localStorage.getItem(k));const y=new Date(Date.now()-864e5).toLocaleDateString('en-CA');s.climb={d:y,steps:2,done:false,won:false,out:false,n:5};s.climbHist=[];localStorage.setItem(k,JSON.stringify(s));})()""")
     await pg.reload(); await pg.wait_for_selector(".hero"); await pg.wait_for_timeout(800)
     print("[stale] hist:", await pg.evaluate("JSON.stringify(__t.state.climbHist)"), "| climb:", await pg.evaluate("JSON.stringify(__t.state.climb)"), "| hero:", await hero(pg))
     print("[pause] errors:", pg.errs); await b.close()

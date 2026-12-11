@@ -884,7 +884,12 @@ function fresh(){return{v:2,created:Date.now(),updatedAt:0,settings:{pace:'off',
 function normalize(s){const f=fresh();if(!s||typeof s!=='object')return f;const o=Object.assign(f,s);o.settings=Object.assign(fresh().settings,s.settings||{});if(!(s.settings&&s.settings.expTap)){o.settings.allexp=false;o.settings.expTap=1;}
  for(const k of['xpDays','goalDays','q','days','drill','reasons','traps','read','ach'])if(!o[k]||typeof o[k]!=='object'||Array.isArray(o[k]))o[k]={};
  for(const k of['att','log'])if(!Array.isArray(o[k]))o[k]=[];
- o.best=Object.assign({blitz:0,combo:0},s.best||{});o.stats=Object.assign({sets:0,perfect:0,whys:0,redos:0},s.stats||{});o.xp=+o.xp||0;return o;}
+ o.best=Object.assign({blitz:0,combo:0},s.best||{});o.stats=Object.assign({sets:0,perfect:0,whys:0,redos:0},s.stats||{});o.xp=+o.xp||0;
+ /* climbs from before December 2026 had ten questions: halve them (rounding down, so only a real summit stays a summit) */
+ const half=v=>Math.floor((+v||0)/2);if(Array.isArray(o.climbHist))o.climbHist=o.climbHist.filter(h=>h&&h.d).map(h=>h.n?h:{d:h.d,steps:h.steps>=10?CLIMB_N:half(h.steps),n:CLIMB_N});
+ if(o.climb&&!o.climb.n){const c=o.climb;c.steps=c.won||c.steps>=10?CLIMB_N:half(c.steps);if(!c.done&&c.steps>=CLIMB_N)c.steps=CLIMB_N-1;c.n=CLIMB_N;}
+ if(o.climbX&&!o.climbX.qn){const x=o.climbX;x.best=(+x.best||0)>=10?CLIMB_N:half(x.best);x.steps=x.won||x.steps>=10?CLIMB_N:half(x.steps);if(!x.done){x.done=true;x.out=!x.won;}x.qn=CLIMB_N;}
+ return o;}
 const LS='lsat-reps-v2';
 function loadLocal(){try{const t=localStorage.getItem(LS);if(t)state=normalize(JSON.parse(t));}catch(e){}try{applyTheme();}catch(e){}}
 function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(state));}catch(e){}}
@@ -1091,7 +1096,7 @@ function onceToday(k){try{if(localStorage.getItem(k)===dk())return false;localSt
 function nudgeSignIn(){if(!AUTH_ON||auth||isPro()||!onceToday(NUDGE))return false;
  modal(`<div class="nudge"><h2>Save today’s work</h2><p>Make a free account so your streak, stats and Daily Climb are saved and follow you to any device.</p><button class="btn" data-act="auth-open">Sign in or create account</button><button class="linkbtn" data-act="close">Not now</button></div>`);return true;}
 async function openPaywall(reason){afterModal=reason==='limit'&&AUTH_ON&&!auth?()=>nudgeSignIn():null;const head={limit:`You’ve used today’s ${FREE_DAILY} free questions.`,drills:'The Hard set is part of Pro.',section:'Timed sections are part of Pro.',climb:'Climbing again is part of Pro.',climber:'Dressing your climber is part of Pro.',gym:'The Dynamic Gym is part of Pro.',football:'Football is part of Pro.',td:'Tower Defense is part of Pro.',dg:'The Wizard’s Dungeon is part of Pro.',blitz:'Blitz is part of Pro.'}[reason]||'Go unlimited.';
- modal(`<div class="pw"><span class="pwkick">Sustained Pro</span><h2>${head}</h2><ul class="pwl"><li>Unlimited LR questions, every day</li><li>Every sub-type drill and the Hard set</li><li>Timed sections</li><li>Games: Football, Tower Defense, the Wizard’s Dungeon, the Dynamic Gym and Blitz</li><li>Replay the Daily Climb with ten new questions, and dress your climber</li></ul><div id="plans" class="plans"><p class="muted">Loading plans…</p></div>
+ modal(`<div class="pw"><span class="pwkick">Sustained Pro</span><h2>${head}</h2><ul class="pwl"><li>Unlimited LR questions, every day</li><li>Every sub-type drill and the Hard set</li><li>Timed sections</li><li>Games: Football, Tower Defense, the Wizard’s Dungeon, the Dynamic Gym and Blitz</li><li>Replay the Daily Climb with five new questions, and dress your climber</li></ul><div id="plans" class="plans"><p class="muted">Loading plans…</p></div>
   <button class="btn big" id="buybtn" data-act="buy" disabled>Continue</button><p class="pwnote" id="pwnote" hidden></p>${PRO_ON?'':'<p class="muted pwprev">Preview. Purchases work in the iPhone app.</p>'}<p class="legal">${LEGAL}</p>
   <div class="pwlinks"><button class="linkbtn" data-act="restore">Restore purchases</button><a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?`<a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}</div><button class="linkbtn dim" data-act="close">Not now</button></div>`);
  if(!plans){try{plans=PRO_ON?(await Native.getProducts({ids:PRO_IDS})).products:PREVIEW_PLANS;}catch(e){plans=null;}}paintPlans();}
@@ -1120,14 +1125,15 @@ function accountBlock(){let h='';
  return `<section class="setacct">${h}</section>`;}
 function confirmDelete(){modal(`<h2>Delete your account?</h2><p>This permanently deletes your account and the progress saved to it. It can’t be undone.${PRO_ON&&isPro()?' Deleting your account doesn’t cancel your subscription. You can cancel it in your App Store account settings.':''}</p><div class="row2"><button class="btn warn" data-act="delete-yes">Delete account</button><button class="btn alt" data-act="close">Keep it</button></div>`);}
 /* ---------------- daily climb ----------------
- Ten questions a day, the same for everyone on the same bank: the bank is sorted by difficulty, cut into ten bands,
- and a date-seeded pick comes from each band, easiest first. One miss ends the climb; ten in a row is the summit. */
-const CLIMB_N=10;
+ Five questions a day, one from each difficulty (super easy, easy, medium, hard, super hard), the same for everyone on
+ the same bank: a date-seeded pick from each level, easiest first. One miss ends the climb; five in a row is the summit.
+ Climbs saved before December 2026 had ten questions; normalize() rescales them (entries without n). */
+const CLIMB_N=5,CLIMB_HARD=CLIMB_N-2;
 const TYPE_HARD={mc:0,role:.3,flaw:.2,wkn:.2,str:.25,eval:.4,na:.6,sa:.6,mbt:.4,mss:.6,mbf:.7,par:.45,prj:.6,prc:.5,parallel:.9,pflaw:1,dis:.55,agr:.55,method:.7};
 function qHard(q){return(q.diff==='vhard'?3:q.diff==='hard'?2:q.diff==='medium'?1:0)+(TYPE_HARD[q.type]??.4)+Math.min(.5,(q.stim||'').length/900);}
 function seeded(str){let h=2166136261>>>0;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return()=>{h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;return h/4294967296;};}
-function climbTiers(all){const hasS=all.some(q=>q.se),hasH=all.some(q=>q.diff==='hard'),hasV=all.some(q=>q.diff==='vhard');if(!hasH)return[['easy',4],['medium',6]];
- const t=hasV?[['easy',3],['medium',3],['hard',3],['vhard',1]]:[['easy',3],['medium',3],['hard',4]];if(hasS){t[0]=['easy',2];t.unshift(['se',1]);}return t;}
+function climbTiers(all){const has=d=>all.some(d==='se'?q=>q.se:q=>q.diff===d&&!q.se),alt={se:'easy',easy:'medium',medium:'easy',hard:'medium',vhard:'hard'},t=[];
+ ['se','easy','medium','hard','vhard'].forEach(d=>{const x=has(d)?d:has(alt[d])?alt[d]:'medium',l=t[t.length-1];if(l&&l[0]===x)l[1]++;else t.push([x,1]);});return t;}
 function tierQs(all,d){return d==='se'?all.filter(q=>q.se):all.filter(q=>q.diff===d&&!q.se);}
 function climbIds(day){const all=Object.values(Q).filter(q=>q.ch&&q.ch.length===5),out=[],stims=new Set(),usedT={},dn=Math.floor(Date.parse(day+'T12:00:00Z')/DAY)||0;
  const hasH=all.some(q=>q.diff==='hard'),hasV=all.some(q=>q.diff==='vhard'),t0=new Date(day+'T00:00:00').getTime(),seen=new Set([...state.att.filter(a=>a[1]==='lr'&&a[0]<t0&&a[0]>=t0-60*DAY).map(a=>a[2]),...Object.entries(state.seen||{}).filter(([,t])=>t<t0&&t>=t0-60*DAY).map(([id])=>id)]);
@@ -1147,17 +1153,17 @@ function settleClimbs(){const c=state.climb,x=state.climbX;if(c&&!c.done&&!liveC
 function startClimb(){settleClimbs();let c=climbToday();if(c&&c.done){go('home');return;}
  if(c&&liveClimb()){go('session');return;}
  if(!bankReady){toast('Loading today’s climb. One second.');return;}
- const day=dk(),ids=climbIds(day);if(!c){c=state.climb={d:day,steps:0,done:false,won:false,out:false};save();}
+ const day=dk(),ids=climbIds(day);if(!c){c=state.climb={d:day,steps:0,done:false,won:false,out:false,n:CLIMB_N};save();}
  const at=Math.min(c.steps,CLIMB_N-1);
  sess={kind:'lr',climb:true,day,items:ids.map(lrItem),i:at,res:ids.slice(0,at).map(id=>({id,ok:true,ms:0,xp:0,prior:true})),combo:0,maxCombo:0,label:'Daily Climb'};
  beginItem();go('session');}
 let climbPost=null;
 function endClimb(){const c=state.climb;if(!c||c.done)return;c.won=c.steps>=CLIMB_N;c.done=true;
- state.climbHist=(state.climbHist||[]).filter(x=>x.d!==c.d);state.climbHist.push({d:c.d,steps:c.steps});
+ state.climbHist=(state.climbHist||[]).filter(x=>x.d!==c.d);state.climbHist.push({d:c.d,steps:c.steps,n:CLIMB_N});
  if(state.climbHist.length>365)state.climbHist.splice(0,state.climbHist.length-365);
  if(c.won){const r=addXP(50);reward(r);}save();curveMemo=null;climbPost=submitClimb(c.d,c.steps);}
-async function submitClimb(day,steps){if(!AUTH_ON||!auth)return;try{await sb('/rest/v1/climb_results',{method:'POST',prefer:'resolution=ignore-duplicates,return=minimal',body:{day,steps,user_id:auth.user.id}});}catch(e){}}
-/* Climb again (Pro): after today's climb, ten fresh questions on the same mountain, in the same easy-to-Summit bands.
+async function submitClimb(day,steps){if(!AUTH_ON||!auth)return;try{await sb('/rest/v1/climb_results',{method:'POST',prefer:'resolution=ignore-duplicates,return=minimal',body:{day,steps,n:CLIMB_N,user_id:auth.user.id}});}catch(e){}}
+/* Climb again (Pro): after today's climb, five fresh questions on the same mountain, one from each difficulty again.
  It skips today's ladder and anything seen in the last 60 days, today included. Only the first climb of the day goes to
  the leaderboard and the climb history, and the +50 summit bonus is paid once a day. */
 function replayIds(){const all=Object.values(Q).filter(q=>q.ch&&q.ch.length===5),now=Date.now(),last={},out=[],usedT={};
@@ -1175,23 +1181,23 @@ function startReplay(){if(!isPro()){openPaywall('climb');return;}settleClimbs();
  let x=todayReplay();if(x&&!x.done&&liveReplay()){go('session');return;}
  if(!bankReady){toast('Loading your next climb. One second.');return;}
  if(x&&!x.done&&x.ids.some(id=>!Q[id])){x.ids=replayIds();x.steps=0;}
- if(!x||x.done){x=state.climbX={d:dk(),n:(x?x.n:0)+1,ids:replayIds(),steps:0,out:false,won:false,done:false,best:x?x.best:0,paid:x?x.paid:0};}
+ if(!x||x.done){x=state.climbX={d:dk(),n:(x?x.n:0)+1,ids:replayIds(),steps:0,out:false,won:false,done:false,best:x?x.best:0,paid:x?x.paid:0,qn:CLIMB_N};}
  save();const at=Math.min(x.steps,CLIMB_N-1);
  sess={kind:'lr',climb:true,replay:true,rn:x.n,day:x.d,items:x.ids.map(lrItem),i:at,res:x.ids.slice(0,at).map(id=>({id,ok:true,ms:0,xp:0,prior:true})),combo:0,maxCombo:0,label:'Daily Climb'};
  beginItem();go('session');}
 function endReplay(){const x=state.climbX;if(!x||x.done)return;x.won=x.steps>=CLIMB_N;x.done=true;x.best=Math.max(x.best||0,x.steps);
  if(x.won&&!summitPaid(x.d)){x.paid=1;x.paidN=x.n;const r=addXP(50);reward(r);}save();}
 function againHTML(note=true){const x=todayReplay(),going=!!(x&&!x.done),pro=isPro();
- return `<button class="btn go again" data-act="climb-again">${pro?ICON.redo:ICON.lock}<span>${going?`Resume climb ${x.n+1}`:'Climb again'}<small>${going?`You’re at ${campName(x.steps)} of a fresh ladder.`:'Ten new questions on the same mountain'}</small></span>${pro?'':'<i class="protag">Pro</i>'}</button>`
+ return `<button class="btn go again" data-act="climb-again">${pro?ICON.redo:ICON.lock}<span>${going?`Resume climb ${x.n+1}`:'Climb again'}<small>${going?`You’re at ${campName(x.steps)} of a fresh ladder.`:'Five new questions on the same mountain'}</small></span>${pro?'':'<i class="protag">Pro</i>'}</button>`
   +(note&&x&&x.done?`<p class="againnote">${x.n} extra ${x.n===1?'climb':'climbs'} today · best: ${x.best>=CLIMB_N?'Summit':campName(x.best)}</p>`:'');}
 /* Results: every player's Daily Climbs, all time, as a curve with your climb marked (counts only, from climb_counts_all). Signed-in players' first climb of each day is added. With too few climbs, or offline, it shows your own last 30 days instead. */
 const CURVE_MIN=25;let curveMemo=null;
-async function climbDist(day){if(AUTH_ON){try{if(climbPost)await climbPost;if(!curveMemo||Date.now()-curveMemo.t>120000){const c=await sb('/rest/v1/rpc/climb_counts_all',{method:'POST',body:{}});if(Array.isArray(c)&&c.length===CLIMB_N+1)curveMemo={t:Date.now(),k:c.map(Number)};}
+async function climbDist(day){if(AUTH_ON){try{if(climbPost)await climbPost;if(!curveMemo||Date.now()-curveMemo.t>120000){const c=await sb('/rest/v1/rpc/climb_counts_all',{method:'POST',body:{qs:CLIMB_N}});if(Array.isArray(c)&&c.length===CLIMB_N+1)curveMemo={t:Date.now(),k:c.map(Number)};}
  if(curveMemo&&curveMemo.k.reduce((a,b)=>a+b,0)>=CURVE_MIN)return{global:true,counts:curveMemo.k};}catch(e){}}return{global:false};}
 function untilTomorrow(){const t=sod(new Date()).getTime()+DAY-Date.now(),h=Math.floor(t/36e5),m=Math.floor(t%36e5/6e4);return h?`${h}h ${m}m`:`${m}m`;}
 /* ---------------- daily mountain scenes ----------------
  A different mountain every day, the same for every player. Flat color layers (no gradients), a switchback trail with
- ten camps, and a climber who moves up one camp per right answer. Camps 7-10 are the hard questions. */
+ a camp per question, and a climber who moves up one camp per right answer. The last two legs are the hard questions. */
 const SCENES=[
  {id:'dawn',name:'Alpine Dawn',sky:'#F7CDB0',ink:'#2B2140',hot:'#B8322A',far:'#DDB0BE',mid:'#A68BB2',rockL:'#C9BCD6',rockD:'#85779F',snow:'#FFFFFF',snowD:'#DDD4EB',fg:'#4E5E80',tree:'#3B4868',trail:'#FFFFFF',acc:'#E0392F',orb:'#FFF3D2',btn:'#2B2140',btnInk:'#FFF3D2',clouds:1,birds:1,trees:1},
  {id:'mesa',name:'Red Rock Spire',sky:'#F5C27E',ink:'#3B1A10',hot:'#8E1E12',far:'#E6A170',mid:'#C77049',rockL:'#C95B33',rockD:'#8E3A22',fg:'#6E3522',tree:'#5A2A1A',trail:'#FFE9B8',acc:'#1D3E94',orb:'#FFF0C9',btn:'#3B1A10',btnInk:'#FFE9B8',birds:1},
@@ -1239,28 +1245,28 @@ function sceneSVG(S,steps,{won=false}={}){const at=Math.max(0,Math.min(CLIMB_N,s
  if(S.palms)g+=[[18,203],[40,205],[318,206],[342,203]].map(([x,y])=>{const tx=x+2,ty=y-21;return `<path d="M${x} ${y} Q${x+4} ${y-11} ${tx} ${ty}" stroke="${S.trunk}" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M${tx} ${ty} q-7 -3 -12 3 M${tx} ${ty} q7 -3 12 3 M${tx} ${ty} q-4 -6 -10 -7 M${tx} ${ty} q4 -6 10 -7" stroke="${S.tree}" stroke-width="2.2" fill="none" stroke-linecap="round"/>`;}).join('');
  if(S.trees)g+=[[10,197],[22,193],[58,200],[70,203],[300,205],[316,200],[334,203],[348,205]].map(([x,y],i)=>S.treeShape==='round'?`<rect x="${x-1}" y="${y-8}" width="2" height="8" fill="${S.trunk||S.ink}"/><circle cx="${x}" cy="${y-12}" r="${i%2?5.5:6.5}" fill="${S.tree}"/>`:`<path d="M${x} ${y-(i%2?15:19)} L${x-6} ${y} L${x+6} ${y}Z" fill="${S.tree}"/>`).join('');
  if(S.flakes)g+=Array.from({length:40},()=>`<circle class="flake" cx="${(r()*360).toFixed(1)}" cy="${(r()*150).toFixed(1)}" r="${(.8+r()*1.3).toFixed(2)}" fill="${S.flakes}" opacity=".9" style="animation-delay:${(-r()*8).toFixed(2)}s"/>`).join('');
- const P=TRAIL,path=n=>P.slice(0,n+1).map((q,i)=>(i?'L':'M')+q[0]+' '+q[1]).join(' ');
- g+=`<path d="${path(10)}" fill="none" stroke="${S.trail}" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round" opacity=".95"/>`;
+ const P=TRAIL,ci=k=>Math.round(k*(P.length-1)/CLIMB_N),path=n=>P.slice(0,ci(n)+1).map((q,i)=>(i?'L':'M')+q[0]+' '+q[1]).join(' ');
+ g+=`<path d="${path(CLIMB_N)}" fill="none" stroke="${S.trail}" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round" opacity=".95"/>`;
  if(at)g+=`<path d="${path(at)}" fill="none" stroke="${S.acc}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>`;
- g+=`<text class="hardtag" x="${P[7][0]+9}" y="${P[7][1]+3}" fill="${S.hot}">HARD</text>`;
- for(let i=1;i<CLIMB_N;i++){const[x,y]=P[i],hard=i>=7;g+=`<circle${i===at+1&&!won?' class="next"':''} cx="${x}" cy="${y}" r="${hard?4:3.4}" fill="${i<=at?S.acc:S.sky}" stroke="${i<=at?S.ink:hard?S.hot:S.trail}" stroke-width="1.6"/>`;}
+ g+=`<text class="hardtag" x="${P[ci(CLIMB_HARD)][0]+9}" y="${P[ci(CLIMB_HARD)][1]+3}" fill="${S.hot}">HARD</text>`;
+ for(let i=1;i<CLIMB_N;i++){const[x,y]=P[ci(i)],hard=i>=CLIMB_HARD;g+=`<circle${i===at+1&&!won?' class="next"':''} cx="${x}" cy="${y}" r="${hard?4:3.4}" fill="${i<=at?S.acc:S.sky}" stroke="${i<=at?S.ink:hard?S.hot:S.trail}" stroke-width="1.6"/>`;}
  g+=`<line x1="230" y1="31" x2="230" y2="9" stroke="${S.ink}" stroke-width="1.6"/><path class="flag${won?' won':''}" d="M230 9 L249 14.5 L230 20Z" fill="${won?S.acc:'none'}" stroke="${won?S.ink:S.ink}" stroke-width="1.3"${won?'':' stroke-dasharray="2 2"'}/>`;
- g+=won?climberG(S,219,33):climberG(S,P[at][0],P[at][1]);
+ g+=won?climberG(S,219,33):climberG(S,P[ci(at)][0],P[ci(at)][1]);
  return `<svg class="scene" viewBox="0 0 360 220" role="img" aria-label="${esc(S.name)}: ${won?'summit reached':at+' of '+CLIMB_N+' camps reached'}">${g}</svg>`;}
 const RIDGE=Array.from({length:11},(_,i)=>[18+i*32.6,62-i*4.7-(i%2?2.5:0)]);
-function ridgeSVG(S,steps,won){const at=Math.max(0,Math.min(CLIMB_N,steps)),P=RIDGE,path=n=>P.slice(0,n+1).map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' ');
+function ridgeSVG(S,steps,won){const at=Math.max(0,Math.min(CLIMB_N,steps)),P=RIDGE,ci=k=>Math.round(k*(P.length-1)/CLIMB_N),path=n=>P.slice(0,ci(n)+1).map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' ');
  let g=`<rect width="360" height="74" fill="${S.sky}"/><path d="M0 74 L0 52 L40 36 L72 47 L112 25 L150 41 L190 19 L230 37 L268 14 L298 31 L360 20 L360 74Z" fill="${S.far}"/><path d="M286 74 L338 4 L360 26 L360 74Z" fill="${S.rockD}"/><path d="M338 4 L286 74 L318 74Z" fill="${S.rockL}"/>`;
- g+=`<path d="${path(10)}" fill="none" stroke="${S.trail}" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>`+(at?`<path d="${path(at)}" fill="none" stroke="${S.acc}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`:'');
- for(let i=1;i<CLIMB_N;i++){const[x,y]=P[i],hard=i>=7;g+=`<circle${i===at+1&&!won?' class="next"':''} cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${hard?3.8:3.2}" fill="${i<=at?S.acc:S.sky}" stroke="${i<=at?S.ink:hard?S.hot:S.trail}" stroke-width="1.5"/>`;}
- const[fx,fy]=P[10];g+=`<line x1="${fx}" y1="${fy}" x2="${fx}" y2="${fy-16}" stroke="${S.ink}" stroke-width="1.5"/><path class="flag${won?' won':''}" d="M${fx} ${fy-16} L${fx+14} ${fy-12} L${fx} ${fy-8}Z" fill="${won?S.acc:'none'}" stroke="${S.ink}" stroke-width="1.2"${won?'':' stroke-dasharray="2 2"'}/>`;
- g+=climberG(S,P[won?10:at][0]-(won?8:0),P[won?10:at][1],.82);
+ g+=`<path d="${path(CLIMB_N)}" fill="none" stroke="${S.trail}" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>`+(at?`<path d="${path(at)}" fill="none" stroke="${S.acc}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`:'');
+ for(let i=1;i<CLIMB_N;i++){const[x,y]=P[ci(i)],hard=i>=CLIMB_HARD;g+=`<circle${i===at+1&&!won?' class="next"':''} cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${hard?3.8:3.2}" fill="${i<=at?S.acc:S.sky}" stroke="${i<=at?S.ink:hard?S.hot:S.trail}" stroke-width="1.5"/>`;}
+ const[fx,fy]=P[ci(CLIMB_N)];g+=`<line x1="${fx}" y1="${fy}" x2="${fx}" y2="${fy-16}" stroke="${S.ink}" stroke-width="1.5"/><path class="flag${won?' won':''}" d="M${fx} ${fy-16} L${fx+14} ${fy-12} L${fx} ${fy-8}Z" fill="${won?S.acc:'none'}" stroke="${S.ink}" stroke-width="1.2"${won?'':' stroke-dasharray="2 2"'}/>`;
+ g+=climberG(S,P[ci(won?CLIMB_N:at)][0]-(won?8:0),P[ci(won?CLIMB_N:at)][1],.82);
  return `<svg class="scene ridge" viewBox="0 0 360 74" role="img" aria-label="${at} of ${CLIMB_N} camps reached">${g}</svg>`;}
 function hillSVG(steps,o={}){const S=sceneFor(o.day||(state.climb&&state.climb.d)||dk());return o.mini?ridgeSVG(S,steps,o.won):sceneSVG(S,steps,o);}
 function bellSVG(k,m,S){const W=320,PH=146,T=46,B=134,L=26,R=294,xs=v=>L+(R-L)*v/CLIMB_N,f2=v=>v.toFixed(1);
- const dens=bw=>{const P=[];for(let t=-30;t<=230;t++){const x=t/20;let f=0;k.forEach((c,i)=>{f+=c*Math.exp(-((x-i)**2)/(2*bw*bw));});P.push([x,f]);}return P;};
- const P=dens(.8),top=Math.max(...P.map(p=>p[1]))||1,F=P.map(([x])=>[x,Math.max(.66*Math.exp(-((x-1.2)**2)/5.5),.8*Math.exp(-((x-8.9)**2)/4.5))]),ftop=1;
+ const dens=bw=>{const P=[];for(let t=-30;t<=230;t++){const x=t*CLIMB_N/200;let f=0;k.forEach((c,i)=>{f+=c*Math.exp(-((x-i)**2)/(2*bw*bw));});P.push([x,f]);}return P;};
+ const P=dens(.08*CLIMB_N),top=Math.max(...P.map(p=>p[1]))||1,F=P.map(([x])=>{const u=x/CLIMB_N;return[x,Math.max(.66*Math.exp(-((u-.12)**2)/.055),.8*Math.exp(-((u-.89)**2)/.045))];}),ftop=1;
  const path=(Q,mx,sc)=>Q.map((p,i)=>(i?'L':'M')+f2(xs(p[0]))+' '+f2(B-(B-T)*sc*p[1]/mx)).join('')+`L${f2(xs(Q[Q.length-1][0]))} ${B}L${f2(xs(Q[0][0]))} ${B}Z`;
- const main=path(P,top,1),far=path(F,ftop,1),at=P.findIndex(p=>Math.abs(p[0]-m)<1e-6),px=xs(m),py=B-(B-T)*P[at][1]/top;
+ const main=path(P,top,1),far=path(F,ftop,1),at=P.reduce((b,p,i)=>Math.abs(p[0]-m)<Math.abs(P[b][0]-m)?i:b,0),px=xs(m),py=B-(B-T)*P[at][1]/top;
  const trail=P.slice(0,at+1).filter(p=>p[0]>=0).map((p,i)=>(i?'L':'M')+f2(xs(p[0]))+' '+f2(B-(B-T)*p[1]/top)).join('');
  const sy=T+(B-T)*.24;let zz=`M0 0L${W} 0L${W} ${f2(sy)}`;for(let x=W,i=0;x>=0;x-=9,i++)zz+=`L${x} ${f2(sy+(i%2?6:-1))}`;zz+='L0 0Z';
  const pw=40,lx=Math.max(4,Math.min(W-pw-4,px-pw/2)),ly=Math.max(4,py-36);let lab='';
@@ -1275,11 +1281,11 @@ function bellSVG(k,m,S){const W=320,PH=146,T=46,B=134,L=26,R=294,xs=v=>L+(R-L)*v
 function climbTrend(hist,day){const W=320,H=104,L=20,R=316,T=8,B=H-8,N=30,sw=(R-L)/N,bw=6.5,by=new Map(hist.map(x=>[x.d,x.steps])),end=new Date(day+'T12:00:00'),days=[];
  for(let i=N-1;i>=0;i--){const t=new Date(end);t.setDate(end.getDate()-i);days.push(dk(t));}
  const y=v=>(B-(B-T)*v/CLIMB_N).toFixed(1);let g=`<line class="tg" x1="${L}" x2="${R}" y1="${B}" y2="${B}"/>`,b='';
- [5,10].forEach(v=>{g+=`<line class="tg d" x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}"/><text class="ty" x="${L-6}" y="${(+y(v)+3).toFixed(1)}">${v}</text>`;});
+ [Math.ceil(CLIMB_N/2),CLIMB_N].forEach(v=>{g+=`<line class="tg d" x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}"/><text class="ty" x="${L-6}" y="${(+y(v)+3).toFixed(1)}">${v}</text>`;});
  days.forEach((k,i)=>{const cx=L+i*sw+sw/2,s=by.get(k);if(s==null){b+=`<circle class="te" cx="${cx.toFixed(1)}" cy="${B}" r="1.4"/>`;return;}
   const h=Math.max(bw,(B-T)*Math.max(0,Math.min(CLIMB_N,s))/CLIMB_N);b+=`<rect class="tb${k===day?' now':s>=CLIMB_N?' top':''}" style="animation-delay:${i*12}ms" x="${(cx-bw/2).toFixed(1)}" y="${(B-h).toFixed(1)}" width="${bw}" height="${h.toFixed(1)}" rx="${bw/2}"/>`;});
  return{days,svg:`<svg class="trend" viewBox="0 0 ${W} ${H}" role="img" aria-label="Camps reached on each of the last 30 days">${g}${b}</svg>`};}
-async function paintCurve(el,day,mine){if(!el)return;const d=await climbDist(day);if(!el.isConnected)return;const n=d.counts.reduce((a,b)=>a+b,0);
+async function paintCurve(el,day,mine){if(!el)return;const d=await climbDist(day);if(!el.isConnected)return;
  if(d.global){const k=d.counts,n=k.reduce((a,b)=>a+b,0),m=Math.max(0,Math.min(CLIMB_N,mine??0)),pct=Math.round(k.slice(0,m).reduce((a,b)=>a+b,0)/n*100),top=Math.max(1,Math.round(k[CLIMB_N]/n*100));let med=0;for(let i=0,a=0;i<=CLIMB_N;i++){a+=k[i];if(a>=n/2){med=i;break;}}
   const note=m>=CLIMB_N?`You summited. Only <b>${top}%</b> of climbs reach the top.`:pct>0?`You reached ${campName(m)}, higher than <b>${pct}%</b> of climbs.`:`The typical climb reaches <b>${campName(med)}</b>.`;
   el.innerHTML=`<div class="ctitle"><b>How everyone climbs</b><span>${n.toLocaleString()} ${n===1?'climb':'climbs'}</span></div>${bellSVG(k,m,sceneFor(day))}<p class="cnote">${note}</p>${day===dk()?`<p class="cnote sm">Next mountain in ${untilTomorrow()}.</p>`:''}`;}
@@ -1289,9 +1295,9 @@ async function paintCurve(el,day,mine){if(!el)return;const d=await climbDist(day
  A climber moves camp to camp on a canvas above the question. When you lock in an answer the move plays out first
  (a clean climb to the next camp, or a slip and a fall back onto the rope), and only then does the verdict show.
  The climb gets harder as the questions do: a hike through the foothills first, then a rock face,
- steep ice from Camp 7, and a summit push in wind and snow for the last question.
+ steep ice for the hard question, and a summit push in wind and snow for the last (super hard) question.
  Pro players can dress their climber. */
-const CL_G=130,CL_Z=.5,CL_TIER=['Foothills','Rock face','Steep ice','Summit push'];
+const CL_G=260,CL_Z=.5,CL_TIER=['Foothills','Rock face','Steep ice','Summit push'];
 const CL_LOOK={
  skin:[['#F3D2B3','Light'],['#E0AC82','Fair'],['#B9825A','Tan'],['#86593A','Brown'],['#55372A','Deep']],
  helmet:[['#E0392F','Red'],['#FDE776','Yellow'],['#2F6FD6','Blue'],['#F4F1E8','White'],['#2F9E6B','Green'],['#F28C28','Orange'],['#8E5BD6','Purple'],['#22263A','Black']],
@@ -1302,7 +1308,7 @@ const CL_PART={skin:'Skin',helmet:'Helmet',jacket:'Jacket',pants:'Pants',rope:'R
 const CL_DEF={skin:1,helmet:0,jacket:0,pants:0,rope:0};
 const CL_ICON=svg('<path d="M8.5 4 4 6.5l1.8 4 2.2-1V20h8V9.5l2.2 1 1.8-4L15.5 4c-.6 1.6-1.9 2.5-3.5 2.5S9.1 5.6 8.5 4z"/>',20);
 let clA=null;
-function clTier(i){return i>=9?3:i>=6?2:i>=3?1:0;}
+function clTier(i){return i>=CLIMB_N-1?3:i>=CLIMB_HARD?2:i>=2?1:0;}
 function clLook(){const L=Object.assign({},CL_DEF,isPro()&&state.climber||{}),o={};for(const k in CL_LOOK){const a=CL_LOOK[k];o[k]=(a[L[k]]||a[CL_DEF[k]])[0];}return o;}
 function clMix(a,b,t){const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),A=p(a),B=p(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('');}
 function clHash(n){const x=Math.sin(n*12.9898+78.233)*43758.5453;return x-Math.floor(x);}
@@ -1335,42 +1341,80 @@ function clMtn(day){const key='m|'+day;if(clCache[key])return clCache[key];const
  const rng=(arr,n,h)=>{for(let i=0;i<=n;i++)arr.push(h*(.35+.65*r()));};rng(M.far,9,1);rng(M.mid,7,1);
  return clCache[key]=M;}
 /* The state of the scene with no move playing: standing at the current camp, slumped after a fall, or celebrating on top. */
+/* Close-up climbing. The climber is drawn in world units (CL_F world units per figure unit), so the camera zoom scales
+ the figure, the holds and the rope together. On rock and ice the climber moves hands and feet in diagonal pairs from
+ hold to hold; every placement is a hold drawn on the wall. In the foothills the climber hikes with poles. The camera
+ is close at the start and end of a pitch and pulls back in the middle, where the climb runs faster, like a time-lapse. */
+const CL_F=1.7,CL_ZN=.95,CL_ZF=.56,CL_HO=19*CL_F,CL_NM=18,CL_NS=28;
+const clSmooth=x=>x<=0?0:x>=1?1:x*x*(3-2*x);
+const clWarp=(c,a=.72)=>c-(a/(2*Math.PI))*Math.sin(2*Math.PI*c);
+const CL_STAND={lh:[-8.3,-1],rh:[8.3,-1],lf:[-4.5,19],rf:[4.5,19]};
 function clStill(){const at=Math.min(CLIMB_N,sess.res.filter(x=>x.ok).length),last=sess.res[sess.res.length-1],fell=!!(sess.checked&&last&&!last.ok),M=clMtn(sess.day||dk());
- return{hipX:M.camps[at]-8,hipWY:-at*CL_G-16+(fell?6:0),pose:fell?'slump':at>=CLIMB_N?'cheer':'stand',anchor:at,reached:at,prog:at,tier:clTier(Math.min(sess.i,9))};}
+ return fell?{hipX:M.camps[0],hipWY:-8*CL_F,pose:'slump',anchor:0,reached:at,prog:0,tier:clTier(Math.min(sess.i,CLIMB_N-1)),zoom:CL_ZN}:{hipX:M.camps[at],hipWY:-(at*CL_G+CL_HO),pose:at>=CLIMB_N?'summit':'stand',anchor:at,reached:at,prog:at,tier:clTier(Math.min(sess.i,CLIMB_N-1)),zoom:CL_ZN};}
 const clEase=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
 function clRouteX(M,k,a){const P=M.route[Math.max(0,Math.min(CLIMB_N-1,k))];for(let i=1;i<P.length;i++){if(a<=P[i][1]||i===P.length-1){const p=P[i-1],q=P[i],f=Math.max(0,Math.min(1,(a-p[1])/((q[1]-p[1])||1)));return p[0]+(q[0]-p[0])*f;}}return P[0][0];}
-function clMoveState(A,now){const u=Math.min(1,(now-A.t0)/A.dur),k=A.from,y0=-k*CL_G-16,y1=-(k+1)*CL_G-16,M=4+A.tier,t=now/1000,Mt=clMtn(sess.day||dk()),
- jit=A.tier>=2?Math.sin(t*38)*.7*(A.tier-1):0,hike=A.tier===0;
- const at=wy=>clRouteX(Mt,k,-(wy+16));
- const climb=(c,moves,frac)=>{const m=Math.min(moves-1,Math.floor(c*moves)),f=c*moves-m,rise=hike?c*frac:(m+clEase(Math.max(0,(f-.4)/.6)))/moves*frac,wy=y0+(y1-y0)*rise;
-  return{hipX:at(wy)+(hike?0:Math.sin((m+f)*Math.PI)*4*(m%2?1:-1)+jit),hipWY:wy-(hike?Math.abs(Math.sin(c*moves*2*Math.PI))*1.5:0),pose:hike?'hike':'climb',m,f,step:c*moves*2,anchor:k,reached:k,prog:k+rise};};
- let s;
+/* where limb (0 right hand, 1 left foot, 2 left hand, 3 right foot) is placed on move j of pitch k */
+function clLimbW(M,k,hike,j,limb){const n=hike?CL_NS:CL_NM,a0=k*CL_G,hipEnd=a0+CL_HO+CL_G*(j+1)/n,hand=limb===0||limb===2,side=limb===0||limb===3?1:-1,h=clHash(k*977+j*31+limb*7+(hike?500:0)),h2=clHash(k*131+j*57+limb*13+9);
+ const a=Math.max(a0+.5,(hike?hipEnd-10*CL_F:hand?hipEnd+36*CL_F:hipEnd-3*CL_F)+(h2-.5)*2.5*CL_F),lat=((hike?3.2:hand?6.6:4.6)+(h-.5)*2.2)*CL_F;
+ return[clRouteX(M,k,hipEnd-.6*CL_HO)+side*lat,a];}
+function clClimbAt(M,k,tier,g){const hike=tier===0,n=hike?CL_NS:CL_NM,J=Math.max(0,Math.min(n-1e-6,g*n)),j=Math.floor(J),f=g>=1?1:J-j,a0=k*CL_G,hipA=a0+CL_HO+CL_G*(j+clSmooth(f))/n;
+ const par=limb=>hike?(limb===1?0:1):(limb<2?0:1);
+ const at=limb=>{const mv=(j%2)===par(limb),jm=mv?j:j-1,to=clLimbW(M,k,hike,jm,limb);if(!mv)return to;
+  const fr=clLimbW(M,k,hike,jm-2,limb),e=clSmooth(f),side=limb===0||limb===3?1:-1,hand=limb===0||limb===2;
+  return[fr[0]+(to[0]-fr[0])*e+side*Math.sin(Math.PI*e)*1.3*CL_F,fr[1]+(to[1]-fr[1])*e+(hand?0:Math.sin(Math.PI*e)*2*CL_F)];};
+ const sway=(j%2?1:-1)*Math.sin(Math.PI*f),hx=clRouteX(M,k,hipA-.6*CL_HO)+sway*(hike?.4:1.5)*CL_F,hy=-hipA,loc=w=>[(w[0]-hx)/CL_F,(-w[1]-hy)/CL_F];
+ const w=hike?{lf:at(1),rf:at(3)}:{rh:at(0),lf:at(1),lh:at(2),rf:at(3)},lim={};for(const key in w)lim[key]=loc(w[key]);
+ return{hipX:hx,hipWY:hy,hipA,lim,w,lean:sway*(hike?.02:.05),pose:hike?'hike':'climb',j,f};}
+/* step onto the wall at the start of a pitch and off it at the top */
+function clBlendLim(lim,on){const o={};for(const key in lim){const a=CL_STAND[key],b=lim[key];o[key]=[a[0]+(b[0]-a[0])*on,a[1]+(b[1]-a[1])*on];}return o;}
+const clHoldC={};
+function clHolds(day,M,k){const key=day+'|'+k;if(clHoldC[key])return clHoldC[key];const out=[];
+ if(k<CLIMB_N&&clTier(k)>0)for(let j=-2;j<CL_NM;j++)for(const limb of(j%2?[2,3]:[0,1])){const w=clLimbW(M,k,false,j,limb);out.push([w[0],w[1],limb===0||limb===2]);}
+ return clHoldC[key]=out;}
+function clPro(M,k){const out=[];if(k>=CLIMB_N||clTier(k)===0)return out;for(let a=k*CL_G+46;a<(k+1)*CL_G-24;a+=52)out.push([clRouteX(M,k,a-.6*CL_HO)+(clHash(a*1.7+k)-.5)*5*CL_F,a]);return out;}
+function clMoveState(A,now){const u=Math.min(1,(now-A.t0)/A.dur),k=A.from,t=now/1000,M=clMtn(sess.day||dk()),tier=A.tier,hike=tier===0,a0=k*CL_G,x0=M.camps[k],tools=tier>=2;
+ const camp=(kk,o)=>{const q=Math.min(kk,CLIMB_N);return Object.assign({hipX:M.camps[q],hipWY:-(q*CL_G+CL_HO),pose:'stand',anchor:kk,reached:kk,prog:kk,zoom:CL_ZN},o);};
+ const wind=tier>=3?Math.sin(t*23)*.3*CL_F:0;let s;
  if(A.ok){
-  if(u<.12)s={hipX:Mt.camps[k]-8+u/.12*8,hipWY:y0,pose:hike?'stand':'chalk',pp:u/.12,anchor:k,reached:k,prog:k};
-  else if(u<.86)s=climb((u-.12)/.74,hike?6:M,1);
-  else s={hipX:Mt.camps[k+1]-8,hipWY:y1,pose:'cheer',anchor:k+1,reached:k+1,prog:k+1,banner:(u-.86)/.14};}
- else{const half=.48,yh=y0+(y1-y0)*half,xh=at(yh);
-  if(u<.1)s={hipX:Mt.camps[k]-8+u/.1*8,hipWY:y0,pose:hike?'stand':'chalk',pp:u/.1,anchor:k,reached:k,prog:k};
-  else if(u<.46)s=climb((u-.1)/.36,hike?3:2,half);
-  else if(u<.58)s={hipX:xh+Math.sin(t*44)*1.4,hipWY:yh+(u-.46)/.12*3,pose:'hang',anchor:k,reached:k,prog:k+half};
-  else if(u<.74){const p=(u-.58)/.16;s={hipX:xh+(Mt.camps[k]-6-xh)*p,hipWY:yh+3+(y0-yh-3)*p*p,pose:'fall',tilt:p*.55,anchor:k,reached:k,prog:k+half*(1-p)};}
-  else if(u<.86){const p=(u-.74)/.12;s={hipX:Mt.camps[k]-6,hipWY:y0-Math.sin(p*Math.PI)*9*(1-p)+p*6,pose:p<.5?'fall':'slump',tilt:(1-p)*.3,anchor:k,reached:k,prog:k,shake:(1-p)*3};}
-  else s={hipX:Mt.camps[k]-6,hipWY:y0+6,pose:'slump',anchor:k,reached:k,prog:k,banner:(u-.86)/.14};}
- s.tier=A.tier;s.u=u;return s;}
+  if(u<.1)s=camp(k,{pose:hike?'stand':'chalk',pp:u/.1});
+  else if(u<.86){const c=(u-.1)/.76,g=clWarp(c),b=clClimbAt(M,k,tier,g),on=Math.min(clSmooth(c/.09),1-clSmooth((c-.9)/.1));
+   b.lim=clBlendLim(b.lim,on);b.hipX=x0+(b.hipX-x0)*clSmooth(c/.09)+wind;
+   s=Object.assign(b,{anchor:k,reached:k,prog:k+g,zoom:CL_ZF+(CL_ZN-CL_ZF)*(.5+.5*Math.cos(2*Math.PI*c)),ropeA:b.hipA-4*CL_F,tools});}
+  else s=camp(k+1,{pose:k+1>=CLIMB_N?'summit':'cheer',banner:(u-.86)/.14});}
+ else{const frac=.45,sit=-8*CL_F;
+  /* the tumble: down the face to base camp, turning over a whole number of times so he lands upright, bouncing off the slope */
+  const tumble=(p,hS,xs)=>{const dist=Math.max(1,hS-8*CL_F),nb=Math.max(2,Math.round(dist/170)),turns=Math.max(1,Math.round(dist/330)),
+    E=p<.86?Math.pow(p/.86,1.6)*.97:.97+.03*clSmooth((p-.86)/.14),ha=hS+(8*CL_F-hS)*E+Math.abs(Math.sin(p*Math.PI*nb))*10*CL_F*(1-p),
+    kk=Math.max(0,Math.min(k,Math.floor(ha/CL_G))),rx=clRouteX(M,kk,ha),land=clSmooth((p-.8)/.2),x=rx+Math.sin(p*7)*6*CL_F*(1-p);
+   return{hipX:x+(M.camps[0]-x)*land,hipWY:-ha,pose:'fall',tilt:turns*2*Math.PI*(1-(1-p)*(1-p)),anchor:Math.max(0,Math.min(k,Math.round(ha/CL_G))),reached:k,prog:Math.min(k+frac,ha/CL_G),
+    zoom:CL_ZN-(CL_ZN-.42)*Math.sin(Math.PI*Math.min(1,p*1.1)),noRope:true,bounce:Math.floor(p*nb),shake:p>.9?(1-p)*30:0};};
+  if(u<.1)s=camp(k,{pose:hike?'stand':'chalk',pp:u/.1});
+  else if(u<.46){const c=(u-.1)/.36,g=frac*clWarp(c,.35),b=clClimbAt(M,k,tier,g),on=clSmooth(c/.15);b.lim=clBlendLim(b.lim,on);b.hipX=x0+(b.hipX-x0)*on;
+   s=Object.assign(b,{anchor:k,reached:k,prog:k+g,zoom:CL_ZN-.08*Math.sin(Math.PI*c),ropeA:b.hipA-4*CL_F,tools});}
+  else{const b=clClimbAt(M,k,tier,frac),hS=b.hipA-3*CL_F,xs=b.hipX,pro=clPro(M,k),below=pro.filter(q=>q[1]<hS-6),ropeA=below.length?below[below.length-1][1]:-1,lerp=(a,c,e)=>[a[0]+(c[0]-a[0])*e,a[1]+(c[1]-a[1])*e];
+   if(u<.54){const p=(u-.46)/.08;
+    if(hike)s=Object.assign(b,{pose:'fall',lim:null,tilt:p*.3,anchor:k,reached:k,prog:k+frac,zoom:CL_ZN,slipAt:b.w.lf});
+    else{const hy=-(b.hipA-3*CL_F*clSmooth(p)),loc=w=>[(w[0]-xs)/CL_F,(-w[1]-hy)/CL_F],fd=clSmooth(Math.min(1,p*2.5));
+     const L={lh:loc(b.w.lh),rh:p<.55?loc(b.w.rh):[11+Math.sin(t*14)*1.5,-22],lf:lerp(loc(b.w.lf),[-3.5+Math.sin(t*15)*1.2,19.5],fd),rf:lerp(loc(b.w.rf),[4+Math.sin(t*13)*1.2,19],fd)};
+     s={hipX:xs,hipWY:hy,lim:L,pose:'climb',anchor:k,reached:k,prog:k+frac,zoom:CL_ZN,ropeA,tools,slipAt:b.w.lf};}}
+   else if(u<.88)s=tumble((u-.54)/.34,hS,xs);
+   else s=camp(0,{pose:'slump',hipWY:sit,reached:k,prog:0,banner:(u-.88)/.12});}}
+ s.tier=tier;s.u=u;return s;}
 function clParts(A,s,now){const P=A.parts,ev=A.ev,u=s.u,hy=s.hipWY,hx=s.hipX;
- const add=(n,o)=>{for(let i=0;i<n;i++)P.push(Object.assign({x:hx+(Math.random()-.5)*10,y:hy-20,vx:(Math.random()-.5)*40,vy:-20-Math.random()*30,life:1,r:2+Math.random()*2.5},o()));};
- if(u>.05&&!ev.chalk&&A.tier>0){ev.chalk=1;add(7,()=>({col:'rgba(255,255,255,.85)',y:hy-4,vy:-10-Math.random()*20,g:-6,dec:.9}));}
- if(!A.ok&&u>.46&&!ev.crumble){ev.crumble=1;add(9,()=>({col:clMix(A.S.rockD,'#000000',.2),x:hx-2+(Math.random()-.5)*8,y:hy-36,vx:(Math.random()-.5)*50,vy:-30+Math.random()*20,g:420,dec:.55,r:1.5+Math.random()*2.5,rock:1}));}
- if(!A.ok&&u>.74&&!ev.dust){ev.dust=1;add(10,()=>({col:'rgba(235,225,210,.8)',y:hy+15,vx:(Math.random()-.5)*90,vy:-12-Math.random()*18,g:20,dec:1.2,r:3+Math.random()*4}));}
- if(A.ok&&u>.86&&!ev.spark){ev.spark=1;add(14,()=>({col:Math.random()<.5?A.S.acc:'#FFFFFF',y:hy-20,vx:(Math.random()-.5)*110,vy:-60-Math.random()*60,g:160,dec:.8,r:1.8+Math.random()*1.8}));if(A.from+1>=CLIMB_N)confetti(70);}
+ const add=(n,o)=>{for(let i=0;i<n;i++)P.push(Object.assign({x:hx+(Math.random()-.5)*10,y:hy,vx:(Math.random()-.5)*40,vy:-20-Math.random()*30,life:1,r:1.4+Math.random()*1.8},o()));};
+ if(u>.05&&!ev.chalk&&A.tier>0){ev.chalk=1;add(6,()=>({col:'rgba(255,255,255,.7)',x:hx+(Math.random()-.5)*4,y:hy+2*CL_F,vx:(Math.random()-.5)*14,vy:-8-Math.random()*10,g:-4,dec:1.1}));}
+ if(s.slipAt&&!ev.crumble){ev.crumble=1;const w=s.slipAt;add(9,()=>({col:clMix(A.S.rockD,'#000000',.25),x:w[0]+(Math.random()-.5)*6,y:-w[1],vx:(Math.random()-.5)*36,vy:-10+Math.random()*16,g:520,dec:.6,r:1.2+Math.random()*2,rock:1}));}
+ if(s.bounce!=null&&s.bounce!==ev.b){ev.b=s.bounce;add(6,()=>({col:'rgba(235,225,210,.55)',y:hy+6*CL_F,vx:(Math.random()-.5)*50,vy:-8-Math.random()*12,g:12,dec:1.4,r:2+Math.random()*2.5}));}
+ if(!A.ok&&u>.88&&!ev.dust){ev.dust=1;add(8,()=>({col:'rgba(235,225,210,.6)',y:hy+8*CL_F,vx:(Math.random()-.5)*60,vy:-6-Math.random()*10,g:10,dec:1.3,r:2.5+Math.random()*3}));}
+ if(A.ok&&u>.86&&!ev.top){ev.top=1;if(A.from+1>=CLIMB_N)confetti(70);}
  const dt=Math.min(.05,(now-(A.last||now))/1000);A.last=now;
  for(const p of P){p.vy+=(p.g||0)*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt*(p.dec||1);}
  A.parts=P.filter(p=>p.life>0);}
 /* Draw one frame. s is the climber's state, from clStill() or clMoveState(). */
 function clDraw(cv,s,now,A){const dpr=Math.min(3,window.devicePixelRatio||1),W=cv.clientWidth||320,H=cv.clientHeight||210;
  if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);}
- const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);const day=sess.day||dk(),S=sceneFor(day),M=clMtn(day),L=clLook(),cx=W/2,base=H*.8,t=now/1000;
- const z=CL_Z,camY=s.hipWY+16+(s.shake?Math.sin(now/22)*s.shake:0),camX=s.hipX*.75,X=wx=>cx+(wx-camX)*z,Y=wy=>base+(wy-camY)*z,alt=-camY;
+ const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);const day=sess.day||dk(),S=sceneFor(day),M=clMtn(day),L=clLook(),cx=W/2,base=H*.64,t=now/1000;
+ const z=s.zoom||CL_ZN,camY=s.hipWY+CL_HO*.35+(s.shake?Math.sin(now/22)*s.shake:0),camX=s.hipX*.85,X=wx=>cx+(wx-camX)*z,Y=wy=>base+(wy-camY)*z,alt=-camY;
  /* sky */
  const sg=c.createLinearGradient(0,0,0,H);sg.addColorStop(0,S.sky);sg.addColorStop(1,clMix(S.sky,S.stars?'#000000':'#FFFFFF',.16));c.fillStyle=sg;c.fillRect(0,0,W,H);
  const sr=clRng(clSeed(day+'sky'));
@@ -1397,6 +1441,11 @@ function clDraw(cv,s,now,A){const dpr=Math.min(3,window.devicePixelRatio||1),W=c
   c.save();poly(Lp,Rp);c.clip();
   /* forest or meadow band at the bottom */
   if(alt-(H-base)/z<M.treeTop+40){const gy=Y(-(M.treeTop||CL_G*.8));c.fillStyle=clMix(S.fg,S.rockL,.15);c.beginPath();c.moveTo(0,H);const off=camX*z,s0=Math.floor((off-20)/22);for(let i=s0;i<=s0+Math.ceil(W/22)+2;i++)c.lineTo(i*22-off+cx-W/2,gy-clHash(i)*12);c.lineTo(W,H);c.fill();}
+  /* rock strata and cracks, so the face reads as rock up close */
+  {c.lineWidth=Math.max(1,1.2*z);const st=24;for(let a=Math.floor(aLo/st)*st;a<aHi;a+=st){c.strokeStyle=clHash(a*.37+3)<.5?'rgba(0,0,0,.08)':'rgba(255,255,255,.07)';c.beginPath();
+    for(let wx=-M.Wb/2-40,i=0;wx<=M.Wb/2+40;wx+=26,i++){const wy=-(a+wx*.13+Math.sin(wx*.031+a)*4+(clHash(a+i*7.1)-.5)*5);i?c.lineTo(X(wx),Y(wy)):c.moveTo(X(wx),Y(wy));}c.stroke();}
+   c.strokeStyle='rgba(0,0,0,.13)';for(let a=Math.floor(aLo/40)*40;a<aHi;a+=40)for(let q=0;q<4;q++){const h1=clHash(a*1.3+q*17),h2=clHash(a*2.1+q*29),wx=(h1-.5)*M.Wb*.7,len=16+h2*34;
+    c.beginPath();c.moveTo(X(wx),Y(-a));c.lineTo(X(wx+(h2-.5)*9),Y(-a-len*.55));c.lineTo(X(wx+(h1-.5)*7),Y(-a-len));c.stroke();}}
   /* crags, denser and darker as the mountain gets steeper */
   for(const g of M.crags){if(g.a<aLo-30||g.a>aHi+30)continue;const x=X(g.x),y=Y(-g.a),z=g.s*(.5+g.a/M.As*.5);c.fillStyle=clMix(g.x<M.ridge(g.a)?S.rockL:S.rockD,'#000000',.22);c.globalAlpha=.55;c.beginPath();c.moveTo(x-z,y+z*.2);c.lineTo(x-z*.45,y-z*.32);c.lineTo(x+z*.5,y-z*.38);c.lineTo(x+z,y+z*.15);c.closePath();c.fill();c.strokeStyle=clMix(S.rockL,'#FFFFFF',.4);c.beginPath();c.moveTo(x-z*.95,y+z*.15);c.lineTo(x-z*.45,y-z*.32);c.lineTo(x+z*.5,y-z*.38);c.stroke();c.globalAlpha=1;}
   /* snowfields, and a snowcap on top */
@@ -1405,7 +1454,7 @@ function clDraw(cv,s,now,A){const dpr=Math.min(3,window.devicePixelRatio||1),W=c
     {let i=0;for(let x=X(M.R(capA));x>X(-M.L(capA));x-=9,i++)c.lineTo(x,Y(-capA)+(i%2?3:12+clHash(i+capA)*8));}c.closePath();c.fill();
     c.fillStyle=S.snowD||clMix(scol,'#000000',.12);c.beginPath();for(let a=capA;a<=M.top;a+=6)c.lineTo(X(M.ridge(a)),Y(-a));for(let a=M.top;a>=capA;a-=6)c.lineTo(X(M.R(a)),Y(-a));c.closePath();c.fill();}}
   /* ice streaks or lava cracks high up */
-  if(aHi>3*CL_G){const ir=clRng(clSeed(day+'ice'));for(let i=0;i<10;i++){const a=CL_G*(6+ir()*4),x=(ir()*2-1)*Math.min(M.L(a),M.R(a))*.6,len=8+ir()*14;if(a<aLo-40||a>aHi+40)continue;
+  if(aHi>.3*CLIMB_N*CL_G){const ir=clRng(clSeed(day+'ice'));for(let i=0;i<10;i++){const a=CL_G*CLIMB_N*(.6+ir()*.4),x=(ir()*2-1)*Math.min(M.L(a),M.R(a))*.6,len=8+ir()*14;if(a<aLo-40||a>aHi+40)continue;
    c.strokeStyle=S.lava?'rgba(255,110,40,.85)':S.snow?'rgba(225,242,255,.55)':'rgba(0,0,0,.14)';c.lineWidth=S.lava?1.6:2;c.beginPath();c.moveTo(X(x),Y(-a));c.lineTo(X(x+(ir()-.5)*8),Y(-a)+len);c.stroke();}}
   /* trees (or palms, or wheat) low on the mountain */
   for(const tr of M.trees){if(tr.a<aLo-30||tr.a>aHi+30)continue;const x=X(tr.x),y=Y(-tr.a),z=tr.s*(S.palms?8:6.5);
@@ -1420,59 +1469,102 @@ function clDraw(cv,s,now,A){const dpr=Math.min(3,window.devicePixelRatio||1),W=c
  /* the route: dashed ahead, solid where you've climbed */
  const prog=s.prog!=null?s.prog:(s.reached||0);c.lineCap='round';c.lineJoin='round';
  for(let k=0;k<CLIMB_N;k++){const P=M.route[k];if(Y(-P[0][1])<-40||Y(-P[P.length-1][1])>H+40)continue;const done=Math.max(0,Math.min(1,prog-k));
-  if(k===(s.anchor||0)){c.strokeStyle=S.trail;c.globalAlpha=.55;c.lineWidth=2.2;c.setLineDash([4,6]);c.beginPath();P.forEach((p,i)=>i?c.lineTo(X(p[0]),Y(-p[1])):c.moveTo(X(p[0]),Y(-p[1])));c.stroke();c.setLineDash([]);c.globalAlpha=1;}
-  if(done>0){const aEnd=k*CL_G+done*CL_G;c.strokeStyle=S.trail;c.lineWidth=3.4;c.beginPath();c.moveTo(X(P[0][0]),Y(-P[0][1]));for(let i=1;i<P.length;i++){if(P[i][1]<=aEnd)c.lineTo(X(P[i][0]),Y(-P[i][1]));else{c.lineTo(X(clRouteX(M,k,aEnd)),Y(-aEnd));break;}}c.stroke();}}
+  if(k===(s.anchor||0)){c.strokeStyle=S.trail;c.globalAlpha=clTier(k)?.28:.5;c.lineWidth=clTier(k)?1.4:2.2;c.setLineDash([4,6]);c.beginPath();P.forEach((p,i)=>i?c.lineTo(X(p[0]),Y(-p[1])):c.moveTo(X(p[0]),Y(-p[1])));c.stroke();c.setLineDash([]);c.globalAlpha=1;}
+  if(done>0&&clTier(k)===0){const aEnd=k*CL_G+done*CL_G;c.strokeStyle=S.trail;c.lineWidth=Math.max(2,3.4*z);c.beginPath();c.moveTo(X(P[0][0]),Y(-P[0][1]));for(let i=1;i<P.length;i++){if(P[i][1]<=aEnd)c.lineTo(X(P[i][0]),Y(-P[i][1]));else{c.lineTo(X(clRouteX(M,k,aEnd)),Y(-aEnd));break;}}c.stroke();}}
  /* one camp at a time: the one you're at, and the next one only as you reach it */
  const here=s.anchor||0,shown=[here];if(s.prog!=null&&s.prog>here+.7&&here<CLIMB_N)shown.push(here+1);
- for(const k of shown){const x=X(M.camps[k]),y=Y(-k*CL_G);if(y<-30||y>H+30)continue;c.globalAlpha=k===here?1:Math.min(1,(s.prog-here-.7)/.25);
-  if(k<CLIMB_N){c.fillStyle=clMix(S.rockL,'#FFFFFF',.25);c.beginPath();c.ellipse(x+4,y+1,24,5,0,0,Math.PI*2);c.fill();c.fillStyle='rgba(0,0,0,.18)';c.beginPath();c.ellipse(x+4,y+3,24,3.5,0,0,Math.PI);c.fill();clTent(c,x+16,y,S);if(k>0)clFlag(c,x-13,y,S.acc,10);}
-  else clFlag(c,x+2,y,S.acc,22);c.globalAlpha=1;}
+ for(const k of shown){const x=X(M.camps[k]),y=Y(-k*CL_G),cs=z*2.5;if(y<-80||y>H+80)continue;c.globalAlpha=k===here?1:Math.min(1,(s.prog-here-.7)/.25);c.save();c.translate(x,y);c.scale(cs,cs);
+  if(k<CLIMB_N){c.fillStyle=clMix(S.rockL,'#FFFFFF',.2);c.beginPath();c.ellipse(4,1,24,5,0,0,Math.PI*2);c.fill();c.fillStyle='rgba(0,0,0,.2)';c.beginPath();c.ellipse(4,3,24,3.5,0,0,Math.PI);c.fill();clTent(c,16,0,S);if(k>0)clFlag(c,-13,0,S.acc,10);}
+  else clFlag(c,-15,0,S.acc,20);c.restore();c.globalAlpha=1;}
+ /* holds and protection on the pitch ahead */
+ {const k=s.anchor||0;if(k<CLIMB_N&&clTier(k)>0){const ice=clTier(k)>=2;
+  for(const h of clHolds(day,M,k)){const x=X(h[0]),y=Y(-h[1]),r=(h[2]?2.2:1.9)*CL_F*z;if(y<-20||y>H+20)continue;
+   if(ice){c.fillStyle='rgba(255,255,255,.55)';c.beginPath();c.moveTo(x-r,y);c.lineTo(x,y-r*.6);c.lineTo(x+r,y+r*.1);c.lineTo(x+r*.2,y+r*.5);c.closePath();c.fill();c.fillStyle='rgba(20,40,70,.45)';c.fillRect(x-r*.45,y-r*.12,r*.9,Math.max(1,r*.22));}
+   else{c.fillStyle=clMix(h[0]<M.ridge(h[1])?S.rockL:S.rockD,'#000000',.38);c.beginPath();c.moveTo(x-r,y+r*.35);c.lineTo(x-r*.55,y-r*.45);c.lineTo(x+r*.6,y-r*.5);c.lineTo(x+r,y+r*.2);c.lineTo(x+r*.2,y+r*.6);c.closePath();c.fill();
+    c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=Math.max(.8,.9*z);c.beginPath();c.moveTo(x-r*.55,y-r*.45);c.lineTo(x+r*.6,y-r*.5);c.stroke();}}
+  for(const q of clPro(M,k)){const x=X(q[0]),y=Y(-q[1]),u=CL_F*z;if(y<-30||y>H+30)continue;c.fillStyle='#9AA1AE';c.beginPath();c.arc(x,y,1.1*u,0,Math.PI*2);c.fill();
+   c.strokeStyle=ice?'#C8CDD6':'#7E8696';c.lineWidth=Math.max(1,.7*u);c.beginPath();c.moveTo(x,y);c.lineTo(x,y+(ice?2:1.2)*u);c.stroke();
+   c.strokeStyle=S.acc;c.lineWidth=Math.max(1.2,.9*u);c.beginPath();c.moveTo(x,y+1.4*u);c.lineTo(x,y+3.6*u);c.stroke();
+   c.strokeStyle='#C8CDD6';c.lineWidth=Math.max(.8,.5*u);c.beginPath();c.ellipse(x,y+4.6*u,.9*u,1.3*u,0,0,Math.PI*2);c.stroke();}}}
  /* weather on the headwall: wind and snow (or embers, or rain) */
- if(s.tier>=3||S.storm||S.flakes||alt>8*CL_G){const heavy=s.tier>=3||alt>8.5*CL_G,n=heavy?34:S.flakes||S.storm?18:10,r=clRng(77);
+ if(s.tier>=3||S.storm||S.flakes||alt>.8*CLIMB_N*CL_G){const heavy=s.tier>=3||alt>.85*CLIMB_N*CL_G,n=heavy?34:S.flakes||S.storm?18:10,r=clRng(77);
   c.fillStyle=S.lava?'rgba(255,150,80,.85)':S.storm&&!heavy?'rgba(220,230,255,.6)':S.snow||S.flakes?'rgba(255,255,255,.88)':'rgba(255,245,225,.55)';
   for(let i=0;i<n;i++){const sp=40+r()*60,x=((r()*W+t*sp*(heavy?1.8:.6))%(W+20))-10,y=((r()*H+t*sp)%(H+10))-5;if(S.storm&&!heavy){c.fillRect(x,y,1,7);}else{c.beginPath();c.arc(x,y,1+r()*1.4,0,Math.PI*2);c.fill();}}
   if(heavy){c.strokeStyle='rgba(255,255,255,.4)';c.lineWidth=1.2;for(let i=0;i<4;i++){const y=(r()*H+t*30)%H,x=((t*260+r()*W)%(W+120))-120;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+40,y-5,x+90,y+2);c.stroke();}}
   if(S.storm&&(Math.floor(t*10)%47===0)){c.fillStyle='rgba(255,255,255,.25)';c.fillRect(0,0,W,H);}}
  /* the rope, from the anchor at the last camp up to the harness */
- const hx=X(s.hipX),hy=Y(s.hipWY),ax=X(M.camps[s.anchor||0])-2,ay=Y(-(s.anchor||0)*CL_G)-1;
- if(Math.hypot(hx-ax,hy-ay)>6){c.strokeStyle=L.rope;c.lineWidth=2;c.beginPath();c.moveTo(ax,ay);const midx=(ax+hx)/2-6,midy=(ay+hy)/2+Math.min(14,Math.abs(ay-hy)*.15+4);c.quadraticCurveTo(midx,midy,hx,hy+1);c.stroke();}
- clClimber(c,hx,hy,.82,L,s,now);
- if(A){for(const p of A.parts){c.globalAlpha=Math.max(0,Math.min(1,p.life));c.fillStyle=p.col;c.beginPath();if(p.rock)c.rect(X(p.x)-p.r/2,Y(p.y)-p.r/2,p.r,p.r);else c.arc(X(p.x),Y(p.y),p.r,0,Math.PI*2);c.fill();}c.globalAlpha=1;}
- if(s.banner!=null&&A){const b=Math.min(1,s.banner*5),sc=b<1?b*1.12:1+Math.sin(now/120)*.015,ok=A.ok,big=ok?(A.from+1>=CLIMB_N?'SUMMIT!':'CAMP '+(A.from+1)):'SLIPPED!',sub=ok?(A.from+1>=CLIMB_N?'Ten for ten':CL_TIER[clTier(A.from+1)]+' ahead'):(A.from?'Caught at Camp '+A.from:'Caught at base camp');
-  c.save();c.translate(cx,H*.22);c.scale(sc,sc);c.font='700 28px "Barlow Condensed","Arial Narrow",sans-serif';const w1=c.measureText(big).width;c.font='600 13px "Barlow Condensed","Arial Narrow",sans-serif';const w2=c.measureText(sub).width,bw=Math.max(w1,w2)+34;
-  c.fillStyle=ok?S.btn:'#B3261E';clRound(c,-bw/2,-24,bw,50,12);c.fill();c.fillStyle=ok?S.btnInk:'#FFFFFF';c.textAlign='center';c.font='700 28px "Barlow Condensed","Arial Narrow",sans-serif';c.fillText(big,0,6);c.font='600 13px "Barlow Condensed","Arial Narrow",sans-serif';c.globalAlpha=.85;c.fillText(sub,0,21);c.globalAlpha=1;c.restore();}}
+ const hx=X(s.hipX),hy=Y(s.hipWY),sc=z*CL_F,rk=s.anchor||0;
+ if(rk<CLIMB_N&&clTier(rk)>0&&!s.noRope){const pts=[[M.camps[rk]-3*CL_F,-(rk*CL_G+3*CL_F)]];for(const q of clPro(M,rk))if(q[1]<=(s.ropeA??-1))pts.push([q[0],-q[1]-4.6*CL_F]);
+  const P=pts.map(q=>[X(q[0]),Y(q[1])]);P.push([hx,hy+sc*.8]);
+  if(Math.hypot(P[P.length-1][0]-P[0][0],P[P.length-1][1]-P[0][1])>8){c.strokeStyle=L.rope;c.lineWidth=Math.max(1.3,sc*.8);c.beginPath();c.moveTo(P[0][0],P[0][1]);
+   for(let i=1;i<P.length;i++){const a=P[i-1],b=P[i],sag=i===P.length-1&&s.taut?0:Math.min(10*z,Math.hypot(b[0]-a[0],b[1]-a[1])*.08);c.quadraticCurveTo((a[0]+b[0])/2-sag*.3,(a[1]+b[1])/2+sag,b[0],b[1]);}c.stroke();}}
+ clClimber(c,hx,hy,sc,L,s,now);
+ if(A){for(const p of A.parts){c.globalAlpha=Math.max(0,Math.min(1,p.life));c.fillStyle=p.col;const pr=p.r*z/.6;c.beginPath();if(p.rock)c.rect(X(p.x)-pr/2,Y(p.y)-pr/2,pr,pr);else c.arc(X(p.x),Y(p.y),pr,0,Math.PI*2);c.fill();}c.globalAlpha=1;}
+ if(s.banner!=null&&A){const b=clSmooth(Math.min(1,s.banner*4)),ok=A.ok,big=ok?(A.from+1>=CLIMB_N?'Summit':'Camp '+(A.from+1)):'Slipped',sub=ok?(A.from+1>=CLIMB_N?'Five for five':CL_TIER[clTier(A.from+1)]+' ahead'):(A.from?'Fell from Camp '+A.from:'Back to base camp');
+  c.save();c.globalAlpha=b;c.translate(cx,H*.17+(1-b)*8);c.font='700 28px "Barlow Condensed","Arial Narrow",sans-serif';const w1=c.measureText(big).width;c.font='600 13px "Barlow Condensed","Arial Narrow",sans-serif';const w2=c.measureText(sub).width,bw=Math.max(w1,w2)+34;
+  c.fillStyle=ok?S.btn:'#B3261E';clRound(c,-bw/2,-24,bw,50,12);c.fill();c.fillStyle=ok?S.btnInk:'#FFFFFF';c.textAlign='center';c.font='700 28px "Barlow Condensed","Arial Narrow",sans-serif';c.fillText(big,0,6);c.font='600 13px "Barlow Condensed","Arial Narrow",sans-serif';c.globalAlpha=b*.85;c.fillText(sub,0,21);c.restore();}}
 function clRound(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();}
 function clTent(c,x,y,S){c.fillStyle=S.hot;c.beginPath();c.moveTo(x-12,y);c.lineTo(x,y-14);c.lineTo(x+12,y);c.fill();c.fillStyle=clMix(S.hot,'#000000',.4);c.beginPath();c.moveTo(x-3,y);c.lineTo(x,y-8);c.lineTo(x+3,y);c.fill();}
 function clFlag(c,x,y,col,h){c.strokeStyle='#F4EEDC';c.lineWidth=1.6;c.beginPath();c.moveTo(x,y);c.lineTo(x,y-h);c.stroke();c.fillStyle=col;c.beginPath();c.moveTo(x+.8,y-h);c.lineTo(x+h*.62,y-h+h*.22);c.lineTo(x+.8,y-h+h*.44);c.fill();}
 function clLabel(c,txt,x,y,S,W){c.font='600 11px "Barlow Condensed","Arial Narrow",sans-serif';const w=c.measureText(txt).width+12;let lx=Math.max(4,Math.min(W-w-4,x-w));c.fillStyle='rgba(10,12,24,.52)';clRound(c,lx,y-9,w,16,8);c.fill();c.fillStyle='#FFFFFF';c.textAlign='left';c.fillText(txt,lx+6,y+3);}
 function clIK(r,t,a,b,bend){let dx=t[0]-r[0],dy=t[1]-r[1],d=Math.hypot(dx,dy)||.001;if(d>a+b-.05){const k=(a+b-.05)/d;dx*=k;dy*=k;d=a+b-.05;}
  const ang=Math.atan2(dy,dx),cc=Math.acos(Math.max(-1,Math.min(1,(a*a+d*d-b*b)/(2*a*d)))),e=ang+bend*cc;return{el:[r[0]+a*Math.cos(e),r[1]+a*Math.sin(e)],end:[r[0]+dx,r[1]+dy]};}
-/* The climber, seen from behind, facing the wall. Limb targets are set by the pose; elbows and knees come from a two-bone solve. */
-function clClimber(c,x,y,sc,L,s,now){const t=now/1000,pose=s.pose;let la,ra,ll,rl,hd=0,lean=0;
+/* The climber, seen from behind, facing the wall: helmet, pack, harness with gear and chalk bag, and real limb lengths
+ (about seven heads tall). Hands and feet go to s.lim targets (figure units, hip at the origin) when given, otherwise to
+ the pose's own; elbows and knees come from a two-bone solve and point outward. Light comes from the upper left, and on
+ the wall the figure casts a soft shadow onto the rock. Ice tools and crampons on the steep pitches, poles on the hike. */
+function clClimber(c,x,y,sc,L,s,now){const t=now/1000,pose=s.pose,br=Math.sin(now/700)*.5;let la,ra,ll,rl,hd=0,poles=false;const tools=!!s.tools;
  switch(pose){
-  case 'chalk':{const q=Math.sin((s.pp||0)*Math.PI);la=[-8,-2];ra=[2+q*2,3-q*3];ll=[-4.5,16];rl=[4.5,16];break;}
-  case 'climb':{const m=s.m||0,f=s.f||0,left=m%2===0,reach=f<.4?f/.4:1,pull=f<.4?0:(f-.4)/.6,ah=f<.4?-19-16*reach:-35+8*pull,oh=f<.4?-27:-27+8*pull,hi=f<.4?14:14-6*Math.sin(pull*Math.PI);
-   la=[-7,left?ah:oh];ra=[7,left?oh:ah];ll=[-6,left?14:hi];rl=[6,left?hi:14];break;}
-  case 'hike':{const st=s.step||0,sw=Math.sin(st*Math.PI);la=[-9,-3+sw*3];ra=[9,-3-sw*3];ll=[-4,16-Math.max(0,sw)*5];rl=[4,16-Math.max(0,-sw)*5];break;}
-  case 'cheer':{const w=Math.sin(now/140)*2;la=[-10,-33+w];ra=[10,-33-w];ll=[-4.5,16];rl=[4.5,16];break;}
-  case 'hang':{const w=Math.sin(t*9)*3;la=[-2,-38];ra=[11+w,-12+w];ll=[-3+w*.5,17];rl=[5-w*.5,16];break;}
-  case 'fall':{const w=Math.sin(t*20)*4;la=[-11,-30+w];ra=[11,-31-w];ll=[-8,12];rl=[7,14];break;}
-  case 'slump':{la=[-9,3];ra=[9,4];ll=[-10,7];rl=[10,8];hd=2;lean=.08;break;}
-  default:{const br=Math.sin(now/600)*.6;la=[-8,-2+br];ra=[8,-2+br];ll=[-4.5,16];rl=[4.5,16];}}
- c.save();c.translate(x,y);c.scale(sc,sc);if(s.tilt)c.rotate(s.tilt);if(lean)c.rotate(lean);c.lineCap='round';c.lineJoin='round';
- const limb=(root,tgt,a,b,bend,col,wid,endCol,endR)=>{const k=clIK(root,tgt,a,b,bend);c.strokeStyle=col;c.lineWidth=wid;c.beginPath();c.moveTo(root[0],root[1]);c.lineTo(k.el[0],k.el[1]);c.lineTo(k.end[0],k.end[1]);c.stroke();c.fillStyle=endCol;c.beginPath();c.ellipse(k.end[0],k.end[1],endR*1.15,endR,0,0,Math.PI*2);c.fill();};
- limb([-3.2,0],ll,9.5,9.5,1,L.pants,4.4,'#1E1F26',2.4);limb([3.2,0],rl,9.5,9.5,-1,L.pants,4.4,'#1E1F26',2.4);
- c.fillStyle=L.jacket;clRound(c,-6.6,-17.5,13.2,18.5,4);c.fill();
- c.fillStyle=clMix(L.jacket,'#000000',.28);clRound(c,-4.6,-15.5,9.2,10.5,2.5);c.fill();
- c.fillStyle='#2A2B33';c.fillRect(-6.4,-1.5,12.8,2.6);c.fillStyle='#F2F2F2';c.beginPath();c.arc(3.5,1,1.5,0,Math.PI*2);c.fill();
- limb([-5.5,-15],la,8,8.5,-1,L.jacket,3.8,L.skin,2.1);limb([5.5,-15],ra,8,8.5,1,L.jacket,3.8,L.skin,2.1);
- c.fillStyle=L.skin;c.fillRect(-1.6,-21+hd,3.2,3);c.beginPath();c.arc(0,-23.5+hd,5.3,0,Math.PI*2);c.fill();
- c.fillStyle=L.helmet;c.beginPath();c.arc(0,-24.2+hd,5.9,Math.PI,0);c.lineTo(6.6,-23.4+hd);c.lineTo(-6.6,-23.4+hd);c.closePath();c.fill();
- c.fillStyle='rgba(255,255,255,.35)';c.beginPath();c.arc(-2.2,-27.2+hd,1.4,0,Math.PI*2);c.fill();
- c.restore();}
+  case 'chalk':{const q=Math.sin((s.pp||0)*Math.PI);la=[-8.3,-1];ra=[1+q*1.2,3-q*2.5];ll=[-4.5,19];rl=[4.5,19];break;}
+  case 'hike':{const st=(s.j||0)+(s.f||0),sw=Math.sin(st*Math.PI);la=[-8.6,-3.5+sw*2.2];ra=[8.6,-3.5-sw*2.2];ll=[-4,19];rl=[4,19];poles=true;break;}
+  case 'climb':{la=[-7,-30];ra=[7,-30];ll=[-5,16];rl=[5,16];break;}
+  case 'cheer':{const w=Math.sin(now/300)*.8;la=[-8.3,-1+br];ra=[6.4,-36.4+w];ll=[-4.5,19];rl=[4.5,19];break;}
+  case 'summit':{const w=Math.sin(now/300)*.8;la=[-7.4,-36.4-w];ra=[7.4,-36.4+w];ll=[-4.8,19];rl=[4.8,19];break;}
+  case 'hang':{const w=Math.sin(t*6)*1.2;la=[-1.2,-31];ra=[1.3,-26];ll=[-4+w,18];rl=[4.5+w,17.5];break;}
+  case 'lower':{const sw=Math.sin((s.step||0)*Math.PI);la=[-1.2,-30];ra=[1.4,-25];ll=[-5,12.5+sw*3];rl=[5,12.5-sw*3];break;}
+  case 'fall':{const w=Math.sin(t*16)*2.5;la=[-12,-27+w];ra=[12,-25-w];ll=[-7+w*.4,16];rl=[7-w*.4,17];break;}
+  case 'slump':{la=[-8.4,2.5];ra=[8.4,2.5];ll=[-11,7.5];rl=[11,7.5];hd=1.2;break;}
+  default:{la=[-8.3,-1+br];ra=[8.3,-1+br];ll=[-4.5,19];rl=[4.5,19];}}
+ if(s.lim){la=s.lim.lh||la;ra=s.lim.rh||ra;ll=s.lim.lf||ll;rl=s.lim.rf||rl;}
+ const onWall=pose==='climb'||pose==='hang'||pose==='lower'||pose==='fall';
+ c.save();c.translate(x,y);c.scale(sc,sc);if(s.tilt)c.rotate(s.tilt);if(s.lean)c.rotate(s.lean);c.lineCap='round';c.lineJoin='round';
+ const draw=mono=>{const col=k=>mono||k,dk=(k,a)=>mono||clMix(k,'#000000',a);
+  const seg=(p,q,w,cl)=>{c.strokeStyle=cl;c.lineWidth=w;c.beginPath();c.moveTo(p[0],p[1]);c.lineTo(q[0],q[1]);c.stroke();};
+  const dot=(p,r,cl,rx)=>{c.fillStyle=cl;c.beginPath();c.ellipse(p[0],p[1],rx||r,r,0,0,Math.PI*2);c.fill();};
+  const leg=(hj,tg,bend,shade)=>{const k=clIK(hj,tg,10,9.6,bend),pc=dk(L.pants,shade);seg(hj,k.el,4.9,pc);seg(k.el,k.end,4.1,pc);dot(k.el,2.05,pc);
+   dot([k.end[0],k.end[1]+.5],1.9,col('#23252D'),2.6);
+   if(tools&&!mono){c.strokeStyle='#AEB4BF';c.lineWidth=.55;c.beginPath();c.moveTo(k.end[0]-2,k.end[1]+2.4);c.lineTo(k.end[0]+2,k.end[1]+2.4);c.stroke();}};
+  const arm=(sh,tg,bend,shade,side)=>{const k=clIK(sh,tg,8.6,8.2,bend),jc=dk(L.jacket,shade);seg(sh,k.el,4,jc);seg(k.el,k.end,3.3,jc);dot(k.el,1.7,jc);
+   if(tools){const tip=[k.end[0]+side*1.1,k.end[1]-6.6];seg(k.end,tip,1.15,col('#30343F'));seg([tip[0]-2.3,tip[1]+.3],[tip[0]+2.3,tip[1]-.2],1.05,col('#C8CDD6'));}
+   if(poles){const tip=[k.end[0]+side*1.6,19.6];seg(k.end,tip,.85,col('#3A3F4C'));dot(tip,.7,col('#3A3F4C'),1.4);}
+   dot(k.end,1.55,col(L.skin));};
+  leg([-3,.6],ll,1,0);leg([3,.6],rl,-1,.16);
+  arm([-5.3,-16.4],la,-1,0,-1);arm([5.3,-16.4],ra,1,.18,1);
+  /* torso, lit on the left */
+  c.beginPath();c.moveTo(-5.8,-17.3);c.quadraticCurveTo(0,-19,5.8,-17.3);c.lineTo(4.5,-4);c.quadraticCurveTo(4.8,1.3,3.6,1.7);c.lineTo(-3.6,1.7);c.quadraticCurveTo(-4.8,1.3,-4.5,-4);c.closePath();
+  c.fillStyle=col(L.jacket);c.fill();
+  if(!mono){c.save();c.clip();c.fillStyle='rgba(0,0,0,.16)';c.fillRect(.6,-20,7,24);c.fillStyle='rgba(255,255,255,.1)';c.fillRect(-6,-20,1.6,24);c.restore();
+   /* pack and straps */
+   c.fillStyle='#2A2E3A';c.fillRect(-4.4,-17.8,1.1,4);c.fillRect(3.3,-17.8,1.1,4);
+   c.fillStyle='#3C4252';clRound(c,-4.2,-16.6,8.4,11.6,2.2);c.fill();c.fillStyle='#4A5163';clRound(c,-3.9,-17.6,7.8,3.2,1.4);c.fill();
+   c.fillStyle='rgba(0,0,0,.18)';c.fillRect(.4,-16.4,3.6,11.2);c.fillStyle='#2A2E3A';c.fillRect(-4.2,-10.6,8.4,.8);
+   /* harness: waist belt, leg loops, gear, chalk bag */
+   c.fillStyle='#2A2B33';clRound(c,-4.7,-1.3,9.4,2.5,1);c.fill();c.strokeStyle='#2A2B33';c.lineWidth=1.1;
+   c.beginPath();c.ellipse(-3,2.4,2.5,1.2,0,0,Math.PI*2);c.stroke();c.beginPath();c.ellipse(3,2.4,2.5,1.2,0,0,Math.PI*2);c.stroke();
+   c.strokeStyle='#C8CDD6';c.lineWidth=.6;c.beginPath();c.ellipse(-5,.9,.7,1.1,0,0,Math.PI*2);c.stroke();c.beginPath();c.ellipse(5,.9,.7,1.1,0,0,Math.PI*2);c.stroke();
+   c.fillStyle=L.rope;c.fillRect(-5.4,1.6,.8,1.6);c.fillStyle='#E8E2D2';clRound(c,-1.6,.6,3.2,3,1);c.fill();c.fillStyle='rgba(0,0,0,.2)';c.fillRect(-1.6,.6,3.2,.7);}
+  /* neck, hair, helmet */
+  c.fillStyle=col(L.skin);c.fillRect(-1.3,-20.2,2.6,2.6);c.beginPath();c.arc(0,-22.3+hd,3.35,0,Math.PI*2);c.fill();
+  if(!mono){c.fillStyle='#2A2321';c.beginPath();c.ellipse(0,-21.2+hd,3.1,1.8,0,0,Math.PI*2);c.fill();}
+  c.fillStyle=col(L.helmet);c.beginPath();c.arc(0,-22.9+hd,3.8,Math.PI,0);c.lineTo(3.9,-22.1+hd);c.lineTo(-3.9,-22.1+hd);c.closePath();c.fill();
+  if(!mono){c.fillStyle=clMix(L.helmet,'#000000',.3);c.fillRect(-3.9,-22.4+hd,7.8,.7);c.fillRect(-1.6,-25.6+hd,.7,1.6);c.fillRect(.9,-25.6+hd,.7,1.6);
+   c.fillStyle='rgba(255,255,255,.35)';c.beginPath();c.ellipse(-1.6,-25.2+hd,1.1,.6,-.5,0,Math.PI*2);c.fill();}};
+ if(onWall){c.save();c.translate(2.2,1.6);c.globalAlpha=.2;draw('#000000');c.restore();c.globalAlpha=1;}
+ else{c.fillStyle='rgba(0,0,0,.2)';c.beginPath();c.ellipse(0,pose==='slump'?8.4:20.2,pose==='slump'?12:7,1.5,0,0,Math.PI*2);c.fill();}
+ draw(null);c.restore();}
 function clMount(){const cv=$('#clcv');if(!cv||!sess||!sess.climb)return;if(sess.clAnim&&!clA){sess.clAnim=false;renderSession(true);return;}if(!clA)requestAnimationFrame(now=>{if(!clA&&$('#clcv'))clDraw($('#clcv'),clStill(),now,null);});}
 function clPlay(ok,done){const from=Math.min(CLIMB_N-1,sess.res.filter(x=>x.ok).length-(ok?1:0)),tier=clTier(from);
- clA={ok,from,tier,S:sceneFor(sess.day),t0:performance.now(),dur:ok?[2300,2500,2800,3100][tier]:3000,parts:[],ev:{},done};
+ clA={ok,from,tier,S:sceneFor(sess.day),t0:performance.now(),dur:ok?[3000,3300,3600,3900][tier]:3400,parts:[],ev:{},done};
  const loop=now=>{const A=clA;if(!A)return;const s=clMoveState(A,now);clParts(A,s,now);const cv=$('#clcv');if(cv)clDraw(cv,s,now,A);
   if(s.u>=1){if(!A.held){A.held=now;}if(now-A.held>420){clA=null;A.done();return;}}requestAnimationFrame(loop);};
  requestAnimationFrame(loop);}
@@ -1486,8 +1578,8 @@ function clPreview(){const cv=$('#clprev');if(!cv)return;const dpr=Math.min(3,wi
  c.fillStyle=S.rockL;c.beginPath();c.moveTo(W*.08,H);c.lineTo(W*.56,H*.1);c.lineTo(W*.62,H);c.fill();c.fillStyle=S.rockD;c.beginPath();c.moveTo(W*.56,H*.1);c.lineTo(W*.98,H);c.lineTo(W*.62,H);c.fill();
  if(S.snow){c.fillStyle=S.snow;c.beginPath();c.moveTo(W*.56,H*.1);c.lineTo(W*.65,H*.3);c.lineTo(W*.57,H*.26);c.lineTo(W*.47,H*.3);c.fill();}
  const gy=H-20;c.fillStyle=clMix(S.rockL,'#FFFFFF',.25);c.beginPath();c.ellipse(W/2,gy+2,70,9,0,0,Math.PI*2);c.fill();clTent(c,W/2+52,gy,S);
- c.strokeStyle=L.rope;c.lineWidth=3;c.beginPath();c.moveTo(W/2-46,gy);c.quadraticCurveTo(W/2-34,gy-20,W/2-3,gy-36);c.stroke();
- clClimber(c,W/2,gy-16*2.2,2.2,L,{pose:'stand'},performance.now());}
+ c.strokeStyle=L.rope;c.lineWidth=2.4;c.beginPath();c.moveTo(W/2-46,gy);c.quadraticCurveTo(W/2-30,gy-14,W/2,gy-38);c.stroke();
+ clClimber(c,W/2,gy-19*2.1,2.1,L,{pose:'stand'},performance.now());}
 function clLook0(){const L=Object.assign({},CL_DEF,state.climber||{}),o={};for(const k in CL_LOOK){const a=CL_LOOK[k];o[k]=(a[L[k]]||a[CL_DEF[k]])[0];}return o;}
 /* ---------------- Dynamic Gym (Pro) ----------------
  Adaptive training. You start at super easy and move by these rules, counting only answers given at your current level:
@@ -3683,11 +3775,11 @@ function renderIsland(){const I=isState();document.querySelectorAll('#toasts .to
 
 function heroClimb(){settleClimbs();const c=climbToday(),S=sceneFor(dk()),date=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
  if(c&&c.done)return `<section class="hero done" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}</span><span class="kicker dim">New climb in ${untilTomorrow()}</span></div>
-  <h1 class="htitle">${c.won?'Summit. Ten for ten.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}${againHTML()}
+  <h1 class="htitle">${c.won?'Summit. Five for five.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}${againHTML()}
   <div class="curvebox" id="curvebox"><div class="ctitle"><b>Your climbs</b><span>loading…</span></div></div></section>`;
  const going=!!c,ready=bankReady||liveClimb();
  return `<section class="hero" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}</span><span class="kicker dim">${date}</span></div>
-  <h1 class="htitle">${going?`You’re at ${campName(c.steps)}. <br>Nothing’s lost. Keep climbing.`:'10 questions. Each one harder. <br>One miss and you’re out.'}</h1>${hillSVG(going?c.steps:0,{day:dk()})}
+  <h1 class="htitle">${going?`You’re at ${campName(c.steps)}. <br>Nothing’s lost. Keep climbing.`:`${CLIMB_N} questions, one of each difficulty. <br>One miss and you’re out.`}</h1>${hillSVG(going?c.steps:0,{day:dk()})}
   <button class="btn big go" data-act="climb" ${ready?'':'disabled'}>${ICON.bolt}<span>${going?'Resume the climb':ready?'Start today’s climb':'Loading today’s climb…'}</span></button></section>`;}
 /* ---------------- projected LR score ----------------
  Estimates a 120–180 score as if every scored section were Logical Reasoning.
@@ -3864,7 +3956,7 @@ function renderResults(){if(!sess){go('home');return;}if(sess.exam&&sess.exam.do
  if(sess.climb){const R=!!sess.replay,X=state.climbX,c=R?(X&&X.n===sess.rn?X:{steps:sess.res.filter(x=>x.ok).length,won:false,d:sess.day,n:sess.rn,best:0}):(state.climb||{steps:0,won:false,d:dk()}),
   S=sceneFor(c.d),bonus=R?c.paidN===c.n:c.won,xp=sess.res.reduce((t,x)=>t+(x.xp||0),0)+(bonus?50:0),first=state.climb&&state.climb.d===c.d?state.climb:null;
   const box=R?`<div class="curvebox"><div class="ctitle"><b>Today on ${esc(S.name)}</b><span>${c.n+1} climbs</span></div><p class="cnote">First climb: <b>${first?(first.won?'Summit':campName(first.steps)):'not yet'}</b>. Best extra climb: <b>${(c.best||0)>=CLIMB_N?'Summit':campName(c.best||0)}</b>. Only your first climb of the day counts in your history and on the all-players chart.</p></div>`:'<div class="curvebox" id="curvebox"><div class="ctitle"><b>Your climbs</b><span>loading…</span></div></div>';
-  app.innerHTML=`<section class="hero done" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}${R?' · Climb '+(c.n+1):''}</span><span class="kicker dim">New climb in ${untilTomorrow()}</span></div><div class="stamp anim ${c.won?'':'red'}">${c.won?'Summit':'Out at '+campName(c.steps)}</div><h1 class="htitle">${c.won?'Ten for ten. Sustained.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:R?'This climb ended at base camp.':'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}${xp?`<div class="xpline"><b id="xpc">0</b><span>XP earned${bonus?' · includes +50 summit bonus':''}</span></div>`:''}${box}${againHTML(false)}</section>
+  app.innerHTML=`<section class="hero done" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}${R?' · Climb '+(c.n+1):''}</span><span class="kicker dim">New climb in ${untilTomorrow()}</span></div><div class="stamp anim ${c.won?'':'red'}">${c.won?'Summit':'Out at '+campName(c.steps)}</div><h1 class="htitle">${c.won?'Five for five. Sustained.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:R?'This climb ended at base camp.':'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}${xp?`<div class="xpline"><b id="xpc">0</b><span>XP earned${bonus?' · includes +50 summit bonus':''}</span></div>`:''}${box}${againHTML(false)}</section>
   <div class="row2 wide"><button class="btn" data-act="start-lr">${ICON.redo} Keep practicing</button><button class="btn alt" data-act="tab" data-go="home">Done</button></div>`;
   if(xp)countUp(xp);if(!R)paintCurve($('#curvebox'),c.d,c.steps);if(c.won&&!sess.cheered){sess.cheered=1;setTimeout(()=>confetti(180),300);}return;}
  if(sess.kind==='blitz'){app.innerHTML=`<section class="resh"><span class="big">${sess.score}</span><span class="cap">correct in 60 seconds · best ${state.best.blitz}</span>${sess.newBest?'<div class="stamp anim">New record</div>':''}<div class="xpline"><b id="xpc">0</b><span>XP earned</span></div></section>
@@ -4109,7 +4201,7 @@ async function boot(hot){loadLocal();
  try{window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(()=>JSON.parse(JSON.stringify({view,lessonId,openType,sess},(k,v)=>k==='autoT'?undefined:v)));}catch(e){}}
 applyTheme();
 const hot=window.claude&&window.claude.hot;
-if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,clMtn,clDraw,clRouteX,clTier,clClimber,CL_G,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},get td(){return sess&&sess.td},get is(){return state.island},get dg(){return sess&&sess.dg},dgEng:{DG_SP,DG_EN,DG_TH,DG_ORDER,DG_FX,dgNew,dgOffers,dgHit,dgEnemyTurn,dgFail,dgEst,dgMult,dgRec,dgEnemy,dgRooms,get demo(){return dgDemo}},set isHour(v){isHourDbg=v},isEng:{isState,isSim,isWorld,isCanPlace,isAssign,isRankOf,isPts,isCap,isHappy,isRun,isDirty,IS_CAT,IS_PLOTS,get cam(){return isCam},get ui(){return isUI},get ft(){return isFT}},get tdMusic(){return TDM.on},set tdSpeed(v){tdSpeedDbg=v},tdEng:{tdSpawn,tdStartWave,tdWave,tdRun,tdBuild,tdUpgrade,tdPower,tdReady,tdCanBuild,tdStats,TD_TW,TD_EN,TD_PATH,get tune(){return TD_TUNE},set tune(v){TD_TUNE=v}},tdShotT:(t,now)=>{tdFx(t,true);tdDraw(t,now||1,.016,null);},fbDyn:r=>fbDynLevel(r),fbOut:(ok,L)=>fbOutcome(ok,L),fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);const T0=S.T,ban=S.ev.filter(e=>e.k==='ban').map(e=>[+e.t.toFixed(2),e.txt]);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return{T:+T0.toFixed(2),ban};}};
+if(/[?&]debug\b/.test(location.search))window.__t={chooseLR,climbIds,replayIds,clMtn,clDraw,clMoveState,clStill,clRouteX,clTier,clClimber,CL_G,CLIMB_N,SCENES,sceneSVG,ridgeSVG,get Q(){return Q},get state(){return state},get sess(){return sess},get lrun(){return lrun},set free(v){dbgFree=!!v;},get fb(){return sess&&sess.fb},set fbForce(v){fbForce=v},set fbBlitz(v){fbForceBlitz=!!v},set fbSpeed(v){fbSpeed=v},get td(){return sess&&sess.td},get is(){return state.island},get dg(){return sess&&sess.dg},dgEng:{DG_SP,DG_EN,DG_TH,DG_ORDER,DG_FX,dgNew,dgOffers,dgHit,dgEnemyTurn,dgFail,dgEst,dgMult,dgRec,dgEnemy,dgRooms,get demo(){return dgDemo}},set isHour(v){isHourDbg=v},isEng:{isState,isSim,isWorld,isCanPlace,isAssign,isRankOf,isPts,isCap,isHappy,isRun,isDirty,IS_CAT,IS_PLOTS,get cam(){return isCam},get ui(){return isUI},get ft(){return isFT}},get tdMusic(){return TDM.on},set tdSpeed(v){tdSpeedDbg=v},tdEng:{tdSpawn,tdStartWave,tdWave,tdRun,tdBuild,tdUpgrade,tdPower,tdReady,tdCanBuild,tdStats,TD_TW,TD_EN,TD_PATH,get tune(){return TD_TUNE},set tune(v){TD_TUNE=v}},tdShotT:(t,now)=>{tdFx(t,true);tdDraw(t,now||1,.016,null);},fbDyn:r=>fbDynLevel(r),fbOut:(ok,L)=>fbOutcome(ok,L),fbShot(o,t){const F=sess&&sess.fb||{los:40,togo:10,down:1,me:FB_ME,opp:FB_TEAMS[0],blitz:false};const S=o.kind==='fg'||o.kind==='pat'?fbScKick(F,o.kind,o.good!==false):o.kind==='punt'?fbScPunt(F,42,6):o.kind==='opp'?fbScOpp(F,o.s||30,o.res||'td'):o.kind==='delay'?fbScDelay(F,5):o.kind==='ban'?fbScBan(F,o.txt,o.sub):fbBuild(F,o);const T0=S.T,ban=S.ev.filter(e=>e.k==='ban').map(e=>[+e.t.toFixed(2),e.txt]);S._dt=1;S._snap=1;fbAnim=null;fbIdle=null;fbLast=Object.assign(S,{T:t});return{T:+T0.toFixed(2),ban};}};
 if(hot&&typeof hot.ready==='function')hot.ready(d=>boot(d||{}));else boot((hot&&hot.data)||{});
 }
 </script>

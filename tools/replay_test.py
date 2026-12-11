@@ -13,7 +13,7 @@ async def setup(p, w=390, h=844):
     async def sb(route):
         u, m = route.request.url, route.request.method
         if "/rest/v1/climb_results" in u: pg.posted.append(json.loads(route.request.post_data)); return await route.fulfill(status=201, body="")
-        if "/rpc/climb_counts" in u: return await route.fulfill(status=200, content_type="application/json", body=json.dumps([40,62,75,81,70,55,38,24,14,7,3]))
+        if "/rpc/climb_counts" in u: return await route.fulfill(status=200, content_type="application/json", body=json.dumps([40,75,81,55,24,7]))
         if "/rest/v1/progress" in u: return await route.fulfill(status=200 if m=="GET" else 201, content_type="application/json", body="[]" if m=="GET" else "")
         return await route.fulfill(status=204, body="")
     await pg.route("https://sb.example/**", sb)
@@ -58,7 +58,7 @@ async def main():
         await again(pg); await pg.wait_for_selector(".qcard")
         print("resumed:", await kicker(pg), "| same ladder:", (await pg.evaluate("__t.sess.items.map(x=>x.id)"))==r1)
         xp0 = await pg.evaluate("__t.state.xp")
-        for i in range(8): await answer(pg); await nxt(pg)
+        for i in range(3): await answer(pg); await nxt(pg)
         await pg.wait_for_timeout(1500)
         print("climb 2 results:", (await pg.inner_text(".hero")).replace("\n"," | ")[:330])
         print("climb state:", await pg.evaluate("JSON.stringify(__t.state.climb)"), "| replay:", await pg.evaluate("JSON.stringify({...__t.state.climbX,ids:undefined})"))
@@ -67,7 +67,7 @@ async def main():
         await again(pg); await pg.wait_for_selector(".qcard")
         r2 = await pg.evaluate("__t.sess.items.map(x=>x.id)")
         print("climb 3 kicker:", await kicker(pg), "| overlap with daily/climb 2:", len(set(r2)&set(daily)), len(set(r2)&set(r1)))
-        for i in range(10): await answer(pg); await nxt(pg)
+        for i in range(5): await answer(pg); await nxt(pg)
         await pg.wait_for_timeout(1500)
         print("climb 3 xp line:", await pg.inner_text(".xpline"), "| bonus paid:", await pg.evaluate("JSON.stringify({paid:__t.state.climbX.paid,paidN:__t.state.climbX.paidN,n:__t.state.climbX.n,best:__t.state.climbX.best})"))
         await closemodal(pg); await pg.click("[data-act=tab][data-go=home]"); await pg.wait_for_timeout(600)

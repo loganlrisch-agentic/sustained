@@ -39,18 +39,23 @@ $$;
 revoke all on function public.climb_counts(date) from public, anon;
 grant execute on function public.climb_counts(date) to authenticated;
 
--- Every Daily Climb ever posted, all days together, as eleven counts (steps 0 to 10). Only counts leave the database:
--- no user ids, no dates. Signed-out players can read it too, so everyone sees the same curve.
-create or replace function public.climb_counts_all()
+-- Climb length. The Daily Climb had ten questions until December 2026 and has five since. Older app versions post
+-- without n, so their rows default to 10 and stay out of the five-question curve.
+alter table public.climb_results add column if not exists n smallint not null default 10 check (n between 1 and 10);
+
+-- Every Daily Climb of a given length ever posted, all days together, as counts for steps 0 to qs. Only counts leave the
+-- database: no user ids, no dates. Signed-out players can read it too, so everyone sees the same curve.
+drop function if exists public.climb_counts_all();
+create or replace function public.climb_counts_all(qs int default 5)
 returns int[] language sql stable security definer set search_path = public as $$
   select array(
     select count(r.steps)::int
-    from generate_series(0, 10) as s left join public.climb_results r on r.steps = s
+    from generate_series(0, qs) as s left join public.climb_results r on r.steps = s and r.n = qs
     group by s order by s
   );
 $$;
-revoke all on function public.climb_counts_all() from public;
-grant execute on function public.climb_counts_all() to anon, authenticated;
+revoke all on function public.climb_counts_all(int) from public;
+grant execute on function public.climb_counts_all(int) to anon, authenticated;
 
 -- Account deletion from inside the app (App Store guideline 5.1.1(v)). Deleting the user removes their rows too.
 create or replace function public.delete_my_account()
