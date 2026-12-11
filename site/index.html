@@ -583,12 +583,18 @@ button.dgsp:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}.dgsp
 .gtrail{display:block;width:100%;height:auto;margin-top:6px}.gtrail .gtl{stroke:rgba(255,255,255,.12);stroke-width:1}.gtrail .gtt{fill:#F6F1DE;opacity:.7;font:600 10px var(--sans)}
 @media (min-width:960px),(orientation:landscape) and (max-height:520px){.home{grid-template-rows:auto auto auto auto auto 1fr}.home>.hero{grid-row:1/span 6}.home>.games{grid-column:1;grid-row:5}.home>.tm{grid-row:6}}
 
-.curvebox{background:rgba(9,13,30,.86);border-radius:14px;padding:12px 12px 10px;margin-top:6px}
+.curvebox{background:rgba(9,13,30,.86);border-radius:16px;padding:16px 16px 14px;margin-top:6px}
 .ctitle{display:flex;justify-content:space-between;align-items:baseline;gap:8px;color:#F6F1DE}.ctitle b{font:700 19px var(--cond)}.ctitle span{font-size:13px;color:#AEB6DA}
 .curve{display:block;width:100%;height:150px;margin-top:6px}
 .cb{fill:#3A4682}.cb.me{fill:#FDE776}.cc{fill:none;stroke:#7E9CFF;stroke-width:2.5}
 .youmark line{stroke:#FDE776;stroke-width:2;stroke-dasharray:4 3}.you{fill:#FDE776;font:700 12px var(--sans);text-anchor:middle}
 .cl{fill:#AEB6DA;font:600 11px var(--sans);text-anchor:middle}.cl.me{fill:#FDE776}
+.cstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 6px}.cstat b{display:block;font:700 30px/1 var(--cond);color:#F6F1DE;font-variant-numeric:tabular-nums}.cstat b small{font:600 16px var(--cond);color:#7F88B5;margin-left:1px}.cstat.now b{color:#FDE776}.cstat span{display:block;font:600 12px var(--sans);color:#AEB6DA;margin-top:5px}
+.trend{display:block;width:100%;height:auto;margin-top:6px}.tg{stroke:rgba(174,182,218,.16);stroke-width:1}.tg.d{stroke-dasharray:2 3}.ty{fill:#7F88B5;font:600 9px var(--sans);text-anchor:end}
+.tb{fill:#56649F;transform-box:fill-box;transform-origin:50% 100%;animation:tbup .45s cubic-bezier(.2,.8,.2,1) both}.tb.top{fill:#A9B8FF}.tb.now{fill:#FDE776}.te{fill:rgba(174,182,218,.3)}@keyframes tbup{from{transform:scaleY(0)}}
+.tx{display:flex;justify-content:space-between;padding-left:6.25%;font:600 11px var(--sans);color:#7F88B5;margin-top:2px}.cnote.sm{font-size:13px;color:#AEB6DA;margin-top:10px}
+.bell{display:block;width:100%;height:auto;margin-top:10px}.bb{stroke:rgba(174,182,218,.2);stroke-width:1}.ba{fill:rgba(126,156,255,.14)}.ba.lo{fill:rgba(126,156,255,.42)}.bs{fill:none;stroke:#9DB0FF;stroke-width:2.5;stroke-linejoin:round}
+.bm{stroke:#FDE776;stroke-width:2}.bd{fill:#FDE776;stroke:#1B2036;stroke-width:3}.byou{font:700 12px var(--sans);text-anchor:middle}.bl{fill:#7F88B5;font:600 10.5px var(--sans);text-anchor:middle}.bl.me{fill:#FDE776}
 .cnote{color:#F6F1DE;margin:8px 0 0;font-size:15px;line-height:1.4}.cnote b{color:#FDE776}
 .chead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;margin-bottom:12px}
 .chm{--sky:#121833;--ink:#F6F1DE;background:var(--sky);border-radius:14px;overflow:hidden;padding:8px 10px 0;box-shadow:0 2px 4px rgba(20,26,51,.1),0 8px 20px rgba(20,26,51,.14)}
@@ -1043,7 +1049,7 @@ function renderAuth(){const S=sceneFor(dk());
   :authStep.stage==='email'?`<form id="authform" class="authform"><label>Email<input type="email" name="email" autocomplete="email" required value="${esc(authStep.email)}"></label><button class="btn" type="submit" ${authStep.busy?'disabled':''}>${authStep.busy?'Sending…':'Email me a code'}</button><button class="linkbtn" type="button" data-act="auth-back">Back</button></form>`
   :`<form id="authform" class="authform"><p class="authnote">Enter the code we sent to <b>${esc(authStep.email)}</b>.</p><label>Code<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="12" pattern="[0-9 ]*" required></label><button class="btn" type="submit" ${authStep.busy?'disabled':''}>${authStep.busy?'Checking…':'Sign in'}</button><button class="linkbtn" type="button" data-act="auth-resend" ${authStep.busy?'disabled':''}>Send a new code</button><button class="linkbtn" type="button" data-act="auth-email">Use a different email</button></form>`;
  app.innerHTML=`<section class="auth hero" style="${sceneVars(S)}"><div class="authtop"><h1 class="brand">Sustained</h1><p class="tagline">LSAT prep that holds your attention.</p></div>${sceneSVG(S,0)}<div class="authbox">${body}${authStep.err?`<p class="autherr" role="alert">${esc(authStep.err)}</p>`:''}${!AUTH_REQUIRED&&authStep.stage==='start'?'<button class="linkbtn skip" data-act="auth-skip">Not now</button>':''}
-  <p class="fine">${AUTH_REQUIRED?'Your account saves your progress across devices.':'An account is optional. It saves your progress across devices.'} By continuing, you agree to the <a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?` and <a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}.</p></div></section>`;}
+  <p class="fine">${AUTH_REQUIRED?'Your account saves your progress across devices and adds your Daily Climb to the all-players chart.':'An account is optional. It saves your progress across devices and adds your Daily Climb to the all-players chart.'} By continuing, you agree to the <a href="${TERMS_URL}" target="_blank" rel="noopener">Terms of Use</a>${PRIVACY_URL?` and <a href="${PRIVACY_URL}" target="_blank" rel="noopener">Privacy Policy</a>`:''}.</p></div></section>`;}
 async function authApple(){try{const nonce=randHex(16),r=await Native.signInWithApple({nonce});
  const j=await sb('/auth/v1/token?grant_type=id_token',{method:'POST',token:false,body:{provider:'apple',id_token:r.identityToken,nonce}});const sess=sessionFrom(j);
  if(r.authorizationCode)fetch(CFG.supabaseUrl+'/functions/v1/apple-token',{method:'POST',headers:{apikey:CFG.supabaseKey,Authorization:'Bearer '+sess.access_token,'Content-Type':'application/json'},body:JSON.stringify({code:r.authorizationCode})}).catch(()=>{});
@@ -1106,7 +1112,7 @@ async function restorePurchases(){if(!PRO_ON){toast('Purchases work in the iPhon
 const PERSON_SVG='<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8.5" r="4"/><path d="M4 20.5c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5"/></svg>';
 function accountBlock(){let h='';
  if(AUTH_ON&&auth){const em=auth.user&&auth.user.email||'';h+=`<div class="acct"><span class="acct-av on" aria-hidden="true">${em?esc(em[0].toUpperCase()):PERSON_SVG}</span><span class="acct-tx"><b>Signed in</b><small>${em?esc(em):'With Apple'}. Your progress is backed up.</small></span><button class="btn alt sm" data-act="sign-out">Sign out</button></div>`;}
- else if(AUTH_ON)h+=`<div class="acct out"><span class="acct-av" aria-hidden="true">${PERSON_SVG}</span><span class="acct-tx"><b>Save your progress</b><small>Keep your streak, stats and Daily Climb on any device.</small></span><button class="btn acct-go" data-act="auth-open">Sign in or create account</button></div>`;
+ else if(AUTH_ON)h+=`<div class="acct out"><span class="acct-av" aria-hidden="true">${PERSON_SVG}</span><span class="acct-tx"><b>Save your progress</b><small>Keep your streak, stats and Daily Climb on any device, and add your climbs to the all-players chart.</small></span><button class="btn acct-go" data-act="auth-open">Sign in or create account</button></div>`;
  h+=PRO_ON?(isPro()?`<div class="acct plan"><span class="acct-tx"><b>Sustained Pro</b><small>${compPro&&!(pro&&pro.until>Date.now())?"Complimentary. Unlimited questions and every game.":"Active. Unlimited questions and every game."}</small></span>${compPro&&!(pro&&pro.until>Date.now())?"":`<button class="btn alt sm" data-act="manage-sub">Manage</button>`}</div>`:`<div class="acct plan"><span class="acct-tx"><b>Free plan</b><small>${freeLeft()} of ${FREE_DAILY} free questions left today.</small></span><button class="btn sm" data-act="see-plans">Go unlimited</button></div>`)+'<button class="linkbtn" data-act="restore">Restore purchases</button>'
   :`<div class="setrow"><span>Sustained Pro plans</span><button class="btn alt sm" data-act="see-plans">Preview</button></div>`;
  if(AUTH_ON&&auth)h+='<button class="linkbtn danger" data-act="delete-account">Delete account</button>';
@@ -1149,7 +1155,7 @@ let climbPost=null;
 function endClimb(){const c=state.climb;if(!c||c.done)return;c.won=c.steps>=CLIMB_N;c.done=true;
  state.climbHist=(state.climbHist||[]).filter(x=>x.d!==c.d);state.climbHist.push({d:c.d,steps:c.steps});
  if(state.climbHist.length>365)state.climbHist.splice(0,state.climbHist.length-365);
- if(c.won){const r=addXP(50);reward(r);}save();}
+ if(c.won){const r=addXP(50);reward(r);}save();curveMemo=null;climbPost=submitClimb(c.d,c.steps);}
 async function submitClimb(day,steps){if(!AUTH_ON||!auth)return;try{await sb('/rest/v1/climb_results',{method:'POST',prefer:'resolution=ignore-duplicates,return=minimal',body:{day,steps,user_id:auth.user.id}});}catch(e){}}
 /* Climb again (Pro): after today's climb, ten fresh questions on the same mountain, in the same easy-to-Summit bands.
  It skips today's ladder and anything seen in the last 60 days, today included. Only the first climb of the day goes to
@@ -1178,9 +1184,10 @@ function endReplay(){const x=state.climbX;if(!x||x.done)return;x.won=x.steps>=CL
 function againHTML(note=true){const x=todayReplay(),going=!!(x&&!x.done),pro=isPro();
  return `<button class="btn go again" data-act="climb-again">${pro?ICON.redo:ICON.lock}<span>${going?`Resume climb ${x.n+1}`:'Climb again'}<small>${going?`You’re at ${campName(x.steps)} of a fresh ladder.`:'Ten new questions on the same mountain'}</small></span>${pro?'':'<i class="protag">Pro</i>'}</button>`
   +(note&&x&&x.done?`<p class="againnote">${x.n} extra ${x.n===1?'climb':'climbs'} today · best: ${x.best>=CLIMB_N?'Summit':campName(x.best)}</p>`:'');}
-/* Only your own climbs are shown. Nothing is compared with other players. */
-async function climbDist(day){
- const counts=Array(CLIMB_N+1).fill(0);(state.climbHist||[]).slice(-30).forEach(x=>counts[Math.max(0,Math.min(CLIMB_N,x.steps))]++);return{global:false,counts};}
+/* Results: every player's Daily Climbs, all time, as a curve with your climb marked (counts only, from climb_counts_all). Signed-in players' first climb of each day is added. With too few climbs, or offline, it shows your own last 30 days instead. */
+const CURVE_MIN=25;let curveMemo=null;
+async function climbDist(day){if(AUTH_ON){try{if(climbPost)await climbPost;if(!curveMemo||Date.now()-curveMemo.t>120000){const c=await sb('/rest/v1/rpc/climb_counts_all',{method:'POST',body:{}});if(Array.isArray(c)&&c.length===CLIMB_N+1)curveMemo={t:Date.now(),k:c.map(Number)};}
+ if(curveMemo&&curveMemo.k.reduce((a,b)=>a+b,0)>=CURVE_MIN)return{global:true,counts:curveMemo.k};}catch(e){}}return{global:false};}
 function untilTomorrow(){const t=sod(new Date()).getTime()+DAY-Date.now(),h=Math.floor(t/36e5),m=Math.floor(t%36e5/6e4);return h?`${h}h ${m}m`:`${m}m`;}
 /* ---------------- daily mountain scenes ----------------
  A different mountain every day, the same for every player. Flat color layers (no gradients), a switchback trail with
@@ -1249,19 +1256,35 @@ function ridgeSVG(S,steps,won){const at=Math.max(0,Math.min(CLIMB_N,steps)),P=RI
  g+=climberG(S,P[won?10:at][0]-(won?8:0),P[won?10:at][1],.82);
  return `<svg class="scene ridge" viewBox="0 0 360 74" role="img" aria-label="${at} of ${CLIMB_N} camps reached">${g}</svg>`;}
 function hillSVG(steps,o={}){const S=sceneFor(o.day||(state.climb&&state.climb.d)||dk());return o.mini?ridgeSVG(S,steps,o.won):sceneSVG(S,steps,o);}
-function curveSVG(counts,mine){const W=320,H=150,L=12,R=308,B=H-22,T=14,n=counts.reduce((a,b)=>a+b,0)||1,max=Math.max(1,...counts),bw=(R-L)/(CLIMB_N+1);
- const mean=counts.reduce((a,c,i)=>a+c*i,0)/n,sd=Math.max(.9,Math.sqrt(counts.reduce((a,c,i)=>a+c*(i-mean)**2,0)/n)),pk=n/(sd*Math.sqrt(2*Math.PI));
- const sc=v=>B-(B-T)*v/Math.max(max,pk);let bars='',lab='';
- counts.forEach((c,i)=>{const x=L+i*bw+2,h=B-sc(c);bars+=`<rect x="${x.toFixed(1)}" y="${sc(c).toFixed(1)}" width="${(bw-4).toFixed(1)}" height="${Math.max(0,h).toFixed(1)}" class="${i===mine?'cb me':'cb'}"/>`;lab+=`<text x="${(L+i*bw+bw/2).toFixed(1)}" y="${H-6}" class="cl ${i===mine?'me':''}">${i}</text>`;});
- let cd='';if(n>=5)for(let t=0;t<=CLIMB_N*10;t++){const x=t/10,y=pk*Math.exp(-((x-mean)**2)/(2*sd*sd));cd+=(t?'L':'M')+(L+x*bw+bw/2).toFixed(1)+' '+sc(y).toFixed(1)+' ';}
- const mx=L+mine*bw+bw/2;
- return `<svg class="curve" viewBox="0 0 ${W} ${H}" role="img" aria-label="Distribution of steps climbed">${bars}${cd?`<path class="cc" d="${cd}"/>`:''}${mine!=null?`<g class="youmark"><line x1="${mx}" y1="${T-6}" x2="${mx}" y2="${B}"/><text x="${mx}" y="${T-8}" class="you">You</text></g>`:''}${lab}</svg>`;}
+function bellSVG(k,m,S){const W=320,PH=146,T=46,B=134,L=26,R=294,xs=v=>L+(R-L)*v/CLIMB_N,f2=v=>v.toFixed(1);
+ const dens=bw=>{const P=[];for(let t=-30;t<=230;t++){const x=t/20;let f=0;k.forEach((c,i)=>{f+=c*Math.exp(-((x-i)**2)/(2*bw*bw));});P.push([x,f]);}return P;};
+ const P=dens(.8),top=Math.max(...P.map(p=>p[1]))||1,F=P.map(([x])=>[x,Math.max(.66*Math.exp(-((x-1.2)**2)/5.5),.8*Math.exp(-((x-8.9)**2)/4.5))]),ftop=1;
+ const path=(Q,mx,sc)=>Q.map((p,i)=>(i?'L':'M')+f2(xs(p[0]))+' '+f2(B-(B-T)*sc*p[1]/mx)).join('')+`L${f2(xs(Q[Q.length-1][0]))} ${B}L${f2(xs(Q[0][0]))} ${B}Z`;
+ const main=path(P,top,1),far=path(F,ftop,1),at=P.findIndex(p=>Math.abs(p[0]-m)<1e-6),px=xs(m),py=B-(B-T)*P[at][1]/top;
+ const trail=P.slice(0,at+1).filter(p=>p[0]>=0).map((p,i)=>(i?'L':'M')+f2(xs(p[0]))+' '+f2(B-(B-T)*p[1]/top)).join('');
+ const sy=T+(B-T)*.24;let zz=`M0 0L${W} 0L${W} ${f2(sy)}`;for(let x=W,i=0;x>=0;x-=9,i++)zz+=`L${x} ${f2(sy+(i%2?6:-1))}`;zz+='L0 0Z';
+ const pw=40,lx=Math.max(4,Math.min(W-pw-4,px-pw/2)),ly=Math.max(4,py-36);let lab='';
+ for(let i=0;i<=CLIMB_N;i++)lab+=`<text x="${f2(xs(i))}" y="162" class="bl${i===m?' me':''}">${i}</text>`;
+ const snow=S.snow?`<path d="${zz}" fill="${S.snowD||S.snow}"/><path d="${zz}" fill="${S.snow}" clip-path="url(#bellL)"/>`:'';
+ return`<svg class="bell" viewBox="0 0 ${W} 168" role="img" aria-label="How far every player's Daily Climbs have gone, drawn as today's mountain. Your climb today reached ${m} of ${CLIMB_N}."><defs><clipPath id="bellP"><rect width="${W}" height="${PH}" rx="12"/></clipPath><clipPath id="bellA"><path d="${main}"/></clipPath><clipPath id="bellL"><rect width="${f2(px)}" height="${PH}"/></clipPath></defs>
+ <g clip-path="url(#bellP)"><rect width="${W}" height="${PH}" fill="${S.sky}"/><circle cx="${W-44}" cy="30" r="13" fill="${S.orb}"/><path d="${far}" fill="${S.far}"/>
+ <g clip-path="url(#bellA)"><rect width="${W}" height="${PH}" fill="${S.rockD}"/><rect width="${f2(px)}" height="${PH}" fill="${S.rockL}"/>${snow}</g>
+ <rect y="${B}" width="${W}" height="${PH-B}" fill="${S.fg}"/>${trail?`<path d="${trail}" fill="none" stroke="${S.trail}" stroke-width="2.5" stroke-dasharray="5 4" stroke-linecap="round"/>`:''}
+ <line x1="${f2(px)}" x2="${f2(px)}" y1="${f2(py)}" y2="${B}" stroke="${S.ink}" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="3 3"/>
+ <circle cx="${f2(px)}" cy="${f2(py)}" r="6" fill="${S.acc}" stroke="#fff" stroke-width="2.5"/><rect x="${f2(lx)}" y="${f2(ly)}" width="${pw}" height="20" rx="10" fill="${S.ink}"/><text x="${f2(lx+pw/2)}" y="${f2(ly+14)}" class="byou" fill="${S.sky}">You</text></g>${lab}</svg>`;}
+function climbTrend(hist,day){const W=320,H=104,L=20,R=316,T=8,B=H-8,N=30,sw=(R-L)/N,bw=6.5,by=new Map(hist.map(x=>[x.d,x.steps])),end=new Date(day+'T12:00:00'),days=[];
+ for(let i=N-1;i>=0;i--){const t=new Date(end);t.setDate(end.getDate()-i);days.push(dk(t));}
+ const y=v=>(B-(B-T)*v/CLIMB_N).toFixed(1);let g=`<line class="tg" x1="${L}" x2="${R}" y1="${B}" y2="${B}"/>`,b='';
+ [5,10].forEach(v=>{g+=`<line class="tg d" x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}"/><text class="ty" x="${L-6}" y="${(+y(v)+3).toFixed(1)}">${v}</text>`;});
+ days.forEach((k,i)=>{const cx=L+i*sw+sw/2,s=by.get(k);if(s==null){b+=`<circle class="te" cx="${cx.toFixed(1)}" cy="${B}" r="1.4"/>`;return;}
+  const h=Math.max(bw,(B-T)*Math.max(0,Math.min(CLIMB_N,s))/CLIMB_N);b+=`<rect class="tb${k===day?' now':s>=CLIMB_N?' top':''}" style="animation-delay:${i*12}ms" x="${(cx-bw/2).toFixed(1)}" y="${(B-h).toFixed(1)}" width="${bw}" height="${h.toFixed(1)}" rx="${bw/2}"/>`;});
+ return{days,svg:`<svg class="trend" viewBox="0 0 ${W} ${H}" role="img" aria-label="Camps reached on each of the last 30 days">${g}${b}</svg>`};}
 async function paintCurve(el,day,mine){if(!el)return;const d=await climbDist(day);if(!el.isConnected)return;const n=d.counts.reduce((a,b)=>a+b,0);
- if(d.global){const below=d.counts.slice(0,mine).reduce((a,b)=>a+b,0),avg=(d.counts.reduce((t,c,i)=>t+c*i,0)/Math.max(1,n)).toFixed(1),top=Math.max(1,Math.round(d.counts[CLIMB_N]/Math.max(1,n)*100));
-  const note=n<=1?'You’re the first climber today.':mine>=CLIMB_N?`Summit. Only <b>${top}%</b> of today’s players made it to the top.`:below?`You climbed higher than <b>${Math.round(below/(n-1)*100)}%</b> of today’s players.`:`Today’s average is <b>${avg}</b> steps. A new climb drops tomorrow.`;
-  el.innerHTML=`<div class="ctitle"><b>How everyone did today</b><span>${n.toLocaleString()} ${n===1?'player':'players'}</span></div>${curveSVG(d.counts,mine)}<p class="cnote">${note}</p>`;}
- else{const best=d.counts.reduce((m,c,i)=>c?i:m,0);
-  el.innerHTML=`<div class="ctitle"><b>Your climbs</b><span>last 30 days</span></div>${curveSVG(d.counts,mine)}<p class="cnote">Your best this month: <b>${best}</b> of ${CLIMB_N}. A new climb drops tomorrow.</p>`;}}
+ if(d.global){const k=d.counts,n=k.reduce((a,b)=>a+b,0),m=Math.max(0,Math.min(CLIMB_N,mine??0)),pct=Math.round(k.slice(0,m).reduce((a,b)=>a+b,0)/n*100),top=Math.max(1,Math.round(k[CLIMB_N]/n*100));let med=0;for(let i=0,a=0;i<=CLIMB_N;i++){a+=k[i];if(a>=n/2){med=i;break;}}
+  const note=m>=CLIMB_N?`You summited. Only <b>${top}%</b> of climbs reach the top.`:pct>0?`You reached ${campName(m)}, higher than <b>${pct}%</b> of climbs.`:`The typical climb reaches <b>${campName(med)}</b>.`;
+  el.innerHTML=`<div class="ctitle"><b>How everyone climbs</b><span>${n.toLocaleString()} ${n===1?'climb':'climbs'}</span></div>${bellSVG(k,m,sceneFor(day))}<p class="cnote">${note}</p>${day===dk()?`<p class="cnote sm">Next mountain in ${untilTomorrow()}.</p>`:''}`;}
+ else{const hist=state.climbHist||[],tr=climbTrend(hist,day),win=hist.filter(x=>tr.days.includes(x.d)),best=win.reduce((m,x)=>Math.max(m,x.steps),0),avg=win.length?win.reduce((t,x)=>t+x.steps,0)/win.length:0,now=day===dk(),f=k=>new Date(k+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
+  el.innerHTML=`<div class="ctitle"><b>Your climbs</b><span>Last 30 days</span></div><div class="cstats"><div class="cstat now"><b>${mine??0}<small>/${CLIMB_N}</small></b><span>${now?'Today':'This climb'}</span></div><div class="cstat"><b>${best}<small>/${CLIMB_N}</small></b><span>Best</span></div><div class="cstat"><b>${avg.toFixed(1)}</b><span>Average</span></div></div>${tr.svg}<div class="tx"><span>${f(tr.days[0])}</span><span>${now?'Today':f(day)}</span></div><p class="cnote sm">${now?`Next mountain in ${untilTomorrow()}.`:'A new mountain every day.'}</p>`;}}
 /* ---------------- Daily Climb: the climbing wall ----------------
  A climber moves camp to camp on a canvas above the question. When you lock in an answer the move plays out first
  (a clean climb to the next camp, or a slip and a fall back onto the rope), and only then does the verdict show.
@@ -3811,7 +3834,7 @@ function stimHTML(t){let si=0;return t.split('\n').map(par=>{let label='';const 
  return `<p>${label?`<b class="spk">${esc(label)}:</b> `:''}${ss.map(s=>`<span class="sen${sess.hl.includes(si)?' hl':''}" data-act="hl" data-s="${si++}">${esc(s)}</span>`).join(' ')}</p>`;}).join('');}
 function renderSession(anim=false){if(!sess){go('home');return;}if(sess.kind==='blitz')return renderBlitz();if(sess.td&&sess.td.phase==='board')return renderTdBoard();if(sess.dg&&sess.dg.phase!=='q')return renderDgBoard();
  const it=cur(),isLR=it.k==='lr',q=isLR?Q[it.id]:it,name=isLR?TYPES[q.type].name:DRILLS[it.k].name;
- app.innerHTML=`<div class="stop${sess.fb?' fbstop':''}">${head()}<div class="srow">${sess.exam&&!sess.exam.done?`<span class="chip">Question ${sess.i+1} of ${sess.items.length}</span>`:`<span class="chip">${esc(name)}</span>`}${sess.fb&&sess.fb.cur&&sess.fb.cur.blitz?'<span class="chip hard">Blitz · 30 sec</span>':''}${(sess.gym||sess.fb||sess.td||sess.dg)&&it.gl!=null?`<span class="chip ${it.gl>=3?'hard':'soft'}">${GYM[it.gl].name}</span>`:isLR&&!(sess.exam&&!sess.exam.done)&&(q.diff==='hard'||q.diff==='vhard')?`<span class="chip hard">${sess.climb&&q.diff==='vhard'?'Summit':'Hard'}</span>`:''}${isLR&&subName(q)&&!(sess.exam&&!sess.exam.done)?`<span class="chip soft">${esc(subName(q))}</span>`:''}${isLR&&!sess.checked?`<button class="flag ${sess.flag?'on':''}" data-act="flag" aria-pressed="${sess.flag}">${ICON.flag}Not sure</button>`:''}${sess.fb?'':`<span class="timer" id="timer">${sess.checked?mmss(sess.ms/1000):'0:00'}</span>`}</div></div>
+ app.innerHTML=`<div class="stop${sess.fb?' fbstop':''}">${head()}<div class="srow">${sess.exam&&!sess.exam.done?`<span class="chip">Question ${sess.i+1} of ${sess.items.length}</span>`:`<span class="chip">${esc(name)}</span>`}${sess.fb&&sess.fb.cur&&sess.fb.cur.blitz?'<span class="chip hard">Blitz · 30 sec</span>':''}${(sess.gym||sess.fb||sess.td||sess.dg)&&it.gl!=null?`<span class="chip ${it.gl>=3?'hard':'soft'}">${GYM[it.gl].name}</span>`:isLR&&!(sess.exam&&!sess.exam.done)&&(q.diff==='hard'||q.diff==='vhard')?`<span class="chip hard">${sess.climb&&q.diff==='vhard'?'Summit':q.diff==='vhard'?'Super hard':'Hard'}</span>`:''}${isLR&&subName(q)&&!(sess.exam&&!sess.exam.done)?`<span class="chip soft">${esc(subName(q))}</span>`:''}${isLR&&!sess.checked?`<button class="flag ${sess.flag?'on':''}" data-act="flag" aria-pressed="${sess.flag}">${ICON.flag}Not sure</button>`:''}${sess.fb?'':`<span class="timer" id="timer">${sess.checked?mmss(sess.ms/1000):'0:00'}</span>`}</div></div>
  ${isLR&&PACE[state.settings.pace]&&!sess.checked?'<div class="pace"><i id="pace"></i></div>':''}${isLR?lrCard(q,it,anim):drillCard(it,anim)}`;
  paintAction();if(sess.fb)fbMount();if(sess.climb)clMount();if(!sess.checked)startTick();
  if(anim&&isLR)requestAnimationFrame(()=>{const c=$('.vrow')||$('.cwrap');if(c){const y=c.getBoundingClientRect().top+scrollY-80;window.scrollTo({top:Math.max(0,y),behavior:reduce?'auto':'smooth'});}});}
@@ -3840,7 +3863,7 @@ function renderBlitz(){const it=cur(),left=Math.max(0,sess.end-Date.now());
 function renderResults(){if(!sess){go('home');return;}if(sess.exam&&sess.exam.done)return renderSectionResults();if(sess.gym)return renderGymResults();if(sess.fb)return renderFbResults();if(sess.td)return renderTdResults();if(sess.dg)return renderDgResults();
  if(sess.climb){const R=!!sess.replay,X=state.climbX,c=R?(X&&X.n===sess.rn?X:{steps:sess.res.filter(x=>x.ok).length,won:false,d:sess.day,n:sess.rn,best:0}):(state.climb||{steps:0,won:false,d:dk()}),
   S=sceneFor(c.d),bonus=R?c.paidN===c.n:c.won,xp=sess.res.reduce((t,x)=>t+(x.xp||0),0)+(bonus?50:0),first=state.climb&&state.climb.d===c.d?state.climb:null;
-  const box=R?`<div class="curvebox"><div class="ctitle"><b>Today on ${esc(S.name)}</b><span>${c.n+1} climbs</span></div><p class="cnote">First climb: <b>${first?(first.won?'Summit':campName(first.steps)):'not yet'}</b>. Best extra climb: <b>${(c.best||0)>=CLIMB_N?'Summit':campName(c.best||0)}</b>. Only your first climb counts in your climb history.</p></div>`:'<div class="curvebox" id="curvebox"><div class="ctitle"><b>Your climbs</b><span>loading…</span></div></div>';
+  const box=R?`<div class="curvebox"><div class="ctitle"><b>Today on ${esc(S.name)}</b><span>${c.n+1} climbs</span></div><p class="cnote">First climb: <b>${first?(first.won?'Summit':campName(first.steps)):'not yet'}</b>. Best extra climb: <b>${(c.best||0)>=CLIMB_N?'Summit':campName(c.best||0)}</b>. Only your first climb of the day counts in your history and on the all-players chart.</p></div>`:'<div class="curvebox" id="curvebox"><div class="ctitle"><b>Your climbs</b><span>loading…</span></div></div>';
   app.innerHTML=`<section class="hero done" style="${sceneVars(S)}"><div class="htop"><span class="kicker">Daily Climb · ${esc(S.name)}${R?' · Climb '+(c.n+1):''}</span><span class="kicker dim">New climb in ${untilTomorrow()}</span></div><div class="stamp anim ${c.won?'':'red'}">${c.won?'Summit':'Out at '+campName(c.steps)}</div><h1 class="htitle">${c.won?'Ten for ten. Sustained.':c.steps?`You reached Camp ${c.steps} of ${CLIMB_N}.`:R?'This climb ended at base camp.':'Today’s climb ended at base camp.'}</h1>${hillSVG(c.steps,{won:c.won,day:c.d})}${xp?`<div class="xpline"><b id="xpc">0</b><span>XP earned${bonus?' · includes +50 summit bonus':''}</span></div>`:''}${box}${againHTML(false)}</section>
   <div class="row2 wide"><button class="btn" data-act="start-lr">${ICON.redo} Keep practicing</button><button class="btn alt" data-act="tab" data-go="home">Done</button></div>`;
   if(xp)countUp(xp);if(!R)paintCurve($('#curvebox'),c.d,c.steps);if(c.won&&!sess.cheered){sess.cheered=1;setTimeout(()=>confetti(180),300);}return;}

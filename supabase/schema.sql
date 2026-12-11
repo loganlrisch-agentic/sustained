@@ -39,6 +39,19 @@ $$;
 revoke all on function public.climb_counts(date) from public, anon;
 grant execute on function public.climb_counts(date) to authenticated;
 
+-- Every Daily Climb ever posted, all days together, as eleven counts (steps 0 to 10). Only counts leave the database:
+-- no user ids, no dates. Signed-out players can read it too, so everyone sees the same curve.
+create or replace function public.climb_counts_all()
+returns int[] language sql stable security definer set search_path = public as $$
+  select array(
+    select count(r.steps)::int
+    from generate_series(0, 10) as s left join public.climb_results r on r.steps = s
+    group by s order by s
+  );
+$$;
+revoke all on function public.climb_counts_all() from public;
+grant execute on function public.climb_counts_all() to anon, authenticated;
+
 -- Account deletion from inside the app (App Store guideline 5.1.1(v)). Deleting the user removes their rows too.
 create or replace function public.delete_my_account()
 returns void language plpgsql security definer set search_path = public as $$
