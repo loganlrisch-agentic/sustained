@@ -1,5 +1,7 @@
 # Sustained (App Store: SustainedPrep: LR Practice)
 
+**[Download SustainedPrep on the App Store](https://apps.apple.com/us/app/sustainedprep-lr-practice/id6843133713)**
+
 LSAT® Logical Reasoning prep built to keep your attention. Every question is original, written in the official format, and checked before it ships. Every answer choice comes with an explanation that names the trap in standard LSAT terms.
 
 ## Layout
