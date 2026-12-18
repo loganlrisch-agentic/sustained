@@ -54,7 +54,9 @@ async def main():
                     ph=await phase(pg)
                     if ph in ('pre','over'): break
                     await pg.wait_for_timeout(900)
-                    if await pg.evaluate("!!document.querySelector('[data-act=fb-skip]')") and ph=='seq': await pg.click("[data-act=fb-skip]")
+                    if await pg.evaluate("!!document.querySelector('[data-act=fb-skip]')") and ph=='seq':
+                        try: await pg.click("[data-act=fb-skip]",timeout=1500)
+                        except Exception: pass
                 if n==4: await pg.screenshot(path=OUT+"06-blitz.png")
         await wait_phase(pg,['over'],30000)
         await pg.wait_for_timeout(4000);await closemodal(pg)

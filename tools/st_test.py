@@ -56,7 +56,10 @@ async def main():
             await play_scene(pg)
             nx=await pg.query_selector('.stend [data-act=st-scene]')
             if not nx:break
-            await clk(pg,'.stend [data-act=st-scene]');await pg.wait_for_timeout(150)
+            try:await pg.click('.stend [data-act=st-scene]',timeout=5000)
+            except Exception as ex:
+                await pg.screenshot(path=SH+'_stuck.png');print('   stuck',await pg.evaluate("[__st.ST.c,__st.ST.s,document.querySelector('.stend').outerHTML.slice(0,600)]"));raise
+            await pg.wait_for_timeout(150)
         ok(await pg.evaluate("__st.stChDone(0)"),'chapter one complete');await pg.screenshot(path=SH+'_ch1end.png')
         # chapter two opens (Pro in debug); then free users hit the paywall
         await pg.evaluate("__t.free=true");await clk(pg,'.stend [data-act=st-ch]');await pg.wait_for_timeout(500)
@@ -65,13 +68,25 @@ async def main():
         await closemodal(pg);await pg.evaluate("__t.free=false");await pg.evaluate("__st.go('stmap')");await pg.wait_for_timeout(400)
         await pg.screenshot(path=SH+'_map2.png',full_page=True)
         # spot-check other chapters render
-        for c in range(1,5):
+        for c in range(1,10):
             await pg.evaluate(f"(()=>{{for(let i=0;i<{c};i++)__st.ST_DATA[i].scenes.forEach((S,j)=>__t.state.story.done[i+'-'+j]=1);__st.ST.c={c};}})()")
             await pg.evaluate(f"__st.stOpenScene({c},0)");await pg.wait_for_selector('.stscene');await pg.wait_for_timeout(700);await pg.screenshot(path=SH+f'_ch{c+1}.png')
+        ok(await pg.evaluate("__st.ST_DATA.length===10"),'ten chapters loaded')
+        ok(await pg.evaluate("__st.ST_META.every(m=>m.every(x=>x[2].every(k=>__st.VCAST[k])))"),'every cast member has a portrait')
+        # the table in Chapter Eight renders as a table
+        c,sx=await pg.evaluate("(()=>{for(let c=0;c<10;c++)for(let s=0;s<__st.ST_DATA[c].scenes.length;s++)if(JSON.stringify(__st.ST_DATA[c].scenes[s].blocks).includes('sttab'))return [c,s];})()")
+        await pg.evaluate(f"(()=>{{for(let i=0;i<={c};i++)__st.ST_DATA[i].scenes.forEach((S,j)=>__t.state.story.done[i+'-'+j]=1);}})()");await pg.evaluate(f"__st.stOpenScene({c},{sx})");await pg.wait_for_timeout(500)
+        t=await pg.query_selector('.sttab');ok(t is not None,f'reading table renders (ch{c+1} scene {sx+1})')
+        if t:await t.scroll_into_view_if_needed();await pg.screenshot(path=SH+'_table.png')
+        # last chapter's end text
+        await pg.evaluate("(()=>{__st.ST_DATA.forEach((C,i)=>C.scenes.forEach((S,j)=>__t.state.story.done[i+'-'+j]=1));__st.ST.c=9;__st.go('stmap')})()");await pg.wait_for_timeout(600)
+        txt=await pg.evaluate("document.querySelector('.stcard').innerText");ok('all of Vael' in txt and 'PART TWO' in txt.upper(),'last chapter end text: '+txt[:160].replace('\n',' '))
+        tabs=await pg.evaluate("[...document.querySelectorAll('.stch')].map(b=>Math.round(b.getBoundingClientRect().right))");ok(len(tabs)==10 and max(tabs)<=390,f'ten chapter tabs fit {max(tabs)}')
+        await pg.screenshot(path=SH+'_map10.png',full_page=True)
         # data checks
         bad=await pg.evaluate("__st.ST_DATA.flatMap(C=>C.scenes.flatMap(S=>S.blocks.filter(b=>b.t==='q'&&(b.ch.length!==5||b.a<0||!b.ex)))).length");ok(bad==0,'every question has 5 choices, an answer and an explanation')
         ok(await pg.evaluate("__st.ST_META.every((m,c)=>m.length===__st.ST_DATA[c].scenes.length&&m.every(x=>__st.VW_CAM[x[0]]&&__st.ST_SPOT[x[0]]))"),'every scene has a camera and a map spot')
-        await clk(pg,'[data-act=st-back]');await pg.wait_for_timeout(200);await clk(pg,"[data-act=tab][data-go=home]");await pg.wait_for_timeout(300)
+        await clk(pg,".sthd [data-act=tab][data-go=home]");await pg.wait_for_timeout(300)
         ok(await pg.evaluate("!__st.ST.raf"),'render loop stops off the story screens')
         ok(not errs,"no page errors "+str(errs[:3]))
         await br.close()
